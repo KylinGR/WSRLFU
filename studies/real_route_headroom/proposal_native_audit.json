@@ -1,0 +1,13 @@
+{
+  "routes": 87,
+  "source_fields": 261,
+  "exact_top_scores": 261,
+  "exact_top_boxes_or_both_absent": 261,
+  "max_abs_score_change": 0.0,
+  "max_abs_box_coordinate_change": 0.0,
+  "old_top_localization_and_token_invariant": true,
+  "max_retained_boxes": 100,
+  "builtin_box_score_threshold": 0.05,
+  "builtin_nms_iou_threshold": 0.5,
+  "weight_sha256": "dd69338a24b8d7381807e247652bdc356325bcbaf1cd3e092e00e0a1a58706bf"
+}

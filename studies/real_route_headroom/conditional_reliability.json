@@ -1,0 +1,263 @@
+{
+  "contingent": {
+    "NNN": {
+      "issued": 100,
+      "model_mean": 0.8412323839999993,
+      "predicted_minus_realized": 0.0012323839999993425,
+      "realized": 0.84,
+      "supported": 84
+    },
+    "NNP": {
+      "issued": 2,
+      "model_mean": 0.5241976470588235,
+      "predicted_minus_realized": 0.5241976470588235,
+      "realized": 0.0,
+      "supported": 0
+    },
+    "NP": {
+      "issued": 20,
+      "model_mean": 0.5552941176470588,
+      "predicted_minus_realized": 0.1052941176470588,
+      "realized": 0.45,
+      "supported": 9
+    },
+    "P": {
+      "issued": 37,
+      "model_mean": 0.5882352941176473,
+      "predicted_minus_realized": -0.03338632750397435,
+      "realized": 0.6216216216216216,
+      "supported": 23
+    },
+    "all_issued": {
+      "issued": 159,
+      "model_mean": 0.7424039115057336,
+      "predicted_minus_realized": 0.012844163078060621,
+      "realized": 0.7295597484276729,
+      "supported": 116
+    }
+  },
+  "coverage": {
+    "NNN": {
+      "issued": 104,
+      "model_mean": 0.8412323839999991,
+      "predicted_minus_realized": -0.004921462153847008,
+      "realized": 0.8461538461538461,
+      "supported": 88
+    },
+    "NNP": {
+      "issued": 12,
+      "model_mean": 0.5241976470588235,
+      "predicted_minus_realized": 0.10753098039215685,
+      "realized": 0.4166666666666667,
+      "supported": 5
+    },
+    "NP": {
+      "issued": 35,
+      "model_mean": 0.5552941176470586,
+      "predicted_minus_realized": 0.041008403361344294,
+      "realized": 0.5142857142857142,
+      "supported": 18
+    },
+    "P": {
+      "issued": 57,
+      "model_mean": 0.5882352941176476,
+      "predicted_minus_realized": -0.06088751289989627,
+      "realized": 0.6491228070175439,
+      "supported": 37
+    },
+    "all_issued": {
+      "issued": 208,
+      "model_mean": 0.7054963729954751,
+      "predicted_minus_realized": -0.006042088542986499,
+      "realized": 0.7115384615384616,
+      "supported": 148
+    }
+  },
+  "evidence_graph": {
+    "NNN": {
+      "issued": 52,
+      "model_mean": 0.8412323840000007,
+      "predicted_minus_realized": -0.0049214621538455055,
+      "realized": 0.8461538461538461,
+      "supported": 44
+    },
+    "NNP": {
+      "issued": 2,
+      "model_mean": 0.5241976470588235,
+      "predicted_minus_realized": 0.5241976470588235,
+      "realized": 0.0,
+      "supported": 0
+    },
+    "NP": {
+      "issued": 22,
+      "model_mean": 0.5552941176470587,
+      "predicted_minus_realized": 0.05529411764705876,
+      "realized": 0.5,
+      "supported": 11
+    },
+    "P": {
+      "issued": 57,
+      "model_mean": 0.5882352941176476,
+      "predicted_minus_realized": -0.06088751289989627,
+      "realized": 0.6491228070175439,
+      "supported": 37
+    },
+    "all_issued": {
+      "issued": 133,
+      "model_mean": 0.6807395610154799,
+      "predicted_minus_realized": -0.010989762292790735,
+      "realized": 0.6917293233082706,
+      "supported": 92
+    }
+  },
+  "fixed_scan": {
+    "NNN": {
+      "issued": 100,
+      "model_mean": 0.8412323839999993,
+      "predicted_minus_realized": 0.0012323839999993425,
+      "realized": 0.84,
+      "supported": 84
+    },
+    "NNP": {
+      "issued": 2,
+      "model_mean": 0.5241976470588235,
+      "predicted_minus_realized": 0.5241976470588235,
+      "realized": 0.0,
+      "supported": 0
+    },
+    "NP": {
+      "issued": 22,
+      "model_mean": 0.5552941176470587,
+      "predicted_minus_realized": 0.05529411764705876,
+      "realized": 0.5,
+      "supported": 11
+    },
+    "P": {
+      "issued": 39,
+      "model_mean": 0.5882352941176473,
+      "predicted_minus_realized": -0.0015082956259424062,
+      "realized": 0.5897435897435898,
+      "supported": 23
+    },
+    "all_issued": {
+      "issued": 163,
+      "model_mean": 0.7382164463370617,
+      "predicted_minus_realized": 0.014290065968963555,
+      "realized": 0.7239263803680982,
+      "supported": 118
+    }
+  },
+  "local_only": {
+    "NP": {
+      "issued": 22,
+      "model_mean": 0.5552941176470587,
+      "predicted_minus_realized": 0.05529411764705876,
+      "realized": 0.5,
+      "supported": 11
+    },
+    "P": {
+      "issued": 33,
+      "model_mean": 0.5882352941176471,
+      "predicted_minus_realized": 0.07308377896613197,
+      "realized": 0.5151515151515151,
+      "supported": 17
+    },
+    "all_issued": {
+      "issued": 55,
+      "model_mean": 0.5750588235294121,
+      "predicted_minus_realized": 0.06596791443850294,
+      "realized": 0.509090909090909,
+      "supported": 28
+    }
+  },
+  "pass": {
+    "P": {
+      "issued": 24,
+      "model_mean": 0.5882352941176469,
+      "predicted_minus_realized": -0.24509803921568643,
+      "realized": 0.8333333333333334,
+      "supported": 20
+    },
+    "all_issued": {
+      "issued": 24,
+      "model_mean": 0.5882352941176469,
+      "predicted_minus_realized": -0.24509803921568643,
+      "realized": 0.8333333333333334,
+      "supported": 20
+    }
+  },
+  "query_blind": {
+    "NNN": {
+      "issued": 104,
+      "model_mean": 0.8412323839999991,
+      "predicted_minus_realized": -0.004921462153847008,
+      "realized": 0.8461538461538461,
+      "supported": 88
+    },
+    "NNP": {
+      "issued": 5,
+      "model_mean": 0.5241976470588235,
+      "predicted_minus_realized": 0.12419764705882352,
+      "realized": 0.4,
+      "supported": 2
+    },
+    "NP": {
+      "issued": 25,
+      "model_mean": 0.5552941176470587,
+      "predicted_minus_realized": 0.1152941176470587,
+      "realized": 0.44,
+      "supported": 11
+    },
+    "P": {
+      "issued": 39,
+      "model_mean": 0.5882352941176473,
+      "predicted_minus_realized": -0.05279034690799369,
+      "realized": 0.6410256410256411,
+      "supported": 25
+    },
+    "all_issued": {
+      "issued": 173,
+      "model_mean": 0.7337149455668132,
+      "predicted_minus_realized": 0.005391246144847809,
+      "realized": 0.7283236994219653,
+      "supported": 126
+    }
+  },
+  "same_first": {
+    "NNN": {
+      "issued": 104,
+      "model_mean": 0.8412323839999991,
+      "predicted_minus_realized": -0.004921462153847008,
+      "realized": 0.8461538461538461,
+      "supported": 88
+    },
+    "NNP": {
+      "issued": 7,
+      "model_mean": 0.5241976470588235,
+      "predicted_minus_realized": 0.2384833613445378,
+      "realized": 0.2857142857142857,
+      "supported": 2
+    },
+    "NP": {
+      "issued": 30,
+      "model_mean": 0.5552941176470586,
+      "predicted_minus_realized": 0.055294117647058626,
+      "realized": 0.5,
+      "supported": 15
+    },
+    "P": {
+      "issued": 46,
+      "model_mean": 0.5882352941176475,
+      "predicted_minus_realized": -0.06393861892583075,
+      "realized": 0.6521739130434783,
+      "supported": 30
+    },
+    "all_issued": {
+      "issued": 187,
+      "model_mean": 0.7212577461189045,
+      "predicted_minus_realized": -0.0006673875709350524,
+      "realized": 0.7219251336898396,
+      "supported": 135
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "calibration": {
+    "actual_box_overlap_flag_mismatches": 0,
+    "pose_frame_class_checks": 21735,
+    "reference_sign_mismatches": 0,
+    "verified_original_member_digests": 5313,
+    "verified_visits": 483
+  },
+  "test": {
+    "actual_box_overlap_flag_mismatches": 0,
+    "pose_frame_class_checks": 10890,
+    "reference_sign_mismatches": 0,
+    "verified_original_member_digests": 2662,
+    "verified_visits": 242
+  }
+}

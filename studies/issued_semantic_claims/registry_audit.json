@@ -1,0 +1,13 @@
+{
+  "calibration": 483,
+  "catalog": 725,
+  "distinct_video_ids": 725,
+  "distinct_visit_ids": 725,
+  "earlier_eligible": 757,
+  "evaluation": 242,
+  "metadata_sha256": "657020f2d1119220b5068176ffc7298a8585076468407b60d8f5e3e6223442ca",
+  "note": "Reconstructed using recorded entropy; timestamps and prior non-access are contemporaneous records, not provable from final file bytes alone.",
+  "order_adjunct_heldout_videos_open_at_protocol_lock": 0,
+  "overlap_with_700_training_visits": 0,
+  "registry_sha256": "6dc2c5b9961ba0a3fc62f424182755b20d4ba8da806744d353c18f818644f230"
+}

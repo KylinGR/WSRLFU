@@ -1,0 +1,73 @@
+{
+  "checked": {
+    "completed_lift_legs": 3520,
+    "motion_samples": 1108930,
+    "moving_lift_samples": 133384,
+    "moving_lift_samples_without_foot": 0,
+    "paired_physical_missions": 960,
+    "previews_and_departures": 3840,
+    "previews_and_departures_with_cargo_mesh": 0,
+    "raw_images": 5600
+  },
+  "distinct_pixel_arrays": 960,
+  "errors": [],
+  "paired_source_and_motion": {
+    "exact_two_early_images": 960,
+    "full_two_exposure_paired_initial_histories": 960,
+    "identical_kinematics_full": 960,
+    "same_selected_action_all_policies": 960,
+    "same_two_early_feature_vectors": 960
+  },
+  "reported": {
+    "bayes": {
+      "supported": 240,
+      "unknown": 80
+    },
+    "certificate": {
+      "supported": 240,
+      "unknown": 80
+    },
+    "descend": {
+      "supported": 160,
+      "unknown": 160
+    },
+    "late": {
+      "unknown": 320
+    },
+    "pass": {
+      "unknown": 320
+    },
+    "wait": {
+      "supported": 160,
+      "unknown": 160
+    }
+  },
+  "visibility_bound": {
+    "front_wall_height": 0.94,
+    "left_edge": 0.74,
+    "lower_camera_max": [
+      0.2542258719047169,
+      0.06651005001909331,
+      0.6437594938455806
+    ],
+    "lower_camera_min": [
+      0.24450939271627647,
+      0.0354646965954411,
+      0.6340755713599704
+    ],
+    "lower_minimum_frontplane_intersection_x_rel": 0.8178327645051195,
+    "lower_z_at_front_max": 0.6803754266211604,
+    "maximum_sampled_retracted_rail_error_m": 1.1920928955078125e-07,
+    "rejected": [],
+    "upper_camera_max": [
+      4.329243455240412,
+      0.7626364941448076,
+      3.62380631314444
+    ],
+    "upper_camera_min": [
+      4.3074864287157055,
+      0.7083005680810828,
+      3.0068369332337364
+    ]
+  }
+}

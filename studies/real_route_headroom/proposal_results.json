@@ -1,0 +1,29 @@
+{
+  "among_348_jobs_with_perfect_negative_verification": {
+    "any_retained_category_matches": 312,
+    "any_retained_chair_matches": 302,
+    "top_chair_at_original_threshold_matches": 258,
+    "top_retained_chair_matches": 276
+  },
+  "candidate_fields": 261,
+  "per_frame_counts": {
+    "I_original_token_N": 3,
+    "I_original_token_U": 4,
+    "N_original_token_N": 153,
+    "N_original_token_P": 11,
+    "N_original_token_U": 43,
+    "P_original_token_N": 5,
+    "P_original_token_P": 34,
+    "P_original_token_U": 8,
+    "any_retained_category_matches": 43,
+    "any_retained_chair_matches": 39,
+    "top_chair_at_original_threshold_matches": 27,
+    "top_retained_chair_matches": 32
+  },
+  "reference_field_outcomes": {
+    "I": 7,
+    "N": 207,
+    "P": 47
+  },
+  "registered_routes": 87
+}

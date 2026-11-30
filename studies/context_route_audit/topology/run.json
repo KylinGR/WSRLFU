@@ -1,0 +1,56 @@
+{
+  "source_commit": "589d091b111333f9e9f9d6cfd021b2eb68435925",
+  "verified_git_inputs": 91,
+  "source_scans": 90,
+  "ignored": [
+    [
+      13,
+      "24",
+      "prefix_would_duplicate_or_exceed_component"
+    ],
+    [
+      30,
+      "16",
+      "prefix_would_duplicate_or_exceed_component"
+    ],
+    [
+      30,
+      "24",
+      "prefix_would_duplicate_or_exceed_component"
+    ],
+    [
+      34,
+      "10",
+      "prefix_would_duplicate_or_exceed_component"
+    ],
+    [
+      34,
+      "16",
+      "prefix_would_duplicate_or_exceed_component"
+    ],
+    [
+      34,
+      "24",
+      "prefix_would_duplicate_or_exceed_component"
+    ],
+    [
+      34,
+      "full",
+      "fewer_than_nine_sites"
+    ],
+    [
+      85,
+      "16",
+      "prefix_would_duplicate_or_exceed_component"
+    ],
+    [
+      85,
+      "24",
+      "prefix_would_duplicate_or_exceed_component"
+    ]
+  ],
+  "python": "3.10.12",
+  "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+  "protocol_sha256": "450ed978027e87583501bd979b4bf0b4f02a9238bf673258eec020bfca6a5167",
+  "compiler_sha256": "5fe921e93bc5a0414413b1fff144e944d09629cfbfe7e5770012923050743322"
+}

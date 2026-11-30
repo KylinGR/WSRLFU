@@ -1,0 +1,945 @@
+{
+  "calibration": {
+    "first_unsafe_omissions": [],
+    "models": {
+      "anchored": {
+        "cut_rank": {
+          "closure": 980,
+          "exact": 980
+        },
+        "family_partial": {},
+        "query_counts_by_category_and_sign": {
+          "0/0": {},
+          "0/1": {},
+          "1/0": {},
+          "1/1": {},
+          "2/0": {},
+          "2/1": {}
+        },
+        "rates": {
+          "0/3": {
+            "assigned": 2268,
+            "bad_localization": 15,
+            "indeterminate": 26,
+            "supported": 1164,
+            "supported_positive": 105,
+            "withheld": 1007,
+            "wrong": 56
+          },
+          "0/7": {
+            "assigned": 2268,
+            "bad_localization": 20,
+            "indeterminate": 26,
+            "supported": 1214,
+            "supported_positive": 138,
+            "withheld": 943,
+            "wrong": 65
+          },
+          "950/3": {
+            "assigned": 2268,
+            "indeterminate": 9,
+            "supported": 912,
+            "supported_positive": 32,
+            "withheld": 1338,
+            "wrong": 9
+          },
+          "950/7": {
+            "assigned": 2268,
+            "indeterminate": 13,
+            "supported": 1006,
+            "supported_positive": 39,
+            "withheld": 1238,
+            "wrong": 11
+          }
+        },
+        "risk_at": {
+          "closure": {
+            "0": 114,
+            "950": 29
+          },
+          "exact": {
+            "0": 114,
+            "950": 29
+          }
+        },
+        "visit_and_query": {
+          "miss": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          },
+          "miss_unlicensed": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          },
+          "query_risk_missed": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          }
+        }
+      },
+      "contextual": {
+        "cut_rank": {
+          "closure": 976,
+          "exact": 976
+        },
+        "family_partial": {},
+        "query_counts_by_category_and_sign": {
+          "0/0": {
+            "at0_miss": 25,
+            "at950_miss": 20,
+            "levels_miss": 23839,
+            "queries_miss": 28
+          },
+          "0/1": {},
+          "1/0": {
+            "at0_miss": 18,
+            "at950_miss": 14,
+            "levels_miss": 17420,
+            "queries_miss": 18
+          },
+          "1/1": {},
+          "2/0": {
+            "at0_miss": 35,
+            "at950_miss": 34,
+            "levels_miss": 34819,
+            "queries_miss": 55
+          },
+          "2/1": {}
+        },
+        "rates": {
+          "0/3": {
+            "assigned": 2268,
+            "bad_localization": 15,
+            "indeterminate": 26,
+            "supported": 1164,
+            "supported_positive": 105,
+            "withheld": 1007,
+            "wrong": 56
+          },
+          "0/7": {
+            "assigned": 2268,
+            "bad_localization": 20,
+            "indeterminate": 23,
+            "supported": 1222,
+            "supported_positive": 138,
+            "withheld": 943,
+            "wrong": 60
+          },
+          "950/3": {
+            "assigned": 2268,
+            "indeterminate": 9,
+            "supported": 912,
+            "supported_positive": 32,
+            "withheld": 1338,
+            "wrong": 9
+          },
+          "950/7": {
+            "assigned": 2268,
+            "indeterminate": 11,
+            "supported": 1010,
+            "supported_positive": 39,
+            "withheld": 1238,
+            "wrong": 9
+          }
+        },
+        "risk_at": {
+          "closure": {
+            "0": 110,
+            "950": 26
+          },
+          "exact": {
+            "0": 110,
+            "950": 26
+          }
+        },
+        "visit_and_query": {
+          "miss": {
+            "n": 378,
+            "negative_visits": 95,
+            "positive_visits": 0,
+            "queries": 101,
+            "visit_wilson": [
+              0.2102445975506323,
+              0.2974044655431649
+            ],
+            "visits": 95
+          },
+          "miss_unlicensed": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          },
+          "query_risk_missed": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          }
+        }
+      },
+      "local": {
+        "cut_rank": {
+          "closure": 976,
+          "exact": 976
+        },
+        "family_partial": {},
+        "query_counts_by_category_and_sign": {
+          "0/0": {},
+          "0/1": {},
+          "1/0": {},
+          "1/1": {},
+          "2/0": {},
+          "2/1": {}
+        },
+        "rates": {
+          "0/3": {
+            "assigned": 2268,
+            "bad_localization": 15,
+            "indeterminate": 27,
+            "supported": 1163,
+            "supported_positive": 105,
+            "withheld": 1007,
+            "wrong": 56
+          },
+          "0/7": {
+            "assigned": 2268,
+            "bad_localization": 20,
+            "indeterminate": 24,
+            "supported": 1213,
+            "supported_positive": 138,
+            "withheld": 943,
+            "wrong": 68
+          },
+          "950/3": {
+            "assigned": 2268,
+            "indeterminate": 9,
+            "supported": 912,
+            "supported_positive": 32,
+            "withheld": 1338,
+            "wrong": 9
+          },
+          "950/7": {
+            "assigned": 2268,
+            "indeterminate": 11,
+            "supported": 1006,
+            "supported_positive": 39,
+            "withheld": 1238,
+            "wrong": 13
+          }
+        },
+        "risk_at": {
+          "closure": {
+            "0": 112,
+            "950": 26
+          },
+          "exact": {
+            "0": 112,
+            "950": 26
+          }
+        },
+        "visit_and_query": {
+          "miss": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          },
+          "miss_unlicensed": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          },
+          "query_risk_missed": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          }
+        }
+      },
+      "original": {
+        "cut_rank": {
+          "closure": 976,
+          "exact": 976
+        },
+        "family_partial": {},
+        "query_counts_by_category_and_sign": {
+          "0/0": {},
+          "0/1": {},
+          "1/0": {},
+          "1/1": {},
+          "2/0": {},
+          "2/1": {}
+        },
+        "rates": {
+          "0/3": {
+            "assigned": 2268,
+            "bad_localization": 15,
+            "indeterminate": 24,
+            "supported": 1171,
+            "supported_positive": 105,
+            "withheld": 1007,
+            "wrong": 51
+          },
+          "0/7": {
+            "assigned": 2268,
+            "bad_localization": 20,
+            "indeterminate": 20,
+            "supported": 1227,
+            "supported_positive": 138,
+            "withheld": 943,
+            "wrong": 58
+          },
+          "950/3": {
+            "assigned": 2268,
+            "indeterminate": 8,
+            "supported": 914,
+            "supported_positive": 32,
+            "withheld": 1338,
+            "wrong": 8
+          },
+          "950/7": {
+            "assigned": 2268,
+            "indeterminate": 10,
+            "supported": 1012,
+            "supported_positive": 39,
+            "withheld": 1238,
+            "wrong": 8
+          }
+        },
+        "risk_at": {
+          "closure": {
+            "0": 100,
+            "950": 22
+          },
+          "exact": {
+            "0": 100,
+            "950": 22
+          }
+        },
+        "visit_and_query": {
+          "miss": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          },
+          "miss_unlicensed": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          },
+          "query_risk_missed": {
+            "n": 378,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.01006035026306037
+            ],
+            "visits": 0
+          }
+        }
+      }
+    },
+    "n": 378
+  },
+  "category_order": [
+    "chair",
+    "sofa",
+    "toilet"
+  ],
+  "cutoffs": {
+    "anchored": {
+      "closure": 980,
+      "exact": 980
+    },
+    "contextual": {
+      "closure": 976,
+      "exact": 976
+    },
+    "local": {
+      "closure": 976,
+      "exact": 976
+    },
+    "original": {
+      "closure": 976,
+      "exact": 976
+    }
+  },
+  "evaluation": {
+    "first_unsafe_omissions": [
+      {
+        "anonymous_row": 74,
+        "at_AB": 1,
+        "at_ABC": 0,
+        "category": 0,
+        "fitted_confidence": {
+          "2": [
+            0.9719,
+            0.98419
+          ],
+          "3": [
+            0.98232,
+            0.98203,
+            0.57813
+          ]
+        },
+        "grades": [
+          926,
+          963,
+          528
+        ],
+        "levels": [
+          0,
+          528
+        ],
+        "sign": 0,
+        "signs": [
+          0,
+          0,
+          0
+        ],
+        "valid": [
+          false,
+          true,
+          false
+        ]
+      }
+    ],
+    "models": {
+      "anchored": {
+        "cut_rank": {},
+        "family_partial": {},
+        "query_counts_by_category_and_sign": {
+          "0/0": {},
+          "0/1": {},
+          "1/0": {},
+          "1/1": {},
+          "2/0": {},
+          "2/1": {}
+        },
+        "rates": {
+          "0/3": {
+            "assigned": 2274,
+            "bad_localization": 18,
+            "indeterminate": 22,
+            "supported": 1121,
+            "supported_positive": 80,
+            "withheld": 1028,
+            "wrong": 85
+          },
+          "0/7": {
+            "assigned": 2274,
+            "bad_localization": 22,
+            "indeterminate": 29,
+            "supported": 1162,
+            "supported_positive": 109,
+            "withheld": 974,
+            "wrong": 87
+          },
+          "950/3": {
+            "assigned": 2274,
+            "indeterminate": 12,
+            "supported": 890,
+            "supported_positive": 17,
+            "withheld": 1346,
+            "wrong": 26
+          },
+          "950/7": {
+            "assigned": 2274,
+            "indeterminate": 15,
+            "supported": 968,
+            "supported_positive": 27,
+            "withheld": 1266,
+            "wrong": 25
+          },
+          "980/3": {
+            "assigned": 2274,
+            "indeterminate": 6,
+            "supported": 661,
+            "supported_positive": 8,
+            "withheld": 1600,
+            "wrong": 7
+          },
+          "980/7": {
+            "assigned": 2274,
+            "indeterminate": 7,
+            "supported": 746,
+            "supported_positive": 9,
+            "withheld": 1512,
+            "wrong": 9
+          }
+        },
+        "risk_at": {
+          "closure": {
+            "0": 132,
+            "950": 50,
+            "980": 21
+          },
+          "exact": {
+            "0": 132,
+            "950": 50,
+            "980": 21
+          }
+        },
+        "visit_and_query": {
+          "miss": {
+            "n": 379,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.010034072152288222
+            ],
+            "visits": 0
+          },
+          "miss_unlicensed": {
+            "n": 379,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.010034072152288222
+            ],
+            "visits": 0
+          },
+          "query_risk_missed": {
+            "n": 379,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.010034072152288222
+            ],
+            "visits": 0
+          }
+        }
+      },
+      "contextual": {
+        "cut_rank": {},
+        "family_partial": {
+          "visit_entrance_undershoot": 1,
+          "visit_risk_missed_any_level": 1,
+          "visit_risk_missed_at950": 1
+        },
+        "query_counts_by_category_and_sign": {
+          "0/0": {
+            "at0_miss": 21,
+            "at0_miss_unlicensed": 2,
+            "at0_query_risk_missed": 2,
+            "at950_miss": 17,
+            "at950_miss_unlicensed": 1,
+            "at950_query_risk_missed": 1,
+            "levels_miss": 20092,
+            "levels_miss_unlicensed": 1895,
+            "levels_query_risk_missed": 1895,
+            "queries_miss": 24,
+            "queries_miss_unlicensed": 2,
+            "queries_query_risk_missed": 2
+          },
+          "0/1": {},
+          "1/0": {
+            "at0_miss": 15,
+            "at950_miss": 15,
+            "levels_miss": 14817,
+            "queries_miss": 15
+          },
+          "1/1": {},
+          "2/0": {
+            "at0_miss": 48,
+            "at950_miss": 50,
+            "levels_miss": 47890,
+            "queries_miss": 74
+          },
+          "2/1": {}
+        },
+        "rates": {
+          "0/3": {
+            "assigned": 2274,
+            "bad_localization": 18,
+            "indeterminate": 22,
+            "supported": 1121,
+            "supported_positive": 80,
+            "withheld": 1028,
+            "wrong": 85
+          },
+          "0/7": {
+            "assigned": 2274,
+            "bad_localization": 22,
+            "indeterminate": 29,
+            "supported": 1161,
+            "supported_positive": 109,
+            "withheld": 974,
+            "wrong": 88
+          },
+          "950/3": {
+            "assigned": 2274,
+            "indeterminate": 12,
+            "supported": 890,
+            "supported_positive": 17,
+            "withheld": 1346,
+            "wrong": 26
+          },
+          "950/7": {
+            "assigned": 2274,
+            "indeterminate": 16,
+            "supported": 966,
+            "supported_positive": 27,
+            "withheld": 1266,
+            "wrong": 26
+          },
+          "976/3": {
+            "assigned": 2274,
+            "indeterminate": 9,
+            "supported": 719,
+            "supported_positive": 12,
+            "withheld": 1534,
+            "wrong": 12
+          },
+          "976/7": {
+            "assigned": 2274,
+            "indeterminate": 11,
+            "supported": 793,
+            "supported_positive": 14,
+            "withheld": 1457,
+            "wrong": 13
+          }
+        },
+        "risk_at": {
+          "closure": {
+            "0": 129,
+            "950": 48,
+            "976": 28
+          },
+          "exact": {
+            "0": 130,
+            "950": 49,
+            "976": 28
+          }
+        },
+        "visit_and_query": {
+          "miss": {
+            "n": 379,
+            "negative_visits": 109,
+            "positive_visits": 0,
+            "queries": 113,
+            "visit_wilson": [
+              0.24433877185440023,
+              0.3351216123580494
+            ],
+            "visits": 109
+          },
+          "miss_unlicensed": {
+            "n": 379,
+            "negative_visits": 2,
+            "positive_visits": 0,
+            "queries": 2,
+            "visit_wilson": [
+              0.001448350911979633,
+              0.019033910452421643
+            ],
+            "visits": 2
+          },
+          "query_risk_missed": {
+            "n": 379,
+            "negative_visits": 2,
+            "positive_visits": 0,
+            "queries": 2,
+            "visit_wilson": [
+              0.001448350911979633,
+              0.019033910452421643
+            ],
+            "visits": 2
+          }
+        }
+      },
+      "local": {
+        "cut_rank": {},
+        "family_partial": {},
+        "query_counts_by_category_and_sign": {
+          "0/0": {},
+          "0/1": {},
+          "1/0": {},
+          "1/1": {},
+          "2/0": {},
+          "2/1": {}
+        },
+        "rates": {
+          "0/3": {
+            "assigned": 2274,
+            "bad_localization": 18,
+            "indeterminate": 22,
+            "supported": 1121,
+            "supported_positive": 80,
+            "withheld": 1028,
+            "wrong": 85
+          },
+          "0/7": {
+            "assigned": 2274,
+            "bad_localization": 22,
+            "indeterminate": 29,
+            "supported": 1161,
+            "supported_positive": 110,
+            "withheld": 974,
+            "wrong": 88
+          },
+          "950/3": {
+            "assigned": 2274,
+            "indeterminate": 12,
+            "supported": 890,
+            "supported_positive": 17,
+            "withheld": 1346,
+            "wrong": 26
+          },
+          "950/7": {
+            "assigned": 2274,
+            "indeterminate": 17,
+            "supported": 965,
+            "supported_positive": 27,
+            "withheld": 1266,
+            "wrong": 26
+          },
+          "976/3": {
+            "assigned": 2274,
+            "indeterminate": 9,
+            "supported": 719,
+            "supported_positive": 12,
+            "withheld": 1534,
+            "wrong": 12
+          },
+          "976/7": {
+            "assigned": 2274,
+            "indeterminate": 12,
+            "supported": 792,
+            "supported_positive": 14,
+            "withheld": 1457,
+            "wrong": 13
+          }
+        },
+        "risk_at": {
+          "closure": {
+            "0": 130,
+            "950": 48,
+            "976": 28
+          },
+          "exact": {
+            "0": 130,
+            "950": 48,
+            "976": 28
+          }
+        },
+        "visit_and_query": {
+          "miss": {
+            "n": 379,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.010034072152288222
+            ],
+            "visits": 0
+          },
+          "miss_unlicensed": {
+            "n": 379,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.010034072152288222
+            ],
+            "visits": 0
+          },
+          "query_risk_missed": {
+            "n": 379,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.010034072152288222
+            ],
+            "visits": 0
+          }
+        }
+      },
+      "original": {
+        "cut_rank": {},
+        "family_partial": {},
+        "query_counts_by_category_and_sign": {
+          "0/0": {},
+          "0/1": {},
+          "1/0": {},
+          "1/1": {},
+          "2/0": {},
+          "2/1": {}
+        },
+        "rates": {
+          "0/3": {
+            "assigned": 2274,
+            "bad_localization": 18,
+            "indeterminate": 22,
+            "supported": 1122,
+            "supported_positive": 81,
+            "withheld": 1028,
+            "wrong": 84
+          },
+          "0/7": {
+            "assigned": 2274,
+            "bad_localization": 22,
+            "indeterminate": 30,
+            "supported": 1167,
+            "supported_positive": 111,
+            "withheld": 974,
+            "wrong": 81
+          },
+          "950/3": {
+            "assigned": 2274,
+            "indeterminate": 12,
+            "supported": 892,
+            "supported_positive": 18,
+            "withheld": 1346,
+            "wrong": 24
+          },
+          "950/7": {
+            "assigned": 2274,
+            "indeterminate": 16,
+            "supported": 967,
+            "supported_positive": 28,
+            "withheld": 1266,
+            "wrong": 25
+          },
+          "976/3": {
+            "assigned": 2274,
+            "indeterminate": 8,
+            "supported": 721,
+            "supported_positive": 12,
+            "withheld": 1534,
+            "wrong": 11
+          },
+          "976/7": {
+            "assigned": 2274,
+            "indeterminate": 11,
+            "supported": 793,
+            "supported_positive": 14,
+            "withheld": 1457,
+            "wrong": 13
+          }
+        },
+        "risk_at": {
+          "closure": {
+            "0": 126,
+            "950": 45,
+            "976": 26
+          },
+          "exact": {
+            "0": 126,
+            "950": 45,
+            "976": 26
+          }
+        },
+        "visit_and_query": {
+          "miss": {
+            "n": 379,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.010034072152288222
+            ],
+            "visits": 0
+          },
+          "miss_unlicensed": {
+            "n": 379,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.010034072152288222
+            ],
+            "visits": 0
+          },
+          "query_risk_missed": {
+            "n": 379,
+            "negative_visits": 0,
+            "positive_visits": 0,
+            "queries": 0,
+            "visit_wilson": [
+              0.0,
+              0.010034072152288222
+            ],
+            "visits": 0
+          }
+        }
+      }
+    },
+    "n": 379
+  }
+}

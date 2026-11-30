@@ -1,0 +1,376 @@
+{
+  "closure": {
+    "assigned_type_pairs": 160,
+    "complete_type_pairs": 160,
+    "identical_both_late_images": 160,
+    "prior_lost_joint": 160,
+    "zero_visibility": 160
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "jobs_per_policy": 320,
+  "joint_pass": true,
+  "layouts": 80,
+  "native": 1920,
+  "paired_loss_excess_over_certificate": {
+    "bayes": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "certificate": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coarse": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "descend": [
+      45.672125000006204,
+      40.15535625000748,
+      51.16265312500523
+    ],
+    "fixed": [
+      20.408125000004702,
+      15.829865625003675,
+      24.990884375005745
+    ],
+    "late": [
+      118.88024999994045,
+      113.36896249994145,
+      124.3596874999395
+    ],
+    "pass": [
+      46.75912499998839,
+      41.22947499998951,
+      52.27600312498744
+    ],
+    "schedule": [
+      6.179999999996962,
+      5.718621874997985,
+      6.634006249995883
+    ],
+    "wait": [
+      20.408125000004702,
+      15.829865625003675,
+      24.990884375005745
+    ]
+  },
+  "policies": {
+    "bayes": {
+      "cells": {
+        "blocked_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "blocked_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "open_5": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        }
+      },
+      "mean_loss": 71.59537500000678,
+      "totals": {
+        "action_descend": 80,
+        "action_pass": 80,
+        "action_wait": 160,
+        "initial_source": 320,
+        "mean_seconds": 49.0953750000068,
+        "partial_initial_only": 80,
+        "supported": 240,
+        "unknown": 80
+      }
+    },
+    "certificate": {
+      "cells": {
+        "blocked_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "blocked_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "open_5": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        }
+      },
+      "mean_loss": 71.59537500000678,
+      "totals": {
+        "action_descend": 80,
+        "action_pass": 80,
+        "action_wait": 160,
+        "initial_source": 320,
+        "mean_seconds": 49.0953750000068,
+        "partial_initial_only": 80,
+        "supported": 240,
+        "unknown": 80
+      }
+    },
+    "coarse": {
+      "cells": {
+        "blocked_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "blocked_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "open_5": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        }
+      },
+      "mean_loss": 71.59537500000678,
+      "totals": {
+        "action_descend": 80,
+        "action_pass": 80,
+        "action_wait": 160,
+        "initial_source": 320,
+        "mean_seconds": 49.0953750000068,
+        "partial_initial_only": 80,
+        "supported": 240,
+        "unknown": 80
+      }
+    },
+    "descend": {
+      "cells": {
+        "blocked_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "blocked_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "open_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        }
+      },
+      "mean_loss": 117.26750000001297,
+      "totals": {
+        "action_descend": 320,
+        "initial_source": 320,
+        "mean_seconds": 72.26750000001297,
+        "partial_initial_only": 160,
+        "supported": 160,
+        "unknown": 160
+      }
+    },
+    "fixed": {
+      "cells": {
+        "blocked_26": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "blocked_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "open_5": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        }
+      },
+      "mean_loss": 92.00350000001148,
+      "totals": {
+        "action_wait": 320,
+        "initial_source": 320,
+        "mean_seconds": 47.0035000000115,
+        "partial_initial_only": 160,
+        "supported": 160,
+        "unknown": 160
+      }
+    },
+    "late": {
+      "cells": {
+        "blocked_26": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "blocked_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_26": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        }
+      },
+      "mean_loss": 190.47562499994723,
+      "totals": {
+        "action_late": 320,
+        "initial_source": 320,
+        "mean_seconds": 100.47562499994723,
+        "partial_initial_only": 320,
+        "unknown": 320
+      }
+    },
+    "pass": {
+      "cells": {
+        "blocked_26": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "blocked_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_26": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        }
+      },
+      "mean_loss": 118.35449999999517,
+      "totals": {
+        "action_pass": 320,
+        "initial_source": 320,
+        "mean_seconds": 28.354499999995134,
+        "partial_initial_only": 320,
+        "unknown": 320
+      }
+    },
+    "schedule": {
+      "cells": {
+        "blocked_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "blocked_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "open_5": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        }
+      },
+      "mean_loss": 77.77537500000373,
+      "totals": {
+        "action_descend": 160,
+        "action_wait": 160,
+        "initial_source": 320,
+        "mean_seconds": 55.27537500000375,
+        "partial_initial_only": 80,
+        "supported": 240,
+        "unknown": 80
+      }
+    },
+    "wait": {
+      "cells": {
+        "blocked_26": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "blocked_5": {
+          "assigned": 80,
+          "partial": 80,
+          "unknown": 80
+        },
+        "open_26": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        },
+        "open_5": {
+          "assigned": 80,
+          "partial": 0,
+          "supported": 80
+        }
+      },
+      "mean_loss": 92.00350000001148,
+      "totals": {
+        "action_wait": 320,
+        "initial_source": 320,
+        "mean_seconds": 47.0035000000115,
+        "partial_initial_only": 160,
+        "supported": 160,
+        "unknown": 160
+      }
+    }
+  },
+  "schedule_hindsight_envelope_saving": [
+    6.179999999996966,
+    5.795618749997791,
+    5.718621874997988,
+    6.634006249995868
+  ]
+}

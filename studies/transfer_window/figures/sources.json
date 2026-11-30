@@ -1,0 +1,30 @@
+[
+  {
+    "layout": 0,
+    "cargo": 1,
+    "lead": 5.0,
+    "actions": [
+      "wait",
+      "descend"
+    ],
+    "bank_action": "wait",
+    "window_times": [
+      7.4,
+      24.26
+    ]
+  },
+  {
+    "layout": 1,
+    "cargo": 1,
+    "lead": 26.0,
+    "actions": [
+      "descend",
+      "late"
+    ],
+    "bank_action": "descend",
+    "window_times": [
+      28.16,
+      63.88
+    ]
+  }
+]

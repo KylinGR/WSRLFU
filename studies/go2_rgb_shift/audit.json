@@ -1,0 +1,22 @@
+{
+  "checks": {
+    "native_missions": 768,
+    "raw_images_features_and_sha": 1840,
+    "trace_samples": 346688
+  },
+  "outcomes": {
+    "dim": {
+      "supported": 12,
+      "unknown": 180
+    },
+    "mount": {
+      "supported": 192
+    },
+    "normal": {
+      "supported": 192
+    },
+    "texture": {
+      "supported": 192
+    }
+  }
+}

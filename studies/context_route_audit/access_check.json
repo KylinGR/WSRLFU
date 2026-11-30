@@ -1,0 +1,12 @@
+{
+  "calibration": {
+    "certified_closure_bands": 26694,
+    "exact_fallback_bands": 8898,
+    "validated_mask_orderings": 9072
+  },
+  "test": {
+    "certified_closure_bands": 26850,
+    "exact_fallback_bands": 8950,
+    "validated_mask_orderings": 9096
+  }
+}

@@ -1,10 +1,17 @@
-# Which Floor Can a Patrol Robot Leave Unknown?
+# Which unknowns should make a patrol robot move?
 
-[中文说明](README.zh-CN.md)
+[中文说明](README.zh-CN.md) · [Immutable v4 release](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v4.0.0)
 
-Research code for *Which Floor Can a Patrol Robot Leave Unknown? Agentic semantic abstention on multi-storey service routes*. A mobile Go2 inspects a three-landing building. Two maintenance orders use precisely the same six alert bits and robot routes, but ask for the lowest or highest floor that needs attention. The experiment measures when paid evidence at the starting floor can prevent an actual return journey. A separate 320-layout confirmation tests the interaction between the task and the route.
+A two-storey simulated quadruped can finish one work order with the current berth unknown, while another order sends it back to inspect that same berth. The v4 release tests an additional case where the evidence disappears, logically equivalent work orders on recorded views, and which reports survive independent verification. From the repository root:
 
-![Three landings, the simulated Go2 at dispatch, and the two possible return trajectories](studies/priority_patrol/figures/priority_patrol.png)
+| Experiment | Offline reproduction | Result |
+|---|---|---|
+| [Transient freight handover](WINDOW_REPRODUCE.md) | `python reproduce_window.py` | Across 320 assigned jobs the Go2 grounded 240 cargo identifications, preserving the initial clearance alone in the other 80. Compared with a hindsight schedule-only rule it saved 6.18 simulated seconds per job at equal supported service. A same-information fitted planner matched it. |
+| [Equivalent instructions, selected evidence and report reliability](SEMANTICS_REPRODUCE.md) | `python reproduce_semantics.py` | On 2,178 paired jobs compiled equivalents purchased and cited the same images throughout; a syntax-directed control changed its purchase on 699. New source-sensitive and conditional-risk audits include their negative results. |
+| [Physical mobile-camera evidence](HEADROOM_REPRODUCE.md) | `python reproduce_headroom.py` | Of 348 recorded-path jobs, four successive limits were 324 with reference observations, 148 with the actual detector on any legal route, 116 with purchased views, and 116 actually supported reports. |
+| [Lighting, texture and camera shift](SHIFT_REPRODUCE.md) | `python reproduce_shift.py` | At quarter lighting, supported service fell from 192 to 12 and no order pair changed its return decision. |
+
+The window and shift studies include optional native RGB and motion archives at the v4 tag. These images are simulated. Robot@Home actions replay physically acquired viewpoints, and ARKitScenes tests use handheld recordings. The earlier two-storey and three-storey studies and their versioned archives are documented below.
 
 ## Route-constrained evidence and onboard inspection (v3)
 

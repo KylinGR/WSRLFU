@@ -1,0 +1,35 @@
+{
+  "source_metadata_recordings": 72,
+  "previous_occupied_route_intervals": 158,
+  "prior_camera_quartets": 732,
+  "levels": {
+    "unused_physical_intervals": {
+      "training_windows": 1,
+      "heldout_windows": 3,
+      "heldout_recordings": 3,
+      "heldout_homes": 1,
+      "per_house_anonymous": [
+        1,
+        0,
+        3,
+        0,
+        0
+      ]
+    },
+    "unused_plus_fresh_pixels": {
+      "training_windows": 1,
+      "heldout_windows": 3,
+      "heldout_recordings": 3,
+      "heldout_homes": 1,
+      "per_house_anonymous": [
+        1,
+        0,
+        3,
+        0,
+        0
+      ]
+    }
+  },
+  "received_no_new_sensor_pixels": true,
+  "registered_next_study_feasible": false
+}

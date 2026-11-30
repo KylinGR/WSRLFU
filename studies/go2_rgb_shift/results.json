@@ -1,0 +1,342 @@
+{
+  "dim": {
+    "all": {
+      "average_simulated_seconds": 65.15916666668112,
+      "counts": {
+        "assigned": 192,
+        "contradictory_signed_fields": 0,
+        "elapsed_total": 12510.560000002773,
+        "inadequate_mesh_source_fields": 0,
+        "issued": 12,
+        "left_current_unknown_but_supported": 0,
+        "loose_supported": 12,
+        "purchased": 552,
+        "returned": 168,
+        "signed_fields": 24,
+        "supported": 12,
+        "unknown": 180,
+        "unknown_fields": 528
+      },
+      "supported_rate": 0.0625,
+      "unsupported_per_issued": 0.0
+    },
+    "by_work_order": {
+      "ever_clear": {
+        "average_simulated_seconds": 65.1591666666812,
+        "counts": {
+          "assigned": 96,
+          "contradictory_signed_fields": 0,
+          "elapsed_total": 6255.280000001396,
+          "inadequate_mesh_source_fields": 0,
+          "issued": 6,
+          "left_current_unknown_but_supported": 0,
+          "loose_supported": 6,
+          "purchased": 276,
+          "returned": 84,
+          "signed_fields": 12,
+          "supported": 6,
+          "unknown": 90,
+          "unknown_fields": 264
+        },
+        "supported_rate": 0.0625,
+        "unsupported_per_issued": 0.0
+      },
+      "ever_occupied": {
+        "average_simulated_seconds": 65.1591666666812,
+        "counts": {
+          "assigned": 96,
+          "contradictory_signed_fields": 0,
+          "elapsed_total": 6255.280000001396,
+          "inadequate_mesh_source_fields": 0,
+          "issued": 6,
+          "left_current_unknown_but_supported": 0,
+          "loose_supported": 6,
+          "purchased": 276,
+          "returned": 84,
+          "signed_fields": 12,
+          "supported": 6,
+          "unknown": 90,
+          "unknown_fields": 264
+        },
+        "supported_rate": 0.0625,
+        "unsupported_per_issued": 0.0
+      }
+    },
+    "paired_change_vs_normal": {
+      "mean_simulated_seconds": {
+        "point": 26.18166666668044,
+        "within_layout_ci95": [
+          20.737447916678494,
+          31.536260416683167
+        ]
+      },
+      "return_fraction": {
+        "point": 0.625,
+        "within_layout_ci95": [
+          0.5,
+          0.75
+        ]
+      },
+      "supported_fraction": {
+        "point": -0.9375,
+        "within_layout_ci95": [
+          -1.0,
+          -0.875
+        ]
+      }
+    },
+    "semantic_intervention": {
+      "identical_preprefix_and_switch": 0,
+      "paired_histories": 96,
+      "same_initial_hashes": 93,
+      "switch_return": 0
+    }
+  },
+  "mount": {
+    "all": {
+      "average_simulated_seconds": 37.281666666666375,
+      "counts": {
+        "assigned": 192,
+        "contradictory_signed_fields": 0,
+        "elapsed_total": 7158.079999999944,
+        "inadequate_mesh_source_fields": 0,
+        "issued": 192,
+        "left_current_unknown_but_supported": 40,
+        "loose_supported": 192,
+        "purchased": 424,
+        "returned": 40,
+        "signed_fields": 344,
+        "supported": 192,
+        "unknown_fields": 80
+      },
+      "supported_rate": 1.0,
+      "unsupported_per_issued": 0.0
+    },
+    "by_work_order": {
+      "ever_clear": {
+        "average_simulated_seconds": 37.281666666666396,
+        "counts": {
+          "assigned": 96,
+          "contradictory_signed_fields": 0,
+          "elapsed_total": 3579.039999999974,
+          "inadequate_mesh_source_fields": 0,
+          "issued": 96,
+          "left_current_unknown_but_supported": 20,
+          "loose_supported": 96,
+          "purchased": 212,
+          "returned": 20,
+          "signed_fields": 172,
+          "supported": 96,
+          "unknown_fields": 40
+        },
+        "supported_rate": 1.0,
+        "unsupported_per_issued": 0.0
+      },
+      "ever_occupied": {
+        "average_simulated_seconds": 37.281666666666396,
+        "counts": {
+          "assigned": 96,
+          "contradictory_signed_fields": 0,
+          "elapsed_total": 3579.039999999974,
+          "inadequate_mesh_source_fields": 0,
+          "issued": 96,
+          "left_current_unknown_but_supported": 20,
+          "loose_supported": 96,
+          "purchased": 212,
+          "returned": 20,
+          "signed_fields": 172,
+          "supported": 96,
+          "unknown_fields": 40
+        },
+        "supported_rate": 1.0,
+        "unsupported_per_issued": 0.0
+      }
+    },
+    "paired_change_vs_normal": {
+      "mean_simulated_seconds": {
+        "point": -1.6958333333343691,
+        "within_layout_ci95": [
+          -4.241250000002629,
+          0.0
+        ]
+      },
+      "return_fraction": {
+        "point": -0.041666666666666664,
+        "within_layout_ci95": [
+          -0.10416666666666667,
+          0.0
+        ]
+      },
+      "supported_fraction": {
+        "point": 0.0,
+        "within_layout_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "semantic_intervention": {
+      "identical_preprefix_and_switch": 40,
+      "paired_histories": 96,
+      "same_initial_hashes": 96,
+      "switch_return": 40
+    }
+  },
+  "normal": {
+    "all": {
+      "average_simulated_seconds": 38.977500000000745,
+      "counts": {
+        "assigned": 192,
+        "contradictory_signed_fields": 0,
+        "elapsed_total": 7483.680000000143,
+        "inadequate_mesh_source_fields": 0,
+        "issued": 192,
+        "left_current_unknown_but_supported": 48,
+        "loose_supported": 192,
+        "purchased": 432,
+        "returned": 48,
+        "signed_fields": 336,
+        "supported": 192,
+        "unknown_fields": 96
+      },
+      "supported_rate": 1.0,
+      "unsupported_per_issued": 0.0
+    },
+    "by_work_order": {
+      "ever_clear": {
+        "average_simulated_seconds": 38.97750000000077,
+        "counts": {
+          "assigned": 96,
+          "contradictory_signed_fields": 0,
+          "elapsed_total": 3741.8400000000734,
+          "inadequate_mesh_source_fields": 0,
+          "issued": 96,
+          "left_current_unknown_but_supported": 24,
+          "loose_supported": 96,
+          "purchased": 216,
+          "returned": 24,
+          "signed_fields": 168,
+          "supported": 96,
+          "unknown_fields": 48
+        },
+        "supported_rate": 1.0,
+        "unsupported_per_issued": 0.0
+      },
+      "ever_occupied": {
+        "average_simulated_seconds": 38.97750000000077,
+        "counts": {
+          "assigned": 96,
+          "contradictory_signed_fields": 0,
+          "elapsed_total": 3741.8400000000734,
+          "inadequate_mesh_source_fields": 0,
+          "issued": 96,
+          "left_current_unknown_but_supported": 24,
+          "loose_supported": 96,
+          "purchased": 216,
+          "returned": 24,
+          "signed_fields": 168,
+          "supported": 96,
+          "unknown_fields": 48
+        },
+        "supported_rate": 1.0,
+        "unsupported_per_issued": 0.0
+      }
+    },
+    "semantic_intervention": {
+      "identical_preprefix_and_switch": 48,
+      "paired_histories": 96,
+      "same_initial_hashes": 96,
+      "switch_return": 48
+    }
+  },
+  "texture": {
+    "all": {
+      "average_simulated_seconds": 38.977500000000745,
+      "counts": {
+        "assigned": 192,
+        "contradictory_signed_fields": 0,
+        "elapsed_total": 7483.680000000143,
+        "inadequate_mesh_source_fields": 0,
+        "issued": 192,
+        "left_current_unknown_but_supported": 48,
+        "loose_supported": 192,
+        "purchased": 432,
+        "returned": 48,
+        "signed_fields": 336,
+        "supported": 192,
+        "unknown_fields": 96
+      },
+      "supported_rate": 1.0,
+      "unsupported_per_issued": 0.0
+    },
+    "by_work_order": {
+      "ever_clear": {
+        "average_simulated_seconds": 38.97750000000077,
+        "counts": {
+          "assigned": 96,
+          "contradictory_signed_fields": 0,
+          "elapsed_total": 3741.8400000000734,
+          "inadequate_mesh_source_fields": 0,
+          "issued": 96,
+          "left_current_unknown_but_supported": 24,
+          "loose_supported": 96,
+          "purchased": 216,
+          "returned": 24,
+          "signed_fields": 168,
+          "supported": 96,
+          "unknown_fields": 48
+        },
+        "supported_rate": 1.0,
+        "unsupported_per_issued": 0.0
+      },
+      "ever_occupied": {
+        "average_simulated_seconds": 38.97750000000077,
+        "counts": {
+          "assigned": 96,
+          "contradictory_signed_fields": 0,
+          "elapsed_total": 3741.8400000000734,
+          "inadequate_mesh_source_fields": 0,
+          "issued": 96,
+          "left_current_unknown_but_supported": 24,
+          "loose_supported": 96,
+          "purchased": 216,
+          "returned": 24,
+          "signed_fields": 168,
+          "supported": 96,
+          "unknown_fields": 48
+        },
+        "supported_rate": 1.0,
+        "unsupported_per_issued": 0.0
+      }
+    },
+    "paired_change_vs_normal": {
+      "mean_simulated_seconds": {
+        "point": 0.0,
+        "within_layout_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "return_fraction": {
+        "point": 0.0,
+        "within_layout_ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "supported_fraction": {
+        "point": 0.0,
+        "within_layout_ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "semantic_intervention": {
+      "identical_preprefix_and_switch": 47,
+      "paired_histories": 96,
+      "same_initial_hashes": 94,
+      "switch_return": 48
+    }
+  }
+}

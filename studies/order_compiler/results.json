@@ -1,0 +1,164 @@
+{
+  "logical_checks": {
+    "diagram_nodes": 26,
+    "value_and_witness_checks": 324
+  },
+  "paired": {
+    "endpoints/pairs": 726,
+    "endpoints/syntax_different_answer": 5,
+    "endpoints/syntax_different_route": 153,
+    "missing/pairs": 726,
+    "missing/syntax_different_answer": 165,
+    "missing/syntax_different_route": 159,
+    "sighting/pairs": 726,
+    "sighting/syntax_different_answer": 11,
+    "sighting/syntax_different_route": 387
+  },
+  "results": {
+    "endpoints/0/compiled": {
+      "jobs": 726,
+      "paid_third": 724,
+      "reads": 2176,
+      "supported": 316,
+      "unknown": 393,
+      "unsupported": 17
+    },
+    "endpoints/0/completion": {
+      "jobs": 726,
+      "paid_third": 724,
+      "reads": 2176,
+      "supported": 316,
+      "unknown": 393,
+      "unsupported": 17
+    },
+    "endpoints/0/syntax": {
+      "jobs": 726,
+      "paid_third": 724,
+      "reads": 2176,
+      "supported": 316,
+      "unknown": 393,
+      "unsupported": 17
+    },
+    "endpoints/1/compiled": {
+      "jobs": 726,
+      "paid_third": 724,
+      "reads": 2176,
+      "supported": 316,
+      "unknown": 393,
+      "unsupported": 17
+    },
+    "endpoints/1/completion": {
+      "jobs": 726,
+      "paid_third": 724,
+      "reads": 2176,
+      "supported": 316,
+      "unknown": 393,
+      "unsupported": 17
+    },
+    "endpoints/1/syntax": {
+      "jobs": 726,
+      "paid_third": 571,
+      "reads": 2023,
+      "supported": 311,
+      "unknown": 398,
+      "unsupported": 17
+    },
+    "missing/0/compiled": {
+      "jobs": 726,
+      "paid_third": 160,
+      "reads": 1612,
+      "supported": 612,
+      "unknown": 88,
+      "unsupported": 26
+    },
+    "missing/0/completion": {
+      "jobs": 726,
+      "paid_third": 160,
+      "reads": 1612,
+      "supported": 612,
+      "unknown": 88,
+      "unsupported": 26
+    },
+    "missing/0/syntax": {
+      "jobs": 726,
+      "paid_third": 160,
+      "reads": 1612,
+      "supported": 612,
+      "unknown": 88,
+      "unsupported": 26
+    },
+    "missing/1/compiled": {
+      "jobs": 726,
+      "paid_third": 160,
+      "reads": 1612,
+      "supported": 612,
+      "unknown": 88,
+      "unsupported": 26
+    },
+    "missing/1/completion": {
+      "jobs": 726,
+      "paid_third": 160,
+      "reads": 1612,
+      "supported": 612,
+      "unknown": 88,
+      "unsupported": 26
+    },
+    "missing/1/syntax": {
+      "jobs": 726,
+      "paid_third": 1,
+      "reads": 1453,
+      "supported": 456,
+      "unknown": 253,
+      "unsupported": 17
+    },
+    "sighting/0/compiled": {
+      "jobs": 726,
+      "paid_third": 717,
+      "reads": 2169,
+      "supported": 265,
+      "unknown": 450,
+      "unsupported": 11
+    },
+    "sighting/0/completion": {
+      "jobs": 726,
+      "paid_third": 717,
+      "reads": 2169,
+      "supported": 265,
+      "unknown": 450,
+      "unsupported": 11
+    },
+    "sighting/0/syntax": {
+      "jobs": 726,
+      "paid_third": 717,
+      "reads": 2169,
+      "supported": 265,
+      "unknown": 450,
+      "unsupported": 11
+    },
+    "sighting/1/compiled": {
+      "jobs": 726,
+      "paid_third": 717,
+      "reads": 2169,
+      "supported": 265,
+      "unknown": 450,
+      "unsupported": 11
+    },
+    "sighting/1/completion": {
+      "jobs": 726,
+      "paid_third": 717,
+      "reads": 2169,
+      "supported": 265,
+      "unknown": 450,
+      "unsupported": 11
+    },
+    "sighting/1/syntax": {
+      "jobs": 726,
+      "paid_third": 330,
+      "reads": 1782,
+      "supported": 255,
+      "unknown": 461,
+      "unsupported": 10
+    }
+  },
+  "test_visits": 242
+}

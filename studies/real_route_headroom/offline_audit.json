@@ -1,0 +1,9 @@
+{
+  "route_count": 87,
+  "matched_named_orders": 348,
+  "reference_ceiling": 324,
+  "detector_ceiling": 148,
+  "method_count": 8,
+  "independently_recomputed_order_statistic_cells": 90,
+  "completion_worlds_per_subset": 8
+}

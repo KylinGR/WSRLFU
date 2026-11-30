@@ -1,0 +1,8 @@
+{
+  "complete_raw_route_ledgers": 2784,
+  "purchased_frame_hashes": 8037,
+  "source_view_masks": 348,
+  "endpoint_switches": 30,
+  "counterfactual_endpoint_cells_checked": 6,
+  "all_decomposition_cells_checked": 40
+}

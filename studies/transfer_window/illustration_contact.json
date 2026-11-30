@@ -1,0 +1,14 @@
+{
+  "descend": {
+    "contacts": {
+      "cargo_deck/gate_A_slab": 436
+    },
+    "elapsed": 73.42000000001029,
+    "prediction": 1
+  },
+  "late": {
+    "contacts": {},
+    "elapsed": 109.55999999992606,
+    "prediction": -1
+  }
+}

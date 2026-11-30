@@ -1,0 +1,164 @@
+{
+  "120": {
+    "by_schedule": [
+      {
+        "hindsight_fixed": "wait",
+        "lead": 5.0,
+        "means": {
+          "bayes": 92.39574999999694,
+          "certificate": 92.39574999999694,
+          "descend": 190.48725000001713,
+          "pass": 148.35449999999517,
+          "wait": 96.50299999999865
+        }
+      },
+      {
+        "hindsight_fixed": "descend",
+        "lead": 26.0,
+        "means": {
+          "bayes": 65.79500000001661,
+          "certificate": 65.79500000001661,
+          "descend": 74.04775000000883,
+          "pass": 148.35449999999517,
+          "wait": 117.5040000000243
+        }
+      }
+    ],
+    "saving_against_schedule_reoptimized_fixed": 6.179999999996966
+  },
+  "15": {
+    "by_schedule": [
+      {
+        "hindsight_fixed": "pass",
+        "lead": 5.0,
+        "means": {
+          "bayes": 39.89574999999694,
+          "certificate": 39.89574999999694,
+          "descend": 85.48725000001713,
+          "pass": 43.35449999999516,
+          "wait": 44.00299999999865
+        }
+      },
+      {
+        "hindsight_fixed": "pass",
+        "lead": 26.0,
+        "means": {
+          "bayes": 65.79500000001661,
+          "certificate": 65.79500000001661,
+          "descend": 74.04775000000883,
+          "pass": 43.35449999999516,
+          "wait": 65.00400000002432
+        }
+      }
+    ],
+    "saving_against_schedule_reoptimized_fixed": -9.490875000011613
+  },
+  "180": {
+    "by_schedule": [
+      {
+        "hindsight_fixed": "wait",
+        "lead": 5.0,
+        "means": {
+          "bayes": 122.39574999999695,
+          "certificate": 122.39574999999695,
+          "descend": 250.48725000001713,
+          "pass": 208.3544999999952,
+          "wait": 126.50299999999865
+        }
+      },
+      {
+        "hindsight_fixed": "descend",
+        "lead": 26.0,
+        "means": {
+          "bayes": 65.79500000001661,
+          "certificate": 65.79500000001661,
+          "descend": 74.04775000000883,
+          "pass": 208.3544999999952,
+          "wait": 147.5040000000243
+        }
+      }
+    ],
+    "saving_against_schedule_reoptimized_fixed": 6.179999999996959
+  },
+  "30": {
+    "by_schedule": [
+      {
+        "hindsight_fixed": "wait",
+        "lead": 5.0,
+        "means": {
+          "bayes": 47.39574999999694,
+          "certificate": 47.39574999999694,
+          "descend": 100.48725000001713,
+          "pass": 58.35449999999516,
+          "wait": 51.502999999998636
+        }
+      },
+      {
+        "hindsight_fixed": "pass",
+        "lead": 26.0,
+        "means": {
+          "bayes": 65.79500000001661,
+          "certificate": 65.79500000001661,
+          "descend": 74.04775000000883,
+          "pass": 58.35449999999516,
+          "wait": 72.5040000000243
+        }
+      }
+    ],
+    "saving_against_schedule_reoptimized_fixed": -1.6666250000098763
+  },
+  "60": {
+    "by_schedule": [
+      {
+        "hindsight_fixed": "wait",
+        "lead": 5.0,
+        "means": {
+          "bayes": 62.39574999999693,
+          "certificate": 62.39574999999693,
+          "descend": 130.48725000001713,
+          "pass": 88.35449999999517,
+          "wait": 66.50299999999864
+        }
+      },
+      {
+        "hindsight_fixed": "descend",
+        "lead": 26.0,
+        "means": {
+          "bayes": 65.79500000001661,
+          "certificate": 65.79500000001661,
+          "descend": 74.04775000000883,
+          "pass": 88.35449999999517,
+          "wait": 87.50400000002432
+        }
+      }
+    ],
+    "saving_against_schedule_reoptimized_fixed": 6.179999999996962
+  },
+  "90": {
+    "by_schedule": [
+      {
+        "hindsight_fixed": "wait",
+        "lead": 5.0,
+        "means": {
+          "bayes": 77.39574999999694,
+          "certificate": 77.39574999999694,
+          "descend": 160.48725000001713,
+          "pass": 118.35449999999517,
+          "wait": 81.50299999999865
+        }
+      },
+      {
+        "hindsight_fixed": "descend",
+        "lead": 26.0,
+        "means": {
+          "bayes": 65.79500000001661,
+          "certificate": 65.79500000001661,
+          "descend": 74.04775000000883,
+          "pass": 118.35449999999517,
+          "wait": 102.5040000000243
+        }
+      }
+    ],
+    "saving_against_schedule_reoptimized_fixed": 6.179999999996966
+  }
+}

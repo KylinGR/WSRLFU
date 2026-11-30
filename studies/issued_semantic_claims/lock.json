@@ -1,0 +1,20 @@
+{
+  "files": {
+    "../learned_view_evidence/acquire.py": "69c58ccb3325687f3482b0708818e85afbf06e427a5b4f661f070c080143bd13",
+    "../learned_view_evidence/model.py": "19c797adb044e48e466cd889d25e783f56af52e250ee3d5ed56f21027dbff0e9",
+    "../learned_view_evidence/views.py": "ac9d562ab279dd8f728ea13c0442a4600aeecdb914b08ea9e4296761d84a5410",
+    "../mobile_view_risk/reference.py": "834da952655fb95a1feb3637a5ed762a8693aaa56666bdc92829e155c86057f3",
+    "../mobile_view_risk/source.py": "fb82e45f50b03b604896401ae4f3b34799ad97abe1007e4cd9c66eb996fc7e24",
+    "../mobile_view_risk/vision.py": "cc4e5fd879d5c8cfcfc4d29f7d9907607e2ef3edbad1ea911c01211ae27b746a",
+    "../reachable_rgb_handover/evaluate_routes.py": "c81f5c31905b0f8e778665475401e0dd2b95c26a4b77eaa4c797351f22f351bc",
+    "../reachable_rgb_handover/observer.joblib": "100842f1f0cde5ebdd3b6918b3c5accb21d31579b210cd7dcb439d24be93917f",
+    "PROTOCOL.md": "6b4103ca4dcd4d9594a78542ae049a29a45785f80d685ff4aa4dd508c74aab3e",
+    "certificate.py": "20086c905c17359f4ab93f313dc9d40da3c7ec2d30bb9824e68875f3f72221c1",
+    "evidence.py": "1d7a97cd21c2d1ad6c5c99bce19e55b15e7e0aff8ba219b07af3b687991a6b67",
+    "pose_reference.py": "a66fe50bc909b10e3293039dc1891dd49bdfcb38485ba1d11755ff6245e1f268",
+    "registry.py": "5f66e9abfb6dec2766e99a7c63d51b63782ddd39d55e6f6101e86d7b19dddd89",
+    "study.py": "fe7efdb20bb2bc217c3421d0c16ffe2baed2c6d8272e69ef3a0721fb3bc2ab0c"
+  },
+  "registry_sha256": "6dc2c5b9961ba0a3fc62f424182755b20d4ba8da806744d353c18f818644f230",
+  "utc": "2026-11-30T08:54:49.430369+00:00"
+}

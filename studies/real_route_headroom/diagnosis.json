@@ -1,0 +1,382 @@
+{
+  "all_policies": {
+    "contingent": {
+      "conditional_support_among_issued": 0.7295597484276729,
+      "issued": {
+        "defer": 189,
+        "supported": 116,
+        "unsupported": 43
+      },
+      "partition": {
+        "detector_insufficient": 176,
+        "missed_purchase": 32,
+        "reference_insufficient": 24,
+        "supported": 116,
+        "unused_proof": 0
+      }
+    },
+    "coverage": {
+      "conditional_support_among_issued": 0.7115384615384616,
+      "issued": {
+        "defer": 140,
+        "supported": 148,
+        "unsupported": 60
+      },
+      "partition": {
+        "detector_insufficient": 176,
+        "missed_purchase": 0,
+        "reference_insufficient": 24,
+        "supported": 148,
+        "unused_proof": 0
+      }
+    },
+    "evidence_graph": {
+      "conditional_support_among_issued": 0.6917293233082706,
+      "issued": {
+        "defer": 215,
+        "supported": 92,
+        "unsupported": 41
+      },
+      "partition": {
+        "detector_insufficient": 176,
+        "missed_purchase": 56,
+        "reference_insufficient": 24,
+        "supported": 92,
+        "unused_proof": 0
+      }
+    },
+    "fixed_scan": {
+      "conditional_support_among_issued": 0.7239263803680982,
+      "issued": {
+        "defer": 185,
+        "supported": 118,
+        "unsupported": 45
+      },
+      "partition": {
+        "detector_insufficient": 176,
+        "missed_purchase": 30,
+        "reference_insufficient": 24,
+        "supported": 118,
+        "unused_proof": 0
+      }
+    },
+    "local_only": {
+      "conditional_support_among_issued": 0.509090909090909,
+      "issued": {
+        "defer": 293,
+        "supported": 28,
+        "unsupported": 27
+      },
+      "partition": {
+        "detector_insufficient": 176,
+        "missed_purchase": 120,
+        "reference_insufficient": 24,
+        "supported": 28,
+        "unused_proof": 0
+      }
+    },
+    "pass": {
+      "conditional_support_among_issued": 0.8333333333333334,
+      "issued": {
+        "defer": 324,
+        "supported": 20,
+        "unsupported": 4
+      },
+      "partition": {
+        "detector_insufficient": 176,
+        "missed_purchase": 128,
+        "reference_insufficient": 24,
+        "supported": 20,
+        "unused_proof": 0
+      }
+    },
+    "query_blind": {
+      "conditional_support_among_issued": 0.7283236994219653,
+      "issued": {
+        "defer": 175,
+        "supported": 126,
+        "unsupported": 47
+      },
+      "partition": {
+        "detector_insufficient": 176,
+        "missed_purchase": 22,
+        "reference_insufficient": 24,
+        "supported": 126,
+        "unused_proof": 0
+      }
+    },
+    "same_first": {
+      "conditional_support_among_issued": 0.7219251336898396,
+      "issued": {
+        "defer": 161,
+        "supported": 135,
+        "unsupported": 52
+      },
+      "partition": {
+        "detector_insufficient": 176,
+        "missed_purchase": 13,
+        "reference_insufficient": 24,
+        "supported": 135,
+        "unused_proof": 0
+      }
+    }
+  },
+  "eligibility_by_work_order": {
+    "away_left_detector": {
+      "all": 38,
+      "jobs": 87,
+      "move_immediately": 10,
+      "needs_a_side_before_departure": 28,
+      "needs_destination": 38,
+      "origin_only": 0,
+      "reads_at_most_1": 10,
+      "reads_at_most_2": 13,
+      "reads_at_most_3": 38
+    },
+    "away_left_reference": {
+      "all": 81,
+      "jobs": 87,
+      "move_immediately": 13,
+      "needs_a_side_before_departure": 68,
+      "needs_destination": 81,
+      "origin_only": 0,
+      "reads_at_most_1": 13,
+      "reads_at_most_2": 23,
+      "reads_at_most_3": 81
+    },
+    "away_right_detector": {
+      "all": 38,
+      "jobs": 87,
+      "move_immediately": 10,
+      "needs_a_side_before_departure": 28,
+      "needs_destination": 38,
+      "origin_only": 0,
+      "reads_at_most_1": 10,
+      "reads_at_most_2": 14,
+      "reads_at_most_3": 38
+    },
+    "away_right_reference": {
+      "all": 80,
+      "jobs": 87,
+      "move_immediately": 13,
+      "needs_a_side_before_departure": 67,
+      "needs_destination": 80,
+      "origin_only": 0,
+      "reads_at_most_1": 13,
+      "reads_at_most_2": 29,
+      "reads_at_most_3": 80
+    },
+    "exists_detector": {
+      "all": 45,
+      "jobs": 87,
+      "move_immediately": 10,
+      "needs_a_side_before_departure": 35,
+      "needs_destination": 28,
+      "origin_only": 17,
+      "reads_at_most_1": 23,
+      "reads_at_most_2": 23,
+      "reads_at_most_3": 45
+    },
+    "exists_reference": {
+      "all": 82,
+      "jobs": 87,
+      "move_immediately": 13,
+      "needs_a_side_before_departure": 69,
+      "needs_destination": 50,
+      "origin_only": 32,
+      "reads_at_most_1": 38,
+      "reads_at_most_2": 38,
+      "reads_at_most_3": 82
+    },
+    "local_left_detector": {
+      "all": 36,
+      "jobs": 87,
+      "move_immediately": 0,
+      "needs_a_side_before_departure": 36,
+      "needs_destination": 22,
+      "origin_only": 14,
+      "reads_at_most_1": 7,
+      "reads_at_most_2": 14,
+      "reads_at_most_3": 36
+    },
+    "local_left_reference": {
+      "all": 82,
+      "jobs": 87,
+      "move_immediately": 0,
+      "needs_a_side_before_departure": 82,
+      "needs_destination": 50,
+      "origin_only": 32,
+      "reads_at_most_1": 13,
+      "reads_at_most_2": 32,
+      "reads_at_most_3": 82
+    },
+    "local_right_detector": {
+      "all": 36,
+      "jobs": 87,
+      "move_immediately": 0,
+      "needs_a_side_before_departure": 36,
+      "needs_destination": 22,
+      "origin_only": 14,
+      "reads_at_most_1": 10,
+      "reads_at_most_2": 14,
+      "reads_at_most_3": 36
+    },
+    "local_right_reference": {
+      "all": 81,
+      "jobs": 87,
+      "move_immediately": 0,
+      "needs_a_side_before_departure": 81,
+      "needs_destination": 50,
+      "origin_only": 31,
+      "reads_at_most_1": 21,
+      "reads_at_most_2": 31,
+      "reads_at_most_3": 81
+    }
+  },
+  "first_detector_gap_cause": {
+    "ambiguous": 127,
+    "positive_box_below_iou": 15,
+    "wrong_sign": 34
+  },
+  "fitted_controller_rates": {
+    "detector_given_reference": {
+      "d": 324,
+      "fraction": 0.4567901234567901,
+      "n": 148,
+      "within_home_recording_interval_95": [
+        0.3415828058215658,
+        0.5918367346938775
+      ]
+    },
+    "detector_insufficient": {
+      "d": 348,
+      "fraction": 0.5057471264367817,
+      "n": 176,
+      "within_home_recording_interval_95": [
+        0.37215743921775896,
+        0.623418698234099
+      ]
+    },
+    "missed_purchase": {
+      "d": 348,
+      "fraction": 0.09195402298850575,
+      "n": 32,
+      "within_home_recording_interval_95": [
+        0.05232558139534884,
+        0.12797800522648067
+      ]
+    },
+    "reference_insufficient": {
+      "d": 348,
+      "fraction": 0.06896551724137931,
+      "n": 24,
+      "within_home_recording_interval_95": [
+        0.03048780487804878,
+        0.11333333333333333
+      ]
+    },
+    "reference_solvable": {
+      "d": 348,
+      "fraction": 0.9310344827586207,
+      "n": 324,
+      "within_home_recording_interval_95": [
+        0.8866666666666667,
+        0.9695121951219512
+      ]
+    },
+    "supported": {
+      "d": 348,
+      "fraction": 0.3333333333333333,
+      "n": 116,
+      "within_home_recording_interval_95": [
+        0.22544407067404426,
+        0.4662181141815972
+      ]
+    },
+    "supported_given_detector": {
+      "d": 148,
+      "fraction": 0.7837837837837838,
+      "n": 116,
+      "within_home_recording_interval_95": [
+        0.6644295302013423,
+        0.8865248226950354
+      ]
+    },
+    "supported_given_issued": {
+      "d": 159,
+      "fraction": 0.7295597484276729,
+      "n": 116,
+      "within_home_recording_interval_95": [
+        0.6171875,
+        0.8228598769651398
+      ]
+    },
+    "unsupported_given_issued": {
+      "d": 159,
+      "fraction": 0.27044025157232704,
+      "n": 43,
+      "within_home_recording_interval_95": [
+        0.17714012303485988,
+        0.3828125
+      ]
+    },
+    "unused_proof": {
+      "d": 348,
+      "fraction": 0.0,
+      "n": 0,
+      "within_home_recording_interval_95": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "fitted_per_home": {
+    "0": {
+      "defer_decision": 109,
+      "detector_insufficient": 104,
+      "forgone_despite_valid_detector": 17,
+      "missed_purchase": 17,
+      "reference_insufficient": 12,
+      "supported": 55,
+      "supported_decision": 55,
+      "unsupported_decision": 24
+    },
+    "1": {
+      "defer_decision": 24,
+      "detector_insufficient": 29,
+      "forgone_despite_valid_detector": 2,
+      "missed_purchase": 2,
+      "reference_insufficient": 4,
+      "supported": 25,
+      "supported_decision": 25,
+      "unsupported_decision": 11
+    },
+    "2": {
+      "defer_decision": 56,
+      "detector_insufficient": 43,
+      "forgone_despite_valid_detector": 13,
+      "missed_purchase": 13,
+      "reference_insufficient": 8,
+      "supported": 36,
+      "supported_decision": 36,
+      "unsupported_decision": 8
+    }
+  },
+  "matched_endpoint_pairs": {
+    "both_actually_issued_supported": 1,
+    "detector_both_possible_any_path": 7,
+    "detector_both_possible_given_chosen_endpoints": 3,
+    "detector_both_possible_using_purchased_fields": 1,
+    "endpoint_switches": 30,
+    "reference_both_possible_any_path": 30,
+    "reference_both_possible_given_chosen_endpoints": 10,
+    "reference_both_possible_using_purchased_fields": 1
+  },
+  "reference_proof_polarity": {
+    "all_negative": 176,
+    "detectable_all_negative": 88,
+    "detectable_named_positive": 60,
+    "named_positive": 148
+  },
+  "registered_jobs": 348
+}

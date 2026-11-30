@@ -1,0 +1,364 @@
+{
+  "metre_0_defer_12": {
+    "named": {
+      "clairvoyant": {
+        "deferred": 200.0,
+        "jobs": 348,
+        "mean_metres": 0.18486660529748244,
+        "mean_reads": 2.0114942528735633,
+        "mean_realized_loss": 8.908045977011493,
+        "support_given_issued": 1.0,
+        "supported": 148.0,
+        "unsupported": 0.0
+      },
+      "coverage": {
+        "deferred": 140.0,
+        "jobs": 348,
+        "mean_metres": 0.45717484761779464,
+        "mean_reads": 3.7471264367816093,
+        "mean_realized_loss": 12.022988505747126,
+        "support_given_issued": 0.7115384615384616,
+        "supported": 148.0,
+        "unsupported": 60.0
+      },
+      "exact_training_model": {
+        "deferred": 169.0,
+        "jobs": 348,
+        "mean_metres": 0.2687552312138959,
+        "mean_reads": 2.9339080459770117,
+        "mean_realized_loss": 11.75,
+        "support_given_issued": 0.7094972067039106,
+        "supported": 127.0,
+        "unsupported": 52.0
+      },
+      "fitted_fixed_order": {
+        "deferred": 171.0,
+        "jobs": 348,
+        "mean_metres": 0.24517980823504498,
+        "mean_reads": 2.939655172413793,
+        "mean_realized_loss": 11.652298850574713,
+        "support_given_issued": 0.7231638418079096,
+        "supported": 128.0,
+        "unsupported": 49.0
+      },
+      "query_blind_first": {
+        "deferred": 158.0,
+        "jobs": 348,
+        "mean_metres": 0.2839430102714666,
+        "mean_reads": 3.1954022988505746,
+        "mean_realized_loss": 11.862068965517242,
+        "support_given_issued": 0.7052631578947368,
+        "supported": 134.0,
+        "unsupported": 56.0
+      },
+      "randomized_first_then_exact": {
+        "deferred": 178.3694599694293,
+        "jobs": 348,
+        "mean_metres": 0.27986767974940824,
+        "mean_reads": 2.9384284784715797,
+        "mean_realized_loss": 11.722230597214581,
+        "support_given_issued": 0.7299042915490689,
+        "supported": 123.81405914609957,
+        "unsupported": 45.816480884471
+      }
+    }
+  },
+  "metre_2_defer_12": {
+    "exists": {
+      "clairvoyant": {
+        "deferred": 42.0,
+        "jobs": 87,
+        "mean_metres": 0.1701778302815788,
+        "mean_reads": 2.0229885057471266,
+        "mean_realized_loss": 8.156447614586146,
+        "support_given_issued": 1.0,
+        "supported": 45.0,
+        "unsupported": 0.0
+      },
+      "exact_training_model": {
+        "deferred": 30.0,
+        "jobs": 87,
+        "mean_metres": 0.2198092875862808,
+        "mean_reads": 3.057471264367816,
+        "mean_realized_loss": 12.00283696597716,
+        "support_given_issued": 0.6666666666666666,
+        "supported": 38.0,
+        "unsupported": 19.0
+      },
+      "fitted_fixed_order": {
+        "deferred": 30.0,
+        "jobs": 87,
+        "mean_metres": 0.2198092875862808,
+        "mean_reads": 3.0919540229885056,
+        "mean_realized_loss": 12.037319724597848,
+        "support_given_issued": 0.6666666666666666,
+        "supported": 38.0,
+        "unsupported": 19.0
+      },
+      "randomized_first_then_exact": {
+        "deferred": 34.59733281636729,
+        "jobs": 87,
+        "mean_metres": 0.2222847661079095,
+        "mean_reads": 2.9379877844535636,
+        "mean_realized_loss": 11.953030682744817,
+        "support_given_issued": 0.6846885790239211,
+        "supported": 35.87950773102494,
+        "unsupported": 16.523159452607764
+      }
+    },
+    "named": {
+      "clairvoyant": {
+        "deferred": 200.0,
+        "jobs": 348,
+        "mean_metres": 0.18486660529748244,
+        "mean_reads": 2.0114942528735633,
+        "mean_realized_loss": 9.277779187606457,
+        "support_given_issued": 1.0,
+        "supported": 148.0,
+        "unsupported": 0.0
+      },
+      "coverage": {
+        "deferred": 140.0,
+        "jobs": 348,
+        "mean_metres": 0.45717484761779464,
+        "mean_reads": 3.7471264367816093,
+        "mean_realized_loss": 12.93733820098271,
+        "support_given_issued": 0.7115384615384616,
+        "supported": 148.0,
+        "unsupported": 60.0
+      },
+      "exact_training_model": {
+        "deferred": 189.0,
+        "jobs": 348,
+        "mean_metres": 0.22871230177151444,
+        "mean_reads": 2.7758620689655173,
+        "mean_realized_loss": 12.221792419634976,
+        "support_given_issued": 0.7295597484276729,
+        "supported": 116.0,
+        "unsupported": 43.0
+      },
+      "fitted_fixed_order": {
+        "deferred": 185.0,
+        "jobs": 348,
+        "mean_metres": 0.20073645194027556,
+        "mean_reads": 2.75,
+        "mean_realized_loss": 12.116990145259855,
+        "support_given_issued": 0.7239263803680982,
+        "supported": 118.0,
+        "unsupported": 45.0
+      },
+      "query_blind_first": {
+        "deferred": 175.0,
+        "jobs": 348,
+        "mean_metres": 0.24429232949019933,
+        "mean_reads": 3.0977011494252875,
+        "mean_realized_loss": 12.321917992313727,
+        "support_given_issued": 0.7283236994219653,
+        "supported": 126.0,
+        "unsupported": 47.0
+      },
+      "randomized_first_then_exact": {
+        "deferred": 193.6860872003599,
+        "jobs": 348,
+        "mean_metres": 0.22981485126757797,
+        "mean_reads": 2.7973676003985917,
+        "mean_realized_loss": 12.28659751114037,
+        "support_given_issued": 0.7349338723872038,
+        "supported": 113.41052149706083,
+        "unsupported": 40.90339130257932
+      }
+    }
+  },
+  "metre_2_defer_18": {
+    "named": {
+      "clairvoyant": {
+        "deferred": 200.0,
+        "jobs": 348,
+        "mean_metres": 0.18486660529748244,
+        "mean_reads": 2.0114942528735633,
+        "mean_realized_loss": 12.726055049675423,
+        "support_given_issued": 1.0,
+        "supported": 148.0,
+        "unsupported": 0.0
+      },
+      "coverage": {
+        "deferred": 140.0,
+        "jobs": 348,
+        "mean_metres": 0.45717484761779464,
+        "mean_reads": 3.7471264367816093,
+        "mean_realized_loss": 15.351131304430988,
+        "support_given_issued": 0.7115384615384616,
+        "supported": 148.0,
+        "unsupported": 60.0
+      },
+      "exact_training_model": {
+        "deferred": 159.0,
+        "jobs": 348,
+        "mean_metres": 0.2839430102714666,
+        "mean_reads": 3.1666666666666665,
+        "mean_realized_loss": 15.11961015847396,
+        "support_given_issued": 0.708994708994709,
+        "supported": 134.0,
+        "unsupported": 55.0
+      },
+      "fitted_fixed_order": {
+        "deferred": 152.0,
+        "jobs": 348,
+        "mean_metres": 0.2839430102714666,
+        "mean_reads": 3.2155172413793105,
+        "mean_realized_loss": 14.97880556077281,
+        "support_given_issued": 0.7040816326530612,
+        "supported": 138.0,
+        "unsupported": 58.0
+      },
+      "query_blind_first": {
+        "deferred": 158.0,
+        "jobs": 348,
+        "mean_metres": 0.2839430102714666,
+        "mean_reads": 3.2011494252873565,
+        "mean_realized_loss": 15.159840043531432,
+        "support_given_issued": 0.7052631578947368,
+        "supported": 134.0,
+        "unsupported": 56.0
+      },
+      "randomized_first_then_exact": {
+        "deferred": 157.64167626948634,
+        "jobs": 348,
+        "mean_metres": 0.2909384249536111,
+        "mean_reads": 3.1648413048555804,
+        "mean_realized_loss": 15.01674745040081,
+        "support_given_issued": 0.7151634872645593,
+        "supported": 136.13732262895013,
+        "unsupported": 54.22100110156364
+      }
+    }
+  },
+  "metre_2_defer_6": {
+    "named": {
+      "clairvoyant": {
+        "deferred": 200.0,
+        "jobs": 348,
+        "mean_metres": 0.18486660529748244,
+        "mean_reads": 2.0114942528735633,
+        "mean_realized_loss": 5.829503325537489,
+        "support_given_issued": 1.0,
+        "supported": 148.0,
+        "unsupported": 0.0
+      },
+      "coverage": {
+        "deferred": 244.0,
+        "jobs": 348,
+        "mean_metres": 0.45717484761779464,
+        "mean_reads": 3.7471264367816093,
+        "mean_realized_loss": 9.787912913626382,
+        "support_given_issued": 0.8461538461538461,
+        "supported": 88.0,
+        "unsupported": 16.0
+      },
+      "exact_training_model": {
+        "deferred": 348.0,
+        "jobs": 348,
+        "mean_metres": 0.0,
+        "mean_reads": 1.0,
+        "mean_realized_loss": 7.0,
+        "support_given_issued": null,
+        "supported": 0.0,
+        "unsupported": 0.0
+      },
+      "fitted_fixed_order": {
+        "deferred": 348.0,
+        "jobs": 348,
+        "mean_metres": 0.0,
+        "mean_reads": 1.0,
+        "mean_realized_loss": 7.0,
+        "support_given_issued": null,
+        "supported": 0.0,
+        "unsupported": 0.0
+      },
+      "query_blind_first": {
+        "deferred": 348.0,
+        "jobs": 348,
+        "mean_metres": 0.0,
+        "mean_reads": 1.0,
+        "mean_realized_loss": 7.0,
+        "support_given_issued": null,
+        "supported": 0.0,
+        "unsupported": 0.0
+      },
+      "randomized_first_then_exact": {
+        "deferred": 348.0,
+        "jobs": 348,
+        "mean_metres": 0.03560938918883459,
+        "mean_reads": 1.4633279634034548,
+        "mean_realized_loss": 7.534546741781134,
+        "support_given_issued": null,
+        "supported": 0.0,
+        "unsupported": 0.0
+      }
+    }
+  },
+  "metre_8_defer_12": {
+    "named": {
+      "clairvoyant": {
+        "deferred": 200.0,
+        "jobs": 348,
+        "mean_metres": 0.18486660529748244,
+        "mean_reads": 2.0114942528735633,
+        "mean_realized_loss": 10.386978819391357,
+        "support_given_issued": 1.0,
+        "supported": 148.0,
+        "unsupported": 0.0
+      },
+      "coverage": {
+        "deferred": 140.0,
+        "jobs": 348,
+        "mean_metres": 0.45717484761779464,
+        "mean_reads": 3.7471264367816093,
+        "mean_realized_loss": 15.68038728668948,
+        "support_given_issued": 0.7115384615384616,
+        "supported": 148.0,
+        "unsupported": 60.0
+      },
+      "exact_training_model": {
+        "deferred": 241.0,
+        "jobs": 348,
+        "mean_metres": 0.11111221845533537,
+        "mean_reads": 2.218390804597701,
+        "mean_realized_loss": 13.084300046493265,
+        "support_given_issued": 0.7289719626168224,
+        "supported": 78.0,
+        "unsupported": 29.0
+      },
+      "fitted_fixed_order": {
+        "deferred": 238.0,
+        "jobs": 348,
+        "mean_metres": 0.11111221845533537,
+        "mean_reads": 2.204022988505747,
+        "mean_realized_loss": 13.023955218907055,
+        "support_given_issued": 0.7272727272727273,
+        "supported": 80.0,
+        "unsupported": 30.0
+      },
+      "query_blind_first": {
+        "deferred": 260.0,
+        "jobs": 348,
+        "mean_metres": 0.11423412978346877,
+        "mean_reads": 2.1379310344827585,
+        "mean_realized_loss": 12.936861544014883,
+        "support_given_issued": 0.8181818181818182,
+        "supported": 72.0,
+        "unsupported": 16.0
+      },
+      "randomized_first_then_exact": {
+        "deferred": 248.0434855511628,
+        "jobs": 348,
+        "mean_metres": 0.11487311633838727,
+        "mean_reads": 2.2446932704450018,
+        "mean_realized_loss": 13.14110205854081,
+        "support_given_issued": 0.7520813533314025,
+        "supported": 75.17543066097139,
+        "unsupported": 24.781083787865832
+      }
+    }
+  }
+}
