@@ -1,0 +1,14 @@
+{
+  "files": {
+    "PROTOCOL.md": "e9922eeaa82af348464539382856140eec751bed0d436e3986223720c87dd750",
+    "acquire.py": "129fa2b432498529e886f4ecabfc90da3c7bcd72cc1abc14279167fce25b2cea",
+    "fit_observations.json": "1302e148027b33614de535bcd1199691b0cacf841ee570f6d3e6d34c453a038d",
+    "fit_plans.json": "74dbb83d1f2898185e771a69efcabb56b8c01250ec6f363b3e64c2f15ed6dcef",
+    "path_plans.json": "bc936433f0dbc4e4476f3efd3d0d2a141759eef3480dca699f6679807bb9b9c1",
+    "plan.py": "c75b53066e91c0a2a57d51ad0e2a939b4fbcebfa5302bba2fecfcf606f900181",
+    "score.py": "92293a851a449b2dd8316bf64273833627d38d3e4e364226e0883f3a9b24106a",
+    "sensor.py": "29df228edaeb5c8dcd24aaaf30531a1f278c9e37394440c513d06bb4ebec9719",
+    "sensor_lock.json": "12aa79ae1a5ee74399e6a72e2868893bbb442c5efe63e3acd5c572cbacb588bf"
+  },
+  "utc": "2026-11-30T12:24:43.891051+00:00"
+}

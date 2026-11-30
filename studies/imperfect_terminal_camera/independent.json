@@ -1,0 +1,20 @@
+{
+  "independent_confusion_bounds": 144,
+  "independent_primary_full_policy_regrets": 16,
+  "max_bound_discrepancy": 3.552713678800501e-15,
+  "max_regret_discrepancy": 7.105427357601002e-15,
+  "mean_loss": 75.99062500001727,
+  "observed_terminal_loss_by_site_and_class": {
+    "0/0": 105.0,
+    "0/1": 15.0,
+    "1/0": 105.0,
+    "1/1": 22.75
+  },
+  "pass_and_omit": 93.47899999999807,
+  "primary_independent_counts": {
+    "supported": 569,
+    "unknown": 751,
+    "wrong": 120
+  },
+  "same_motion_accept_every_named": 80.27187500001729
+}

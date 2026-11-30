@@ -1,0 +1,166 @@
+{
+  "bootstrap": {
+    "repeats": 20000,
+    "scope": "descriptive, conditional on fixed 18-layout fit, chosen six profiles and specified operating prior",
+    "seed": 17660021,
+    "unit": "whole layout, stratified by floor height; all 2 wings x 2 classes x 6 camera profiles travel together"
+  },
+  "comparators": {
+    "accept_every_named": {
+      "loss": {
+        "ci95": [
+          79.65404062501715,
+          80.94221354168387
+        ],
+        "estimate": 80.27187500001719
+      },
+      "loss_minus_partial": {
+        "ci95": [
+          4.203125,
+          4.359375000000001
+        ],
+        "estimate": 4.28125
+      }
+    },
+    "full": {
+      "loss": {
+        "ci95": [
+          75.43174583335045,
+          76.6290458333505
+        ],
+        "estimate": 75.99062500001719
+      },
+      "loss_minus_partial": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      }
+    },
+    "partial": {
+      "loss": {
+        "ci95": [
+          75.43174583335045,
+          76.6290458333505
+        ],
+        "estimate": 75.99062500001719
+      },
+      "loss_minus_partial": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      }
+    },
+    "pass_and_omit": {
+      "loss": {
+        "ci95": [
+          93.40166666666478,
+          93.5703416666647
+        ],
+        "estimate": 93.47899999999807
+      },
+      "loss_minus_partial": {
+        "ci95": [
+          16.874787499980854,
+          18.05042916664759
+        ],
+        "estimate": 17.4883749999809
+      }
+    },
+    "path": {
+      "loss": {
+        "ci95": [
+          75.43174583335045,
+          76.6290458333505
+        ],
+        "estimate": 75.99062500001719
+      },
+      "loss_minus_partial": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "estimate": 0.0
+      }
+    }
+  },
+  "counts_by_true_class": {
+    "0": {
+      "omit": 600,
+      "wrong": 120
+    },
+    "1": {
+      "correct": 569,
+      "omit": 151
+    }
+  },
+  "primary": {
+    "correct": {
+      "ci95": [
+        0.6842013888888889,
+        0.6975694444444444
+      ],
+      "estimate": 0.6914930555555555
+    },
+    "loss": {
+      "ci95": [
+        75.43174583335045,
+        76.6290458333505
+      ],
+      "estimate": 75.99062500001719
+    },
+    "omit": {
+      "ci95": [
+        0.2815972222222222,
+        0.29496527777777776
+      ],
+      "estimate": 0.2876736111111111
+    },
+    "time": {
+      "ci95": [
+        46.31516666668384,
+        46.384333333350554
+      ],
+      "estimate": 46.3500000000172
+    },
+    "wrong": {
+      "ci95": [
+        0.020833333333333325,
+        0.020833333333333325
+      ],
+      "estimate": 0.020833333333333325
+    }
+  },
+  "signed_status_counts_by_profile_and_true_class": {
+    "amber": {
+      "0/omit": 120,
+      "1/omit": 120
+    },
+    "bandwidth": {
+      "0/omit": 120,
+      "1/correct": 119,
+      "1/omit": 1
+    },
+    "clean": {
+      "0/omit": 120,
+      "1/correct": 120
+    },
+    "dim": {
+      "0/omit": 120,
+      "1/correct": 119,
+      "1/omit": 1
+    },
+    "green": {
+      "0/wrong": 120,
+      "1/correct": 120
+    },
+    "veil": {
+      "0/omit": 120,
+      "1/correct": 91,
+      "1/omit": 29
+    }
+  }
+}

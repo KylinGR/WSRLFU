@@ -1,0 +1,869 @@
+{
+  "aggregate_rows": {
+    "1to3": 424,
+    "2to3": 522
+  },
+  "anonymous_category_counts": {
+    "1to3": {
+      "categories": {
+        "loose": {
+          "chair": {
+            "(-1, -1)": 21,
+            "(-1, 0)": 7,
+            "(0, 0)": 12,
+            "(1, 1)": 2
+          },
+          "door": {
+            "(-1, -1)": 22,
+            "(-1, 0)": 7,
+            "(0, 0)": 12,
+            "(1, 1)": 1
+          },
+          "lamp": {
+            "(-1, -1)": 23,
+            "(-1, 0)": 7,
+            "(0, 0)": 12
+          },
+          "picture": {
+            "(-1, -1)": 18,
+            "(-1, 0)": 7,
+            "(0, 0)": 9,
+            "(0, 1)": 3,
+            "(1, 1)": 5
+          },
+          "pillow": {
+            "(-1, -1)": 21,
+            "(-1, 0)": 7,
+            "(0, 0)": 12,
+            "(1, 1)": 2
+          },
+          "sofa": {
+            "(-1, -1)": 19,
+            "(-1, 0)": 7,
+            "(-1, 1)": 1,
+            "(0, 0)": 12,
+            "(1, 1)": 3
+          },
+          "table": {
+            "(-1, -1)": 19,
+            "(-1, 0)": 7,
+            "(0, 0)": 10,
+            "(1, 1)": 6
+          },
+          "window": {
+            "(-1, -1)": 23,
+            "(-1, 0)": 7,
+            "(0, 0)": 12
+          }
+        },
+        "state": {
+          "chair": {
+            "(-1, -1)": 10,
+            "(-1, 0)": 4,
+            "(0, -1)": 3,
+            "(0, 0)": 23,
+            "(1, 1)": 2
+          },
+          "door": {
+            "(-1, -1)": 11,
+            "(-1, 0)": 4,
+            "(0, -1)": 3,
+            "(0, 0)": 23,
+            "(1, 1)": 1
+          },
+          "lamp": {
+            "(-1, -1)": 12,
+            "(-1, 0)": 4,
+            "(0, -1)": 3,
+            "(0, 0)": 23
+          },
+          "picture": {
+            "(-1, -1)": 9,
+            "(-1, 0)": 4,
+            "(0, -1)": 3,
+            "(0, 0)": 18,
+            "(0, 1)": 3,
+            "(1, 1)": 5
+          },
+          "pillow": {
+            "(-1, -1)": 10,
+            "(-1, 0)": 4,
+            "(0, -1)": 3,
+            "(0, 0)": 23,
+            "(1, 1)": 2
+          },
+          "sofa": {
+            "(-1, -1)": 8,
+            "(-1, 0)": 4,
+            "(-1, 1)": 1,
+            "(0, -1)": 3,
+            "(0, 0)": 23,
+            "(1, 1)": 3
+          },
+          "table": {
+            "(-1, -1)": 8,
+            "(-1, 0)": 4,
+            "(0, -1)": 3,
+            "(0, 0)": 21,
+            "(1, 1)": 6
+          },
+          "window": {
+            "(-1, -1)": 12,
+            "(-1, 0)": 4,
+            "(0, -1)": 3,
+            "(0, 0)": 23
+          }
+        },
+        "tight": {
+          "chair": {
+            "(0, 0)": 40,
+            "(1, 1)": 2
+          },
+          "door": {
+            "(0, 0)": 41,
+            "(1, 1)": 1
+          },
+          "lamp": {
+            "(0, 0)": 42
+          },
+          "picture": {
+            "(0, 0)": 34,
+            "(0, 1)": 3,
+            "(1, 1)": 5
+          },
+          "pillow": {
+            "(0, 0)": 40,
+            "(1, 1)": 2
+          },
+          "sofa": {
+            "(0, 0)": 38,
+            "(0, 1)": 1,
+            "(1, 1)": 3
+          },
+          "table": {
+            "(0, 0)": 36,
+            "(1, 1)": 6
+          },
+          "window": {
+            "(0, 0)": 42
+          }
+        }
+      },
+      "warm_counts": {
+        "1/copy_old": [
+          42,
+          336
+        ],
+        "1/early": [
+          84,
+          672
+        ],
+        "1/fit_both_rgb": [
+          84,
+          672
+        ],
+        "1/fit_old_rgb": [
+          84,
+          672
+        ],
+        "1/fit_prior": [
+          84,
+          672
+        ],
+        "1/full": [
+          84,
+          672
+        ],
+        "1/late": [
+          84,
+          672
+        ],
+        "1/rgb_only": [
+          0,
+          0
+        ],
+        "2/copy_old": [
+          42,
+          336
+        ],
+        "2/early": [
+          84,
+          672
+        ],
+        "2/fit_both_rgb": [
+          84,
+          672
+        ],
+        "2/fit_old_rgb": [
+          84,
+          672
+        ],
+        "2/fit_prior": [
+          84,
+          672
+        ],
+        "2/full": [
+          84,
+          672
+        ],
+        "2/late": [
+          84,
+          672
+        ],
+        "2/rgb_only": [
+          0,
+          0
+        ]
+      }
+    },
+    "2to3": {
+      "categories": {
+        "loose": {
+          "chair": {
+            "(-1, -1)": 32,
+            "(-1, 0)": 8,
+            "(0, -1)": 1,
+            "(1, 1)": 3
+          },
+          "door": {
+            "(-1, -1)": 29,
+            "(-1, 0)": 8,
+            "(-1, 1)": 1,
+            "(0, -1)": 3,
+            "(1, -1)": 1,
+            "(1, 1)": 2
+          },
+          "lamp": {
+            "(-1, -1)": 35,
+            "(-1, 0)": 7,
+            "(0, -1)": 1,
+            "(1, 0)": 1
+          },
+          "picture": {
+            "(-1, -1)": 31,
+            "(-1, 0)": 6,
+            "(0, -1)": 1,
+            "(0, 1)": 1,
+            "(1, 1)": 5
+          },
+          "pillow": {
+            "(-1, -1)": 35,
+            "(-1, 0)": 8,
+            "(0, -1)": 1
+          },
+          "sofa": {
+            "(-1, -1)": 34,
+            "(-1, 0)": 8,
+            "(-1, 1)": 1,
+            "(0, -1)": 1
+          },
+          "table": {
+            "(-1, -1)": 32,
+            "(-1, 0)": 6,
+            "(-1, 1)": 1,
+            "(0, -1)": 1,
+            "(0, 1)": 1,
+            "(1, 1)": 3
+          },
+          "window": {
+            "(-1, -1)": 35,
+            "(-1, 0)": 8,
+            "(0, -1)": 1
+          }
+        },
+        "state": {
+          "chair": {
+            "(-1, -1)": 21,
+            "(-1, 0)": 2,
+            "(0, -1)": 4,
+            "(0, 0)": 14,
+            "(1, 1)": 3
+          },
+          "door": {
+            "(-1, -1)": 19,
+            "(-1, 0)": 2,
+            "(0, -1)": 5,
+            "(0, 0)": 14,
+            "(0, 1)": 1,
+            "(1, -1)": 1,
+            "(1, 1)": 2
+          },
+          "lamp": {
+            "(-1, -1)": 22,
+            "(-1, 0)": 3,
+            "(0, -1)": 4,
+            "(0, 0)": 14,
+            "(1, 0)": 1
+          },
+          "picture": {
+            "(-1, -1)": 21,
+            "(-1, 0)": 2,
+            "(0, -1)": 4,
+            "(0, 0)": 11,
+            "(0, 1)": 1,
+            "(1, 1)": 5
+          },
+          "pillow": {
+            "(-1, -1)": 22,
+            "(-1, 0)": 3,
+            "(0, -1)": 4,
+            "(0, 0)": 15
+          },
+          "sofa": {
+            "(-1, -1)": 21,
+            "(-1, 0)": 3,
+            "(-1, 1)": 1,
+            "(0, -1)": 4,
+            "(0, 0)": 15
+          },
+          "table": {
+            "(-1, -1)": 21,
+            "(-1, 0)": 2,
+            "(0, -1)": 4,
+            "(0, 0)": 12,
+            "(0, 1)": 2,
+            "(1, 1)": 3
+          },
+          "window": {
+            "(-1, -1)": 22,
+            "(-1, 0)": 3,
+            "(0, -1)": 4,
+            "(0, 0)": 15
+          }
+        },
+        "tight": {
+          "chair": {
+            "(0, 0)": 41,
+            "(1, 1)": 3
+          },
+          "door": {
+            "(0, 0)": 40,
+            "(0, 1)": 1,
+            "(1, 0)": 1,
+            "(1, 1)": 2
+          },
+          "lamp": {
+            "(0, 0)": 43,
+            "(1, 0)": 1
+          },
+          "picture": {
+            "(0, 0)": 38,
+            "(0, 1)": 1,
+            "(1, 1)": 5
+          },
+          "pillow": {
+            "(0, 0)": 44
+          },
+          "sofa": {
+            "(0, 0)": 43,
+            "(0, 1)": 1
+          },
+          "table": {
+            "(0, 0)": 39,
+            "(0, 1)": 2,
+            "(1, 1)": 3
+          },
+          "window": {
+            "(0, 0)": 44
+          }
+        }
+      },
+      "warm_counts": {
+        "1/copy_old": [
+          44,
+          352
+        ],
+        "1/early": [
+          88,
+          704
+        ],
+        "1/fit_both_rgb": [
+          88,
+          704
+        ],
+        "1/fit_old_rgb": [
+          88,
+          704
+        ],
+        "1/fit_prior": [
+          88,
+          704
+        ],
+        "1/full": [
+          88,
+          704
+        ],
+        "1/late": [
+          88,
+          704
+        ],
+        "1/rgb_only": [
+          0,
+          0
+        ],
+        "2/copy_old": [
+          44,
+          352
+        ],
+        "2/early": [
+          88,
+          704
+        ],
+        "2/fit_both_rgb": [
+          88,
+          704
+        ],
+        "2/fit_old_rgb": [
+          88,
+          704
+        ],
+        "2/fit_prior": [
+          88,
+          704
+        ],
+        "2/full": [
+          88,
+          704
+        ],
+        "2/late": [
+          88,
+          704
+        ],
+        "2/rgb_only": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "panels": {
+    "1to3": {
+      "1": {
+        "copy_old": {
+          "contradicted": 1,
+          "correct": 363,
+          "current_reads": 0,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 1008,
+          "settled_without_current_target_read": 396,
+          "signed_row_charge": 1008,
+          "unverified": 32,
+          "withheld": 612
+        },
+        "early": {
+          "correct": 415,
+          "current_reads": 763,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 1008,
+          "settled_without_current_target_read": 245,
+          "signed_row_charge": 1771,
+          "withheld": 593
+        },
+        "fit_both_rgb": {
+          "correct": 415,
+          "current_reads": 832,
+          "current_rgb_previews": 1008,
+          "jobs": 1008,
+          "old_reads": 876,
+          "settled_without_current_target_read": 176,
+          "signed_row_charge": 1708,
+          "withheld": 593
+        },
+        "fit_old_rgb": {
+          "correct": 415,
+          "current_reads": 862,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 847,
+          "settled_without_current_target_read": 146,
+          "signed_row_charge": 1709,
+          "withheld": 593
+        },
+        "fit_prior": {
+          "correct": 415,
+          "current_reads": 790,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 908,
+          "settled_without_current_target_read": 218,
+          "signed_row_charge": 1698,
+          "withheld": 593
+        },
+        "full": {
+          "correct": 415,
+          "current_reads": 1008,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 1008,
+          "settled_without_current_target_read": 0,
+          "signed_row_charge": 2016,
+          "withheld": 593
+        },
+        "late": {
+          "correct": 415,
+          "current_reads": 1008,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 777,
+          "settled_without_current_target_read": 0,
+          "signed_row_charge": 1785,
+          "withheld": 593
+        },
+        "oracle": {
+          "correct": 415,
+          "current_reads": 763,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 858,
+          "settled_without_current_target_read": 245,
+          "signed_row_charge": 1621,
+          "withheld": 593
+        },
+        "rgb_only": {
+          "contradicted": 9,
+          "correct": 223,
+          "current_reads": 0,
+          "current_rgb_previews": 1008,
+          "jobs": 1008,
+          "old_reads": 0,
+          "settled_without_current_target_read": 499,
+          "signed_row_charge": 0,
+          "unverified": 267,
+          "withheld": 509
+        },
+        "uniform": {
+          "correct": 415.0,
+          "current_reads": 885.5,
+          "current_rgb_previews": 0.0,
+          "jobs": 1008.0,
+          "old_reads": 892.5,
+          "settled_without_current_target_read": 122.5,
+          "signed_row_charge": 1778.0,
+          "withheld": 593.0
+        }
+      },
+      "2": {
+        "copy_old": {
+          "contradicted": 1,
+          "correct": 363,
+          "current_reads": 0,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 1008,
+          "settled_without_current_target_read": 396,
+          "signed_row_charge": 1008,
+          "unverified": 32,
+          "withheld": 612
+        },
+        "early": {
+          "correct": 415,
+          "current_reads": 763,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 1008,
+          "settled_without_current_target_read": 245,
+          "signed_row_charge": 2534,
+          "withheld": 593
+        },
+        "fit_both_rgb": {
+          "correct": 415,
+          "current_reads": 803,
+          "current_rgb_previews": 1008,
+          "jobs": 1008,
+          "old_reads": 910,
+          "settled_without_current_target_read": 205,
+          "signed_row_charge": 2516,
+          "withheld": 593
+        },
+        "fit_old_rgb": {
+          "correct": 415,
+          "current_reads": 848,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 864,
+          "settled_without_current_target_read": 160,
+          "signed_row_charge": 2560,
+          "withheld": 593
+        },
+        "fit_prior": {
+          "correct": 415,
+          "current_reads": 777,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 916,
+          "settled_without_current_target_read": 231,
+          "signed_row_charge": 2470,
+          "withheld": 593
+        },
+        "full": {
+          "correct": 415,
+          "current_reads": 1008,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 1008,
+          "settled_without_current_target_read": 0,
+          "signed_row_charge": 3024,
+          "withheld": 593
+        },
+        "late": {
+          "correct": 415,
+          "current_reads": 1008,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 777,
+          "settled_without_current_target_read": 0,
+          "signed_row_charge": 2793,
+          "withheld": 593
+        },
+        "oracle": {
+          "correct": 415,
+          "current_reads": 763,
+          "current_rgb_previews": 0,
+          "jobs": 1008,
+          "old_reads": 858,
+          "settled_without_current_target_read": 245,
+          "signed_row_charge": 2384,
+          "withheld": 593
+        },
+        "rgb_only": {
+          "contradicted": 9,
+          "correct": 223,
+          "current_reads": 0,
+          "current_rgb_previews": 1008,
+          "jobs": 1008,
+          "old_reads": 0,
+          "settled_without_current_target_read": 499,
+          "signed_row_charge": 0,
+          "unverified": 267,
+          "withheld": 509
+        },
+        "uniform": {
+          "correct": 415.0,
+          "current_reads": 885.5,
+          "current_rgb_previews": 0.0,
+          "jobs": 1008.0,
+          "old_reads": 892.5,
+          "settled_without_current_target_read": 122.5,
+          "signed_row_charge": 2663.5,
+          "withheld": 593.0
+        }
+      }
+    },
+    "2to3": {
+      "1": {
+        "copy_old": {
+          "contradicted": 3,
+          "correct": 590,
+          "current_reads": 0,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 1056,
+          "settled_without_current_target_read": 615,
+          "signed_row_charge": 1056,
+          "unverified": 22,
+          "withheld": 441
+        },
+        "early": {
+          "correct": 663,
+          "current_reads": 661,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 1056,
+          "settled_without_current_target_read": 395,
+          "signed_row_charge": 1717,
+          "withheld": 393
+        },
+        "fit_both_rgb": {
+          "correct": 663,
+          "current_reads": 780,
+          "current_rgb_previews": 1056,
+          "jobs": 1056,
+          "old_reads": 756,
+          "settled_without_current_target_read": 276,
+          "signed_row_charge": 1536,
+          "withheld": 393
+        },
+        "fit_old_rgb": {
+          "correct": 663,
+          "current_reads": 737,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 809,
+          "settled_without_current_target_read": 319,
+          "signed_row_charge": 1546,
+          "withheld": 393
+        },
+        "fit_prior": {
+          "correct": 663,
+          "current_reads": 694,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 872,
+          "settled_without_current_target_read": 362,
+          "signed_row_charge": 1566,
+          "withheld": 393
+        },
+        "full": {
+          "correct": 663,
+          "current_reads": 1056,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 1056,
+          "settled_without_current_target_read": 0,
+          "signed_row_charge": 2112,
+          "withheld": 393
+        },
+        "late": {
+          "correct": 663,
+          "current_reads": 1056,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 632,
+          "settled_without_current_target_read": 0,
+          "signed_row_charge": 1688,
+          "withheld": 393
+        },
+        "oracle": {
+          "correct": 663,
+          "current_reads": 661,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 803,
+          "settled_without_current_target_read": 395,
+          "signed_row_charge": 1464,
+          "withheld": 393
+        },
+        "rgb_only": {
+          "contradicted": 8,
+          "correct": 487,
+          "current_reads": 0,
+          "current_rgb_previews": 1056,
+          "jobs": 1056,
+          "old_reads": 0,
+          "settled_without_current_target_read": 675,
+          "signed_row_charge": 0,
+          "unverified": 180,
+          "withheld": 381
+        },
+        "uniform": {
+          "correct": 663.0,
+          "current_reads": 858.5,
+          "current_rgb_previews": 0.0,
+          "jobs": 1056.0,
+          "old_reads": 844.0,
+          "settled_without_current_target_read": 197.5,
+          "signed_row_charge": 1702.5,
+          "withheld": 393.0
+        }
+      },
+      "2": {
+        "copy_old": {
+          "contradicted": 3,
+          "correct": 590,
+          "current_reads": 0,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 1056,
+          "settled_without_current_target_read": 615,
+          "signed_row_charge": 1056,
+          "unverified": 22,
+          "withheld": 441
+        },
+        "early": {
+          "correct": 663,
+          "current_reads": 661,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 1056,
+          "settled_without_current_target_read": 395,
+          "signed_row_charge": 2378,
+          "withheld": 393
+        },
+        "fit_both_rgb": {
+          "correct": 663,
+          "current_reads": 706,
+          "current_rgb_previews": 1056,
+          "jobs": 1056,
+          "old_reads": 833,
+          "settled_without_current_target_read": 350,
+          "signed_row_charge": 2245,
+          "withheld": 393
+        },
+        "fit_old_rgb": {
+          "correct": 663,
+          "current_reads": 720,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 825,
+          "settled_without_current_target_read": 336,
+          "signed_row_charge": 2265,
+          "withheld": 393
+        },
+        "fit_prior": {
+          "correct": 663,
+          "current_reads": 671,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 878,
+          "settled_without_current_target_read": 385,
+          "signed_row_charge": 2220,
+          "withheld": 393
+        },
+        "full": {
+          "correct": 663,
+          "current_reads": 1056,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 1056,
+          "settled_without_current_target_read": 0,
+          "signed_row_charge": 3168,
+          "withheld": 393
+        },
+        "late": {
+          "correct": 663,
+          "current_reads": 1056,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 632,
+          "settled_without_current_target_read": 0,
+          "signed_row_charge": 2744,
+          "withheld": 393
+        },
+        "oracle": {
+          "correct": 663,
+          "current_reads": 661,
+          "current_rgb_previews": 0,
+          "jobs": 1056,
+          "old_reads": 803,
+          "settled_without_current_target_read": 395,
+          "signed_row_charge": 2125,
+          "withheld": 393
+        },
+        "rgb_only": {
+          "contradicted": 8,
+          "correct": 487,
+          "current_reads": 0,
+          "current_rgb_previews": 1056,
+          "jobs": 1056,
+          "old_reads": 0,
+          "settled_without_current_target_read": 675,
+          "signed_row_charge": 0,
+          "unverified": 180,
+          "withheld": 381
+        },
+        "uniform": {
+          "correct": 663.0,
+          "current_reads": 858.5,
+          "current_rgb_previews": 0.0,
+          "jobs": 1056.0,
+          "old_reads": 844.0,
+          "settled_without_current_target_read": 197.5,
+          "signed_row_charge": 2561.0,
+          "withheld": 393.0
+        }
+      }
+    }
+  }
+}

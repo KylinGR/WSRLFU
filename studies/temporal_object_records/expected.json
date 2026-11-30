@@ -1,0 +1,10 @@
+{
+  "plain_tar_sha256": "e064a32a5206a506dbf5e17b5be26b65e8fc0123ab22f6cf1ad658979d392133",
+  "science": {
+    "registration.json": "91e4ad18ae7221dd72c34f6c063845ecd74614beb746a5017f16ef273b618a6e",
+    "results.json": "da623cdbc0083397168f3da4fc699aaee1debe72db1720458465a490c69cee16",
+    "frequency_counts.json.gz": "339f15844d75a9da189866923aa771753ddfa73dc039d277d379be34c9e54b3b",
+    "cohort_counts.json": "eea08ecf199258ca4c5813a4da20d3a435c0af20d8e6c572dcc4686711cb8f13",
+    "public_summary.json": "5d8a131beac179287695d499bff9fb1004c5f0894ce6b7c57b46d53b4d5c64cf"
+  }
+}
