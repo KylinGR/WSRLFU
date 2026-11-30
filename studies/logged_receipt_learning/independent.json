@@ -1,0 +1,18 @@
+{
+  "all_policies_verified": 14,
+  "any_lost": 0,
+  "disjoint_layouts": 144,
+  "native_worlds": 576,
+  "primary": {
+    "blind_minus_logged_loss": [
+      7.851250000000001,
+      7.811666666666667,
+      7.889930555555556
+    ],
+    "logged_minus_full_loss": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

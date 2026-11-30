@@ -1,0 +1,86 @@
+{
+  "conditions": {
+    "deferred": {
+      "category_0_valid": 48,
+      "category_1_valid": 48,
+      "cells_at_front": 96,
+      "complete": 96,
+      "early_named_identity": 0,
+      "failed_physics": 0,
+      "had_no_rare_model_read": 96,
+      "rgb_sources_verified": 384,
+      "total_cells_cold": 144,
+      "unfilled": 0,
+      "valid_receipt": 96,
+      "worlds": 96,
+      "wrong_or_unsupported": 0
+    },
+    "full": {
+      "category_0_valid": 48,
+      "category_1_valid": 48,
+      "cells_at_front": 384,
+      "complete": 96,
+      "early_named_identity": 0,
+      "failed_physics": 0,
+      "had_no_rare_model_read": 0,
+      "rgb_sources_verified": 384,
+      "total_cells_cold": 384,
+      "unfilled": 0,
+      "valid_receipt": 96,
+      "worlds": 96,
+      "wrong_or_unsupported": 0
+    }
+  },
+  "height_counts": [
+    8,
+    8,
+    8
+  ],
+  "layouts": 24,
+  "lookup_pattern_at_front": {
+    "deferred": {
+      "[[1, 1]]": 96
+    },
+    "full": {
+      "[[0, 1], [0, 0], [1, 1], [1, 0]]": 96
+    }
+  },
+  "lookups_by_side": {
+    "deferred": {
+      "0:calls": 48,
+      "0:new_rows": 48,
+      "1:calls": 48,
+      "1:new_rows": 0
+    },
+    "full": {
+      "0:calls": 48,
+      "0:new_rows": 0,
+      "1:calls": 48,
+      "1:new_rows": 0
+    }
+  },
+  "mean_elapsed": {
+    "deferred": 46.41250000001702,
+    "full": 46.41250000001702
+  },
+  "ordered_episode_json_aggregate": "6e601225b1c8cbe1b9ae8dea20b36a7dd45c81e061114742644f61e479ac4abe",
+  "paired": {
+    "all_acquired_images_same": 96,
+    "continuation": 96,
+    "root": 96,
+    "same_actual_time": 96,
+    "same_integrated_motion": 96,
+    "same_signed_outcome": 96,
+    "worlds": 96
+  },
+  "physical_routes": {
+    "deferred": {
+      "('side', 'descend')": 48,
+      "('side', 'wait')": 48
+    },
+    "full": {
+      "('side', 'descend')": 48,
+      "('side', 'wait')": 48
+    }
+  }
+}

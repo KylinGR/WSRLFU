@@ -1,0 +1,2733 @@
+{
+  "heldout": {
+    "cafe1-2": {
+      "cold_k16": {
+        "identical_supports": 0,
+        "jobs": 93,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 93,
+            "disagrees_with_full": 0,
+            "late": 79,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 40,
+              "emitted_unverified": 24,
+              "withheld": 29
+            },
+            "queries": 2705,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 93,
+            "disagrees_with_full": 0,
+            "late": 79,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 40,
+              "emitted_unverified": 24,
+              "withheld": 29
+            },
+            "queries": 2015,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 93,
+            "disagrees_with_full": 0,
+            "late": 79,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 40,
+              "emitted_unverified": 24,
+              "withheld": 29
+            },
+            "queries": 2015,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 14,
+            "late": 93,
+            "no_new_read": 93,
+            "physical": {
+              "correct": 39,
+              "emitted_unverified": 24,
+              "withheld": 30
+            },
+            "queries": 0,
+            "unknown_planning": 93
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 93,
+            "disagrees_with_full": 0,
+            "late": 79,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 40,
+              "emitted_unverified": 24,
+              "withheld": 29
+            },
+            "queries": 1706,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 271,
+        "zero_overlap": 61
+      },
+      "latent_k16": {
+        "identical_supports": 0,
+        "jobs": 93,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 88,
+            "disagrees_with_full": 0,
+            "late": 82,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 40,
+              "emitted_unverified": 24,
+              "withheld": 29
+            },
+            "queries": 2705,
+            "unknown_planning": 5
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 83,
+            "disagrees_with_full": 0,
+            "late": 82,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 40,
+              "emitted_unverified": 24,
+              "withheld": 29
+            },
+            "queries": 2056,
+            "unknown_planning": 10
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 83,
+            "disagrees_with_full": 0,
+            "late": 82,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 40,
+              "emitted_unverified": 24,
+              "withheld": 29
+            },
+            "queries": 2056,
+            "unknown_planning": 10
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 11,
+            "late": 93,
+            "no_new_read": 93,
+            "physical": {
+              "correct": 39,
+              "emitted_unverified": 24,
+              "withheld": 30
+            },
+            "queries": 0,
+            "unknown_planning": 93
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 88,
+            "disagrees_with_full": 0,
+            "late": 82,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 40,
+              "emitted_unverified": 24,
+              "withheld": 29
+            },
+            "queries": 1749,
+            "unknown_planning": 5
+          }
+        },
+        "overlap_records": 271,
+        "zero_overlap": 61
+      },
+      "legal": 93,
+      "paired": {
+        "full_minus_paired_reads": 999,
+        "identity_aware_minus_paired_reads": 309,
+        "independent_minus_paired_reads": 309,
+        "jobs": 93,
+        "midpoint_action_disagreement": 14,
+        "paired_first_late": 79,
+        "paired_minus_midpoint_correct": 1,
+        "paired_minus_midpoint_net": 1
+      },
+      "policy_counts": {
+        "archive": [
+          40,
+          0,
+          22,
+          31
+        ],
+        "early": [
+          21,
+          0,
+          8,
+          64
+        ],
+        "fitted": [
+          42,
+          0,
+          24,
+          27
+        ],
+        "late": [
+          39,
+          0,
+          24,
+          30
+        ],
+        "nearest": [
+          39,
+          0,
+          24,
+          30
+        ],
+        "old": [
+          38,
+          2,
+          32,
+          21
+        ],
+        "oracle": [
+          44,
+          0,
+          22,
+          27
+        ],
+        "uniform": [
+          30.0,
+          0,
+          16.0,
+          47.0
+        ]
+      },
+      "queries": 96,
+      "reference_transition": {
+        "-1/-1": 30,
+        "-1/0": 16,
+        "0/-1": 5,
+        "0/0": 15,
+        "0/1": 1,
+        "1/-1": 2,
+        "1/0": 16,
+        "1/1": 8
+      }
+    },
+    "corridor1-3": {
+      "cold_k16": {
+        "identical_supports": 0,
+        "jobs": 0,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 0,
+        "zero_overlap": 0
+      },
+      "latent_k16": {
+        "identical_supports": 0,
+        "jobs": 0,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 0,
+        "zero_overlap": 0
+      },
+      "legal": 0,
+      "paired": {
+        "full_minus_paired_reads": 0,
+        "identity_aware_minus_paired_reads": 0,
+        "independent_minus_paired_reads": 0,
+        "jobs": 0,
+        "midpoint_action_disagreement": 0,
+        "paired_first_late": 0,
+        "paired_minus_midpoint_correct": 0,
+        "paired_minus_midpoint_net": 0
+      },
+      "policy_counts": {
+        "archive": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "early": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fitted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "late": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "nearest": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "old": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "oracle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "uniform": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "queries": 84,
+      "reference_transition": {}
+    },
+    "corridor1-4": {
+      "cold_k16": {
+        "identical_supports": 0,
+        "jobs": 7,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 7,
+            "disagrees_with_full": 0,
+            "late": 4,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 1,
+              "withheld": 1
+            },
+            "queries": 191,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 7,
+            "disagrees_with_full": 0,
+            "late": 4,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 1,
+              "withheld": 1
+            },
+            "queries": 184,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 7,
+            "disagrees_with_full": 0,
+            "late": 4,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 1,
+              "withheld": 1
+            },
+            "queries": 184,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 3,
+            "late": 7,
+            "no_new_read": 7,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 2
+            },
+            "queries": 0,
+            "unknown_planning": 7
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 7,
+            "disagrees_with_full": 0,
+            "late": 4,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 1,
+              "withheld": 1
+            },
+            "queries": 147,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 33,
+        "zero_overlap": 0
+      },
+      "latent_k16": {
+        "identical_supports": 0,
+        "jobs": 7,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 4,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 1,
+              "withheld": 1
+            },
+            "queries": 191,
+            "unknown_planning": 2
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 4,
+            "disagrees_with_full": 1,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 2
+            },
+            "queries": 189,
+            "unknown_planning": 3
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 4,
+            "disagrees_with_full": 1,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 2
+            },
+            "queries": 189,
+            "unknown_planning": 3
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 3,
+            "late": 7,
+            "no_new_read": 7,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 2
+            },
+            "queries": 0,
+            "unknown_planning": 7
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 4,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5,
+              "emitted_unverified": 1,
+              "withheld": 1
+            },
+            "queries": 158,
+            "unknown_planning": 2
+          }
+        },
+        "overlap_records": 33,
+        "zero_overlap": 0
+      },
+      "legal": 7,
+      "paired": {
+        "full_minus_paired_reads": 44,
+        "identity_aware_minus_paired_reads": 37,
+        "independent_minus_paired_reads": 37,
+        "jobs": 7,
+        "midpoint_action_disagreement": 3,
+        "paired_first_late": 4,
+        "paired_minus_midpoint_correct": 0,
+        "paired_minus_midpoint_net": 0
+      },
+      "policy_counts": {
+        "archive": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "early": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "fitted": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "late": [
+          5,
+          0,
+          2,
+          0
+        ],
+        "nearest": [
+          5,
+          0,
+          2,
+          0
+        ],
+        "old": [
+          0,
+          0,
+          0,
+          7
+        ],
+        "oracle": [
+          5,
+          0,
+          0,
+          2
+        ],
+        "uniform": [
+          4.5,
+          0,
+          1.0,
+          1.5
+        ]
+      },
+      "queries": 84,
+      "reference_transition": {
+        "0/-1": 3,
+        "0/0": 2,
+        "0/1": 2
+      }
+    },
+    "corridor1-5": {
+      "cold_k16": {
+        "identical_supports": 0,
+        "jobs": 0,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 0,
+        "zero_overlap": 0
+      },
+      "latent_k16": {
+        "identical_supports": 0,
+        "jobs": 0,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 0,
+        "zero_overlap": 0
+      },
+      "legal": 0,
+      "paired": {
+        "full_minus_paired_reads": 0,
+        "identity_aware_minus_paired_reads": 0,
+        "independent_minus_paired_reads": 0,
+        "jobs": 0,
+        "midpoint_action_disagreement": 0,
+        "paired_first_late": 0,
+        "paired_minus_midpoint_correct": 0,
+        "paired_minus_midpoint_net": 0
+      },
+      "policy_counts": {
+        "archive": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "early": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fitted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "late": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "nearest": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "old": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "oracle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "uniform": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "queries": 84,
+      "reference_transition": {}
+    },
+    "home1-3": {
+      "cold_k16": {
+        "identical_supports": 0,
+        "jobs": 63,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 63,
+            "disagrees_with_full": 0,
+            "late": 54,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 27,
+              "emitted_unverified": 2,
+              "withheld": 34
+            },
+            "queries": 1896,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 63,
+            "disagrees_with_full": 0,
+            "late": 54,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 27,
+              "emitted_unverified": 2,
+              "withheld": 34
+            },
+            "queries": 1533,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 63,
+            "disagrees_with_full": 0,
+            "late": 54,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 27,
+              "emitted_unverified": 2,
+              "withheld": 34
+            },
+            "queries": 1533,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 4,
+            "late": 58,
+            "no_new_read": 63,
+            "physical": {
+              "correct": 26,
+              "emitted_unverified": 2,
+              "withheld": 35
+            },
+            "queries": 0,
+            "unknown_planning": 63
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 63,
+            "disagrees_with_full": 0,
+            "late": 54,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 27,
+              "emitted_unverified": 2,
+              "withheld": 34
+            },
+            "queries": 1383,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 120,
+        "zero_overlap": 41
+      },
+      "latent_k16": {
+        "identical_supports": 0,
+        "jobs": 63,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 60,
+            "disagrees_with_full": 0,
+            "late": 56,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 27,
+              "emitted_unverified": 2,
+              "withheld": 34
+            },
+            "queries": 1896,
+            "unknown_planning": 3
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 58,
+            "disagrees_with_full": 0,
+            "late": 56,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 27,
+              "emitted_unverified": 2,
+              "withheld": 34
+            },
+            "queries": 1557,
+            "unknown_planning": 5
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 58,
+            "disagrees_with_full": 0,
+            "late": 56,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 27,
+              "emitted_unverified": 2,
+              "withheld": 34
+            },
+            "queries": 1557,
+            "unknown_planning": 5
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 2,
+            "late": 58,
+            "no_new_read": 63,
+            "physical": {
+              "correct": 26,
+              "emitted_unverified": 2,
+              "withheld": 35
+            },
+            "queries": 0,
+            "unknown_planning": 63
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 60,
+            "disagrees_with_full": 0,
+            "late": 56,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 27,
+              "emitted_unverified": 2,
+              "withheld": 34
+            },
+            "queries": 1419,
+            "unknown_planning": 3
+          }
+        },
+        "overlap_records": 120,
+        "zero_overlap": 41
+      },
+      "legal": 63,
+      "paired": {
+        "full_minus_paired_reads": 513,
+        "identity_aware_minus_paired_reads": 150,
+        "independent_minus_paired_reads": 150,
+        "jobs": 63,
+        "midpoint_action_disagreement": 4,
+        "paired_first_late": 54,
+        "paired_minus_midpoint_correct": 1,
+        "paired_minus_midpoint_net": 1
+      },
+      "policy_counts": {
+        "archive": [
+          25,
+          0,
+          1,
+          37
+        ],
+        "early": [
+          19,
+          0,
+          1,
+          43
+        ],
+        "fitted": [
+          25,
+          0,
+          2,
+          36
+        ],
+        "late": [
+          24,
+          0,
+          1,
+          38
+        ],
+        "nearest": [
+          26,
+          0,
+          2,
+          35
+        ],
+        "old": [
+          23,
+          4,
+          16,
+          20
+        ],
+        "oracle": [
+          27,
+          0,
+          1,
+          35
+        ],
+        "uniform": [
+          21.5,
+          0,
+          1.0,
+          40.5
+        ]
+      },
+      "queries": 94,
+      "reference_transition": {
+        "-1/-1": 15,
+        "-1/0": 11,
+        "0/-1": 3,
+        "0/0": 14,
+        "0/1": 3,
+        "1/-1": 4,
+        "1/0": 5,
+        "1/1": 8
+      }
+    },
+    "home1-4": {
+      "cold_k16": {
+        "identical_supports": 0,
+        "jobs": 84,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 84,
+            "disagrees_with_full": 0,
+            "late": 61,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 25,
+              "emitted_unverified": 6,
+              "withheld": 52,
+              "wrong": 1
+            },
+            "queries": 2341,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 84,
+            "disagrees_with_full": 0,
+            "late": 61,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 25,
+              "emitted_unverified": 6,
+              "withheld": 52,
+              "wrong": 1
+            },
+            "queries": 2030,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 84,
+            "disagrees_with_full": 0,
+            "late": 61,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 25,
+              "emitted_unverified": 6,
+              "withheld": 52,
+              "wrong": 1
+            },
+            "queries": 2030,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 13,
+            "late": 66,
+            "no_new_read": 84,
+            "physical": {
+              "correct": 24,
+              "emitted_unverified": 3,
+              "withheld": 56,
+              "wrong": 1
+            },
+            "queries": 0,
+            "unknown_planning": 84
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 84,
+            "disagrees_with_full": 0,
+            "late": 61,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 25,
+              "emitted_unverified": 6,
+              "withheld": 52,
+              "wrong": 1
+            },
+            "queries": 1609,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 347,
+        "zero_overlap": 36
+      },
+      "latent_k16": {
+        "identical_supports": 0,
+        "jobs": 84,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 80,
+            "disagrees_with_full": 0,
+            "late": 63,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 25,
+              "emitted_unverified": 6,
+              "withheld": 52,
+              "wrong": 1
+            },
+            "queries": 2341,
+            "unknown_planning": 4
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 69,
+            "disagrees_with_full": 4,
+            "late": 65,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 25,
+              "emitted_unverified": 6,
+              "withheld": 52,
+              "wrong": 1
+            },
+            "queries": 2054,
+            "unknown_planning": 15
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 69,
+            "disagrees_with_full": 4,
+            "late": 65,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 25,
+              "emitted_unverified": 6,
+              "withheld": 52,
+              "wrong": 1
+            },
+            "queries": 2054,
+            "unknown_planning": 15
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 11,
+            "late": 66,
+            "no_new_read": 84,
+            "physical": {
+              "correct": 24,
+              "emitted_unverified": 3,
+              "withheld": 56,
+              "wrong": 1
+            },
+            "queries": 0,
+            "unknown_planning": 84
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 80,
+            "disagrees_with_full": 0,
+            "late": 63,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 25,
+              "emitted_unverified": 6,
+              "withheld": 52,
+              "wrong": 1
+            },
+            "queries": 1655,
+            "unknown_planning": 4
+          }
+        },
+        "overlap_records": 347,
+        "zero_overlap": 36
+      },
+      "legal": 84,
+      "paired": {
+        "full_minus_paired_reads": 732,
+        "identity_aware_minus_paired_reads": 421,
+        "independent_minus_paired_reads": 421,
+        "jobs": 84,
+        "midpoint_action_disagreement": 13,
+        "paired_first_late": 61,
+        "paired_minus_midpoint_correct": 1,
+        "paired_minus_midpoint_net": 1
+      },
+      "policy_counts": {
+        "archive": [
+          26,
+          1,
+          5,
+          52
+        ],
+        "early": [
+          18,
+          0,
+          2,
+          64
+        ],
+        "fitted": [
+          25,
+          1,
+          6,
+          52
+        ],
+        "late": [
+          24,
+          1,
+          4,
+          55
+        ],
+        "nearest": [
+          24,
+          1,
+          3,
+          56
+        ],
+        "old": [
+          23,
+          0,
+          35,
+          26
+        ],
+        "oracle": [
+          26,
+          0,
+          5,
+          53
+        ],
+        "uniform": [
+          21.0,
+          0.5,
+          3.0,
+          59.5
+        ]
+      },
+      "queries": 94,
+      "reference_transition": {
+        "-1/-1": 15,
+        "-1/0": 22,
+        "0/-1": 5,
+        "0/0": 16,
+        "0/1": 5,
+        "1/0": 13,
+        "1/1": 8
+      }
+    },
+    "home1-5": {
+      "cold_k16": {
+        "identical_supports": 4,
+        "jobs": 58,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 58,
+            "disagrees_with_full": 0,
+            "late": 52,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 20,
+              "emitted_unverified": 4,
+              "withheld": 34
+            },
+            "queries": 1489,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 58,
+            "disagrees_with_full": 0,
+            "late": 52,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 20,
+              "emitted_unverified": 4,
+              "withheld": 34
+            },
+            "queries": 1279,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 58,
+            "disagrees_with_full": 0,
+            "late": 52,
+            "no_new_read": 4,
+            "physical": {
+              "correct": 20,
+              "emitted_unverified": 4,
+              "withheld": 34
+            },
+            "queries": 1215,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 4,
+            "late": 56,
+            "no_new_read": 58,
+            "physical": {
+              "correct": 18,
+              "emitted_unverified": 3,
+              "withheld": 37
+            },
+            "queries": 0,
+            "unknown_planning": 58
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 58,
+            "disagrees_with_full": 0,
+            "late": 52,
+            "no_new_read": 4,
+            "physical": {
+              "correct": 20,
+              "emitted_unverified": 4,
+              "withheld": 34
+            },
+            "queries": 865,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 367,
+        "zero_overlap": 15
+      },
+      "latent_k16": {
+        "identical_supports": 4,
+        "jobs": 58,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 54,
+            "disagrees_with_full": 0,
+            "late": 52,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 20,
+              "emitted_unverified": 4,
+              "withheld": 34
+            },
+            "queries": 1489,
+            "unknown_planning": 4
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 42,
+            "disagrees_with_full": 3,
+            "late": 55,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 19,
+              "emitted_unverified": 3,
+              "withheld": 36
+            },
+            "queries": 1307,
+            "unknown_planning": 16
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 46,
+            "disagrees_with_full": 3,
+            "late": 55,
+            "no_new_read": 4,
+            "physical": {
+              "correct": 19,
+              "emitted_unverified": 3,
+              "withheld": 36
+            },
+            "queries": 1243,
+            "unknown_planning": 12
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 4,
+            "late": 56,
+            "no_new_read": 58,
+            "physical": {
+              "correct": 18,
+              "emitted_unverified": 3,
+              "withheld": 37
+            },
+            "queries": 0,
+            "unknown_planning": 58
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 54,
+            "disagrees_with_full": 0,
+            "late": 52,
+            "no_new_read": 4,
+            "physical": {
+              "correct": 20,
+              "emitted_unverified": 4,
+              "withheld": 34
+            },
+            "queries": 907,
+            "unknown_planning": 4
+          }
+        },
+        "overlap_records": 367,
+        "zero_overlap": 15
+      },
+      "legal": 58,
+      "paired": {
+        "full_minus_paired_reads": 624,
+        "identity_aware_minus_paired_reads": 350,
+        "independent_minus_paired_reads": 414,
+        "jobs": 58,
+        "midpoint_action_disagreement": 4,
+        "paired_first_late": 52,
+        "paired_minus_midpoint_correct": 2,
+        "paired_minus_midpoint_net": 2
+      },
+      "policy_counts": {
+        "archive": [
+          17,
+          0,
+          4,
+          37
+        ],
+        "early": [
+          13,
+          0,
+          3,
+          42
+        ],
+        "fitted": [
+          17,
+          0,
+          4,
+          37
+        ],
+        "late": [
+          19,
+          0,
+          3,
+          36
+        ],
+        "nearest": [
+          18,
+          0,
+          3,
+          37
+        ],
+        "old": [
+          16,
+          1,
+          19,
+          22
+        ],
+        "oracle": [
+          21,
+          0,
+          4,
+          33
+        ],
+        "uniform": [
+          16.0,
+          0,
+          3.0,
+          39.0
+        ]
+      },
+      "queries": 94,
+      "reference_transition": {
+        "-1/-1": 12,
+        "-1/0": 15,
+        "-1/1": 1,
+        "0/-1": 1,
+        "0/0": 17,
+        "0/1": 4,
+        "1/0": 4,
+        "1/1": 4
+      }
+    },
+    "office1-3": {
+      "cold_k16": {
+        "identical_supports": 0,
+        "jobs": 0,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 0,
+        "zero_overlap": 0
+      },
+      "latent_k16": {
+        "identical_supports": 0,
+        "jobs": 0,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 0,
+            "no_new_read": 0,
+            "physical": {},
+            "queries": 0,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 0,
+        "zero_overlap": 0
+      },
+      "legal": 0,
+      "paired": {
+        "full_minus_paired_reads": 0,
+        "identity_aware_minus_paired_reads": 0,
+        "independent_minus_paired_reads": 0,
+        "jobs": 0,
+        "midpoint_action_disagreement": 0,
+        "paired_first_late": 0,
+        "paired_minus_midpoint_correct": 0,
+        "paired_minus_midpoint_net": 0
+      },
+      "policy_counts": {
+        "archive": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "early": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "fitted": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "late": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "nearest": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "old": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "oracle": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "uniform": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "queries": 84,
+      "reference_transition": {}
+    },
+    "office1-4": {
+      "cold_k16": {
+        "identical_supports": 0,
+        "jobs": 5,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 156,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 139,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 139,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 5,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 0,
+            "unknown_planning": 5
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 135,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 4,
+        "zero_overlap": 3
+      },
+      "latent_k16": {
+        "identical_supports": 0,
+        "jobs": 5,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 156,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 146,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 146,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 5,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 0,
+            "unknown_planning": 5
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 5,
+            "disagrees_with_full": 0,
+            "late": 5,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 5
+            },
+            "queries": 142,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 4,
+        "zero_overlap": 3
+      },
+      "legal": 5,
+      "paired": {
+        "full_minus_paired_reads": 21,
+        "identity_aware_minus_paired_reads": 4,
+        "independent_minus_paired_reads": 4,
+        "jobs": 5,
+        "midpoint_action_disagreement": 0,
+        "paired_first_late": 5,
+        "paired_minus_midpoint_correct": 0,
+        "paired_minus_midpoint_net": 0
+      },
+      "policy_counts": {
+        "archive": [
+          5,
+          0,
+          0,
+          0
+        ],
+        "early": [
+          5,
+          0,
+          0,
+          0
+        ],
+        "fitted": [
+          5,
+          0,
+          0,
+          0
+        ],
+        "late": [
+          5,
+          0,
+          0,
+          0
+        ],
+        "nearest": [
+          5,
+          0,
+          0,
+          0
+        ],
+        "old": [
+          5,
+          0,
+          0,
+          0
+        ],
+        "oracle": [
+          5,
+          0,
+          0,
+          0
+        ],
+        "uniform": [
+          5.0,
+          0,
+          0,
+          0
+        ]
+      },
+      "queries": 84,
+      "reference_transition": {
+        "-1/-1": 3,
+        "1/1": 2
+      }
+    },
+    "office1-5": {
+      "cold_k16": {
+        "identical_supports": 5,
+        "jobs": 83,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 83,
+            "disagrees_with_full": 0,
+            "late": 74,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 47,
+              "emitted_unverified": 3,
+              "withheld": 33
+            },
+            "queries": 1881,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 83,
+            "disagrees_with_full": 0,
+            "late": 74,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 47,
+              "emitted_unverified": 3,
+              "withheld": 33
+            },
+            "queries": 1704,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 83,
+            "disagrees_with_full": 0,
+            "late": 74,
+            "no_new_read": 5,
+            "physical": {
+              "correct": 47,
+              "emitted_unverified": 3,
+              "withheld": 33
+            },
+            "queries": 1624,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 10,
+            "late": 80,
+            "no_new_read": 83,
+            "physical": {
+              "correct": 47,
+              "emitted_unverified": 4,
+              "withheld": 32
+            },
+            "queries": 0,
+            "unknown_planning": 83
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 83,
+            "disagrees_with_full": 0,
+            "late": 74,
+            "no_new_read": 5,
+            "physical": {
+              "correct": 47,
+              "emitted_unverified": 3,
+              "withheld": 33
+            },
+            "queries": 842,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 775,
+        "zero_overlap": 9
+      },
+      "latent_k16": {
+        "identical_supports": 5,
+        "jobs": 83,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 72,
+            "disagrees_with_full": 0,
+            "late": 79,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 47,
+              "emitted_unverified": 3,
+              "withheld": 33
+            },
+            "queries": 1881,
+            "unknown_planning": 11
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 47,
+            "disagrees_with_full": 1,
+            "late": 78,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 48,
+              "emitted_unverified": 3,
+              "withheld": 32
+            },
+            "queries": 1771,
+            "unknown_planning": 36
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 52,
+            "disagrees_with_full": 1,
+            "late": 78,
+            "no_new_read": 5,
+            "physical": {
+              "correct": 48,
+              "emitted_unverified": 3,
+              "withheld": 32
+            },
+            "queries": 1691,
+            "unknown_planning": 31
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 3,
+            "late": 80,
+            "no_new_read": 83,
+            "physical": {
+              "correct": 47,
+              "emitted_unverified": 4,
+              "withheld": 32
+            },
+            "queries": 0,
+            "unknown_planning": 83
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 72,
+            "disagrees_with_full": 0,
+            "late": 79,
+            "no_new_read": 5,
+            "physical": {
+              "correct": 47,
+              "emitted_unverified": 3,
+              "withheld": 33
+            },
+            "queries": 965,
+            "unknown_planning": 11
+          }
+        },
+        "overlap_records": 775,
+        "zero_overlap": 9
+      },
+      "legal": 83,
+      "paired": {
+        "full_minus_paired_reads": 1039,
+        "identity_aware_minus_paired_reads": 782,
+        "independent_minus_paired_reads": 862,
+        "jobs": 83,
+        "midpoint_action_disagreement": 10,
+        "paired_first_late": 74,
+        "paired_minus_midpoint_correct": 0,
+        "paired_minus_midpoint_net": 0
+      },
+      "policy_counts": {
+        "archive": [
+          46,
+          0,
+          4,
+          33
+        ],
+        "early": [
+          43,
+          0,
+          2,
+          38
+        ],
+        "fitted": [
+          47,
+          0,
+          3,
+          33
+        ],
+        "late": [
+          46,
+          0,
+          3,
+          34
+        ],
+        "nearest": [
+          47,
+          0,
+          4,
+          32
+        ],
+        "old": [
+          63,
+          2,
+          12,
+          6
+        ],
+        "oracle": [
+          49,
+          0,
+          4,
+          30
+        ],
+        "uniform": [
+          44.5,
+          0,
+          2.5,
+          36.0
+        ]
+      },
+      "queries": 84,
+      "reference_transition": {
+        "-1/-1": 35,
+        "-1/0": 4,
+        "-1/1": 2,
+        "0/-1": 1,
+        "0/0": 4,
+        "0/1": 1,
+        "1/0": 8,
+        "1/1": 28
+      }
+    },
+    "office1-6": {
+      "cold_k16": {
+        "identical_supports": 2,
+        "jobs": 79,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 79,
+            "disagrees_with_full": 0,
+            "late": 75,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 20,
+              "withheld": 23
+            },
+            "queries": 2239,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 79,
+            "disagrees_with_full": 0,
+            "late": 75,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 20,
+              "withheld": 23
+            },
+            "queries": 1435,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 79,
+            "disagrees_with_full": 0,
+            "late": 75,
+            "no_new_read": 2,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 20,
+              "withheld": 23
+            },
+            "queries": 1403,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 4,
+            "late": 79,
+            "no_new_read": 79,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 19,
+              "withheld": 24
+            },
+            "queries": 0,
+            "unknown_planning": 79
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 79,
+            "disagrees_with_full": 0,
+            "late": 75,
+            "no_new_read": 2,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 20,
+              "withheld": 23
+            },
+            "queries": 1115,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 289,
+        "zero_overlap": 55
+      },
+      "latent_k16": {
+        "identical_supports": 2,
+        "jobs": 79,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 74,
+            "disagrees_with_full": 0,
+            "late": 77,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 19,
+              "withheld": 24
+            },
+            "queries": 2239,
+            "unknown_planning": 5
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 60,
+            "disagrees_with_full": 0,
+            "late": 77,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 19,
+              "withheld": 24
+            },
+            "queries": 1454,
+            "unknown_planning": 19
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 62,
+            "disagrees_with_full": 0,
+            "late": 77,
+            "no_new_read": 2,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 19,
+              "withheld": 24
+            },
+            "queries": 1422,
+            "unknown_planning": 17
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 2,
+            "late": 79,
+            "no_new_read": 79,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 19,
+              "withheld": 24
+            },
+            "queries": 0,
+            "unknown_planning": 79
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 74,
+            "disagrees_with_full": 0,
+            "late": 77,
+            "no_new_read": 2,
+            "physical": {
+              "correct": 36,
+              "emitted_unverified": 19,
+              "withheld": 24
+            },
+            "queries": 1197,
+            "unknown_planning": 5
+          }
+        },
+        "overlap_records": 289,
+        "zero_overlap": 55
+      },
+      "legal": 79,
+      "paired": {
+        "full_minus_paired_reads": 1124,
+        "identity_aware_minus_paired_reads": 288,
+        "independent_minus_paired_reads": 320,
+        "jobs": 79,
+        "midpoint_action_disagreement": 4,
+        "paired_first_late": 75,
+        "paired_minus_midpoint_correct": 0,
+        "paired_minus_midpoint_net": 0
+      },
+      "policy_counts": {
+        "archive": [
+          38,
+          0,
+          20,
+          21
+        ],
+        "early": [
+          15,
+          0,
+          3,
+          61
+        ],
+        "fitted": [
+          38,
+          0,
+          20,
+          21
+        ],
+        "late": [
+          36,
+          0,
+          19,
+          24
+        ],
+        "nearest": [
+          36,
+          0,
+          19,
+          24
+        ],
+        "old": [
+          39,
+          1,
+          33,
+          6
+        ],
+        "oracle": [
+          38,
+          0,
+          20,
+          21
+        ],
+        "uniform": [
+          25.5,
+          0,
+          11.0,
+          42.5
+        ]
+      },
+      "queries": 84,
+      "reference_transition": {
+        "-1/-1": 25,
+        "-1/0": 13,
+        "0/-1": 2,
+        "0/0": 2,
+        "0/1": 2,
+        "1/-1": 1,
+        "1/0": 20,
+        "1/1": 14
+      }
+    },
+    "office1-7": {
+      "cold_k16": {
+        "identical_supports": 1,
+        "jobs": 7,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 7,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 162,
+            "unknown_planning": 0
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 7,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 153,
+            "unknown_planning": 0
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 7,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 1,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 137,
+            "unknown_planning": 0
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 7,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 0,
+            "unknown_planning": 7
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 7,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 1,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 88,
+            "unknown_planning": 0
+          }
+        },
+        "overlap_records": 62,
+        "zero_overlap": 0
+      },
+      "latent_k16": {
+        "identical_supports": 1,
+        "jobs": 7,
+        "methods": {
+          "full": {
+            "cache_matches": 0,
+            "certified": 6,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 162,
+            "unknown_planning": 1
+          },
+          "independent": {
+            "cache_matches": 0,
+            "certified": 3,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 0,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 159,
+            "unknown_planning": 4
+          },
+          "independent_identity": {
+            "cache_matches": 0,
+            "certified": 4,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 1,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 143,
+            "unknown_planning": 3
+          },
+          "midpoint": {
+            "cache_matches": 0,
+            "certified": 0,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 7,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 0,
+            "unknown_planning": 7
+          },
+          "paired": {
+            "cache_matches": 0,
+            "certified": 6,
+            "disagrees_with_full": 0,
+            "late": 7,
+            "no_new_read": 1,
+            "physical": {
+              "correct": 4,
+              "withheld": 3
+            },
+            "queries": 99,
+            "unknown_planning": 1
+          }
+        },
+        "overlap_records": 62,
+        "zero_overlap": 0
+      },
+      "legal": 7,
+      "paired": {
+        "full_minus_paired_reads": 74,
+        "identity_aware_minus_paired_reads": 49,
+        "independent_minus_paired_reads": 65,
+        "jobs": 7,
+        "midpoint_action_disagreement": 0,
+        "paired_first_late": 7,
+        "paired_minus_midpoint_correct": 0,
+        "paired_minus_midpoint_net": 0
+      },
+      "policy_counts": {
+        "archive": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "early": [
+          3,
+          0,
+          0,
+          4
+        ],
+        "fitted": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "late": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "nearest": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "old": [
+          4,
+          0,
+          3,
+          0
+        ],
+        "oracle": [
+          4,
+          0,
+          0,
+          3
+        ],
+        "uniform": [
+          3.5,
+          0,
+          0,
+          3.5
+        ]
+      },
+      "queries": 84,
+      "reference_transition": {
+        "-1/-1": 2,
+        "-1/0": 1,
+        "1/0": 2,
+        "1/1": 2
+      }
+    }
+  },
+  "pooled_pair_contrasts": {
+    "full_minus_paired_reads": {
+      "mean_over_9_nonempty_visit_rates": 9.57341803091492,
+      "mean_per_ticket": 10.793319415448853,
+      "total": 5170,
+      "visit_bootstrap95": [
+        8.994722648457879,
+        12.440271374180693
+      ],
+      "visits_positive_zero_negative": [
+        9,
+        3,
+        0
+      ]
+    },
+    "identity_aware_minus_paired_reads": {
+      "mean_over_9_nonempty_visit_rates": 4.766987911066058,
+      "mean_per_ticket": 4.989561586638831,
+      "total": 2390,
+      "visit_bootstrap95": [
+        3.3795013850415514,
+        7.098712446351931
+      ],
+      "visits_positive_zero_negative": [
+        9,
+        3,
+        0
+      ]
+    },
+    "independent_minus_paired_reads": {
+      "mean_over_9_nonempty_visit_rates": 5.295663608221874,
+      "mean_per_ticket": 5.390396659707725,
+      "total": 2582,
+      "visit_bootstrap95": [
+        3.5284039918414916,
+        7.858942065491184
+      ],
+      "visits_positive_zero_negative": [
+        9,
+        3,
+        0
+      ]
+    },
+    "midpoint_action_disagreement": {
+      "mean_over_9_nonempty_visit_rates": 0.1152714875087363,
+      "mean_per_ticket": 0.10855949895615867,
+      "total": 52,
+      "visit_bootstrap95": [
+        0.06992913000977517,
+        0.14338252409902505
+      ],
+      "visits_positive_zero_negative": [
+        7,
+        5,
+        0
+      ]
+    },
+    "paired_minus_midpoint_correct": {
+      "mean_over_9_nonempty_visit_rates": 0.008112580507834494,
+      "mean_per_ticket": 0.010438413361169102,
+      "total": 5,
+      "visit_bootstrap95": [
+        0.0029496356064549717,
+        0.01949894693933009
+      ],
+      "visits_positive_zero_negative": [
+        4,
+        8,
+        0
+      ]
+    },
+    "paired_minus_midpoint_net": {
+      "mean_over_9_nonempty_visit_rates": 0.008112580507834494,
+      "mean_per_ticket": 0.010438413361169102,
+      "total": 5,
+      "visit_bootstrap95": [
+        0.0029496356064549717,
+        0.01949894693933009
+      ],
+      "visits_positive_zero_negative": [
+        4,
+        8,
+        0
+      ]
+    }
+  },
+  "predefined_tolerances": {
+    "main": {
+      "eligible": 479,
+      "reference_transition": {
+        "-1/-1": 137,
+        "-1/0": 82,
+        "-1/1": 3,
+        "0/-1": 20,
+        "0/0": 70,
+        "0/1": 18,
+        "1/-1": 7,
+        "1/0": 68,
+        "1/1": 74
+      },
+      "test_queries": 1050
+    },
+    "tight": {
+      "eligible": 479,
+      "reference_transition": {
+        "-1/-1": 125,
+        "-1/0": 87,
+        "-1/1": 4,
+        "0/-1": 27,
+        "0/0": 79,
+        "0/1": 23,
+        "1/-1": 5,
+        "1/0": 72,
+        "1/1": 57
+      },
+      "test_queries": 1050
+    },
+    "wide": {
+      "eligible": 479,
+      "reference_transition": {
+        "-1/-1": 142,
+        "-1/0": 75,
+        "-1/1": 3,
+        "0/-1": 23,
+        "0/0": 68,
+        "0/1": 18,
+        "1/-1": 6,
+        "1/0": 60,
+        "1/1": 84
+      },
+      "test_queries": 1050
+    }
+  },
+  "warm": {
+    "cold": {
+      "full": 13060,
+      "independent": 10472,
+      "independent_identity": 10280,
+      "midpoint": 0,
+      "paired": 7890
+    },
+    "global": {
+      "full": 204,
+      "independent": 202,
+      "independent_identity": 202,
+      "midpoint": 0,
+      "paired": 194
+    },
+    "visit": {
+      "full": 1229,
+      "independent": 1072,
+      "independent_identity": 1071,
+      "midpoint": 0,
+      "paired": 965
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "0.5": {
+    "actual_cells_read": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "all_retrospective_minimizers": [
+      {
+        "best": 3,
+        "mask": [
+          0,
+          0,
+          1,
+          1
+        ],
+        "rows": 2
+      }
+    ],
+    "available_zero_regret_subsets_out_of_16": 4,
+    "certified_root": "side",
+    "retrospective_minimum": 2,
+    "worst_regret_before_each_query": [
+      5.077777777777456,
+      0.10111111111087467,
+      0.0
+    ]
+  },
+  "0.875": {
+    "actual_cells_read": [
+      [
+        1,
+        1
+      ]
+    ],
+    "all_retrospective_minimizers": [
+      {
+        "best": 3,
+        "mask": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "rows": 1
+      }
+    ],
+    "available_zero_regret_subsets_out_of_16": 8,
+    "certified_root": "side",
+    "retrospective_minimum": 1,
+    "worst_regret_before_each_query": [
+      5.077777777777456,
+      0.0
+    ]
+  }
+}

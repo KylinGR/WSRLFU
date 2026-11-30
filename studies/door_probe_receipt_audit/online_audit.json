@@ -1,0 +1,26 @@
+{
+  "0.5": {
+    "acquired_history_actions": 600,
+    "jobs": 240,
+    "rare_models_unopened": 0,
+    "rows": 720,
+    "signed": 180,
+    "signed_class_0": 90,
+    "signed_class_1": 90,
+    "unknown": 60,
+    "unknown_class_0": 30,
+    "unknown_class_1": 30
+  },
+  "0.875": {
+    "acquired_history_actions": 600,
+    "jobs": 240,
+    "rare_models_unopened": 240,
+    "rows": 360,
+    "signed": 180,
+    "signed_class_0": 90,
+    "signed_class_1": 90,
+    "unknown": 60,
+    "unknown_class_0": 30,
+    "unknown_class_1": 30
+  }
+}

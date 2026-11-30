@@ -1,0 +1,339 @@
+{
+  "formal": {
+    "any_lost_layout_upper975": 0.02529188148751663,
+    "any_lost_support_layouts": 0,
+    "blind_minus_logged_loss": [
+      7.851250000000001,
+      7.811666666666667,
+      7.889930555555556
+    ],
+    "joint_pass": true,
+    "logged_minus_full_loss": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "net_loss_layouts": 0,
+    "support_fraction_full_minus_logged": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  },
+  "jobs": 576,
+  "layouts": 144,
+  "methods": {
+    "full_144_dp": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    },
+    "full_48_dp": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    },
+    "full_576_dp": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    },
+    "logged_144_dp": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    },
+    "logged_48_dp": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    },
+    "logged_576_always_descend": {
+      "counts": {
+        "actual_side_photos": 0,
+        "path_descend": 576,
+        "postdecision_seconds": 31212.640000000007,
+        "purchased_item_views": 576,
+        "purchased_photos": 1728,
+        "side_purchase_intentions": 0,
+        "supported": 576,
+        "whole_seconds": 45559.59999999995
+      },
+      "mean_loss": 54.18861111111111,
+      "mean_original_elapsed": 79.09652777777768,
+      "mean_postdecision": 54.18861111111112,
+      "mean_supported": 1.0
+    },
+    "logged_576_always_pass": {
+      "counts": {
+        "actual_side_photos": 0,
+        "path_pass": 576,
+        "postdecision_seconds": 2005.2000000000012,
+        "purchased_item_views": 0,
+        "purchased_photos": 1152,
+        "side_purchase_intentions": 0,
+        "unknown": 576,
+        "whole_seconds": 16352.160000000013
+      },
+      "mean_loss": 93.48124999999999,
+      "mean_original_elapsed": 28.38916666666669,
+      "mean_postdecision": 3.481250000000002,
+      "mean_supported": 0.0
+    },
+    "logged_576_blind": {
+      "counts": {
+        "actual_side_photos": 0,
+        "path_descend": 576,
+        "postdecision_seconds": 31212.640000000007,
+        "purchased_item_views": 576,
+        "purchased_photos": 1728,
+        "side_purchase_intentions": 0,
+        "supported": 576,
+        "whole_seconds": 45559.59999999995
+      },
+      "mean_loss": 54.18861111111111,
+      "mean_original_elapsed": 79.09652777777768,
+      "mean_postdecision": 54.18861111111112,
+      "mean_supported": 1.0
+    },
+    "logged_576_direct": {
+      "counts": {
+        "actual_side_photos": 0,
+        "path_descend": 576,
+        "postdecision_seconds": 31212.640000000007,
+        "purchased_item_views": 576,
+        "purchased_photos": 1728,
+        "side_purchase_intentions": 0,
+        "supported": 576,
+        "whole_seconds": 45559.59999999995
+      },
+      "mean_loss": 54.18861111111111,
+      "mean_original_elapsed": 79.09652777777768,
+      "mean_postdecision": 54.18861111111112,
+      "mean_supported": 1.0
+    },
+    "logged_576_dp": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    },
+    "logged_576_pouct": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    },
+    "logged_576_rule": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    },
+    "logged_576_snips": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    },
+    "published_full": {
+      "counts": {
+        "actual_side_photos": 576,
+        "path_s_descend": 288,
+        "path_s_wait": 288,
+        "postdecision_seconds": 26690.320000000014,
+        "purchased_item_views": 576,
+        "purchased_photos": 2304,
+        "side_purchase_intentions": 576,
+        "supported": 576,
+        "whole_seconds": 41037.279999999955
+      },
+      "mean_loss": 46.33736111111111,
+      "mean_original_elapsed": 71.2452777777777,
+      "mean_postdecision": 46.337361111111136,
+      "mean_supported": 1.0
+    }
+  },
+  "native_online": {
+    "assigned": 576,
+    "matches_full_motion": 576,
+    "online_matches_actions": 576,
+    "online_matches_native": 576
+  },
+  "versus_logged": {
+    "full_144_dp": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "full_48_dp": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "full_576_dp": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "logged_144_dp": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "logged_48_dp": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "logged_576_always_descend": [
+      7.851250000000001,
+      7.811666666666667,
+      7.889930555555556
+    ],
+    "logged_576_always_pass": [
+      47.14388888888888,
+      47.08111111111111,
+      47.211598958333326
+    ],
+    "logged_576_blind": [
+      7.851250000000001,
+      7.811666666666667,
+      7.889930555555556
+    ],
+    "logged_576_direct": [
+      7.851250000000001,
+      7.811666666666667,
+      7.889930555555556
+    ],
+    "logged_576_dp": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "logged_576_pouct": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "logged_576_rule": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "logged_576_snips": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "published_full": [
+      0.0,
+      0.0,
+      0.0
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "best": {
+    "rho": [
+      90,
+      0.0
+    ],
+    "voi_collapsed": [
+      90,
+      0.0
+    ],
+    "voi_explicit": [
+      90,
+      0.02
+    ]
+  },
+  "fit_sha256": "60b69432e0ba907dc2bc824673052bc9daf51532852c789b40514787294f1091",
+  "sha256": {
+    "PROTOCOL.md": "16b5d45d91a0383dd42af95c14f73b173e345ba2dcfd78324422cbbd6598c588",
+    "experiment.py": "184c7ba04e130d1e970afae95938220d2d9ce242527993cb1179df3a36418179",
+    "search.py": "ca022282e2eec05a5e2b7384abb70fc7c2ff28a07b3ea56464e433656ef1d8f2",
+    "tuning.json": "e91941552dcfaf6e6a5c8cd51ddb8fc0a8345ced5e2badc974ac5aab706d2219"
+  }
+}

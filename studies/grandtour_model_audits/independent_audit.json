@@ -1,0 +1,17 @@
+{
+  "certified_stops": 20,
+  "generic_MILPs_solved": 4224,
+  "legacy_jobs_reconstructed": 3304,
+  "missing_physical_gate_pairs": 3049,
+  "nonterminal_prefixes": 618,
+  "separate_bound_receipts_verified": {
+    "fixed": 2904,
+    "full": 2904,
+    "midpoint": 2904,
+    "separate_adaptive": 2904,
+    "separate_ordered": 2904,
+    "shared_adaptive": 2904,
+    "shared_ordered": 2904
+  },
+  "unique_integer_states": 473
+}

@@ -1,0 +1,32 @@
+{
+  "fit": {
+    "counts": {
+      "acquired_beam_pairs": 864,
+      "actual_rgb": 4240,
+      "assigned": 1440,
+      "initial_hit_gate": 864,
+      "mandatory_failures": 336,
+      "matched_cargo_pairs": 720,
+      "preterminal_frames": 3552,
+      "preterminal_rgb_and_beams_invariant_to_cargo": 720,
+      "probe_signal_matches_actuation": 864,
+      "probe_signal_matches_gate_mode": 864
+    },
+    "probe_mismatch_paths": {}
+  },
+  "test": {
+    "counts": {
+      "acquired_beam_pairs": 2160,
+      "actual_rgb": 10728,
+      "assigned": 3600,
+      "initial_hit_gate": 2160,
+      "mandatory_failures": 776,
+      "matched_cargo_pairs": 1800,
+      "preterminal_frames": 8976,
+      "preterminal_rgb_and_beams_invariant_to_cargo": 1800,
+      "probe_signal_matches_actuation": 2160,
+      "probe_signal_matches_gate_mode": 2160
+    },
+    "probe_mismatch_paths": {}
+  }
+}

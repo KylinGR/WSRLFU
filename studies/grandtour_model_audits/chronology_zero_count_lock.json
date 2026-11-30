@@ -1,0 +1,8 @@
+{
+  "reason": "The first empty archive always declines. It has zero positive and negative receipts. The frozen replay omits unused count keys from its dict. The first-epoch output formatting stopped at the missing positive key before any later fold or comparison. Fill unobserved Counter categories with their exact value zero, without altering decisions or any observed count.",
+  "sha256": {
+    "chronology_empty_lock.json": "da5b2a70ba9ae7de2d5c6117d613171980770cada33e7c7e33b4b64405bb0a24",
+    "chronology_run.py": "9954cce9fee464a4e716fbcf6868b366be41293cf84f5ee65f79c45d5dcc0257"
+  },
+  "utc": "2026-11-30T11:57:55.317851+00:00"
+}

@@ -1,0 +1,46 @@
+{
+  "0.5": {
+    "minimum_rows_with_separate_root_bounds": 4,
+    "ordinary_minimizers": [
+      [
+        1,
+        1,
+        1,
+        1
+      ]
+    ],
+    "timing_ms": {
+      "complete_aggregate_exact_dp_ms": 0.03389600897207856,
+      "eager_build_and_dp_ms": 0.07384599302895367,
+      "model_row_cost_ms_needed_for_cold_economic_break_even_vs_eager": 42.686313012382016,
+      "ordinary_lazy_cold_ms": 1.3870580005459487,
+      "same_solver_all_rows_known_ms": 5.449069984024391,
+      "three_knot_cold_ms": 85.44647201779298
+    }
+  },
+  "0.875": {
+    "minimum_rows_with_separate_root_bounds": 3,
+    "ordinary_minimizers": [
+      [
+        0,
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        0,
+        1
+      ]
+    ],
+    "timing_ms": {
+      "complete_aggregate_exact_dp_ms": 0.03388201002962887,
+      "eager_build_and_dp_ms": 0.06794100045226514,
+      "model_row_cost_ms_needed_for_cold_economic_break_even_vs_eager": 15.235497334894413,
+      "ordinary_lazy_cold_ms": 1.1085660080425441,
+      "same_solver_all_rows_known_ms": 5.4825049883220345,
+      "three_knot_cold_ms": 45.774433005135506
+    }
+  }
+}

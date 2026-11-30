@@ -1,0 +1,66 @@
+{
+  "heldout_model_diagnostics": {
+    "decoder": {
+      "eligible": 732,
+      "false_native_read": 0,
+      "missed_eligible_read": 0
+    },
+    "paired_mismatch": {
+      "front": 0,
+      "ok": 0,
+      "probe": 0,
+      "side": 0,
+      "source": 0,
+      "time": 0
+    }
+  },
+  "priors": {
+    "0.5": {
+      "counts": {
+        "both": 120,
+        "jobs": 240,
+        "motion_failure": 0,
+        "supported": 180,
+        "unfilled_physical_success": 60
+      },
+      "disclosed_rows_per_cold_job": {
+        "2": 120,
+        "4": 120
+      },
+      "route_matches": true,
+      "routes": {
+        "side_probe_descend": 60,
+        "side_probe_pass": 60,
+        "side_wait": 120
+      },
+      "source_result": {
+        "supported": 180,
+        "unknown": 60
+      }
+    },
+    "0.875": {
+      "counts": {
+        "both": 120,
+        "jobs": 240,
+        "motion_failure": 0,
+        "supported": 180,
+        "unfilled_physical_success": 60
+      },
+      "disclosed_rows_per_cold_job": {
+        "1": 120,
+        "2": 120
+      },
+      "route_matches": true,
+      "routes": {
+        "side_probe_descend": 60,
+        "side_probe_pass": 60,
+        "side_wait": 120
+      },
+      "source_result": {
+        "supported": 180,
+        "unknown": 60
+      }
+    }
+  },
+  "worlds": 240
+}

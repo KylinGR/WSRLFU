@@ -1,0 +1,8 @@
+{
+  "reason": "The first run failed in its first, zero-eligible-archive epoch before evaluating any complete or partial decision. selector falls through on an empty archive. Calling the predeclared empty fallback requires passing [] to Problem, whose choose returns none. The prior protocol, source hashes, cohort, hypotheses and comparisons remain in place.",
+  "sha256": {
+    "chronology_empty.py": "0cd033c80cd779e09bb7785b51e39571b78616468bcdea8e28dec3d789daf8fb",
+    "chronology_lock.json": "db8ba1651c43cf240f046376792aa25bb8204d67b2d97ba2f3416f8a535da39d"
+  },
+  "utc": "2026-11-30T11:57:34.952566+00:00"
+}

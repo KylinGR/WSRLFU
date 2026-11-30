@@ -1,0 +1,13 @@
+{
+  "maximum_cost_error": 1.4210854715202004e-14,
+  "profile_partition_plus_opaque_relabelings": 120,
+  "two_adaptive_roots": {
+    "at_half": 0.050000000000000044,
+    "endpoints": [
+      -0.2,
+      -0.15999999999999992
+    ],
+    "exact_worst_excess": 0.05000000000000002,
+    "special_case_refused": true
+  }
+}

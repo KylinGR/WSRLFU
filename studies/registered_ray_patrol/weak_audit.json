@@ -1,0 +1,28 @@
+{
+  "calibration_record_count": 204,
+  "distinct_attainable_score_pairs_enumerated_summed_over_1916_method_tickets": 8336,
+  "exhaustive_tiny_state_comparisons": 13824,
+  "heldout_tickets": 479,
+  "method_counts_weak_then_tie": {
+    "full": [
+      460,
+      444
+    ],
+    "separate": [
+      389,
+      371
+    ],
+    "separate_identity": [
+      401,
+      383
+    ],
+    "shared": [
+      460,
+      444
+    ]
+  },
+  "named_boundary_example_count": 5,
+  "passed": true,
+  "per_ticket_frozen_tie_comparisons": 1916,
+  "per_visit_definition_checks": 96
+}

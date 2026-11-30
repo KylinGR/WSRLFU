@@ -1,0 +1,18 @@
+{
+  "arms_fitted_separately": true,
+  "files": {
+    "studies/logged_receipt_learning/assess.py": "f118d5c981b775646306f2e24595e10ff0d12529d99e4f6c9d032b324098a667",
+    "studies/logged_receipt_learning/design_lock.json": "7cd8544baf6c5ec95e2866f44e116692a6726242bfcbdb97eee443ab6992428e",
+    "studies/logged_receipt_learning/fit.py": "bfa0bd720c0ece90bb4636d1b1e31c819838883c2bb739afb1f197250fa31837",
+    "studies/logged_receipt_learning/fit_arm.py": "7983d76ca6404f657d7dd5530f70d5e5c7412b527854e003c9063278a0ab6ce1",
+    "studies/logged_receipt_learning/full_observations.json": "c59aae81267e3096ed0492c2a2ab3f4d84091e9e2875a355ca22839f27a73dee",
+    "studies/logged_receipt_learning/learning.py": "ad455d3c7e179e90580ec8eb673509a9191a065aacd7386ad25dbfa771ba3688",
+    "studies/logged_receipt_learning/logged_observations.json": "1337e55c6b7f698363d3c5508e16e1aaee6cc0f5d7f4cc4d9d3406f0bb4eefc8",
+    "studies/logged_receipt_learning/policy.json": "066f05f172f064595c3bd74031ed31614b57a078d6316174de767e8adb79e04f",
+    "studies/logged_receipt_learning/project.py": "0ed3bc02a0b2840d305f007ea9288a18e280ff6d61b6f4190bd9232a26d8abf6",
+    "studies/rgb_alias_option/plans.json": "dfaf93c1802fb37888c4c93b05971b6621704ac9b5108a51942f396e4480bfce"
+  },
+  "new_test_layouts_generated_before_seal": 0,
+  "training_world_reset_logged": 0,
+  "utc": "2026-11-30T11:17:23.132524+00:00"
+}

@@ -1,0 +1,17 @@
+{
+  "pose_archive_sha256": "07564d7ed3d6739585002afa12bcf481cc0e9e358fc64efd5e658e2c994bdc3b",
+  "outputs": {
+    "source_audit.json": "496af54a78674bf2c6ed8e1f67ae6f0f2f8b22736c3090f40af1aca9800a5d89",
+    "measurements.json": "48631c39fe43d7dcb52fdb63b52b8c76a3331adbf4c607517860806a72fc128a",
+    "results.json": "c00593e73656b30f1db185a94116c602c7fba7506198daeaab79031062d3fa98",
+    "verification.json": "d338c8cb373ad24b94d883e29daddddde346b81ae4ee4ef079adde617624b2fa",
+    "perturbations.json": "7625e162830398d77294aa1e1cf74e733e2216b8448bd32acfda273a242ab485",
+    "native_manifest.json": "3fca8234271b7cdab737bb3ccb139e8797bc382d0ddad98096ac420a7f3c7337",
+    "certificate_results.json": "3150e6e7ea83bbee7afce7a578dc9c04937c69ccc9c8348cb63c362103a6b7ef",
+    "certificate_decisions.json": "b8bf40e59f0e712f8d108c70f6bcfab47254eaec119b655120efe3be9c6ee0e2",
+    "paired_visits.json": "ae3ab069078696daadc9387568a8ef2bc90105e1c85c91831b62343ef512f9ce",
+    "depth_crosscheck.json": "2e4c8dc3a142375e1d69aec69bc8ac37e74ceae831fbf5ea311ec529bad2876f",
+    "figure_values.json": "ab89863705e651ba7f68663d99325a6cfb563d10d20d3855d3a8235a03db6500",
+    "aggregate_counts.json": "4e3481de99b73c791b88441476a24078eebf3e1246867020cd9cf1947d0cba5d"
+  }
+}

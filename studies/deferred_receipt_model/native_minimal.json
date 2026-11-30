@@ -1,0 +1,124 @@
+{
+  "0.5": {
+    "all_observed_model_cells_if_reused_across_dispatches": 4,
+    "by_purchased_side": {
+      "0": {
+        "additional": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        "route": "s_descend",
+        "seen": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "1": {
+        "additional": [],
+        "route": "s_wait",
+        "seen": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "cell_reads_per_cold_dispatch": 3.0,
+    "counts": {
+      "closed": 72,
+      "open": 72,
+      "signed": 144,
+      "signed_class_0": 72,
+      "signed_class_1": 72
+    },
+    "dispatches": 144,
+    "ordered_signature_attestation_sha256": "6ecd296b66497e0f3cd5fb19fc5e731d8ed3549f369365b44b46317705b5e3b5",
+    "root": "side",
+    "rows_at_front": [
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ]
+  },
+  "0.875": {
+    "all_observed_model_cells_if_reused_across_dispatches": 2,
+    "by_purchased_side": {
+      "0": {
+        "additional": [
+          [
+            0,
+            1
+          ]
+        ],
+        "route": "s_descend",
+        "seen": [
+          [
+            1,
+            1
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "1": {
+        "additional": [],
+        "route": "s_wait",
+        "seen": [
+          [
+            1,
+            1
+          ]
+        ]
+      }
+    },
+    "cell_reads_per_cold_dispatch": 1.5,
+    "counts": {
+      "closed": 72,
+      "open": 72,
+      "signed": 144,
+      "signed_class_0": 72,
+      "signed_class_1": 72
+    },
+    "dispatches": 144,
+    "ordered_signature_attestation_sha256": "6ecd296b66497e0f3cd5fb19fc5e731d8ed3549f369365b44b46317705b5e3b5",
+    "root": "side",
+    "rows_at_front": [
+      [
+        1,
+        1
+      ]
+    ]
+  }
+}

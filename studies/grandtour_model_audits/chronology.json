@@ -1,0 +1,635 @@
+{
+  "epochs": [
+    {
+      "eligible_archives": [],
+      "field_missions": [
+        "2024-10-01-11-47-44",
+        "2024-10-01-12-00-49"
+      ],
+      "methods": {
+        "full": {
+          "changed_from_five": 61,
+          "cold_label_total": 0,
+          "cold_queries_equal_mission": 0.0,
+          "field_counts": {
+            "decline": 155,
+            "early": 0,
+            "late": 0,
+            "negative": 0,
+            "positive": 0,
+            "preview": 0,
+            "unknown": 155
+          },
+          "matches_full": 155,
+          "utility_equal_mission": 0.0
+        },
+        "midpoint": {
+          "changed_from_five": 61,
+          "cold_label_total": 0,
+          "cold_queries_equal_mission": 0.0,
+          "field_counts": {
+            "decline": 155,
+            "early": 0,
+            "late": 0,
+            "negative": 0,
+            "positive": 0,
+            "preview": 0,
+            "unknown": 155
+          },
+          "matches_full": 155,
+          "utility_equal_mission": 0.0
+        },
+        "separate_ordered": {
+          "changed_from_five": 61,
+          "cold_label_total": 0,
+          "cold_queries_equal_mission": 0.0,
+          "field_counts": {
+            "decline": 155,
+            "early": 0,
+            "late": 0,
+            "negative": 0,
+            "positive": 0,
+            "preview": 0,
+            "unknown": 155
+          },
+          "matches_full": 155,
+          "utility_equal_mission": 0.0
+        },
+        "shared_ordered": {
+          "changed_from_five": 61,
+          "cold_label_total": 0,
+          "cold_queries_equal_mission": 0.0,
+          "field_counts": {
+            "decline": 155,
+            "early": 0,
+            "late": 0,
+            "negative": 0,
+            "positive": 0,
+            "preview": 0,
+            "unknown": 155
+          },
+          "matches_full": 155,
+          "utility_equal_mission": 0.0
+        }
+      },
+      "n_jobs": 155
+    },
+    {
+      "eligible_archives": [
+        "2024-10-01-11-29-55"
+      ],
+      "field_missions": [
+        "2024-11-02-17-43-10",
+        "2024-11-02-21-12-51"
+      ],
+      "methods": {
+        "full": {
+          "changed_from_five": 53,
+          "cold_label_total": 4390,
+          "cold_queries_equal_mission": 75.28554778554778,
+          "field_counts": {
+            "decline": 6,
+            "early": 53,
+            "late": 0,
+            "negative": 25,
+            "positive": 25,
+            "preview": 51,
+            "unknown": 9
+          },
+          "matches_full": 59,
+          "utility_equal_mission": 0.2795396270396271
+        },
+        "midpoint": {
+          "changed_from_five": 53,
+          "cold_label_total": 0,
+          "cold_queries_equal_mission": 0.0,
+          "field_counts": {
+            "decline": 6,
+            "early": 53,
+            "late": 0,
+            "negative": 25,
+            "positive": 25,
+            "preview": 51,
+            "unknown": 9
+          },
+          "matches_full": 59,
+          "utility_equal_mission": 0.2795396270396271
+        },
+        "separate_ordered": {
+          "changed_from_five": 53,
+          "cold_label_total": 4388,
+          "cold_queries_equal_mission": 75.25524475524475,
+          "field_counts": {
+            "decline": 6,
+            "early": 53,
+            "late": 0,
+            "negative": 25,
+            "positive": 25,
+            "preview": 51,
+            "unknown": 9
+          },
+          "matches_full": 59,
+          "utility_equal_mission": 0.2795396270396271
+        },
+        "shared_ordered": {
+          "changed_from_five": 53,
+          "cold_label_total": 4235,
+          "cold_queries_equal_mission": 72.63111888111888,
+          "field_counts": {
+            "decline": 6,
+            "early": 53,
+            "late": 0,
+            "negative": 25,
+            "positive": 25,
+            "preview": 51,
+            "unknown": 9
+          },
+          "matches_full": 59,
+          "utility_equal_mission": 0.2795396270396271
+        }
+      },
+      "n_jobs": 59
+    },
+    {
+      "eligible_archives": [
+        "2024-10-01-11-29-55",
+        "2024-11-02-17-10-25"
+      ],
+      "field_missions": [
+        "2024-11-03-08-17-23",
+        "2024-11-03-13-59-54"
+      ],
+      "methods": {
+        "full": {
+          "changed_from_five": 0,
+          "cold_label_total": 16877,
+          "cold_queries_equal_mission": 134.1095890410959,
+          "field_counts": {
+            "decline": 23,
+            "early": 106,
+            "late": 0,
+            "negative": 3,
+            "positive": 98,
+            "preview": 0,
+            "unknown": 28
+          },
+          "matches_full": 129,
+          "utility_equal_mission": 0.7034246575342467
+        },
+        "midpoint": {
+          "changed_from_five": 0,
+          "cold_label_total": 0,
+          "cold_queries_equal_mission": 0.0,
+          "field_counts": {
+            "decline": 23,
+            "early": 106,
+            "late": 0,
+            "negative": 3,
+            "positive": 98,
+            "preview": 0,
+            "unknown": 28
+          },
+          "matches_full": 129,
+          "utility_equal_mission": 0.7034246575342467
+        },
+        "separate_ordered": {
+          "changed_from_five": 0,
+          "cold_label_total": 16748,
+          "cold_queries_equal_mission": 133.1095890410959,
+          "field_counts": {
+            "decline": 23,
+            "early": 106,
+            "late": 0,
+            "negative": 3,
+            "positive": 98,
+            "preview": 0,
+            "unknown": 28
+          },
+          "matches_full": 129,
+          "utility_equal_mission": 0.7034246575342467
+        },
+        "shared_ordered": {
+          "changed_from_five": 0,
+          "cold_label_total": 16748,
+          "cold_queries_equal_mission": 133.1095890410959,
+          "field_counts": {
+            "decline": 23,
+            "early": 106,
+            "late": 0,
+            "negative": 3,
+            "positive": 98,
+            "preview": 0,
+            "unknown": 28
+          },
+          "matches_full": 129,
+          "utility_equal_mission": 0.7034246575342467
+        }
+      },
+      "n_jobs": 129
+    },
+    {
+      "eligible_archives": [
+        "2024-10-01-11-29-55",
+        "2024-11-02-17-10-25",
+        "2024-11-03-07-52-45"
+      ],
+      "field_missions": [
+        "2024-11-04-12-55-59",
+        "2024-11-04-13-07-13",
+        "2024-11-04-16-05-00"
+      ],
+      "methods": {
+        "full": {
+          "changed_from_five": 0,
+          "cold_label_total": 21588,
+          "cold_queries_equal_mission": 84.43402777777777,
+          "field_counts": {
+            "decline": 123,
+            "early": 126,
+            "late": 7,
+            "negative": 0,
+            "positive": 111,
+            "preview": 3,
+            "unknown": 145
+          },
+          "matches_full": 256,
+          "utility_equal_mission": 0.3771527777777777
+        },
+        "midpoint": {
+          "changed_from_five": 0,
+          "cold_label_total": 0,
+          "cold_queries_equal_mission": 0.0,
+          "field_counts": {
+            "decline": 123,
+            "early": 126,
+            "late": 7,
+            "negative": 0,
+            "positive": 111,
+            "preview": 3,
+            "unknown": 145
+          },
+          "matches_full": 256,
+          "utility_equal_mission": 0.3771527777777777
+        },
+        "separate_ordered": {
+          "changed_from_five": 0,
+          "cold_label_total": 20976,
+          "cold_queries_equal_mission": 82.05034722222223,
+          "field_counts": {
+            "decline": 123,
+            "early": 126,
+            "late": 7,
+            "negative": 0,
+            "positive": 111,
+            "preview": 3,
+            "unknown": 145
+          },
+          "matches_full": 256,
+          "utility_equal_mission": 0.3771527777777777
+        },
+        "shared_ordered": {
+          "changed_from_five": 0,
+          "cold_label_total": 19746,
+          "cold_queries_equal_mission": 77.24131944444444,
+          "field_counts": {
+            "decline": 123,
+            "early": 126,
+            "late": 7,
+            "negative": 0,
+            "positive": 111,
+            "preview": 3,
+            "unknown": 145
+          },
+          "matches_full": 256,
+          "utility_equal_mission": 0.3771527777777777
+        }
+      },
+      "n_jobs": 256
+    },
+    {
+      "eligible_archives": [
+        "2024-10-01-11-29-55",
+        "2024-11-02-17-10-25",
+        "2024-11-03-07-52-45",
+        "2024-11-04-10-57-34"
+      ],
+      "field_missions": [
+        "2024-11-11-12-42-47",
+        "2024-11-11-14-29-44",
+        "2024-11-11-16-14-23"
+      ],
+      "methods": {
+        "full": {
+          "changed_from_five": 0,
+          "cold_label_total": 50428,
+          "cold_queries_equal_mission": 202.0715597019945,
+          "field_counts": {
+            "decline": 44,
+            "early": 195,
+            "late": 3,
+            "negative": 18,
+            "positive": 170,
+            "preview": 2,
+            "unknown": 54
+          },
+          "matches_full": 242,
+          "utility_equal_mission": 0.5976697844089148
+        },
+        "midpoint": {
+          "changed_from_five": 0,
+          "cold_label_total": 0,
+          "cold_queries_equal_mission": 0.0,
+          "field_counts": {
+            "decline": 44,
+            "early": 195,
+            "late": 3,
+            "negative": 18,
+            "positive": 170,
+            "preview": 2,
+            "unknown": 54
+          },
+          "matches_full": 242,
+          "utility_equal_mission": 0.5976697844089148
+        },
+        "separate_ordered": {
+          "changed_from_five": 0,
+          "cold_label_total": 50192,
+          "cold_queries_equal_mission": 201.09923955576127,
+          "field_counts": {
+            "decline": 44,
+            "early": 195,
+            "late": 3,
+            "negative": 18,
+            "positive": 170,
+            "preview": 2,
+            "unknown": 54
+          },
+          "matches_full": 242,
+          "utility_equal_mission": 0.5976697844089148
+        },
+        "shared_ordered": {
+          "changed_from_five": 0,
+          "cold_label_total": 48322,
+          "cold_queries_equal_mission": 193.60787467309206,
+          "field_counts": {
+            "decline": 44,
+            "early": 195,
+            "late": 3,
+            "negative": 18,
+            "positive": 170,
+            "preview": 2,
+            "unknown": 54
+          },
+          "matches_full": 242,
+          "utility_equal_mission": 0.5976697844089148
+        }
+      },
+      "n_jobs": 242
+    },
+    {
+      "eligible_archives": [
+        "2024-10-01-11-29-55",
+        "2024-11-02-17-10-25",
+        "2024-11-03-07-52-45",
+        "2024-11-04-10-57-34",
+        "2024-11-11-12-07-40"
+      ],
+      "field_missions": [
+        "2024-11-14-11-17-02",
+        "2024-11-14-12-01-26",
+        "2024-11-14-13-45-37",
+        "2024-11-14-14-36-02",
+        "2024-11-14-15-22-43",
+        "2024-11-14-16-04-09",
+        "2024-11-15-10-16-35",
+        "2024-11-15-11-18-14",
+        "2024-11-15-11-37-15",
+        "2024-11-15-12-06-03",
+        "2024-11-15-14-14-12",
+        "2024-11-15-14-43-52",
+        "2024-11-15-16-41-14",
+        "2024-11-18-12-05-01",
+        "2024-11-18-13-48-19",
+        "2024-11-18-15-46-05",
+        "2024-11-18-16-59-23",
+        "2024-11-18-17-13-09",
+        "2024-11-25-14-57-08",
+        "2024-11-25-16-36-19",
+        "2024-12-03-13-15-38",
+        "2024-12-03-13-26-40",
+        "2024-12-09-09-34-43",
+        "2024-12-09-09-41-46",
+        "2024-12-09-11-28-28"
+      ],
+      "methods": {
+        "full": {
+          "changed_from_five": 0,
+          "cold_label_total": 374540,
+          "cold_queries_equal_mission": 184.5085330782913,
+          "field_counts": {
+            "decline": 835,
+            "early": 1170,
+            "late": 58,
+            "negative": 101,
+            "positive": 986,
+            "preview": 32,
+            "unknown": 976
+          },
+          "matches_full": 2063,
+          "utility_equal_mission": 0.42113385749496357
+        },
+        "midpoint": {
+          "changed_from_five": 0,
+          "cold_label_total": 0,
+          "cold_queries_equal_mission": 0.0,
+          "field_counts": {
+            "decline": 835,
+            "early": 1170,
+            "late": 58,
+            "negative": 101,
+            "positive": 986,
+            "preview": 32,
+            "unknown": 976
+          },
+          "matches_full": 2063,
+          "utility_equal_mission": 0.42113385749496357
+        },
+        "separate_ordered": {
+          "changed_from_five": 0,
+          "cold_label_total": 335290,
+          "cold_queries_equal_mission": 165.2562397993413,
+          "field_counts": {
+            "decline": 835,
+            "early": 1170,
+            "late": 58,
+            "negative": 101,
+            "positive": 986,
+            "preview": 32,
+            "unknown": 976
+          },
+          "matches_full": 2063,
+          "utility_equal_mission": 0.42113385749496357
+        },
+        "shared_ordered": {
+          "changed_from_five": 0,
+          "cold_label_total": 322981,
+          "cold_queries_equal_mission": 159.18984903266326,
+          "field_counts": {
+            "decline": 835,
+            "early": 1170,
+            "late": 58,
+            "negative": 101,
+            "positive": 986,
+            "preview": 32,
+            "unknown": 976
+          },
+          "matches_full": 2063,
+          "utility_equal_mission": 0.42113385749496357
+        }
+      },
+      "n_jobs": 2063
+    }
+  ],
+  "summaries": {
+    "all": {
+      "full": {
+        "changes_from_five": 114,
+        "cold_queries_equal_mission": 159.21676656891586,
+        "field_counts": {
+          "decline": 1186,
+          "early": 1650,
+          "late": 68,
+          "negative": 147,
+          "positive": 1390,
+          "preview": 88,
+          "unknown": 1367
+        },
+        "matched_local_full": 2904,
+        "n_deployments": 37,
+        "n_jobs": 2904,
+        "utility_equal_mission": 0.41672277548870046
+      },
+      "midpoint": {
+        "changes_from_five": 114,
+        "cold_queries_equal_mission": 0.0,
+        "field_counts": {
+          "decline": 1186,
+          "early": 1650,
+          "late": 68,
+          "negative": 147,
+          "positive": 1390,
+          "preview": 88,
+          "unknown": 1367
+        },
+        "matched_local_full": 2904,
+        "n_deployments": 37,
+        "n_jobs": 2904,
+        "utility_equal_mission": 0.41672277548870046
+      },
+      "separate_ordered": {
+        "changes_from_five": 114,
+        "cold_queries_equal_mission": 145.88066007865308,
+        "field_counts": {
+          "decline": 1186,
+          "early": 1650,
+          "late": 68,
+          "negative": 147,
+          "positive": 1390,
+          "preview": 88,
+          "unknown": 1367
+        },
+        "matched_local_full": 2904,
+        "n_deployments": 37,
+        "n_jobs": 2904,
+        "utility_equal_mission": 0.41672277548870046
+      },
+      "shared_ordered": {
+        "changes_from_five": 114,
+        "cold_queries_equal_mission": 140.64257362198975,
+        "field_counts": {
+          "decline": 1186,
+          "early": 1650,
+          "late": 68,
+          "negative": 147,
+          "positive": 1390,
+          "preview": 88,
+          "unknown": 1367
+        },
+        "matched_local_full": 2904,
+        "n_deployments": 37,
+        "n_jobs": 2904,
+        "utility_equal_mission": 0.41672277548870046
+      }
+    },
+    "with_prior_history": {
+      "full": {
+        "changes_from_five": 53,
+        "cold_queries_equal_mission": 168.31486751571106,
+        "field_counts": {
+          "decline": 1031,
+          "early": 1650,
+          "late": 68,
+          "negative": 147,
+          "positive": 1390,
+          "preview": 88,
+          "unknown": 1212
+        },
+        "matched_local_full": 2749,
+        "n_deployments": 35,
+        "n_jobs": 2749,
+        "utility_equal_mission": 0.4405355055166262
+      },
+      "midpoint": {
+        "changes_from_five": 53,
+        "cold_queries_equal_mission": 0.0,
+        "field_counts": {
+          "decline": 1031,
+          "early": 1650,
+          "late": 68,
+          "negative": 147,
+          "positive": 1390,
+          "preview": 88,
+          "unknown": 1212
+        },
+        "matched_local_full": 2749,
+        "n_deployments": 35,
+        "n_jobs": 2749,
+        "utility_equal_mission": 0.4405355055166262
+      },
+      "separate_ordered": {
+        "changes_from_five": 53,
+        "cold_queries_equal_mission": 154.21669779743326,
+        "field_counts": {
+          "decline": 1031,
+          "early": 1650,
+          "late": 68,
+          "negative": 147,
+          "positive": 1390,
+          "preview": 88,
+          "unknown": 1212
+        },
+        "matched_local_full": 2749,
+        "n_deployments": 35,
+        "n_jobs": 2749,
+        "utility_equal_mission": 0.4405355055166262
+      },
+      "shared_ordered": {
+        "changes_from_five": 53,
+        "cold_queries_equal_mission": 148.67929211467484,
+        "field_counts": {
+          "decline": 1031,
+          "early": 1650,
+          "late": 68,
+          "negative": 147,
+          "positive": 1390,
+          "preview": 88,
+          "unknown": 1212
+        },
+        "matched_local_full": 2749,
+        "n_deployments": 35,
+        "n_jobs": 2749,
+        "utility_equal_mission": 0.4405355055166262
+      }
+    }
+  }
+}

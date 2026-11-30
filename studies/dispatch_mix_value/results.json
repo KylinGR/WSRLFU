@@ -1,0 +1,1028 @@
+{
+  "0.5": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 93.39111111110925,
+        "wait": 127.72666666670018,
+        "descend": 54.151111111111184,
+        "side": 46.35166666668376
+      },
+      "signed": {
+        "pass": 93.39111111110925,
+        "wait": 127.72666666670018,
+        "descend": 54.151111111111184,
+        "side": 46.35166666668376
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 93.47888888888696,
+        "wait": 127.65777777781129,
+        "descend": 54.169444444444444,
+        "side": 46.327777777794914
+      },
+      "signed": {
+        "pass": 93.47888888888696,
+        "wait": 127.65777777781129,
+        "descend": 54.169444444444444,
+        "side": 46.327777777794914
+      }
+    },
+    "separate_roots": {
+      "forecast": "side",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.05": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.55": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 84.3911111111092,
+        "wait": 118.72666666670021,
+        "descend": 54.15111111111114,
+        "side": 46.351666666683734
+      },
+      "signed": {
+        "pass": 93.39111111110921,
+        "wait": 127.72666666670018,
+        "descend": 54.15111111111114,
+        "side": 46.351666666683734
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 84.47888888888691,
+        "wait": 118.6577777778112,
+        "descend": 54.16944444444448,
+        "side": 46.32777777779492
+      },
+      "signed": {
+        "pass": 93.47888888888694,
+        "wait": 127.6577777778112,
+        "descend": 54.16944444444448,
+        "side": 46.32777777779492
+      }
+    },
+    "separate_roots": {
+      "forecast": "side",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.05": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.6": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 75.3911111111092,
+        "wait": 109.72666666670024,
+        "descend": 54.151111111111135,
+        "side": 46.35166666668375
+      },
+      "signed": {
+        "pass": 93.39111111110918,
+        "wait": 127.72666666670024,
+        "descend": 54.151111111111135,
+        "side": 46.35166666668375
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 75.47888888888696,
+        "wait": 109.65777777781119,
+        "descend": 54.16944444444448,
+        "side": 46.32777777779491
+      },
+      "signed": {
+        "pass": 93.47888888888697,
+        "wait": 127.65777777781123,
+        "descend": 54.16944444444448,
+        "side": 46.32777777779491
+      }
+    },
+    "separate_roots": {
+      "forecast": "side",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.05": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.65": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 66.39111111110925,
+        "wait": 100.7266666667002,
+        "descend": 54.15111111111114,
+        "side": 46.35166666668374
+      },
+      "signed": {
+        "pass": 93.39111111110923,
+        "wait": 127.72666666670024,
+        "descend": 54.15111111111114,
+        "side": 46.35166666668374
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 66.47888888888696,
+        "wait": 100.65777777781118,
+        "descend": 54.169444444444494,
+        "side": 46.327777777794935
+      },
+      "signed": {
+        "pass": 93.47888888888701,
+        "wait": 127.65777777781119,
+        "descend": 54.169444444444494,
+        "side": 46.327777777794935
+      }
+    },
+    "separate_roots": {
+      "forecast": "side",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.05": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.7": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 57.39111111110924,
+        "wait": 91.72666666670024,
+        "descend": 54.151111111111156,
+        "side": 46.351666666683755
+      },
+      "signed": {
+        "pass": 93.39111111110927,
+        "wait": 127.72666666670017,
+        "descend": 54.151111111111156,
+        "side": 46.351666666683755
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 57.478888888886964,
+        "wait": 91.65777777781119,
+        "descend": 54.169444444444466,
+        "side": 46.327777777794886
+      },
+      "signed": {
+        "pass": 93.478888888887,
+        "wait": 127.65777777781116,
+        "descend": 54.169444444444466,
+        "side": 46.327777777794886
+      }
+    },
+    "separate_roots": {
+      "forecast": "side",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.05": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.75": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 48.39111111110924,
+        "wait": 82.72666666670024,
+        "descend": 54.151111111111156,
+        "side": 45.960000000016045
+      },
+      "signed": {
+        "pass": 93.39111111110918,
+        "wait": 127.72666666670021,
+        "descend": 54.151111111111156,
+        "side": 46.35166666668373
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 48.47888888888693,
+        "wait": 82.65777777781119,
+        "descend": 54.1694444444444,
+        "side": 45.959444444460466
+      },
+      "signed": {
+        "pass": 93.47888888888694,
+        "wait": 127.6577777778112,
+        "descend": 54.1694444444444,
+        "side": 46.3277777777949
+      }
+    },
+    "separate_roots": {
+      "forecast": "side",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.05": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.8": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 39.39111111110921,
+        "wait": 73.72666666670024,
+        "descend": 54.15111111111116,
+        "side": 41.460000000016045
+      },
+      "signed": {
+        "pass": 93.39111111110931,
+        "wait": 127.72666666670017,
+        "descend": 54.15111111111116,
+        "side": 46.35166666668374
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 39.478888888886935,
+        "wait": 73.6577777778112,
+        "descend": 54.169444444444466,
+        "side": 41.459444444460466
+      },
+      "signed": {
+        "pass": 93.47888888888686,
+        "wait": 127.65777777781119,
+        "descend": 54.169444444444466,
+        "side": 46.32777777779492
+      }
+    },
+    "separate_roots": {
+      "forecast": "pass",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        0.04212907969944421,
+        "pass"
+      ],
+      [
+        0.04212907969944421,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 1.1787777777772985
+      },
+      "0.05": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 1.8815277777948545
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 1.782500000016178
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 1.4854166666801483
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.9902777777867655
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.49513888889338276
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.19805555555735305
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.09902777777867663
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.85": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 30.391111111109232,
+        "wait": 64.72666666670021,
+        "descend": 54.15111111111113,
+        "side": 35.46888888888668
+      },
+      "signed": {
+        "pass": 93.39111111110923,
+        "wait": 127.72666666670027,
+        "descend": 54.15111111111113,
+        "side": 46.35166666668374
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 30.478888888886964,
+        "wait": 64.65777777781119,
+        "descend": 54.169444444444416,
+        "side": 35.464444444442215
+      },
+      "signed": {
+        "pass": 93.47888888888694,
+        "wait": 127.65777777781123,
+        "descend": 54.169444444444416,
+        "side": 46.327777777794914
+      }
+    },
+    "separate_roots": {
+      "forecast": "pass",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        0.09742993891977264,
+        "pass"
+      ],
+      [
+        0.09742993891977264,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 1.1787777777773008
+      },
+      "0.05": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 2.3575555555546015
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 4.4869999999997265
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 3.7391666666664385
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 2.4927777777776257
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 1.2463888888888128
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.498555555555525
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.24927777777776278
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.875": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 25.89111111110923,
+        "wait": 60.2266666667002,
+        "descend": 54.151111111111135,
+        "side": 30.968888888886667
+      },
+      "signed": {
+        "pass": 93.39111111110923,
+        "wait": 127.72666666670024,
+        "descend": 54.151111111111135,
+        "side": 46.35166666668374
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 25.978888888886953,
+        "wait": 60.15777777781123,
+        "descend": 54.169444444444466,
+        "side": 30.964444444442222
+      },
+      "signed": {
+        "pass": 93.47888888888696,
+        "wait": 127.65777777781113,
+        "descend": 54.169444444444466,
+        "side": 46.32777777779492
+      }
+    },
+    "separate_roots": {
+      "forecast": "pass",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        0.09742993891977245,
+        "pass"
+      ],
+      [
+        0.09742993891977245,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 1.178777777777301
+      },
+      "0.05": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 2.357555555554602
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 4.4869999999997425
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 3.739166666666452
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 2.4927777777776345
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 1.2463888888888173
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.4985555555555268
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.24927777777776366
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.9": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 21.391111111109215,
+        "wait": 55.726666666700204,
+        "descend": 54.151111111111135,
+        "side": 26.46888888888667
+      },
+      "signed": {
+        "pass": 93.39111111110923,
+        "wait": 127.72666666670021,
+        "descend": 54.151111111111135,
+        "side": 46.35166666668375
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 21.47888888888697,
+        "wait": 55.65777777781121,
+        "descend": 54.16944444444448,
+        "side": 26.464444444442204
+      },
+      "signed": {
+        "pass": 93.47888888888703,
+        "wait": 127.65777777781116,
+        "descend": 54.16944444444448,
+        "side": 46.32777777779489
+      }
+    },
+    "separate_roots": {
+      "forecast": "pass",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        0.09742993891977277,
+        "pass"
+      ],
+      [
+        0.09742993891977277,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 1.1787777777773034
+      },
+      "0.05": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 2.357555555554607
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 4.4869999999997106
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 3.739166666666425
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 2.4927777777776168
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 1.2463888888888084
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.4985555555555232
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.2492777777777619
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.95": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 12.391111111109247,
+        "wait": 46.726666666700204,
+        "descend": 54.151111111111135,
+        "side": 17.468888888886674
+      },
+      "signed": {
+        "pass": 93.39111111110921,
+        "wait": 127.72666666670018,
+        "descend": 54.151111111111135,
+        "side": 46.351666666683755
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 12.478888888886969,
+        "wait": 46.657777777811255,
+        "descend": 54.16944444444445,
+        "side": 17.46444444444222
+      },
+      "signed": {
+        "pass": 93.47888888888694,
+        "wait": 127.6577777778111,
+        "descend": 54.16944444444445,
+        "side": 46.32777777779493
+      }
+    },
+    "separate_roots": {
+      "forecast": "pass",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        0.09742993891977232,
+        "pass"
+      ],
+      [
+        0.09742993891977232,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 1.1787777777773003
+      },
+      "0.05": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 2.3575555555546006
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 4.486999999999725
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 3.739166666666437
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 2.4927777777776248
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 1.2463888888888124
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.49855555555552483
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.2492777777777627
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  },
+  "0.99": {
+    "fit_cost": {
+      "forecast": {
+        "pass": 5.191111111109232,
+        "wait": 39.526666666700244,
+        "descend": 54.15111111111113,
+        "side": 10.26888888888668
+      },
+      "signed": {
+        "pass": 93.39111111110921,
+        "wait": 127.72666666670024,
+        "descend": 54.15111111111113,
+        "side": 46.351666666683734
+      }
+    },
+    "test_cost": {
+      "forecast": {
+        "pass": 5.278888888886962,
+        "wait": 39.45777777781123,
+        "descend": 54.16944444444451,
+        "side": 10.2644444444422
+      },
+      "signed": {
+        "pass": 93.47888888888704,
+        "wait": 127.65777777781126,
+        "descend": 54.16944444444451,
+        "side": 46.32777777779493
+      }
+    },
+    "separate_roots": {
+      "forecast": "pass",
+      "signed": "side"
+    },
+    "common_first_fit_intervals_signed_fraction": [
+      [
+        0.0,
+        0.09742993891977263,
+        "pass"
+      ],
+      [
+        0.09742993891977263,
+        1.0,
+        "side"
+      ]
+    ],
+    "test_by_signed_fraction": {
+      "0.0": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 0.0
+      },
+      "0.025": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 1.178777777777303
+      },
+      "0.05": {
+        "root": "pass",
+        "heldout_loss_saved_if_order_known": 2.357555555554606
+      },
+      "0.1": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 4.486999999999714
+      },
+      "0.25": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 3.7391666666664287
+      },
+      "0.5": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 2.492777777777619
+      },
+      "0.75": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 1.2463888888888095
+      },
+      "0.9": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.49855555555552367
+      },
+      "0.95": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.2492777777777621
+      },
+      "1.0": {
+        "root": "side",
+        "heldout_loss_saved_if_order_known": 0.0
+      }
+    }
+  }
+}

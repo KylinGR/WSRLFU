@@ -1,0 +1,580 @@
+{
+  "actual_seconds_and_valid_receipts": {
+    "flagged": [
+      {
+        "delta": 0.0,
+        "side_enabled": {
+          "elapsed": 46.350000000017204,
+          "priced": 46.350000000017204,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 54.17800000000006,
+          "priced": 54.17800000000006,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.17800000000006,
+          "priced": 54.17800000000006,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000006,
+          "priced": 54.17800000000006,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.05,
+        "side_enabled": {
+          "elapsed": 46.349850000017184,
+          "priced": 46.349850000017184,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 53.78645000000084,
+          "priced": 53.78645000000084,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 53.78645000000084,
+          "priced": 53.78645000000084,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.178,
+          "priced": 54.178,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.1,
+        "side_enabled": {
+          "elapsed": 46.34970000001722,
+          "priced": 46.34970000001722,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 53.39490000000179,
+          "priced": 53.39490000000179,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 53.39490000000179,
+          "priced": 53.39490000000179,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000009,
+          "priced": 54.17800000000009,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.25,
+        "side_enabled": {
+          "elapsed": 46.34925000001726,
+          "priced": 46.34925000001726,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 52.22025000000444,
+          "priced": 52.22025000000444,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 52.22025000000444,
+          "priced": 52.22025000000444,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000021,
+          "priced": 54.17800000000021,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.5,
+        "side_enabled": {
+          "elapsed": 46.34850000001709,
+          "priced": 46.34850000001709,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 50.26250000000858,
+          "priced": 50.26250000000858,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 50.26250000000858,
+          "priced": 50.26250000000858,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000004,
+          "priced": 54.17800000000004,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.75,
+        "side_enabled": {
+          "elapsed": 46.34775000001728,
+          "priced": 46.34775000001728,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 48.304750000013016,
+          "priced": 48.304750000013016,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 48.304750000013016,
+          "priced": 48.304750000013016,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000021,
+          "priced": 54.17800000000021,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.9,
+        "side_enabled": {
+          "elapsed": 46.34730000001717,
+          "priced": 46.34730000001717,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 47.13010000001553,
+          "priced": 47.13010000001553,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 47.13010000001553,
+          "priced": 47.13010000001553,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.1780000000001,
+          "priced": 54.1780000000001,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.95,
+        "side_enabled": {
+          "elapsed": 46.347150000017216,
+          "priced": 46.347150000017216,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.738550000016296,
+          "priced": 46.738550000016296,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 46.738550000016296,
+          "priced": 46.738550000016296,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17799999999999,
+          "priced": 54.17799999999999,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.99,
+        "side_enabled": {
+          "elapsed": 46.34703000001712,
+          "priced": 46.34703000001712,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.42531000001695,
+          "priced": 46.42531000001695,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 46.42531000001695,
+          "priced": 46.42531000001695,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.178,
+          "priced": 54.178,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.995,
+        "side_enabled": {
+          "elapsed": 46.34701500001718,
+          "priced": 46.34701500001718,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.386155000017055,
+          "priced": 46.386155000017055,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 46.386155000017055,
+          "priced": 46.386155000017055,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000001,
+          "priced": 54.17800000000001,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.999,
+        "side_enabled": {
+          "elapsed": 46.3470030000172,
+          "priced": 46.3470030000172,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.35483100001717,
+          "priced": 46.35483100001717,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 46.35483100001717,
+          "priced": 46.35483100001717,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000002,
+          "priced": 54.17800000000002,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 1.0,
+        "side_enabled": {
+          "elapsed": 46.347000000017196,
+          "priced": 46.347000000017196,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.347000000017196,
+          "priced": 46.347000000017196,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 46.347000000017196,
+          "priced": 46.347000000017196,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000006,
+          "priced": 54.17800000000006,
+          "supported_fraction": 1.0
+        }
+      }
+    ],
+    "symmetric": [
+      {
+        "delta": 0.0,
+        "side_enabled": {
+          "elapsed": 46.350000000017054,
+          "priced": 46.350000000017054,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 54.17800000000004,
+          "priced": 54.17800000000004,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.17800000000004,
+          "priced": 54.17800000000004,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000004,
+          "priced": 54.17800000000004,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.05,
+        "side_enabled": {
+          "elapsed": 46.350000000017154,
+          "priced": 46.350000000017154,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 54.17800000000004,
+          "priced": 54.17800000000004,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.17800000000004,
+          "priced": 54.17800000000004,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000004,
+          "priced": 54.17800000000004,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.1,
+        "side_enabled": {
+          "elapsed": 46.35000000001717,
+          "priced": 46.35000000001717,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 54.177999999999976,
+          "priced": 54.177999999999976,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.177999999999976,
+          "priced": 54.177999999999976,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.177999999999976,
+          "priced": 54.177999999999976,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.25,
+        "side_enabled": {
+          "elapsed": 46.35000000001714,
+          "priced": 46.35000000001714,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 54.17799999999999,
+          "priced": 54.17799999999999,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.17799999999999,
+          "priced": 54.17799999999999,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17799999999999,
+          "priced": 54.17799999999999,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.5,
+        "side_enabled": {
+          "elapsed": 46.35000000001725,
+          "priced": 46.35000000001725,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 54.17800000000021,
+          "priced": 54.17800000000021,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.17800000000021,
+          "priced": 54.17800000000021,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000021,
+          "priced": 54.17800000000021,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.75,
+        "side_enabled": {
+          "elapsed": 46.350000000017126,
+          "priced": 46.350000000017126,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.34700000001719,
+          "priced": 51.97200000001719,
+          "supported_fraction": 0.9375
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.17800000000006,
+          "priced": 54.17800000000006,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000006,
+          "priced": 54.17800000000006,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.9,
+        "side_enabled": {
+          "elapsed": 46.3500000000172,
+          "priced": 46.3500000000172,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.34700000001719,
+          "priced": 48.597000000017374,
+          "supported_fraction": 0.974999999999998
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.178,
+          "priced": 54.178,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.178,
+          "priced": 54.178,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.95,
+        "side_enabled": {
+          "elapsed": 46.35000000001714,
+          "priced": 46.35000000001714,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.34700000001715,
+          "priced": 47.47200000001731,
+          "supported_fraction": 0.9874999999999982
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.177999999999976,
+          "priced": 54.177999999999976,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.177999999999976,
+          "priced": 54.177999999999976,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.99,
+        "side_enabled": {
+          "elapsed": 46.38617000001707,
+          "priced": 46.38617000001707,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.347000000017154,
+          "priced": 46.57200000001702,
+          "supported_fraction": 0.9975000000000015
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.17800000000001,
+          "priced": 54.17800000000001,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000001,
+          "priced": 54.17800000000001,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.995,
+        "side_enabled": {
+          "elapsed": 46.36658500001714,
+          "priced": 46.36658500001714,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.34700000001718,
+          "priced": 46.4595000000171,
+          "supported_fraction": 0.9987500000000009
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.17800000000007,
+          "priced": 54.17800000000007,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000007,
+          "priced": 54.17800000000007,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 0.999,
+        "side_enabled": {
+          "elapsed": 46.350917000017176,
+          "priced": 46.350917000017176,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.34700000001719,
+          "priced": 46.36950000001698,
+          "supported_fraction": 0.9997500000000024
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 54.17800000000009,
+          "priced": 54.17800000000009,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000009,
+          "priced": 54.17800000000009,
+          "supported_fraction": 1.0
+        }
+      },
+      {
+        "delta": 1.0,
+        "side_enabled": {
+          "elapsed": 46.347000000017196,
+          "priced": 46.347000000017196,
+          "supported_fraction": 1.0
+        },
+        "six_masked": {
+          "elapsed": 46.347000000017196,
+          "priced": 46.347000000017196,
+          "supported_fraction": 1.0
+        },
+        "six_masked_enforce_all_eligible": {
+          "elapsed": 46.347000000017196,
+          "priced": 46.347000000017196,
+          "supported_fraction": 1.0
+        },
+        "three_direct": {
+          "elapsed": 54.17800000000006,
+          "priced": 54.17800000000006,
+          "supported_fraction": 1.0
+        }
+      }
+    ]
+  },
+  "flagged_linear_crossover": 0.9996169071638352,
+  "independent_integrated_cost_checks": 72,
+  "sensitivity_to_resampling": {
+    "bootstrap_draws_intersection_past_one": 8831,
+    "flagged_linear_intersection_extended_past_one_95": [
+      0.9948765839979808,
+      1.004224840071588
+    ],
+    "fraction_is_not_posterior_probability": true,
+    "fully_revealed_masked_minus_original_side_95": [
+      -0.03999999999994941,
+      0.03316666666655301
+    ],
+    "oracle_uniform_cap_intersection_95": [
+      0.9892031705721729,
+      0.9951165573748608
+    ],
+    "resampling": "20,000 percentile draws of complete layouts within each of three height strata; exploratory; trained rules fixed"
+  },
+  "source_result_sha256": "7b5436045296fa9bef460cac0929bda5c78d511928f8fe08c4dcbe053ff577ab"
+}

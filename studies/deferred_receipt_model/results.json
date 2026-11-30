@@ -1,0 +1,6326 @@
+{
+  "composed": [
+    {
+      "eager_time_us": 113.37999603711069,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 2,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 130.03998901695013,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1751.1039914097637,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1758.6880130693316,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1884.372002677992,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 3108.40699239634,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 125.06698840297759,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.908940972247315,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 2,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 134.4399934168905,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1762.5839973334223,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1729.5100260525942,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1797.9179974645376,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 3107.4990110937506,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 111.73001257702708,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 2,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 118.06399561464787,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1742.1849770471454,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1771.7400041874498,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1962.088019354269,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 3105.1560072228312,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 123.5579838976264,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.908940972247315,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 2,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 129.49001393280923,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1763.9400030020624,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1739.208004437387,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1802.4890159722418,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 3105.200012214482,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 114.05997793190181,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 53.27397222224779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 2,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 118.82098624482751,
+      "solvers": {
+        "absolute": {
+          "cost_us": 2985.6309993192554,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "absolute_matched_order": {
+          "cost_us": 2972.8320077992976,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "paired": {
+          "cost_us": 3030.9699941426516,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "recourse": {
+          "cost_us": 12792.124995030463,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 122.34601308591664,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 56.76231597224779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 2,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 133.35098628886044,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3063.1269910372794,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "absolute_matched_order": {
+          "cost_us": 2982.981997774914,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "paired": {
+          "cost_us": 3099.5509878266603,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "recourse": {
+          "cost_us": 12853.711989009753,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 117.21599730663002,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 2,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 122.70198203623295,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1823.2070142403245,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1772.7490048855543,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1809.645997127518,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 10591.79098228924,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 124.16599201969802,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 59.7623159722478,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 2,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 134.35800792649388,
+      "solvers": {
+        "absolute": {
+          "cost_us": 4137.306998018175,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "absolute_matched_order": {
+          "cost_us": 4179.7620069701225,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "paired": {
+          "cost_us": 4217.029985738918,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "recourse": {
+          "cost_us": 15953.391994116828,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 120.79699081368744,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 2,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 133.3130057901144,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1774.8610116541386,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1746.2699906900525,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1827.4379835929722,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 3115.5369943007827,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 122.9920017067343,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.908940972247315,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 2,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 129.3300010729581,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1741.668995236978,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1762.3869935050607,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1819.102995796129,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 3107.0620170794427,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 113.4200138039887,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 2,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 118.03899542428553,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1789.8920050356537,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1756.9749907124788,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1926.2279965914786,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 3134.2860020231456,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 120.54899707436562,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.908940972247315,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 2,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 128.57001274824142,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1751.6170046292245,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1766.519999364391,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1805.9409921988845,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 3094.287996646017,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 112.23502224311233,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 53.27397222224779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 2,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 116.57099821604788,
+      "solvers": {
+        "absolute": {
+          "cost_us": 2987.3579915147275,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "absolute_matched_order": {
+          "cost_us": 2983.346988912672,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "paired": {
+          "cost_us": 3048.2420115731657,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "recourse": {
+          "cost_us": 12874.537002062425,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 122.17700714245439,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 56.76231597224779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 2,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 132.17999367043376,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3078.662004554644,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "absolute_matched_order": {
+          "cost_us": 3004.5769817661494,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "paired": {
+          "cost_us": 3043.74098777771,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "recourse": {
+          "cost_us": 12511.873006587848,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 113.97700291126966,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 2,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 118.76298231072724,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1780.5829993449152,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 1794.1090045496821,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 1849.9750003684312,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 10497.532988665625,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 127.19299411401153,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 59.7623159722478,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 2,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 134.9249796476215,
+      "solvers": {
+        "absolute": {
+          "cost_us": 4142.218997003511,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "absolute_matched_order": {
+          "cost_us": 4147.52698270604,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "paired": {
+          "cost_us": 4241.7529912199825,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "recourse": {
+          "cost_us": 16014.683002140373,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 130.1660086028278,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 16,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 123.65099973976612,
+      "solvers": {
+        "absolute": {
+          "cost_us": 18488.365021767095,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "absolute_matched_order": {
+          "cost_us": 18402.752000838518,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "paired": {
+          "cost_us": 18664.30399240926,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "recourse": {
+          "cost_us": 94225.34200712107,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 138.15899728797376,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 16,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 134.62398783303797,
+      "solvers": {
+        "absolute": {
+          "cost_us": 17330.230999505147,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "absolute_matched_order": {
+          "cost_us": 17350.245994748548,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "paired": {
+          "cost_us": 17681.579978670925,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "recourse": {
+          "cost_us": 32846.74498718232,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 129.730993648991,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 16,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 119.9109829030931,
+      "solvers": {
+        "absolute": {
+          "cost_us": 18441.785010509193,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "absolute_matched_order": {
+          "cost_us": 18512.731010559946,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "paired": {
+          "cost_us": 18692.443991312757,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "recourse": {
+          "cost_us": 94414.21099472791,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 141.0249969922006,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 16,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 137.94301776215434,
+      "solvers": {
+        "absolute": {
+          "cost_us": 17114.82199607417,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "absolute_matched_order": {
+          "cost_us": 17124.20300464146,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "paired": {
+          "cost_us": 17262.868001125753,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "recourse": {
+          "cost_us": 32441.860996186733,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 132.1700110565871,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 53.27397222224779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 16,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 120.57399726472795,
+      "solvers": {
+        "absolute": {
+          "cost_us": 20301.53598752804,
+          "distinct_identities_requested": 16,
+          "reads": 32,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 33
+        },
+        "absolute_matched_order": {
+          "cost_us": 19681.39098607935,
+          "distinct_identities_requested": 16,
+          "reads": 32,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 33
+        },
+        "paired": {
+          "cost_us": 19990.25698751211,
+          "distinct_identities_requested": 16,
+          "reads": 32,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 33
+        },
+        "recourse": {
+          "cost_us": 60032.709006918594,
+          "distinct_identities_requested": 16,
+          "reads": 32,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 33
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 141.839002026245,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 56.01748611111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 16,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 133.37499694898725,
+      "solvers": {
+        "absolute": {
+          "cost_us": 11426.119017414749,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "absolute_matched_order": {
+          "cost_us": 11421.59799928777,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "paired": {
+          "cost_us": 11590.723996050656,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "recourse": {
+          "cost_us": 45405.070995911956,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 129.72098193131387,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 16,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 121.5639931615442,
+      "solvers": {
+        "absolute": {
+          "cost_us": 10261.921008350328,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "absolute_matched_order": {
+          "cost_us": 10201.26199000515,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "paired": {
+          "cost_us": 10409.221984446049,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "recourse": {
+          "cost_us": 44073.15401476808,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 138.27098882757127,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 56.01748611111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 16,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 132.63299479149282,
+      "solvers": {
+        "absolute": {
+          "cost_us": 10294.45300810039,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "absolute_matched_order": {
+          "cost_us": 10349.02298124507,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "paired": {
+          "cost_us": 10631.232988089323,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "recourse": {
+          "cost_us": 43468.38497440331,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 127.19302321784198,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 16,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 118.35401528514922,
+      "solvers": {
+        "absolute": {
+          "cost_us": 18256.62300689146,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "absolute_matched_order": {
+          "cost_us": 18208.798981504515,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "paired": {
+          "cost_us": 18310.674000531435,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "recourse": {
+          "cost_us": 98520.96298709512,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 137.3979903291911,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 16,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 130.36298332735896,
+      "solvers": {
+        "absolute": {
+          "cost_us": 14095.634978730232,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "absolute_matched_order": {
+          "cost_us": 14025.671989656985,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "paired": {
+          "cost_us": 14120.943000307307,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "recourse": {
+          "cost_us": 29929.82801515609,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 126.88300921581686,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 16,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 119.07899170182645,
+      "solvers": {
+        "absolute": {
+          "cost_us": 18364.988995017484,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "absolute_matched_order": {
+          "cost_us": 18234.579998534173,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "paired": {
+          "cost_us": 18514.57799784839,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "recourse": {
+          "cost_us": 99121.01001827978,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 139.43598605692387,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 16,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 132.35400547273457,
+      "solvers": {
+        "absolute": {
+          "cost_us": 14118.902996415272,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "absolute_matched_order": {
+          "cost_us": 14162.344014039263,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "paired": {
+          "cost_us": 14276.78600884974,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "recourse": {
+          "cost_us": 29716.72301646322,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 131.50597806088626,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 53.27397222224779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 16,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 120.76599523425102,
+      "solvers": {
+        "absolute": {
+          "cost_us": 20152.017008513212,
+          "distinct_identities_requested": 16,
+          "reads": 33,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 34
+        },
+        "absolute_matched_order": {
+          "cost_us": 20128.706994000822,
+          "distinct_identities_requested": 16,
+          "reads": 33,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 34
+        },
+        "paired": {
+          "cost_us": 20327.126985648647,
+          "distinct_identities_requested": 16,
+          "reads": 33,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 34
+        },
+        "recourse": {
+          "cost_us": 56376.947002718225,
+          "distinct_identities_requested": 16,
+          "reads": 33,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 34
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 141.9809996150434,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 55.14651111111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 16,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 133.6079731117934,
+      "solvers": {
+        "absolute": {
+          "cost_us": 11394.189990824088,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "absolute_matched_order": {
+          "cost_us": 15627.15700129047,
+          "distinct_identities_requested": 16,
+          "reads": 25,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 26
+        },
+        "paired": {
+          "cost_us": 15663.286991184577,
+          "distinct_identities_requested": 16,
+          "reads": 25,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 26
+        },
+        "recourse": {
+          "cost_us": 38956.38999529183,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 130.23201609030366,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 16,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 119.89998165518045,
+      "solvers": {
+        "absolute": {
+          "cost_us": 11534.633988048881,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "absolute_matched_order": {
+          "cost_us": 11425.03198934719,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "paired": {
+          "cost_us": 11513.135017594323,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "recourse": {
+          "cost_us": 35584.833996836096,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 139.6220177412033,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 55.14651111111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 16,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 132.60898413136601,
+      "solvers": {
+        "absolute": {
+          "cost_us": 10823.075979715213,
+          "distinct_identities_requested": 15,
+          "reads": 17,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 18
+        },
+        "absolute_matched_order": {
+          "cost_us": 10783.770005218685,
+          "distinct_identities_requested": 15,
+          "reads": 17,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 18
+        },
+        "paired": {
+          "cost_us": 10338.486987166107,
+          "distinct_identities_requested": 14,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "recourse": {
+          "cost_us": 29895.25397424586,
+          "distinct_identities_requested": 14,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 178.2249892130494,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 64,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 120.64198381267488,
+      "solvers": {
+        "absolute": {
+          "cost_us": 71503.99798410945,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "absolute_matched_order": {
+          "cost_us": 71722.98600198701,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "paired": {
+          "cost_us": 72342.9849895183,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "recourse": {
+          "cost_us": 371961.2830027472,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 192.21799448132515,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 64,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 131.05300604365766,
+      "solvers": {
+        "absolute": {
+          "cost_us": 51741.85600480996,
+          "distinct_identities_requested": 61,
+          "reads": 86,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 87
+        },
+        "absolute_matched_order": {
+          "cost_us": 51470.47500940971,
+          "distinct_identities_requested": 61,
+          "reads": 86,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 87
+        },
+        "paired": {
+          "cost_us": 51959.80999269523,
+          "distinct_identities_requested": 61,
+          "reads": 86,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 87
+        },
+        "recourse": {
+          "cost_us": 109878.30100930296,
+          "distinct_identities_requested": 61,
+          "reads": 86,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 87
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 180.18201808445156,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 64,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 123.42300033196807,
+      "solvers": {
+        "absolute": {
+          "cost_us": 72544.18599768542,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "absolute_matched_order": {
+          "cost_us": 71985.09099544026,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "paired": {
+          "cost_us": 72760.69102226757,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "recourse": {
+          "cost_us": 371771.4270169381,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 216.6680060327053,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 64,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 134.14400746114552,
+      "solvers": {
+        "absolute": {
+          "cost_us": 51857.907994417474,
+          "distinct_identities_requested": 61,
+          "reads": 86,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 87
+        },
+        "absolute_matched_order": {
+          "cost_us": 52172.4309946876,
+          "distinct_identities_requested": 61,
+          "reads": 86,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 87
+        },
+        "paired": {
+          "cost_us": 52314.45198296569,
+          "distinct_identities_requested": 61,
+          "reads": 86,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 87
+        },
+        "recourse": {
+          "cost_us": 109676.09498766251,
+          "distinct_identities_requested": 61,
+          "reads": 86,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 87
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 178.69501607492566,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 53.27397222224779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 64,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 123.06400458328426,
+      "solvers": {
+        "absolute": {
+          "cost_us": 77567.08099623211,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "absolute_matched_order": {
+          "cost_us": 106242.4769916106,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "paired": {
+          "cost_us": 77829.18700831942,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "recourse": {
+          "cost_us": 250062.93100886978,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 194.33998386375606,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 59.638017361111146,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 64,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 132.5490011367947,
+      "solvers": {
+        "absolute": {
+          "cost_us": 72750.79999817535,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "absolute_matched_order": {
+          "cost_us": 72410.78501101583,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "paired": {
+          "cost_us": 72782.68100344576,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "recourse": {
+          "cost_us": 235501.95299321786,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 121
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 179.0009846445173,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 64,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 119.77599933743477,
+      "solvers": {
+        "absolute": {
+          "cost_us": 39363.65499976091,
+          "distinct_identities_requested": 63,
+          "reads": 63,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 64
+        },
+        "absolute_matched_order": {
+          "cost_us": 39152.3819998838,
+          "distinct_identities_requested": 63,
+          "reads": 63,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 64
+        },
+        "paired": {
+          "cost_us": 38834.47599946521,
+          "distinct_identities_requested": 62,
+          "reads": 62,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 63
+        },
+        "recourse": {
+          "cost_us": 164389.2390129622,
+          "distinct_identities_requested": 62,
+          "reads": 62,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 63
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 196.70400070026517,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 59.638017361111146,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 64,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 138.65900109522045,
+      "solvers": {
+        "absolute": {
+          "cost_us": 49300.79900077544,
+          "distinct_identities_requested": 64,
+          "reads": 80,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 81
+        },
+        "absolute_matched_order": {
+          "cost_us": 49357.21601941623,
+          "distinct_identities_requested": 64,
+          "reads": 80,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 81
+        },
+        "paired": {
+          "cost_us": 49777.011008700356,
+          "distinct_identities_requested": 64,
+          "reads": 80,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 81
+        },
+        "recourse": {
+          "cost_us": 193858.51599508896,
+          "distinct_identities_requested": 64,
+          "reads": 80,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 81
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 182.27999680675566,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 64,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 122.0530248247087,
+      "solvers": {
+        "absolute": {
+          "cost_us": 68242.8780128248,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "absolute_matched_order": {
+          "cost_us": 67901.60300442949,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "paired": {
+          "cost_us": 68253.62998642959,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "recourse": {
+          "cost_us": 401709.7119940445,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 191.6330074891448,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.31113769843779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 64,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 131.73301704227924,
+      "solvers": {
+        "absolute": {
+          "cost_us": 38938.99600370787,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "absolute_matched_order": {
+          "cost_us": 38932.10299429484,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "paired": {
+          "cost_us": 39329.53599723987,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "recourse": {
+          "cost_us": 84581.88202348538,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 175.96501857042313,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 64,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 118.42901585623622,
+      "solvers": {
+        "absolute": {
+          "cost_us": 68383.01700190641,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "absolute_matched_order": {
+          "cost_us": 68365.88800069876,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "paired": {
+          "cost_us": 68931.77499296144,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "recourse": {
+          "cost_us": 385991.57298449427,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 195.69401047192514,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.31113769843779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 64,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 134.14898421615362,
+      "solvers": {
+        "absolute": {
+          "cost_us": 38973.071990767494,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "absolute_matched_order": {
+          "cost_us": 38740.22598029114,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "paired": {
+          "cost_us": 39324.8530162964,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "recourse": {
+          "cost_us": 85301.16701149382,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 181.5659925341606,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 53.27397222224779,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 64,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 146.20600268244743,
+      "solvers": {
+        "absolute": {
+          "cost_us": 77446.07399217784,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "absolute_matched_order": {
+          "cost_us": 77844.74099753425,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "paired": {
+          "cost_us": 77746.0660028737,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "recourse": {
+          "cost_us": 202614.34698477387,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 196.3929971680045,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 62.04702007939065,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 2,
+        "identities": 64,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 135.42099623009562,
+      "solvers": {
+        "absolute": {
+          "cost_us": 112423.56098955497,
+          "distinct_identities_requested": 64,
+          "reads": 186,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 187
+        },
+        "absolute_matched_order": {
+          "cost_us": 112477.84399893135,
+          "distinct_identities_requested": 64,
+          "reads": 186,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 187
+        },
+        "paired": {
+          "cost_us": 112507.33298948035,
+          "distinct_identities_requested": 64,
+          "reads": 186,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 187
+        },
+        "recourse": {
+          "cost_us": 352993.93901368603,
+          "distinct_identities_requested": 64,
+          "reads": 186,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 187
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 179.89100888371468,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 64,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 120.55199476890266,
+      "solvers": {
+        "absolute": {
+          "cost_us": 39961.66001888923,
+          "distinct_identities_requested": 62,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "absolute_matched_order": {
+          "cost_us": 39959.61198233999,
+          "distinct_identities_requested": 62,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "paired": {
+          "cost_us": 39352.87601780146,
+          "distinct_identities_requested": 61,
+          "reads": 63,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 64
+        },
+        "recourse": {
+          "cost_us": 99485.27099913917,
+          "distinct_identities_requested": 61,
+          "reads": 63,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 64
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 195.49200078472495,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 62.890111111111146,
+      "graph_nodes": 7,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 2,
+        "identities": 64,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 135.55199257098138,
+      "solvers": {
+        "absolute": {
+          "cost_us": 85676.05100688525,
+          "distinct_identities_requested": 64,
+          "reads": 142,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 143
+        },
+        "absolute_matched_order": {
+          "cost_us": 85486.03300005198,
+          "distinct_identities_requested": 64,
+          "reads": 142,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 143
+        },
+        "paired": {
+          "cost_us": 86018.27899110503,
+          "distinct_identities_requested": 64,
+          "reads": 142,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 143
+        },
+        "recourse": {
+          "cost_us": 246031.3710034825,
+          "distinct_identities_requested": 64,
+          "reads": 142,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 143
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 224.0350004285574,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 2,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 234.07599655911326,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3388.6949822772294,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3360.655013239011,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3473.9249967969954,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 6277.63700322248,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 243.64501587115228,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.908940972247315,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 2,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 256.7129849921912,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3328.4800010733306,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3328.0510106123984,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3342.0149993617088,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 6176.033988595009,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 221.90299932844937,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 2,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 230.04799732007086,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3354.418004164472,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3343.17100350745,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3367.7380124572664,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 6301.176006672904,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 269.7699819691479,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.908940972247315,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 2,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 254.45001665502787,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3349.345992319286,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3358.8750229682773,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3612.756001530215,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 6256.997003220022,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 217.85800345242023,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.25,
+        "3": 0.25
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.67432277780081,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 2,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 229.33000582270324,
+      "solvers": {
+        "absolute": {
+          "cost_us": 5609.020008705556,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "absolute_matched_order": {
+          "cost_us": 5631.812004139647,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "paired": {
+          "cost_us": 5657.6349888928235,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "recourse": {
+          "cost_us": 17981.707002036273,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 239.9749937467277,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 56.76231597224779,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 2,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 253.16700339317322,
+      "solvers": {
+        "absolute": {
+          "cost_us": 5700.736975995824,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "absolute_matched_order": {
+          "cost_us": 5760.984000517055,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "paired": {
+          "cost_us": 5714.809987694025,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "recourse": {
+          "cost_us": 18086.185009451583,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 227.888987865299,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 2,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 235.926010645926,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3445.821988862008,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3400.7620124612004,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3451.763972407207,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 14244.046993553638,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 259.99400531873107,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 59.7623159722478,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 2,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 251.2460050638765,
+      "solvers": {
+        "absolute": {
+          "cost_us": 7825.141976354644,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "absolute_matched_order": {
+          "cost_us": 7879.879995016381,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "paired": {
+          "cost_us": 7894.842012319714,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "recourse": {
+          "cost_us": 22764.445981010795,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 218.22901908308268,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 2,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 227.55199461244047,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3355.4270048625767,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3362.5290088821203,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3624.2360074538738,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 6273.6429972574115,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 247.44300753809512,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.908940972247315,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 2,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 263.01099569536746,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3395.0740180443972,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3356.978006195277,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3400.7350041065365,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 6244.954012800008,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 228.28098735772073,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 2,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 230.71598843671381,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3348.0919955763966,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3320.629009976983,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3363.036987138912,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 6167.836982058361,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 241.34301929734647,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.908940972247315,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 2,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 252.77800159528852,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3323.6639865208417,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3383.0399916041642,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3338.941984111443,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 6285.884999670088,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 228.16899581812322,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.25,
+        "3": 0.25
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.67432277780081,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 2,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 234.73301553167403,
+      "solvers": {
+        "absolute": {
+          "cost_us": 5659.315997036174,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "absolute_matched_order": {
+          "cost_us": 5644.5600057486445,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "paired": {
+          "cost_us": 5709.83299985528,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "recourse": {
+          "cost_us": 17862.456006696448,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 262.786983512342,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 56.76231597224779,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 2,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 257.73700326681137,
+      "solvers": {
+        "absolute": {
+          "cost_us": 5712.052981834859,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "absolute_matched_order": {
+          "cost_us": 5661.359027726576,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "paired": {
+          "cost_us": 5673.226987710223,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "recourse": {
+          "cost_us": 18571.733991848305,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 5
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 221.26801195554435,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 2,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 228.14498515799642,
+      "solvers": {
+        "absolute": {
+          "cost_us": 3473.4299988485873,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "absolute_matched_order": {
+          "cost_us": 3420.2649840153754,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "paired": {
+          "cost_us": 3468.7599982135,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 14202.009013388306,
+          "distinct_identities_requested": 2,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 241.08600337058306,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 59.7623159722478,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 2,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 253.70100047439337,
+      "solvers": {
+        "absolute": {
+          "cost_us": 7870.144007029012,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "absolute_matched_order": {
+          "cost_us": 7865.948980906978,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "paired": {
+          "cost_us": 7963.5299916844815,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        },
+        "recourse": {
+          "cost_us": 22958.494984777644,
+          "distinct_identities_requested": 2,
+          "reads": 6,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 7
+        }
+      },
+      "source_rows": 6
+    },
+    {
+      "eager_time_us": 238.13601001165807,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 16,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 231.9329942110926,
+      "solvers": {
+        "absolute": {
+          "cost_us": 35358.14199130982,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "absolute_matched_order": {
+          "cost_us": 35298.24598808773,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "paired": {
+          "cost_us": 35919.364978326485,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "recourse": {
+          "cost_us": 131196.41397497617,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 265.39599639363587,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 16,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 261.6829879116267,
+      "solvers": {
+        "absolute": {
+          "cost_us": 32810.30498328619,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "absolute_matched_order": {
+          "cost_us": 32669.663021806628,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "paired": {
+          "cost_us": 33405.82799864933,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "recourse": {
+          "cost_us": 64564.26202203147,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 241.4699993096292,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 16,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 232.54798725247383,
+      "solvers": {
+        "absolute": {
+          "cost_us": 35272.23001583479,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "absolute_matched_order": {
+          "cost_us": 35261.12998952158,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "paired": {
+          "cost_us": 35533.254995243624,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "recourse": {
+          "cost_us": 130774.55598977394,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 259.7949933260679,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 16,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 258.2379966042936,
+      "solvers": {
+        "absolute": {
+          "cost_us": 32698.647992219776,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "absolute_matched_order": {
+          "cost_us": 32567.11599533446,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "paired": {
+          "cost_us": 32761.15798507817,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        },
+        "recourse": {
+          "cost_us": 64583.27098516747,
+          "distinct_identities_requested": 16,
+          "reads": 28,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 29
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 240.16998941078782,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.25,
+        "3": 0.25
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.67432277780081,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 16,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 234.45498663932085,
+      "solvers": {
+        "absolute": {
+          "cost_us": 37450.478004757315,
+          "distinct_identities_requested": 16,
+          "reads": 32,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 33
+        },
+        "absolute_matched_order": {
+          "cost_us": 37483.28299843706,
+          "distinct_identities_requested": 16,
+          "reads": 32,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 33
+        },
+        "paired": {
+          "cost_us": 37372.65500240028,
+          "distinct_identities_requested": 16,
+          "reads": 32,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 33
+        },
+        "recourse": {
+          "cost_us": 96605.53798312321,
+          "distinct_identities_requested": 16,
+          "reads": 32,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 33
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 257.1849909145385,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 56.01748611111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 16,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 252.65899603255093,
+      "solvers": {
+        "absolute": {
+          "cost_us": 32312.91798874736,
+          "distinct_identities_requested": 16,
+          "reads": 27,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 28
+        },
+        "absolute_matched_order": {
+          "cost_us": 32029.991009039804,
+          "distinct_identities_requested": 16,
+          "reads": 27,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 28
+        },
+        "paired": {
+          "cost_us": 32510.602002730593,
+          "distinct_identities_requested": 16,
+          "reads": 27,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 28
+        },
+        "recourse": {
+          "cost_us": 87687.49798764475,
+          "distinct_identities_requested": 16,
+          "reads": 27,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 28
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 245.25300250388682,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 16,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 237.89398255757987,
+      "solvers": {
+        "absolute": {
+          "cost_us": 19804.16997685097,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "absolute_matched_order": {
+          "cost_us": 19613.317010225728,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "paired": {
+          "cost_us": 19791.171012911946,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "recourse": {
+          "cost_us": 67586.32700075395,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 262.1229796204716,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 56.01748611111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 16,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 258.7460039649159,
+      "solvers": {
+        "absolute": {
+          "cost_us": 19622.869993327186,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "absolute_matched_order": {
+          "cost_us": 19464.83799838461,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "paired": {
+          "cost_us": 20194.270997308195,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "recourse": {
+          "cost_us": 67225.56101158261,
+          "distinct_identities_requested": 16,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 239.4949842710048,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 16,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 230.75297940522432,
+      "solvers": {
+        "absolute": {
+          "cost_us": 35012.378997635096,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "absolute_matched_order": {
+          "cost_us": 34924.12299965508,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "paired": {
+          "cost_us": 35117.24199051969,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "recourse": {
+          "cost_us": 134073.3580000233,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 256.90000620670617,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 16,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 257.2390076238662,
+      "solvers": {
+        "absolute": {
+          "cost_us": 26743.640017230064,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "absolute_matched_order": {
+          "cost_us": 26832.99401542172,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "paired": {
+          "cost_us": 26895.215007243678,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "recourse": {
+          "cost_us": 59960.38700686768,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 237.3659808654338,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 16,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 227.60801948606968,
+      "solvers": {
+        "absolute": {
+          "cost_us": 35292.340005980805,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "absolute_matched_order": {
+          "cost_us": 35272.4929980468,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "paired": {
+          "cost_us": 35385.08201017976,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        },
+        "recourse": {
+          "cost_us": 135278.00800511613,
+          "distinct_identities_requested": 16,
+          "reads": 30,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 31
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 260.7950009405613,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 16,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 260.36499184556305,
+      "solvers": {
+        "absolute": {
+          "cost_us": 26865.448016906157,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "absolute_matched_order": {
+          "cost_us": 27063.819987233728,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "paired": {
+          "cost_us": 27211.868000449613,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "recourse": {
+          "cost_us": 59837.759006768465,
+          "distinct_identities_requested": 12,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 24
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 242.08799004554749,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.25,
+        "3": 0.25
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.67432277780081,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 16,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 234.60498778149486,
+      "solvers": {
+        "absolute": {
+          "cost_us": 38404.22700159252,
+          "distinct_identities_requested": 16,
+          "reads": 33,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 34
+        },
+        "absolute_matched_order": {
+          "cost_us": 38402.768986998126,
+          "distinct_identities_requested": 16,
+          "reads": 33,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 34
+        },
+        "paired": {
+          "cost_us": 38654.85798451118,
+          "distinct_identities_requested": 16,
+          "reads": 33,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 34
+        },
+        "recourse": {
+          "cost_us": 98220.06998001598,
+          "distinct_identities_requested": 16,
+          "reads": 33,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 34
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 263.19301105104387,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 55.14651111111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 16,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 262.1120074763894,
+      "solvers": {
+        "absolute": {
+          "cost_us": 21793.869003886357,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "absolute_matched_order": {
+          "cost_us": 27775.500988354906,
+          "distinct_identities_requested": 16,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "paired": {
+          "cost_us": 27776.165021350607,
+          "distinct_identities_requested": 16,
+          "reads": 23,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 24
+        },
+        "recourse": {
+          "cost_us": 64397.20201888122,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 243.621994741261,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 16,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 235.89999182149768,
+      "solvers": {
+        "absolute": {
+          "cost_us": 21746.804006397724,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "absolute_matched_order": {
+          "cost_us": 21618.744998704642,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "paired": {
+          "cost_us": 21871.939999982715,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        },
+        "recourse": {
+          "cost_us": 60457.40999979898,
+          "distinct_identities_requested": 16,
+          "reads": 18,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 19
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 259.80500504374504,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 55.14651111111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 16,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 255.25700766593218,
+      "solvers": {
+        "absolute": {
+          "cost_us": 20631.492021493614,
+          "distinct_identities_requested": 15,
+          "reads": 17,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 18
+        },
+        "absolute_matched_order": {
+          "cost_us": 20464.56199605018,
+          "distinct_identities_requested": 15,
+          "reads": 17,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 18
+        },
+        "paired": {
+          "cost_us": 19509.12902248092,
+          "distinct_identities_requested": 14,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        },
+        "recourse": {
+          "cost_us": 51854.84600951895,
+          "distinct_identities_requested": 14,
+          "reads": 16,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 17
+        }
+      },
+      "source_rows": 48
+    },
+    {
+      "eager_time_us": 285.37100297398865,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 64,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 228.7290117237717,
+      "solvers": {
+        "absolute": {
+          "cost_us": 136608.5410118103,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "absolute_matched_order": {
+          "cost_us": 136190.77700423077,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "paired": {
+          "cost_us": 136636.642011581,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "recourse": {
+          "cost_us": 511059.30501944385,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 336.88198891468346,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 64,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 265.6450087670237,
+      "solvers": {
+        "absolute": {
+          "cost_us": 101321.1919926107,
+          "distinct_identities_requested": 61,
+          "reads": 89,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 90
+        },
+        "absolute_matched_order": {
+          "cost_us": 101002.21398170106,
+          "distinct_identities_requested": 61,
+          "reads": 89,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 90
+        },
+        "paired": {
+          "cost_us": 101372.73097643629,
+          "distinct_identities_requested": 61,
+          "reads": 89,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 90
+        },
+        "recourse": {
+          "cost_us": 230650.062992936,
+          "distinct_identities_requested": 61,
+          "reads": 89,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 90
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 289.7930098697543,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 64,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 230.96799850463867,
+      "solvers": {
+        "absolute": {
+          "cost_us": 136218.66397443227,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "absolute_matched_order": {
+          "cost_us": 136328.54699972086,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "paired": {
+          "cost_us": 137893.38202332146,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        },
+        "recourse": {
+          "cost_us": 516396.8960114289,
+          "distinct_identities_requested": 64,
+          "reads": 120,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 121
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 312.1370100416243,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "omit",
+      "exact_value": 53.39111111110923,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 64,
+        "omit": 50,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 255.31399296596646,
+      "solvers": {
+        "absolute": {
+          "cost_us": 101514.80097556487,
+          "distinct_identities_requested": 61,
+          "reads": 89,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 90
+        },
+        "absolute_matched_order": {
+          "cost_us": 101774.53700453043,
+          "distinct_identities_requested": 61,
+          "reads": 89,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 90
+        },
+        "paired": {
+          "cost_us": 101863.99999656714,
+          "distinct_identities_requested": 61,
+          "reads": 89,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 90
+        },
+        "recourse": {
+          "cost_us": 229518.1359804701,
+          "distinct_identities_requested": 61,
+          "reads": 89,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "omit",
+          "same_tie_choice": true,
+          "sweeps": 90
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 288.0590036511421,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.25,
+        "3": 0.25
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.67432277780081,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 64,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 232.6310204807669,
+      "solvers": {
+        "absolute": {
+          "cost_us": 146844.62998411618,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "absolute_matched_order": {
+          "cost_us": 146838.54900067672,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "paired": {
+          "cost_us": 147158.20900164545,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "recourse": {
+          "cost_us": 386767.8169917781,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 318.26901249587536,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 59.638017361111146,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 64,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 260.08099666796625,
+      "solvers": {
+        "absolute": {
+          "cost_us": 154085.46599792317,
+          "distinct_identities_requested": 64,
+          "reads": 135,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 136
+        },
+        "absolute_matched_order": {
+          "cost_us": 155070.20699442364,
+          "distinct_identities_requested": 64,
+          "reads": 135,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 136
+        },
+        "paired": {
+          "cost_us": 154956.89000817947,
+          "distinct_identities_requested": 64,
+          "reads": 135,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 136
+        },
+        "recourse": {
+          "cost_us": 402899.60900554433,
+          "distinct_identities_requested": 64,
+          "reads": 135,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 136
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 287.8170053008944,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 64,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 233.13300334848464,
+      "solvers": {
+        "absolute": {
+          "cost_us": 73477.97599504702,
+          "distinct_identities_requested": 63,
+          "reads": 63,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 64
+        },
+        "absolute_matched_order": {
+          "cost_us": 73217.00299507938,
+          "distinct_identities_requested": 63,
+          "reads": 63,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 64
+        },
+        "paired": {
+          "cost_us": 73089.55298503861,
+          "distinct_identities_requested": 62,
+          "reads": 62,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 63
+        },
+        "recourse": {
+          "cost_us": 251049.7769981157,
+          "distinct_identities_requested": 62,
+          "reads": 62,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 63
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 333.47299904562533,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 59.638017361111146,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 64,
+        "omit": 90,
+        "prior": "uniform",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 256.8689815234393,
+      "solvers": {
+        "absolute": {
+          "cost_us": 92688.17800329998,
+          "distinct_identities_requested": 64,
+          "reads": 80,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 81
+        },
+        "absolute_matched_order": {
+          "cost_us": 93047.18300700188,
+          "distinct_identities_requested": 64,
+          "reads": 80,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 81
+        },
+        "paired": {
+          "cost_us": 93068.77001654357,
+          "distinct_identities_requested": 64,
+          "reads": 80,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 81
+        },
+        "recourse": {
+          "cost_us": 302912.2180014383,
+          "distinct_identities_requested": 64,
+          "reads": 80,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 81
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 299.79899409227073,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 64,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 236.8269779253751,
+      "solvers": {
+        "absolute": {
+          "cost_us": 129630.87801472284,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "absolute_matched_order": {
+          "cost_us": 129588.01700733602,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "paired": {
+          "cost_us": 130269.38802795485,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "recourse": {
+          "cost_us": 522641.1579933483,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 313.38498229160905,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.31113769843779,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 64,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 265.50100301392376,
+      "solvers": {
+        "absolute": {
+          "cost_us": 73330.18598728813,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "absolute_matched_order": {
+          "cost_us": 73715.0049826596,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "paired": {
+          "cost_us": 74072.1839829348,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "recourse": {
+          "cost_us": 166947.12100434117,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 293.50799741223454,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 48.65097222224731,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 64,
+        "omit": 50,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 233.122002100572,
+      "solvers": {
+        "absolute": {
+          "cost_us": 129184.00400667451,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "absolute_matched_order": {
+          "cost_us": 129006.6080109682,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "paired": {
+          "cost_us": 129420.5040030647,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        },
+        "recourse": {
+          "cost_us": 518676.5279795509,
+          "distinct_identities_requested": 64,
+          "reads": 113,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 114
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 314.4670045003295,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.5
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.31113769843779,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 64,
+        "omit": 50,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 259.2270029708743,
+      "solvers": {
+        "absolute": {
+          "cost_us": 73290.85699166171,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "absolute_matched_order": {
+          "cost_us": 73372.27000971325,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "paired": {
+          "cost_us": 73970.37401096895,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "recourse": {
+          "cost_us": 166256.21099956334,
+          "distinct_identities_requested": 63,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 65
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 292.88101359270513,
+      "exact_preview_count_pmf": {
+        "1": 0.5,
+        "2": 0.25,
+        "3": 0.25
+      },
+      "exact_root": "preview-1",
+      "exact_value": 52.67432277780081,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 64,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 234.728999203071,
+      "solvers": {
+        "absolute": {
+          "cost_us": 145463.15799816512,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "absolute_matched_order": {
+          "cost_us": 145992.51002073288,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "paired": {
+          "cost_us": 146254.5589893125,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        },
+        "recourse": {
+          "cost_us": 349318.72598826885,
+          "distinct_identities_requested": 64,
+          "reads": 128,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 129
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 315.80901122651994,
+      "exact_preview_count_pmf": {
+        "2": 0.25,
+        "3": 0.75
+      },
+      "exact_root": "preview-1",
+      "exact_value": 61.30342628573218,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": false,
+        "depth": 3,
+        "identities": 64,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 260.70402236655354,
+      "solvers": {
+        "absolute": {
+          "cost_us": 204406.30498342216,
+          "distinct_identities_requested": 64,
+          "reads": 180,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 181
+        },
+        "absolute_matched_order": {
+          "cost_us": 203685.5350015685,
+          "distinct_identities_requested": 64,
+          "reads": 180,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 181
+        },
+        "paired": {
+          "cost_us": 205503.42500791885,
+          "distinct_identities_requested": 64,
+          "reads": 180,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 181
+        },
+        "recourse": {
+          "cost_us": 546667.1070025768,
+          "distinct_identities_requested": 64,
+          "reads": 180,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "preview-1",
+          "same_tie_choice": true,
+          "sweeps": 181
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 303.0170046258718,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 54.15111111111115,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 64,
+        "omit": 90,
+        "prior": "head",
+        "reader": "constant"
+      },
+      "preaggregated_time_us": 233.40398911386728,
+      "solvers": {
+        "absolute": {
+          "cost_us": 74673.91900718212,
+          "distinct_identities_requested": 62,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "absolute_matched_order": {
+          "cost_us": 74787.82001999207,
+          "distinct_identities_requested": 62,
+          "reads": 64,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 65
+        },
+        "paired": {
+          "cost_us": 73878.87500226498,
+          "distinct_identities_requested": 61,
+          "reads": 63,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 64
+        },
+        "recourse": {
+          "cost_us": 185841.7070179712,
+          "distinct_identities_requested": 61,
+          "reads": 63,
+          "regret": 0.0,
+          "remaining_source_means": 3,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 64
+        }
+      },
+      "source_rows": 192
+    },
+    {
+      "eager_time_us": 317.3380100633949,
+      "exact_preview_count_pmf": {
+        "0": 1.0
+      },
+      "exact_root": "lower",
+      "exact_value": 62.890111111111146,
+      "graph_nodes": 15,
+      "parameters": {
+        "announced_queue": true,
+        "depth": 3,
+        "identities": 64,
+        "omit": 90,
+        "prior": "head",
+        "reader": "coupled"
+      },
+      "preaggregated_time_us": 259.10898693837225,
+      "solvers": {
+        "absolute": {
+          "cost_us": 162779.67501082458,
+          "distinct_identities_requested": 64,
+          "reads": 142,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 143
+        },
+        "absolute_matched_order": {
+          "cost_us": 165294.82099576853,
+          "distinct_identities_requested": 64,
+          "reads": 142,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 143
+        },
+        "paired": {
+          "cost_us": 163362.1230139397,
+          "distinct_identities_requested": 64,
+          "reads": 142,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 143
+        },
+        "recourse": {
+          "cost_us": 402382.65998777933,
+          "distinct_identities_requested": 64,
+          "reads": 142,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "lower",
+          "same_tie_choice": true,
+          "sweeps": 143
+        }
+      },
+      "source_rows": 192
+    }
+  ],
+  "coupled_cue": {
+    "guarded": {
+      "blind": 65.0,
+      "continuations": [
+        0,
+        1
+      ],
+      "partition": [
+        [
+          0
+        ],
+        [
+          1
+        ]
+      ],
+      "preview": 29.5,
+      "root": "preview"
+    },
+    "incorrectly_pooled": {
+      "blind": 65.0,
+      "continuations": [
+        0,
+        0
+      ],
+      "partition": [
+        [
+          0,
+          1
+        ]
+      ],
+      "preview": 70.0,
+      "root": "direct"
+    }
+  },
+  "native": {
+    "assessment_layouts": 36,
+    "baseline": {
+      "eager_time_us": 95.79199831932783,
+      "exact_root": "side",
+      "exact_value": 46.35166666668374,
+      "graph_nodes": 3,
+      "preaggregated_time_us": 136.0400056000799,
+      "solvers": {
+        "absolute": {
+          "cost_us": 2387.471991823986,
+          "distinct_identities_requested": 2,
+          "reads": 3,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "side",
+          "same_tie_choice": true,
+          "sweeps": 4
+        },
+        "absolute_matched_order": {
+          "cost_us": 2249.4209988508373,
+          "distinct_identities_requested": 2,
+          "reads": 3,
+          "regret": 0.0,
+          "remaining_source_means": 1,
+          "root": "side",
+          "same_tie_choice": true,
+          "sweeps": 4
+        },
+        "paired": {
+          "cost_us": 2065.1280065067112,
+          "distinct_identities_requested": 1,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "side",
+          "same_tie_choice": true,
+          "sweeps": 3
+        },
+        "recourse": {
+          "cost_us": 273802.16398159973,
+          "distinct_identities_requested": 1,
+          "reads": 2,
+          "regret": 0.0,
+          "remaining_source_means": 2,
+          "root": "side",
+          "same_tie_choice": true,
+          "sweeps": 3
+        }
+      },
+      "source_rows": 4
+    },
+    "calibration_opportunity_input_trajectories": 432,
+    "cargo_one_prior": 0.875,
+    "cells_for_first": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "elapsed_mean": 46.327777777794914,
+    "first": {
+      "action": 3,
+      "margins": [
+        35.789444444425484,
+        70.12500000001647,
+        2.174444444427408
+      ],
+      "name": "side",
+      "paid": 2,
+      "regret_bound": 0.0,
+      "sweeps": 3,
+      "unresolved": [
+        true,
+        true
+      ]
+    },
+    "matched_live_roots_and_routes": 144,
+    "motion_failures": 0,
+    "paths": {
+      "s_descend": 72,
+      "s_wait": 72
+    },
+    "secondary": {
+      "0": {
+        "new_cells": 0,
+        "route": "s_descend",
+        "unknown_means": 2
+      },
+      "1": {
+        "new_cells": 0,
+        "route": "s_wait",
+        "unknown_means": 2
+      }
+    },
+    "signed_by_true_class": {
+      "0": 72,
+      "1": 72
+    },
+    "signed_jobs": 144,
+    "source_raw_audit": {
+      "eight_motor_prefixes_equal_in_one_world": 144,
+      "equal_to_independent_native_branch": 288,
+      "front_four_states_identical": 36,
+      "initial_four_states_identical": 36,
+      "live_callbacks": 720,
+      "live_dispatches": 288,
+      "matched_images_changed_first_action": 144,
+      "mistimed_early_frames": 0,
+      "native_completed": 1152,
+      "native_integrations": 1152,
+      "png_hash_verified": 3600,
+      "pre_release_frames": 2880,
+      "pre_release_with_cargo_mesh": 0,
+      "side_matches_across_cargo_distinguishes_wing_in_both": 36
+    },
+    "training_layouts": 18,
+    "unfilled": 0,
+    "unknown_before_terminal": 144,
+    "valid_signatures": 144
+  },
+  "native_balanced_control": {
+    "assessment_layouts": 36,
+    "baseline": {
+      "eager_time_us": 48.07798541150987,
+      "exact_root": "side",
+      "exact_value": 46.35166666668374,
+      "graph_nodes": 3,
+      "preaggregated_time_us": 61.68198888190091,
+      "solvers": {
+        "absolute": {
+          "cost_us": 1385.6880250386894,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "side",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "absolute_matched_order": {
+          "cost_us": 1362.1449761558324,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "side",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "paired": {
+          "cost_us": 1485.6979832984507,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "side",
+          "same_tie_choice": true,
+          "sweeps": 5
+        },
+        "recourse": {
+          "cost_us": 5429.379991255701,
+          "distinct_identities_requested": 2,
+          "reads": 4,
+          "regret": 0.0,
+          "remaining_source_means": 0,
+          "root": "side",
+          "same_tie_choice": true,
+          "sweeps": 5
+        }
+      },
+      "source_rows": 4
+    },
+    "calibration_opportunity_input_trajectories": 432,
+    "cargo_one_prior": 0.5,
+    "cells_for_first": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "elapsed_mean": 46.327777777794914,
+    "first": {
+      "action": 3,
+      "margins": [
+        47.039444444425484,
+        81.37500000001647,
+        7.799444444427408
+      ],
+      "name": "side",
+      "paid": 4,
+      "regret_bound": 0.0,
+      "sweeps": 5,
+      "unresolved": [
+        false,
+        false
+      ]
+    },
+    "matched_live_roots_and_routes": 144,
+    "motion_failures": 0,
+    "paths": {
+      "s_descend": 72,
+      "s_wait": 72
+    },
+    "secondary": {
+      "0": {
+        "new_cells": 0,
+        "route": "s_descend",
+        "unknown_means": 0
+      },
+      "1": {
+        "new_cells": 0,
+        "route": "s_wait",
+        "unknown_means": 0
+      }
+    },
+    "signed_by_true_class": {
+      "0": 72,
+      "1": 72
+    },
+    "signed_jobs": 144,
+    "source_raw_audit": {
+      "eight_motor_prefixes_equal_in_one_world": 144,
+      "equal_to_independent_native_branch": 288,
+      "front_four_states_identical": 36,
+      "initial_four_states_identical": 36,
+      "live_callbacks": 720,
+      "live_dispatches": 288,
+      "matched_images_changed_first_action": 144,
+      "mistimed_early_frames": 0,
+      "native_completed": 1152,
+      "native_integrations": 1152,
+      "png_hash_verified": 3600,
+      "pre_release_frames": 2880,
+      "pre_release_with_cargo_mesh": 0,
+      "side_matches_across_cargo_distinguishes_wing_in_both": 36
+    },
+    "training_layouts": 18,
+    "unfilled": 0,
+    "unknown_before_terminal": 144,
+    "valid_signatures": 144
+  },
+  "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+  "shared_source": {
+    "eager_time_us": 29.04399298131466,
+    "exact_root": "short route",
+    "exact_value": 9.5,
+    "graph_nodes": 1,
+    "preaggregated_time_us": 36.19000199250877,
+    "solvers": {
+      "absolute": {
+        "cost_us": 849.4039939250797,
+        "distinct_identities_requested": 6,
+        "reads": 6,
+        "regret": 0.0,
+        "remaining_source_means": 1,
+        "root": "short route",
+        "same_tie_choice": true,
+        "sweeps": 7
+      },
+      "absolute_matched_order": {
+        "cost_us": 913.7390006799251,
+        "distinct_identities_requested": 6,
+        "reads": 6,
+        "regret": 0.0,
+        "remaining_source_means": 1,
+        "root": "short route",
+        "same_tie_choice": true,
+        "sweeps": 7
+      },
+      "paired": {
+        "cost_us": 144.1790082026273,
+        "distinct_identities_requested": 0,
+        "reads": 0,
+        "regret": 0.0,
+        "remaining_source_means": 1,
+        "root": "short route",
+        "same_tie_choice": true,
+        "sweeps": 1
+      },
+      "recourse": {
+        "cost_us": 90.72298416867852,
+        "distinct_identities_requested": 0,
+        "reads": 0,
+        "regret": 0.0,
+        "remaining_source_means": 1,
+        "root": "short route",
+        "same_tie_choice": true,
+        "sweeps": 1
+      }
+    },
+    "source_rows": 8
+  },
+  "source_design": "033896af2bcfe0768cc20088be3eaadc1b8c9dab2097d758e254e0ad084fb863",
+  "summary": {
+    "absolute": {
+      "cases_not_all_rows": 92,
+      "cases_with_no_reads": 0,
+      "max_regret": 0.0,
+      "mean_frac_reads": 0.5206705729166666,
+      "median_us": 19978.093492682092,
+      "same_actions": 96,
+      "total_reads": 4254
+    },
+    "absolute_matched_order": {
+      "cases_not_all_rows": 92,
+      "cases_with_no_reads": 0,
+      "max_regret": 0.0,
+      "mean_frac_reads": 0.5232747395833334,
+      "median_us": 19647.35399815254,
+      "same_actions": 96,
+      "total_reads": 4266
+    },
+    "eager_median_us": 217.26300474256277,
+    "eager_total_rows": 7872,
+    "exact_root_counts": {
+      "lower": 26,
+      "omit": 12,
+      "preview-1": 58
+    },
+    "head_vs_uniform_inputs_K2_coincide": true,
+    "paired": {
+      "cases_not_all_rows": 92,
+      "cases_with_no_reads": 0,
+      "max_regret": 0.0,
+      "mean_frac_reads": 0.5226236979166666,
+      "median_us": 19890.71400021203,
+      "same_actions": 96,
+      "total_reads": 4260
+    },
+    "paired_vs_absolute": {
+      "equal": 88,
+      "fewer": 6,
+      "more": 2
+    },
+    "paired_vs_absolute_matched_order": {
+      "equal": 90,
+      "fewer": 6,
+      "more": 0
+    },
+    "preaggregated_median_us": 186.87899864744395,
+    "queue_crossings_paired": 14,
+    "recourse": {
+      "cases_not_all_rows": 92,
+      "cases_with_no_reads": 0,
+      "max_regret": 0.0,
+      "mean_frac_reads": 0.52001953125,
+      "median_us": 62427.3060093401,
+      "same_actions": 96,
+      "total_reads": 4248
+    }
+  }
+}

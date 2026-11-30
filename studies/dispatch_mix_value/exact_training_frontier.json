@@ -1,0 +1,38 @@
+{
+  "forecast": [
+    {
+      "from_prior": 0.5,
+      "until_prior": 0.7456481481481367,
+      "side0_side1_routes": [
+        "s_descend",
+        "s_wait"
+      ]
+    },
+    {
+      "from_prior": 0.7456481481481373,
+      "until_prior": 0.7770123456788128,
+      "side0_side1_routes": [
+        "s_pass",
+        "s_wait"
+      ]
+    },
+    {
+      "from_prior": 0.7770123456788128,
+      "until_prior": 1.0,
+      "side0_side1_routes": [
+        "pass",
+        "pass"
+      ]
+    }
+  ],
+  "signed": [
+    {
+      "from_prior": 0.5,
+      "until_prior": 1.0,
+      "side0_side1_routes": [
+        "s_descend",
+        "s_wait"
+      ]
+    }
+  ]
+}

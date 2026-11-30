@@ -1,0 +1,11 @@
+{
+  "sha256": {
+    "PROTOCOL.md": "db4ccf0dcb44e8d09d7eb78ba7f3ba1214039f09a2767ca69aea269d277d9701",
+    "calibration_index.json": "608afa72a4d017cfe090f14bb13eb68c727e6ee511c76b7a4ac756bc8eb94fc6",
+    "experiment.py": "7365920136a800ee76df54f2635c74165ccb0e7294fec4783d66dd975127e46e",
+    "model.py": "c73a07b5e9c57faa8fe0928fe7c743303cf66788c0eb884cc9362b3b5e6b63a7",
+    "source.py": "8a9e44d8114c0ae2b8e4b1e12defa3601e6f0ff71bb0139c7ed2a7c56c3843b9",
+    "source_layout.json": "a476860a720810a56d66cf8da4452bf1f53209cbd27a3e935ec2ea49ff99bf22"
+  },
+  "utc": "2026-11-30T11:39:08.156062+00:00"
+}

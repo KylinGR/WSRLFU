@@ -1,0 +1,344 @@
+{
+  "fit_worlds": 96,
+  "priors": {
+    "0.5": {
+      "all_fitted_qs_match": true,
+      "checked_histories": 15,
+      "front_support": {
+        "0": {
+          "independent_lp_error": 1.4210854715202004e-14,
+          "minimum_ordinary": 2,
+          "minimum_robust": 2,
+          "native_calibration_action": "side",
+          "ordinary_support": [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "policy_planes_by_root": {
+            "descend": 1,
+            "pass": 1,
+            "probe": 4,
+            "side": 7,
+            "wait": 1
+          },
+          "robust_support": [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "true_model_q": {
+            "descend": 115.05249999996,
+            "pass": 93.53833333333,
+            "probe": 72.11458333334,
+            "side": 59.41458333335,
+            "wait": 127.69000000003
+          }
+        }
+      },
+      "policy": {
+        "0": {
+          "action": "side",
+          "mask": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "new": [
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "0/side/0": {
+          "action": "probe",
+          "mask": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "new": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "0/side/0/probe/0": {
+          "action": "pass",
+          "mask": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "new": []
+        },
+        "0/side/0/probe/1": {
+          "action": "descend",
+          "mask": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "new": []
+        },
+        "0/side/1": {
+          "action": "wait",
+          "mask": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "new": []
+        }
+      }
+    },
+    "0.875": {
+      "all_fitted_qs_match": true,
+      "checked_histories": 15,
+      "front_support": {
+        "0": {
+          "independent_lp_error": 1.4210854715202004e-14,
+          "minimum_ordinary": 2,
+          "minimum_robust": 1,
+          "native_calibration_action": "side",
+          "ordinary_support": [
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "policy_planes_by_root": {
+            "descend": 1,
+            "pass": 1,
+            "probe": 4,
+            "side": 7,
+            "wait": 1
+          },
+          "robust_support": [
+            [
+              0,
+              0,
+              0,
+              1
+            ],
+            [
+              0,
+              0,
+              1,
+              1
+            ],
+            [
+              0,
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              0,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1,
+              1
+            ]
+          ],
+          "true_model_q": {
+            "descend": 115.05249999996,
+            "pass": 93.53833333333,
+            "probe": 72.11458333334,
+            "side": 59.41458333335,
+            "wait": 127.69000000003
+          }
+        }
+      },
+      "policy": {
+        "0": {
+          "action": "side",
+          "mask": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "new": [
+            [
+              1,
+              1
+            ]
+          ]
+        },
+        "0/side/0": {
+          "action": "probe",
+          "mask": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "new": [
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "0/side/0/probe/0": {
+          "action": "pass",
+          "mask": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "new": []
+        },
+        "0/side/0/probe/1": {
+          "action": "descend",
+          "mask": [
+            0,
+            1,
+            0,
+            1
+          ],
+          "new": []
+        },
+        "0/side/1": {
+          "action": "wait",
+          "mask": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "new": []
+        }
+      }
+    }
+  },
+  "support_audit": {
+    "decoder": {
+      "eligible": 288,
+      "false_native_read": 0,
+      "missed_eligible_read": 0
+    },
+    "paired_mismatch": {
+      "front": 0,
+      "ok": 0,
+      "probe": 0,
+      "side": 0,
+      "source": 0,
+      "time": 0
+    }
+  }
+}

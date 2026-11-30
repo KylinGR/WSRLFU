@@ -1,0 +1,9 @@
+{
+  "hashes": {
+    "PROTOCOL.md": "e2a299f7b40c8ee67fa8587b2f84434d27bccc69176fa12024ec3660ff1faf4d",
+    "native.py": "c3c15a3aa121b28afd8034c8729dc9681b57106b34109eafaff64ed65279aac6",
+    "policy.py": "a00067e93fb3f54e5b0eb43176bc15c917854be4b9a4197ed32c09d36c96d29d",
+    "stages.py": "e97431e762b501aad9de64123f7ca23f812f77b5295cb81f9f6ed3984861eb66"
+  },
+  "utc": "2026-11-30T11:39:12.894474+00:00"
+}

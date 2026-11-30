@@ -1,0 +1,11 @@
+{
+  "files": {
+    "DESIGN.md": "77c8313d1e3d33c5677bfaee54555cc26db10a2931dfd50e36e28a5e2e725583",
+    "audit.py": "ac176189777ab92db0809646a5149f292d916865f8461dca903ef2660688ae88",
+    "fit.json": "c488b56300312d4b979950fb9988383acd28eecc88874c497494d508be6b3837"
+  },
+  "source": {
+    "fit_table.json": "dcd92175d9301f9bf358e62bef4de2810bc14de761d7834a784f6bb3a4f706e9",
+    "plans.json": "1813389dc161024ace06b04c9bce5ab7c4c9d74b3d10083883814409b97f06b6"
+  }
+}

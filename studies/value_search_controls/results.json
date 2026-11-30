@@ -1,0 +1,5330 @@
+{
+  "complete_runs": [
+    {
+      "action_seconds": 0.0063265909848269075,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.022173050994751975,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 347
+    },
+    {
+      "action_seconds": 0.00779037200845778,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.020788158988580108,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 351
+    },
+    {
+      "action_seconds": 0.006129798974143341,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.021093506016768515,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 347
+    },
+    {
+      "action_seconds": 0.00616833395906724,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "rho",
+      "model_seconds": 0.020667215023422614,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 343
+    },
+    {
+      "action_seconds": 0.006246858945814893,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.020841051009483635,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 351
+    },
+    {
+      "action_seconds": 0.006201846990734339,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "rho",
+      "model_seconds": 0.021090304013341665,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 346
+    },
+    {
+      "action_seconds": 0.006025672017131001,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.020905870012938976,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 351
+    },
+    {
+      "action_seconds": 0.006199823954375461,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1540,
+        "unknown": 372
+      },
+      "decisions": 10,
+      "elapsed": 55.3918541666666,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 73.20435416666662,
+      "mode": "rho",
+      "model_seconds": 0.020757901016622782,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 354
+    },
+    {
+      "action_seconds": 0.006316746963420883,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.020819147990550846,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 348
+    },
+    {
+      "action_seconds": 0.006308497046120465,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 15,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.020568013977026567,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 352
+    },
+    {
+      "action_seconds": 0.006176427996251732,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.021370103990193456,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 348
+    },
+    {
+      "action_seconds": 0.006188221013871953,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.022112123988335952,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 348
+    },
+    {
+      "action_seconds": 0.005680195987224579,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.019080558995483443,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 345
+    },
+    {
+      "action_seconds": 0.005554923060117289,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "rho",
+      "model_seconds": 0.018858256982639432,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 344
+    },
+    {
+      "action_seconds": 0.005733833939302713,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018758357007754967,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 350
+    },
+    {
+      "action_seconds": 0.005490976007422432,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 15,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "rho",
+      "model_seconds": 0.018850672990083694,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 340
+    },
+    {
+      "action_seconds": 0.019842602021526545,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.01873157499358058,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 1387
+    },
+    {
+      "action_seconds": 0.020134190941462293,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.01860767899779603,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 1435
+    },
+    {
+      "action_seconds": 0.020164095010841265,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018800220976118,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 1387
+    },
+    {
+      "action_seconds": 0.024311766057508066,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.017912445007823408,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 1421
+    },
+    {
+      "action_seconds": 0.01986051700077951,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018676965992199257,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 1397
+    },
+    {
+      "action_seconds": 0.02087296303943731,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.018815090006683022,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 1433
+    },
+    {
+      "action_seconds": 0.020444544992642477,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.019528324017301202,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 1393
+    },
+    {
+      "action_seconds": 0.020550448971334845,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.01893878701957874,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 1439
+    },
+    {
+      "action_seconds": 0.019745625962968916,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018766346998745576,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 1389
+    },
+    {
+      "action_seconds": 0.019899224978871644,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.019315030018333346,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 1451
+    },
+    {
+      "action_seconds": 0.019521240988979116,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018525933992350474,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 1391
+    },
+    {
+      "action_seconds": 0.020287080988055095,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.01855111398617737,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 1432
+    },
+    {
+      "action_seconds": 0.019473704014671966,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.01883112598443404,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 1388
+    },
+    {
+      "action_seconds": 0.0198222630424425,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.01867621499695815,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 1433
+    },
+    {
+      "action_seconds": 0.01973389901104383,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018642276991158724,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 1392
+    },
+    {
+      "action_seconds": 0.02006562106544152,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.01833785299095325,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 1432
+    },
+    {
+      "action_seconds": 0.07614485299563967,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018203307001385838,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 5529
+    },
+    {
+      "action_seconds": 0.09891491499729455,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.017766177013982087,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 6031
+    },
+    {
+      "action_seconds": 0.07583264601998962,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018761831015581265,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 5520
+    },
+    {
+      "action_seconds": 0.08084354002494365,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.018802389997290447,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 6037
+    },
+    {
+      "action_seconds": 0.07671767601277679,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.01890207699034363,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 5549
+    },
+    {
+      "action_seconds": 0.0804056559863966,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.018783059989800677,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 6041
+    },
+    {
+      "action_seconds": 0.07630447801784612,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.01833750697551295,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 5543
+    },
+    {
+      "action_seconds": 0.08060447601019405,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.018424304988002405,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 6045
+    },
+    {
+      "action_seconds": 0.0759682520001661,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.01897958799963817,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 5535
+    },
+    {
+      "action_seconds": 0.08138579406659119,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.01898524197167717,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 6031
+    },
+    {
+      "action_seconds": 0.07686066903988831,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.01845863799098879,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 5534
+    },
+    {
+      "action_seconds": 0.0808299699856434,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.019092526024905965,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 6044
+    },
+    {
+      "action_seconds": 0.07677471195347607,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.019076098018558696,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 5525
+    },
+    {
+      "action_seconds": 0.0810640919371508,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.018871934997150674,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 6043
+    },
+    {
+      "action_seconds": 0.07619628505199216,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018685810995521024,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 5523
+    },
+    {
+      "action_seconds": 0.09900662399013527,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "rho",
+      "model_seconds": 0.018429438991006464,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 6021
+    },
+    {
+      "action_seconds": 0.6015325580956414,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.016523198020877317,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 43942
+    },
+    {
+      "action_seconds": 0.661880239029415,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1576,
+        "unknown": 336
+      },
+      "decisions": 10,
+      "elapsed": 54.52970833333336,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 70.65470833333337,
+      "mode": "rho",
+      "model_seconds": 0.018592746986541897,
+      "roots": {
+        "side": 1288,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 50482
+    },
+    {
+      "action_seconds": 0.5973786469839979,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018551404995378107,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 43947
+    },
+    {
+      "action_seconds": 0.6611871110508218,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1576,
+        "unknown": 336
+      },
+      "decisions": 10,
+      "elapsed": 54.52970833333336,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 70.65470833333337,
+      "mode": "rho",
+      "model_seconds": 0.018553168018115684,
+      "roots": {
+        "side": 1288,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 50565
+    },
+    {
+      "action_seconds": 0.59452450403478,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018787504988722503,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 43719
+    },
+    {
+      "action_seconds": 0.6623654040158726,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1576,
+        "unknown": 336
+      },
+      "decisions": 10,
+      "elapsed": 54.52970833333336,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 70.65470833333337,
+      "mode": "rho",
+      "model_seconds": 0.0187977290188428,
+      "roots": {
+        "side": 1288,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 50487
+    },
+    {
+      "action_seconds": 0.6014888570352923,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018840847013052553,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 43929
+    },
+    {
+      "action_seconds": 0.6637004920048639,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1576,
+        "unknown": 336
+      },
+      "decisions": 10,
+      "elapsed": 54.52970833333336,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 70.65470833333337,
+      "mode": "rho",
+      "model_seconds": 0.018610011000419036,
+      "roots": {
+        "side": 1288,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 50564
+    },
+    {
+      "action_seconds": 0.5999279329262208,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.01931947798584588,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 43852
+    },
+    {
+      "action_seconds": 0.661782233073609,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1576,
+        "unknown": 336
+      },
+      "decisions": 10,
+      "elapsed": 54.52970833333336,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 70.65470833333337,
+      "mode": "rho",
+      "model_seconds": 0.01689491799334064,
+      "roots": {
+        "side": 1288,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 50577
+    },
+    {
+      "action_seconds": 0.5959631150471978,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018689879012526944,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 43745
+    },
+    {
+      "action_seconds": 0.814451208076207,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1576,
+        "unknown": 336
+      },
+      "decisions": 10,
+      "elapsed": 54.52970833333336,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 70.65470833333337,
+      "mode": "rho",
+      "model_seconds": 0.018192329007433727,
+      "roots": {
+        "side": 1288,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 50530
+    },
+    {
+      "action_seconds": 0.5984979839995503,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018687941977987066,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 43897
+    },
+    {
+      "action_seconds": 0.6615978769841604,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1576,
+        "unknown": 336
+      },
+      "decisions": 10,
+      "elapsed": 54.52970833333336,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 70.65470833333337,
+      "mode": "rho",
+      "model_seconds": 0.01905782800167799,
+      "roots": {
+        "side": 1288,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 50534
+    },
+    {
+      "action_seconds": 0.5945869639981538,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "rho",
+      "model_seconds": 0.018490803020540625,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 43829
+    },
+    {
+      "action_seconds": 0.6648515540000517,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1576,
+        "unknown": 336
+      },
+      "decisions": 10,
+      "elapsed": 54.52970833333336,
+      "expanded_nodes": 16,
+      "kappa": 0.0,
+      "loss": 70.65470833333337,
+      "mode": "rho",
+      "model_seconds": 0.01900987801491283,
+      "roots": {
+        "side": 1288,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 50527
+    },
+    {
+      "action_seconds": 0.007228865928482264,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 640,
+        "failure": 8,
+        "supported": 632,
+        "wrong": 640
+      },
+      "decisions": 10,
+      "elapsed": 35.812041666666474,
+      "expanded_nodes": 98,
+      "kappa": 0.02,
+      "loss": 51.18704166666658,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01918432899401523,
+      "roots": {
+        "pass": 1288,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 665
+    },
+    {
+      "action_seconds": 0.0070096299750730395,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 946,
+        "unknown": 966
+      },
+      "decisions": 10,
+      "elapsed": 44.855979166666685,
+      "expanded_nodes": 104,
+      "kappa": 0.02,
+      "loss": 90.5122291666667,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018895877001341432,
+      "roots": {
+        "pass": 960,
+        "side": 644,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 669
+    },
+    {
+      "action_seconds": 0.007163693953771144,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 28.344624999999933,
+      "expanded_nodes": 103,
+      "kappa": 0.02,
+      "loss": 51.12587499999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01914917799877003,
+      "roots": {
+        "pass": 1920
+      },
+      "run": 1,
+      "transition_samples": 671
+    },
+    {
+      "action_seconds": 0.006941634026588872,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 56.447708333333324,
+      "expanded_nodes": 107,
+      "kappa": 0.02,
+      "loss": 86.82270833333337,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01908042500144802,
+      "roots": {
+        "descend": 644,
+        "wait": 1276
+      },
+      "run": 1,
+      "transition_samples": 669
+    },
+    {
+      "action_seconds": 0.006865303061204031,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 28.344624999999933,
+      "expanded_nodes": 98,
+      "kappa": 0.02,
+      "loss": 51.12587499999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018909531005192548,
+      "roots": {
+        "pass": 1920
+      },
+      "run": 2,
+      "transition_samples": 666
+    },
+    {
+      "action_seconds": 0.0070124669873621315,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 106,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01893126399954781,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 672
+    },
+    {
+      "action_seconds": 0.006725668994477019,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 33.919354166666565,
+      "expanded_nodes": 91,
+      "kappa": 0.02,
+      "loss": 52.99747916666665,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018682589987292886,
+      "roots": {
+        "pass": 960,
+        "wait": 960
+      },
+      "run": 3,
+      "transition_samples": 659
+    },
+    {
+      "action_seconds": 0.006666162982583046,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 56.447708333333324,
+      "expanded_nodes": 101,
+      "kappa": 0.02,
+      "loss": 86.82270833333337,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01845625400892459,
+      "roots": {
+        "descend": 644,
+        "wait": 1276
+      },
+      "run": 3,
+      "transition_samples": 666
+    },
+    {
+      "action_seconds": 0.007091250969097018,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 28.344624999999933,
+      "expanded_nodes": 102,
+      "kappa": 0.02,
+      "loss": 51.12587499999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.019015938974916935,
+      "roots": {
+        "pass": 1920
+      },
+      "run": 4,
+      "transition_samples": 669
+    },
+    {
+      "action_seconds": 0.0068738620611839,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 107,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018605543009471148,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 668
+    },
+    {
+      "action_seconds": 0.0075538169767241925,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 101,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01791099301772192,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 669
+    },
+    {
+      "action_seconds": 0.009201919951010495,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 10,
+        "supported": 630,
+        "unknown": 1280
+      },
+      "decisions": 10,
+      "elapsed": 42.266895833333244,
+      "expanded_nodes": 100,
+      "kappa": 0.02,
+      "loss": 102.73564583333332,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018479050020687282,
+      "roots": {
+        "descend": 316,
+        "pass": 644,
+        "wait": 960
+      },
+      "run": 5,
+      "transition_samples": 666
+    },
+    {
+      "action_seconds": 0.00668471897370182,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 39.74702083333332,
+      "expanded_nodes": 91,
+      "kappa": 0.02,
+      "loss": 62.528270833333345,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01866933799465187,
+      "roots": {
+        "pass": 1276,
+        "wait": 644
+      },
+      "run": 6,
+      "transition_samples": 657
+    },
+    {
+      "action_seconds": 0.006726376042934135,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 95,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018722940993029624,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 660
+    },
+    {
+      "action_seconds": 0.007117117958841845,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 35.2747708333332,
+      "expanded_nodes": 105,
+      "kappa": 0.02,
+      "loss": 58.05602083333327,
+      "mode": "voi_explicit",
+      "model_seconds": 0.019333163974806666,
+      "roots": {
+        "descend": 316,
+        "pass": 1604
+      },
+      "run": 7,
+      "transition_samples": 670
+    },
+    {
+      "action_seconds": 0.007118355017155409,
+      "analytic_terminal_calls": 0,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 956,
+        "unknown": 956
+      },
+      "decisions": 10,
+      "elapsed": 47.08406249999999,
+      "expanded_nodes": 110,
+      "kappa": 0.02,
+      "loss": 92.27156249999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01881269400473684,
+      "roots": {
+        "descend": 644,
+        "pass": 960,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 672
+    },
+    {
+      "action_seconds": 0.025831509061390534,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 28.344624999999933,
+      "expanded_nodes": 131,
+      "kappa": 0.02,
+      "loss": 51.12587499999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.021366715984186158,
+      "roots": {
+        "pass": 1920
+      },
+      "run": 0,
+      "transition_samples": 2615
+    },
+    {
+      "action_seconds": 0.025283049006247893,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 125,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018071280006552115,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 2607
+    },
+    {
+      "action_seconds": 0.025474189984379336,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 28.344624999999933,
+      "expanded_nodes": 126,
+      "kappa": 0.02,
+      "loss": 51.12587499999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.017900462000397965,
+      "roots": {
+        "pass": 1920
+      },
+      "run": 1,
+      "transition_samples": 2611
+    },
+    {
+      "action_seconds": 0.025369171955389902,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 129,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01835729501908645,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 2612
+    },
+    {
+      "action_seconds": 0.025210788968252018,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 28.344624999999933,
+      "expanded_nodes": 127,
+      "kappa": 0.02,
+      "loss": 51.12587499999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.017893217009259388,
+      "roots": {
+        "pass": 1920
+      },
+      "run": 2,
+      "transition_samples": 2616
+    },
+    {
+      "action_seconds": 0.025474717025645077,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 132,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018769933987641707,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 2616
+    },
+    {
+      "action_seconds": 0.025824727956205606,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 119,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.021377283992478624,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 2605
+    },
+    {
+      "action_seconds": 0.025534840009640902,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 123,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018078174005495384,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 2609
+    },
+    {
+      "action_seconds": 0.025432719063246623,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 28.344624999999933,
+      "expanded_nodes": 130,
+      "kappa": 0.02,
+      "loss": 51.12587499999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018145196983823553,
+      "roots": {
+        "pass": 1920
+      },
+      "run": 4,
+      "transition_samples": 2616
+    },
+    {
+      "action_seconds": 0.02610625501256436,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 138,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.017888737987959757,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 2621
+    },
+    {
+      "action_seconds": 0.025220488023478538,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 28.344624999999933,
+      "expanded_nodes": 132,
+      "kappa": 0.02,
+      "loss": 51.12587499999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018033138010650873,
+      "roots": {
+        "pass": 1920
+      },
+      "run": 5,
+      "transition_samples": 2614
+    },
+    {
+      "action_seconds": 0.025203328987117857,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 128,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.0180386459978763,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 2608
+    },
+    {
+      "action_seconds": 0.025360205036122352,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 118,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01792219397611916,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 2597
+    },
+    {
+      "action_seconds": 0.02571083203656599,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 10,
+        "supported": 1270,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 55.43160416666656,
+      "expanded_nodes": 122,
+      "kappa": 0.02,
+      "loss": 85.90035416666667,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018270291009685025,
+      "roots": {
+        "descend": 960,
+        "pass": 644,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 2600
+    },
+    {
+      "action_seconds": 0.02590971699100919,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 956,
+        "failure": 8,
+        "wrong": 956
+      },
+      "decisions": 10,
+      "elapsed": 28.344624999999933,
+      "expanded_nodes": 142,
+      "kappa": 0.02,
+      "loss": 51.12587499999997,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01863540301565081,
+      "roots": {
+        "pass": 1920
+      },
+      "run": 7,
+      "transition_samples": 2625
+    },
+    {
+      "action_seconds": 0.025355827005114406,
+      "analytic_terminal_calls": 0,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 10,
+        "supported": 1270,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 55.43160416666656,
+      "expanded_nodes": 133,
+      "kappa": 0.02,
+      "loss": 85.90035416666667,
+      "mode": "voi_explicit",
+      "model_seconds": 0.017942392005352303,
+      "roots": {
+        "descend": 960,
+        "pass": 644,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 2610
+    },
+    {
+      "action_seconds": 0.1000281409942545,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 145,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018672289996175095,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 10337
+    },
+    {
+      "action_seconds": 0.09952300391159952,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 148,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018499058001907542,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 10334
+    },
+    {
+      "action_seconds": 0.09930399197037332,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 151,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.017969401989830658,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 10334
+    },
+    {
+      "action_seconds": 0.1000820409390144,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 154,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01785807602573186,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 10382
+    },
+    {
+      "action_seconds": 0.09933091604034416,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 149,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018193252006312832,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 10345
+    },
+    {
+      "action_seconds": 0.10060098796384409,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 147,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01877641401370056,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 10351
+    },
+    {
+      "action_seconds": 0.09877587703522295,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 147,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01794658601284027,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 10340
+    },
+    {
+      "action_seconds": 0.11487336899153888,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 144,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018335777014726773,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 10339
+    },
+    {
+      "action_seconds": 0.10160285103484057,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 152,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.019679012009873986,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 10347
+    },
+    {
+      "action_seconds": 0.09937434198218398,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 153,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018199565005488694,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 10360
+    },
+    {
+      "action_seconds": 0.09945940997567959,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 151,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.017855762998806313,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 10376
+    },
+    {
+      "action_seconds": 0.10012063398608007,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 151,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01795787102309987,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 10346
+    },
+    {
+      "action_seconds": 0.09989276193664409,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 147,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018188996997196227,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 10328
+    },
+    {
+      "action_seconds": 0.09895705603412353,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 148,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.017941083991900086,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 10340
+    },
+    {
+      "action_seconds": 0.10044857201864943,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 153,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018447312992066145,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 10350
+    },
+    {
+      "action_seconds": 0.11481937501230277,
+      "analytic_terminal_calls": 0,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 150,
+      "kappa": 0.02,
+      "loss": 83.08722916666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.017805606010369956,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 10348
+    },
+    {
+      "action_seconds": 0.7969976249733008,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 166,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018082224007230252,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 83417
+    },
+    {
+      "action_seconds": 0.8255192850192543,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 170,
+      "kappa": 0.02,
+      "loss": 72.41404166666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018062692979583517,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 86350
+    },
+    {
+      "action_seconds": 0.8014473299845122,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 170,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018027872982202098,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 84158
+    },
+    {
+      "action_seconds": 0.8280621920421254,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 171,
+      "kappa": 0.02,
+      "loss": 72.41404166666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018031718995189294,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 86663
+    },
+    {
+      "action_seconds": 0.8048506129416637,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 167,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018087834992911667,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 83907
+    },
+    {
+      "action_seconds": 0.8241644670779351,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 169,
+      "kappa": 0.02,
+      "loss": 72.41404166666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.017788384982850403,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 86374
+    },
+    {
+      "action_seconds": 0.8005963649484329,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 167,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01861257597920485,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 83496
+    },
+    {
+      "action_seconds": 0.9556128550320864,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 169,
+      "kappa": 0.02,
+      "loss": 72.41404166666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01756613701581955,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 86608
+    },
+    {
+      "action_seconds": 0.7956344300182536,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 169,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01820821998990141,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 83445
+    },
+    {
+      "action_seconds": 0.8306394740066025,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 172,
+      "kappa": 0.02,
+      "loss": 72.41404166666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018160915991757065,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 87182
+    },
+    {
+      "action_seconds": 0.7973901919613127,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 168,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.0183293090085499,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 83485
+    },
+    {
+      "action_seconds": 0.8342792679613922,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 169,
+      "kappa": 0.02,
+      "loss": 72.41404166666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01860597199993208,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 86746
+    },
+    {
+      "action_seconds": 0.7989057920058258,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 166,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018042651005089283,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 83254
+    },
+    {
+      "action_seconds": 0.8185914290079381,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 170,
+      "kappa": 0.02,
+      "loss": 72.41404166666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01788455300265923,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 86062
+    },
+    {
+      "action_seconds": 0.7968011079356074,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 170,
+      "kappa": 0.02,
+      "loss": 49.26199999999992,
+      "mode": "voi_explicit",
+      "model_seconds": 0.018492092000087723,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 83747
+    },
+    {
+      "action_seconds": 0.8426471990242135,
+      "analytic_terminal_calls": 0,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 168,
+      "kappa": 0.02,
+      "loss": 72.41404166666663,
+      "mode": "voi_explicit",
+      "model_seconds": 0.01844037399860099,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 86409
+    },
+    {
+      "action_seconds": 0.005266583990305662,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017788212018785998,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 353
+    },
+    {
+      "action_seconds": 0.0052627710392698646,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 19,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018858905998058617,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 351
+    },
+    {
+      "action_seconds": 0.0051731249841395766,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01762694798526354,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 349
+    },
+    {
+      "action_seconds": 0.0052660970541182905,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018124983995221555,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 350
+    },
+    {
+      "action_seconds": 0.005275607982184738,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018310432991711423,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 355
+    },
+    {
+      "action_seconds": 0.005173957993974909,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01774761499837041,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 351
+    },
+    {
+      "action_seconds": 0.0051413630426395684,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 19,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017949319997569546,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 353
+    },
+    {
+      "action_seconds": 0.005403356946771964,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 19,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01801610298571177,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 349
+    },
+    {
+      "action_seconds": 0.0052320090180728585,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 19,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01766530398163013,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 352
+    },
+    {
+      "action_seconds": 0.005157261010026559,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 19,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017683540005236864,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 351
+    },
+    {
+      "action_seconds": 0.005125541007146239,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 19,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017825588991399854,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 353
+    },
+    {
+      "action_seconds": 0.005077984998933971,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 19,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017730438004946336,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 351
+    },
+    {
+      "action_seconds": 0.005196422018343583,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 19,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018149596988223493,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 348
+    },
+    {
+      "action_seconds": 0.005300253978930414,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017833577992860228,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 348
+    },
+    {
+      "action_seconds": 0.005314322013873607,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018457527999999,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 351
+    },
+    {
+      "action_seconds": 0.005263938975986093,
+      "analytic_terminal_calls": 320,
+      "budget": 32,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 19,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018174422992160544,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 348
+    },
+    {
+      "action_seconds": 0.019142245029797778,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018070417980197817,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 1393
+    },
+    {
+      "action_seconds": 0.01739712298149243,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01670640500378795,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 1405
+    },
+    {
+      "action_seconds": 0.01908615298452787,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017813137994380668,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 1393
+    },
+    {
+      "action_seconds": 0.019295098987640813,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017573373013874516,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 1416
+    },
+    {
+      "action_seconds": 0.019681357080116868,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01794980000704527,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 1399
+    },
+    {
+      "action_seconds": 0.019507745950249955,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018431617005262524,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 1396
+    },
+    {
+      "action_seconds": 0.019156850030412897,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018176036013755947,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 1395
+    },
+    {
+      "action_seconds": 0.019637975958175957,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018834698013961315,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 1389
+    },
+    {
+      "action_seconds": 0.01989382697502151,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018646345008164644,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 1397
+    },
+    {
+      "action_seconds": 0.019145425991155207,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018287605984369293,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 1392
+    },
+    {
+      "action_seconds": 0.019502064998960122,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018557020026491955,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 1396
+    },
+    {
+      "action_seconds": 0.019350345013663173,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017979308002395555,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 1403
+    },
+    {
+      "action_seconds": 0.020255918003385887,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018563132995041087,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 1392
+    },
+    {
+      "action_seconds": 0.02181412692880258,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01733527801115997,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 1396
+    },
+    {
+      "action_seconds": 0.019118906959192827,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01866279699606821,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 1395
+    },
+    {
+      "action_seconds": 0.01956146300653927,
+      "analytic_terminal_calls": 1280,
+      "budget": 128,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1272,
+        "unknown": 640
+      },
+      "decisions": 10,
+      "elapsed": 52.7122291666666,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 83.08722916666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.025566648022504523,
+      "roots": {
+        "descend": 644,
+        "pass": 644,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 1389
+    },
+    {
+      "action_seconds": 0.07481717996415682,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018665187002625316,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 5581
+    },
+    {
+      "action_seconds": 0.0770739060244523,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017999625008087605,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 5689
+    },
+    {
+      "action_seconds": 0.07589501203619875,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01811667298898101,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 5579
+    },
+    {
+      "action_seconds": 0.07826886099064723,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018647930002771318,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 5709
+    },
+    {
+      "action_seconds": 0.07849088608054444,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.03947073299787007,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 5588
+    },
+    {
+      "action_seconds": 0.08799951104447246,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017258790001505986,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 5687
+    },
+    {
+      "action_seconds": 0.07705024996539578,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018884532997617498,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 5583
+    },
+    {
+      "action_seconds": 0.07799772507860325,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.040965512016555294,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 5700
+    },
+    {
+      "action_seconds": 0.07528419600566849,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018537897005444393,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 5580
+    },
+    {
+      "action_seconds": 0.07787919000838883,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01811473601264879,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 5695
+    },
+    {
+      "action_seconds": 0.07604111992986873,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017905321990838274,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 5584
+    },
+    {
+      "action_seconds": 0.07773179898504168,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018848909996449947,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 5700
+    },
+    {
+      "action_seconds": 0.08751842207857408,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017303614993579686,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 5578
+    },
+    {
+      "action_seconds": 0.07846481801243499,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018507505010347813,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 5681
+    },
+    {
+      "action_seconds": 0.07831020708545111,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018781168007990345,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 5578
+    },
+    {
+      "action_seconds": 0.07728028905694373,
+      "analytic_terminal_calls": 5120,
+      "budget": 512,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.019173275999492034,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 5687
+    },
+    {
+      "action_seconds": 0.6031012870080303,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018650832993444055,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 0,
+      "transition_samples": 44493
+    },
+    {
+      "action_seconds": 0.6307127539475914,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.03961625401279889,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 0,
+      "transition_samples": 47126
+    },
+    {
+      "action_seconds": 0.6000759029993787,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018271239998284727,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 1,
+      "transition_samples": 44452
+    },
+    {
+      "action_seconds": 0.6316660090233199,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018670003017177805,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 1,
+      "transition_samples": 47249
+    },
+    {
+      "action_seconds": 0.5952637130685616,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018896743014920503,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 2,
+      "transition_samples": 44455
+    },
+    {
+      "action_seconds": 0.6592517920362297,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01733144500758499,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 2,
+      "transition_samples": 47144
+    },
+    {
+      "action_seconds": 0.6073538609780371,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018688665004447103,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 3,
+      "transition_samples": 44472
+    },
+    {
+      "action_seconds": 0.6330213000474032,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018942645023344085,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 3,
+      "transition_samples": 47102
+    },
+    {
+      "action_seconds": 0.6061214270594064,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017902938998304307,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 4,
+      "transition_samples": 44447
+    },
+    {
+      "action_seconds": 0.6270686799252871,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018245455023134127,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 4,
+      "transition_samples": 47223
+    },
+    {
+      "action_seconds": 0.607059293979546,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018451078998623416,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 5,
+      "transition_samples": 44454
+    },
+    {
+      "action_seconds": 0.7220240800525062,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.017814441991504282,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 5,
+      "transition_samples": 47129
+    },
+    {
+      "action_seconds": 0.6047110519430134,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01844258699566126,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 6,
+      "transition_samples": 44469
+    },
+    {
+      "action_seconds": 0.627826831972925,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018064167990814894,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 6,
+      "transition_samples": 47188
+    },
+    {
+      "action_seconds": 0.6038867860333994,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 798,
+        "failure": 8,
+        "supported": 316,
+        "wrong": 798
+      },
+      "decisions": 10,
+      "elapsed": 30.1838749999999,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 49.26199999999992,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.01831887400476262,
+      "roots": {
+        "pass": 1604,
+        "wait": 316
+      },
+      "run": 7,
+      "transition_samples": 44466
+    },
+    {
+      "action_seconds": 0.6311176669842098,
+      "analytic_terminal_calls": 40960,
+      "budget": 4096,
+      "c": 90,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1586,
+        "unknown": 326
+      },
+      "decisions": 10,
+      "elapsed": 56.75779166666668,
+      "expanded_nodes": 20,
+      "kappa": 0.0,
+      "loss": 72.41404166666663,
+      "mode": "voi_collapsed",
+      "model_seconds": 0.018413463985780254,
+      "roots": {
+        "descend": 644,
+        "side": 644,
+        "wait": 632
+      },
+      "run": 7,
+      "transition_samples": 47206
+    }
+  ],
+  "exact": {
+    "forecast": {
+      "action_seconds": 0.0014189039648044854,
+      "budget": 0,
+      "c": 0.0,
+      "contract": "forecast",
+      "counts": {
+        "correct_unsupported": 661,
+        "failure": 8,
+        "supported": 584,
+        "unknown": 6,
+        "wrong": 661
+      },
+      "decisions": 10,
+      "elapsed": 32.86349999999995,
+      "kappa": 0.0,
+      "loss": 49.011937499999966,
+      "mode": "exact",
+      "model_seconds": 0.020587512000929564,
+      "roots": {
+        "pass": 960,
+        "side": 644,
+        "wait": 316
+      },
+      "run": 0
+    },
+    "signed": {
+      "action_seconds": 0.0014875940687488765,
+      "budget": 0,
+      "c": 0.0,
+      "contract": "signed",
+      "counts": {
+        "failure": 8,
+        "supported": 1576,
+        "unknown": 336
+      },
+      "decisions": 10,
+      "elapsed": 54.52970833333336,
+      "kappa": 0.0,
+      "loss": 70.65470833333337,
+      "mode": "exact",
+      "model_seconds": 0.01941246000933461,
+      "roots": {
+        "side": 1288,
+        "wait": 632
+      },
+      "run": 0
+    }
+  },
+  "source_reference": {
+    "loss": 70.65470833333332,
+    "unweighted_counts": {
+      "failure": 8,
+      "supported": 1576,
+      "unknown": 336
+    },
+    "weighted": {
+      "failure": 0.004166666666666667,
+      "first_side": 0.6708333333333333,
+      "first_wait": 0.32916666666666666,
+      "last_descend": 0.19270833333333334,
+      "last_wait": 0.8072916666666666,
+      "seconds": 54.52970833333336,
+      "supported": 0.8208333333333333,
+      "unknown": 0.175
+    }
+  },
+  "summary": {
+    "rho": {
+      "128": {
+        "forecast": {
+          "action_seconds": 0.019848278625431703,
+          "analytic_terminal_calls": 1280.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 16.0,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 1390.5
+        },
+        "signed": {
+          "action_seconds": 0.02074294488556916,
+          "analytic_terminal_calls": 1280.0,
+          "decisions": 10.0,
+          "elapsed": 56.75779166666668,
+          "expanded_nodes": 16.0,
+          "loss": 72.41404166666663,
+          "max_loss": 72.41404166666663,
+          "min_loss": 72.41404166666663,
+          "transition_samples": 1434.5
+        }
+      },
+      "32": {
+        "forecast": {
+          "action_seconds": 0.006079515726014506,
+          "analytic_terminal_calls": 320.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 16.0,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 348.375
+        },
+        "signed": {
+          "action_seconds": 0.00623787425502087,
+          "analytic_terminal_calls": 320.0,
+          "decisions": 10.0,
+          "elapsed": 54.56426822916663,
+          "expanded_nodes": 15.75,
+          "loss": 77.84942447916663,
+          "max_loss": 83.08722916666663,
+          "min_loss": 72.41404166666663,
+          "transition_samples": 347.25
+        }
+      },
+      "4096": {
+        "forecast": {
+          "action_seconds": 0.5979875702651043,
+          "analytic_terminal_calls": 40960.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 16.0,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 43857.5
+        },
+        "signed": {
+          "action_seconds": 0.6814770147793752,
+          "analytic_terminal_calls": 40960.0,
+          "decisions": 10.0,
+          "elapsed": 54.52970833333336,
+          "expanded_nodes": 16.0,
+          "loss": 70.65470833333337,
+          "max_loss": 70.65470833333337,
+          "min_loss": 70.65470833333337,
+          "transition_samples": 50533.25
+        }
+      },
+      "512": {
+        "forecast": {
+          "action_seconds": 0.07634994638647186,
+          "analytic_terminal_calls": 5120.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 16.0,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 5532.25
+        },
+        "signed": {
+          "action_seconds": 0.08538188337479369,
+          "analytic_terminal_calls": 5120.0,
+          "decisions": 10.0,
+          "elapsed": 56.75779166666668,
+          "expanded_nodes": 16.0,
+          "loss": 72.41404166666663,
+          "max_loss": 72.41404166666663,
+          "min_loss": 72.41404166666663,
+          "transition_samples": 6036.625
+        }
+      }
+    },
+    "voi_collapsed": {
+      "128": {
+        "forecast": {
+          "action_seconds": 0.01947966525767697,
+          "analytic_terminal_calls": 1280.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 20.0,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 1395.0
+        },
+        "signed": {
+          "action_seconds": 0.019463663102214923,
+          "analytic_terminal_calls": 1280.0,
+          "decisions": 10.0,
+          "elapsed": 53.72361979166662,
+          "expanded_nodes": 20.0,
+          "loss": 80.41893229166664,
+          "max_loss": 83.08722916666663,
+          "min_loss": 72.41404166666663,
+          "transition_samples": 1398.25
+        }
+      },
+      "32": {
+        "forecast": {
+          "action_seconds": 0.005215621757088229,
+          "analytic_terminal_calls": 320.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 19.5,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 351.75
+        },
+        "signed": {
+          "action_seconds": 0.005238202749751508,
+          "analytic_terminal_calls": 320.0,
+          "decisions": 10.0,
+          "elapsed": 53.21792447916661,
+          "expanded_nodes": 19.375,
+          "loss": 81.75308072916664,
+          "max_loss": 83.08722916666663,
+          "min_loss": 72.41404166666663,
+          "transition_samples": 349.875
+        }
+      },
+      "4096": {
+        "forecast": {
+          "action_seconds": 0.6034466653836716,
+          "analytic_terminal_calls": 40960.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 20.0,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 44463.5
+        },
+        "signed": {
+          "action_seconds": 0.645336139248684,
+          "analytic_terminal_calls": 40960.0,
+          "decisions": 10.0,
+          "elapsed": 56.75779166666668,
+          "expanded_nodes": 20.0,
+          "loss": 72.41404166666663,
+          "max_loss": 72.41404166666663,
+          "min_loss": 72.41404166666663,
+          "transition_samples": 47170.875
+        }
+      },
+      "512": {
+        "forecast": {
+          "action_seconds": 0.07792590914323227,
+          "analytic_terminal_calls": 5120.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 20.0,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 5581.375
+        },
+        "signed": {
+          "action_seconds": 0.07908701240012306,
+          "analytic_terminal_calls": 5120.0,
+          "decisions": 10.0,
+          "elapsed": 56.75779166666668,
+          "expanded_nodes": 20.0,
+          "loss": 72.41404166666663,
+          "max_loss": 72.41404166666663,
+          "min_loss": 72.41404166666663,
+          "transition_samples": 5693.5
+        }
+      }
+    },
+    "voi_explicit": {
+      "128": {
+        "forecast": {
+          "action_seconds": 0.025533043135510525,
+          "analytic_terminal_calls": 0.0,
+          "decisions": 10.0,
+          "elapsed": 28.804437499999928,
+          "expanded_nodes": 128.125,
+          "loss": 50.65990624999996,
+          "max_loss": 51.12587499999997,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 2612.375
+        },
+        "signed": {
+          "action_seconds": 0.0255047526297858,
+          "analytic_terminal_calls": 0.0,
+          "decisions": 10.0,
+          "elapsed": 53.39207291666659,
+          "expanded_nodes": 128.75,
+          "loss": 83.79051041666665,
+          "max_loss": 85.90035416666667,
+          "min_loss": 83.08722916666663,
+          "transition_samples": 2610.375
+        }
+      },
+      "32": {
+        "forecast": {
+          "action_seconds": 0.007053804602037417,
+          "analytic_terminal_calls": 0.0,
+          "decisions": 10.0,
+          "elapsed": 32.496367187499914,
+          "expanded_nodes": 98.625,
+          "loss": 53.426054687499956,
+          "max_loss": 62.528270833333345,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 665.75
+        },
+        "signed": {
+          "action_seconds": 0.0071938008804863784,
+          "analytic_terminal_calls": 0.0,
+          "decisions": 10.0,
+          "elapsed": 50.654880208333296,
+          "expanded_nodes": 103.75,
+          "loss": 88.55331770833334,
+          "max_loss": 102.73564583333332,
+          "min_loss": 83.08722916666663,
+          "transition_samples": 667.75
+        }
+      },
+      "4096": {
+        "forecast": {
+          "action_seconds": 0.7990779318461136,
+          "analytic_terminal_calls": 0.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 167.875,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 83613.625
+        },
+        "signed": {
+          "action_seconds": 0.8449395211464434,
+          "analytic_terminal_calls": 0.0,
+          "decisions": 10.0,
+          "elapsed": 56.75779166666668,
+          "expanded_nodes": 169.75,
+          "loss": 72.41404166666663,
+          "max_loss": 72.41404166666663,
+          "min_loss": 72.41404166666663,
+          "transition_samples": 86549.25
+        }
+      },
+      "512": {
+        "forecast": {
+          "action_seconds": 0.09985531512575108,
+          "analytic_terminal_calls": 0.0,
+          "decisions": 10.0,
+          "elapsed": 30.1838749999999,
+          "expanded_nodes": 149.375,
+          "loss": 49.26199999999992,
+          "max_loss": 49.26199999999992,
+          "min_loss": 49.26199999999992,
+          "transition_samples": 10344.625
+        },
+        "signed": {
+          "action_seconds": 0.1035438511025859,
+          "analytic_terminal_calls": 0.0,
+          "decisions": 10.0,
+          "elapsed": 52.7122291666666,
+          "expanded_nodes": 149.375,
+          "loss": 83.08722916666663,
+          "max_loss": 83.08722916666663,
+          "min_loss": 83.08722916666663,
+          "transition_samples": 10350.0
+        }
+      }
+    }
+  },
+  "test_records_sha256": "e6880dd9f062e561e53469a305edb4ade374122c3ef26e3fe3b1a1dbb62cadb5"
+}

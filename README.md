@@ -1,4 +1,12 @@
-# Looking before the cargo arrives
+# Which world facts must a robot resolve before it moves?
+
+A robot can keep the contents of a delivery unresolved while moving to obtain a valid receipt. A second kind of information can also stay unresolved: historical records about which views work for which deliveries. The controller reads enough to prove that every admissible completion permits the same next motion, then revisits its model after receiving an actual observation.
+
+* **Two-storey quadruped simulation.** On 96 held-out Go2 jobs the controller opened one of four historical records before moving. It opened a second record only on the 48 blocked views and obtained all 96 qualified receipts. Motion and images matched full-model execution, including all 48 less probable cargoes. When either a side camera or a physical gate test was available, buying both only on the blocked branch increased qualified receipts from 120 to 180 of 240, at a cost of 13.56 additional simulated seconds per job.
+* **Two real robot archives.** In 2,904 ANYmal D sensing bookings, correlated historical measurements saved checks but did not change the realized booking compared with either the complete model or an uncertified midpoint. On 479 OpenLORIS station choices with some historical measurements permanently missing, 444 choices had the same prescribed tie-broken action under every completion; 35 required a fallback, including 19 for which plausible completions strictly preferred different stations. The station analysis replays a known recorded itinerary.
+* **Reproduce.** Start with the numerical and raw-data commands in the [reproduction guide](UNFINISHED_WORLD_MODEL.md), [two-inspection certificate](DOOR_RECEIPT_AUDIT.md), and [versioned v6 native archives](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v6.0.0). The [Chinese overview](README.zh-CN.md) describes the same comparisons.
+
+## Looking before the cargo arrives
 
 [中文说明](README.zh-CN.md) · [Versioned v5 code and native simulation archives](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v5.0.0)
 

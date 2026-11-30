@@ -1,0 +1,62 @@
+{
+  "logged-receipt-full-native-v1.zip": {
+    "bytes": 47248302,
+    "index_range": [
+      0,
+      95
+    ],
+    "parts": 3552,
+    "sha256": "265879777f42bb985651c1808032c6e89737daec8c4dfb09685616da11a2039f",
+    "split": "full"
+  },
+  "logged-receipt-logged-native-v1.zip": {
+    "bytes": 49675836,
+    "index_range": [
+      0,
+      575
+    ],
+    "parts": 3609,
+    "sha256": "779ddac070908f9a52cdf6c1e04a4bd5692fdad741b6b53e429e6f0c4367e038",
+    "split": "logged"
+  },
+  "logged-receipt-test-1-native-v1.zip": {
+    "bytes": 85718794,
+    "index_range": [
+      0,
+      35
+    ],
+    "parts": 6336,
+    "sha256": "0010f0c1addc7a072a5a012708240dc6859891854eb6ca984591c14c33e5a25d",
+    "split": "test"
+  },
+  "logged-receipt-test-2-native-v1.zip": {
+    "bytes": 85708632,
+    "index_range": [
+      36,
+      71
+    ],
+    "parts": 6336,
+    "sha256": "52796f4b4021b3fe50206721bedda7704bec5cc95b060f25f47803b5be882698",
+    "split": "test"
+  },
+  "logged-receipt-test-3-native-v1.zip": {
+    "bytes": 85821154,
+    "index_range": [
+      72,
+      107
+    ],
+    "parts": 6336,
+    "sha256": "3424617429f87744daee22ea88ca93c3d9cc0dbe8bcd85cae4a08f29ff2748e2",
+    "split": "test"
+  },
+  "logged-receipt-test-4-native-v1.zip": {
+    "bytes": 85515019,
+    "index_range": [
+      108,
+      143
+    ],
+    "parts": 6336,
+    "sha256": "b4c643e534aa06dcfe4bce260ad5d44925fa9a466927d846547a7cf01bc7bb1c",
+    "split": "test"
+  }
+}

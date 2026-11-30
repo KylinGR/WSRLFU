@@ -1,0 +1,65 @@
+[
+  {
+    "name": "dual-inspection-fit-01-06.zip",
+    "sha256": "5c945d378e00035f33a6e357871086fd38bcbce33f301772485fc5988859cb72",
+    "bytes": 56798618,
+    "files": 3560,
+    "episodes": 720
+  },
+  {
+    "name": "dual-inspection-fit-07-12.zip",
+    "sha256": "a189e7d1215d7f45100980809a716bbe1e5a818c7f0f36aac98d4c00b91a8520",
+    "bytes": 57101255,
+    "files": 3560,
+    "episodes": 720
+  },
+  {
+    "name": "dual-inspection-test-01-06.zip",
+    "sha256": "1a5b0ca56ff9263446e8bc1af6f02cf79799da0ead8fd7a0f890b89b67a83e47",
+    "bytes": 59304740,
+    "files": 3632,
+    "episodes": 720
+  },
+  {
+    "name": "dual-inspection-test-07-12.zip",
+    "sha256": "57ff4c609524d37042b6378182a7c73534246c9fa3a41dfcdef6c2032876addc",
+    "bytes": 56495116,
+    "files": 3552,
+    "episodes": 720
+  },
+  {
+    "name": "dual-inspection-test-13-18.zip",
+    "sha256": "94938881caa21d34e3df04610103325257bb10ad114087c376a95a281fd93093",
+    "bytes": 54737994,
+    "files": 3496,
+    "episodes": 720
+  },
+  {
+    "name": "dual-inspection-test-19-24.zip",
+    "sha256": "f1cf0284767342465a16e82b2b72a15d83b82dd9543886573139c1eab24849fb",
+    "bytes": 58516208,
+    "files": 3616,
+    "episodes": 720
+  },
+  {
+    "name": "dual-inspection-test-25-30.zip",
+    "sha256": "1990edc53088cc673df354cba7e9e203a97d5fc27d9da7df1d3772cccde3c160",
+    "bytes": 59045111,
+    "files": 3632,
+    "episodes": 720
+  },
+  {
+    "name": "dual-inspection-online-01-15.zip",
+    "sha256": "77f44ff2110b319279ac97c5815f472b8c3d1b489096b944dd9b81112d3b0678",
+    "bytes": 20806897,
+    "files": 1350,
+    "episodes": 240
+  },
+  {
+    "name": "dual-inspection-online-16-30.zip",
+    "sha256": "b235a22567cecbc9503493bb71f513960876b93e3270c4ad02503417571004fb",
+    "bytes": 20793070,
+    "files": 1350,
+    "episodes": 240
+  }
+]
