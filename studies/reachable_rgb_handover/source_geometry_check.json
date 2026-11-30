@@ -1,0 +1,14 @@
+{
+  "linked_private_measurement_sha256": {
+    "calibration_values.jsonl": "3eb4de6a0e62266e5116442b02f537bd48a03cd04be33f6c3018b1a33ea7e0ab",
+    "test_values.jsonl": "d21667087d1940218d654f3ae1f84c14dbbc69ee408c778d5df9a93bb420e622"
+  },
+  "source_overlap": {
+    "counts": {
+      "actual_proposals": 2271,
+      "frame_class_labels_and_iou_flags": 6813,
+      "matching_proposals": 450
+    },
+    "max_abs_iou_difference": 9.319863236711967e-08
+  }
+}

@@ -1,0 +1,4549 @@
+{
+  "entropy": "963496210029073987507135127937225134426854185123",
+  "calibration": [
+    {
+      "video_id": "44796310",
+      "visit_id": "464803",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430111",
+      "visit_id": "470819",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126446",
+      "visit_id": "382634",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828368",
+      "visit_id": "437534",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47669925",
+      "visit_id": "481670",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43895884",
+      "visit_id": "437739",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445513",
+      "visit_id": "421775",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334585",
+      "visit_id": "468106",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41048242",
+      "visit_id": "381542",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261289",
+      "visit_id": "466967",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895465",
+      "visit_id": "478021",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899849",
+      "visit_id": "435671",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332931",
+      "visit_id": "469219",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358729",
+      "visit_id": "464758",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334131",
+      "visit_id": "469835",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41125272",
+      "visit_id": "382108",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896074",
+      "visit_id": "438028",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018809",
+      "visit_id": "483952",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331915",
+      "visit_id": "470839",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796198",
+      "visit_id": "464753",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430692",
+      "visit_id": "472310",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018591",
+      "visit_id": "483588",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897547",
+      "visit_id": "422842",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41125543",
+      "visit_id": "382435",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41254815",
+      "visit_id": "383973",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898007",
+      "visit_id": "423311",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895830",
+      "visit_id": "482618",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261039",
+      "visit_id": "466374",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896527",
+      "visit_id": "438458",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796751",
+      "visit_id": "466234",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899768",
+      "visit_id": "435369",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670011",
+      "visit_id": "482102",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899214",
+      "visit_id": "435325",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332417",
+      "visit_id": "472030",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430184",
+      "visit_id": "471000",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828311",
+      "visit_id": "437430",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332991",
+      "visit_id": "469458",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899031",
+      "visit_id": "434640",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334471",
+      "visit_id": "468110",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332708",
+      "visit_id": "469267",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896517",
+      "visit_id": "438459",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331380",
+      "visit_id": "470500",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899600",
+      "visit_id": "435715",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828442",
+      "visit_id": "437521",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895837",
+      "visit_id": "482616",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018024",
+      "visit_id": "482849",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018295",
+      "visit_id": "483088",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445843",
+      "visit_id": "422029",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018900",
+      "visit_id": "483939",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896386",
+      "visit_id": "438426",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444711",
+      "visit_id": "421010",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897479",
+      "visit_id": "423442",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41007603",
+      "visit_id": "380024",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796366",
+      "visit_id": "464795",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41048181",
+      "visit_id": "381533",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430840",
+      "visit_id": "469615",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446050",
+      "visit_id": "422535",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204901",
+      "visit_id": "478028",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796291",
+      "visit_id": "464745",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333003",
+      "visit_id": "469436",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333827",
+      "visit_id": "468074",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896411",
+      "visit_id": "438370",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204390",
+      "visit_id": "471172",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332766",
+      "visit_id": "469264",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334161",
+      "visit_id": "470138",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899325",
+      "visit_id": "434878",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48017956",
+      "visit_id": "482883",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899003",
+      "visit_id": "434653",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204783",
+      "visit_id": "472473",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41048095",
+      "visit_id": "381452",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334768",
+      "visit_id": "481801",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796576",
+      "visit_id": "466162",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899970",
+      "visit_id": "435664",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444907",
+      "visit_id": "421256",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358661",
+      "visit_id": "464233",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126394",
+      "visit_id": "382301",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358268",
+      "visit_id": "438801",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41007590",
+      "visit_id": "380030",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899922",
+      "visit_id": "435673",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333767",
+      "visit_id": "468078",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261331",
+      "visit_id": "467253",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828517",
+      "visit_id": "437686",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159669",
+      "visit_id": "382434",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261169",
+      "visit_id": "466637",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430077",
+      "visit_id": "470883",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896589",
+      "visit_id": "438456",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331140",
+      "visit_id": "470329",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45663206",
+      "visit_id": "469254",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331479",
+      "visit_id": "470501",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018634",
+      "visit_id": "483591",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126798",
+      "visit_id": "383362",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334557",
+      "visit_id": "468108",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333244",
+      "visit_id": "467160",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331002",
+      "visit_id": "470341",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331174",
+      "visit_id": "471419",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898045",
+      "visit_id": "423800",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332306",
+      "visit_id": "471680",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670028",
+      "visit_id": "482231",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41291642",
+      "visit_id": "402848",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018853",
+      "visit_id": "483974",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159693",
+      "visit_id": "382105",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430230",
+      "visit_id": "471025",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333479",
+      "visit_id": "467128",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41098176",
+      "visit_id": "382116",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333562",
+      "visit_id": "469650",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333673",
+      "visit_id": "469608",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332592",
+      "visit_id": "472626",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41127059",
+      "visit_id": "383240",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41125124",
+      "visit_id": "382456",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159449",
+      "visit_id": "381628",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430896",
+      "visit_id": "469749",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796596",
+      "visit_id": "466159",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828593",
+      "visit_id": "437756",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796298",
+      "visit_id": "464805",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018471",
+      "visit_id": "483315",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332107",
+      "visit_id": "471032",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204863",
+      "visit_id": "478020",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332554",
+      "visit_id": "472640",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41127100",
+      "visit_id": "383234",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333649",
+      "visit_id": "469647",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899220",
+      "visit_id": "435324",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430154",
+      "visit_id": "471031",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331027",
+      "visit_id": "470363",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828564",
+      "visit_id": "437764",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159772",
+      "visit_id": "382318",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204398",
+      "visit_id": "471160",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896205",
+      "visit_id": "438112",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358645",
+      "visit_id": "464761",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333494",
+      "visit_id": "467119",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670002",
+      "visit_id": "482104",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334540",
+      "visit_id": "468115",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897409",
+      "visit_id": "423474",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429821",
+      "visit_id": "471382",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828253",
+      "visit_id": "437427",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358368",
+      "visit_id": "438965",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828324",
+      "visit_id": "437424",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159653",
+      "visit_id": "382440",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018704",
+      "visit_id": "483605",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897931",
+      "visit_id": "423792",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47669881",
+      "visit_id": "481508",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796190",
+      "visit_id": "464755",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446485",
+      "visit_id": "422522",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018461",
+      "visit_id": "483316",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159825",
+      "visit_id": "382610",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159621",
+      "visit_id": "382103",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115136",
+      "visit_id": "469617",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445432",
+      "visit_id": "421391",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334891",
+      "visit_id": "481781",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430401",
+      "visit_id": "471157",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332950",
+      "visit_id": "469216",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45663250",
+      "visit_id": "469260",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018872",
+      "visit_id": "483945",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126575",
+      "visit_id": "382973",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430974",
+      "visit_id": "469792",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358419",
+      "visit_id": "455339",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898792",
+      "visit_id": "434694",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896326",
+      "visit_id": "438377",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333060",
+      "visit_id": "469446",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828404",
+      "visit_id": "437530",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126683",
+      "visit_id": "382638",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159493",
+      "visit_id": "381612",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358173",
+      "visit_id": "438775",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358380",
+      "visit_id": "442394",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445044",
+      "visit_id": "421659",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896009",
+      "visit_id": "438030",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204674",
+      "visit_id": "472045",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41125231",
+      "visit_id": "382112",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332146",
+      "visit_id": "471182",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358167",
+      "visit_id": "438779",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897913",
+      "visit_id": "423259",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332606",
+      "visit_id": "472619",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796492",
+      "visit_id": "464979",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445007",
+      "visit_id": "421770",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895259",
+      "visit_id": "472026",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458283",
+      "visit_id": "483249",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018068",
+      "visit_id": "483107",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430130",
+      "visit_id": "470814",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333760",
+      "visit_id": "467292",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670233",
+      "visit_id": "482763",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332320",
+      "visit_id": "471648",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429688",
+      "visit_id": "470315",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899353",
+      "visit_id": "434908",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126514",
+      "visit_id": "382978",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899886",
+      "visit_id": "435653",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331128",
+      "visit_id": "470359",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899567",
+      "visit_id": "435346",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41254548",
+      "visit_id": "383722",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649425",
+      "visit_id": "436996",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896332",
+      "visit_id": "438376",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898135",
+      "visit_id": "423978",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41124839",
+      "visit_id": "382141",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895866",
+      "visit_id": "482619",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159703",
+      "visit_id": "382312",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796245",
+      "visit_id": "464747",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430327",
+      "visit_id": "471002",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333882",
+      "visit_id": "467346",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899950",
+      "visit_id": "435663",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331362",
+      "visit_id": "470536",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334226",
+      "visit_id": "470123",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126968",
+      "visit_id": "383242",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670186",
+      "visit_id": "482769",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896429",
+      "visit_id": "438367",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896133",
+      "visit_id": "438119",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429650",
+      "visit_id": "470340",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333134",
+      "visit_id": "469461",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445935",
+      "visit_id": "422539",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828167",
+      "visit_id": "437445",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897875",
+      "visit_id": "423310",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895903",
+      "visit_id": "482591",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897712",
+      "visit_id": "423337",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115195",
+      "visit_id": "469600",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331520",
+      "visit_id": "470551",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41127001",
+      "visit_id": "383217",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331880",
+      "visit_id": "470886",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898587",
+      "visit_id": "434695",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899137",
+      "visit_id": "434955",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204437",
+      "visit_id": "471177",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42923225",
+      "visit_id": "435654",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429962",
+      "visit_id": "471394",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018412",
+      "visit_id": "483296",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43895994",
+      "visit_id": "437980",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333165",
+      "visit_id": "469447",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670134",
+      "visit_id": "482294",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358471",
+      "visit_id": "455342",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332939",
+      "visit_id": "469217",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796227",
+      "visit_id": "464750",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895796",
+      "visit_id": "482326",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897735",
+      "visit_id": "423312",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445684",
+      "visit_id": "422155",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445771",
+      "visit_id": "421658",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333523",
+      "visit_id": "467159",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896232",
+      "visit_id": "438103",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458440",
+      "visit_id": "483938",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429957",
+      "visit_id": "471395",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445918",
+      "visit_id": "422569",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430724",
+      "visit_id": "472630",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126705",
+      "visit_id": "382633",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899433",
+      "visit_id": "434872",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898097",
+      "visit_id": "423605",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897756",
+      "visit_id": "423747",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430410",
+      "visit_id": "471156",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115504",
+      "visit_id": "470523",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458513",
+      "visit_id": "484161",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333159",
+      "visit_id": "469452",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334152",
+      "visit_id": "469804",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429752",
+      "visit_id": "471429",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898984",
+      "visit_id": "434965",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898052",
+      "visit_id": "423791",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45663064",
+      "visit_id": "468775",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458784",
+      "visit_id": "484699",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261381",
+      "visit_id": "466869",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446561",
+      "visit_id": "422399",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430313",
+      "visit_id": "471041",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895668",
+      "visit_id": "482132",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126689",
+      "visit_id": "382637",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332397",
+      "visit_id": "472078",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332437",
+      "visit_id": "472341",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444875",
+      "visit_id": "421002",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159381",
+      "visit_id": "381625",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018089",
+      "visit_id": "483087",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429728",
+      "visit_id": "471369",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41254954",
+      "visit_id": "383837",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430585",
+      "visit_id": "472071",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331525",
+      "visit_id": "470544",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358553",
+      "visit_id": "460405",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018098",
+      "visit_id": "483101",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899202",
+      "visit_id": "435330",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898903",
+      "visit_id": "434651",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41069165",
+      "visit_id": "381811",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126533",
+      "visit_id": "382969",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204474",
+      "visit_id": "471146",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897925",
+      "visit_id": "423801",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334000",
+      "visit_id": "467297",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430441",
+      "visit_id": "471192",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334761",
+      "visit_id": "481806",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430287",
+      "visit_id": "470980",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898374",
+      "visit_id": "423979",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332093",
+      "visit_id": "471101",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48017892",
+      "visit_id": "482863",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41249063",
+      "visit_id": "385660",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115574",
+      "visit_id": "470944",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429787",
+      "visit_id": "471389",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796721",
+      "visit_id": "466242",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018531",
+      "visit_id": "483328",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899177",
+      "visit_id": "434892",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018721",
+      "visit_id": "483602",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898622",
+      "visit_id": "434696",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018883",
+      "visit_id": "483943",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828572",
+      "visit_id": "437761",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897973",
+      "visit_id": "423322",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444706",
+      "visit_id": "421013",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670039",
+      "visit_id": "482230",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896252",
+      "visit_id": "438101",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126869",
+      "visit_id": "382852",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898979",
+      "visit_id": "434970",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333110",
+      "visit_id": "469473",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446444",
+      "visit_id": "422570",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204920",
+      "visit_id": "478018",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899247",
+      "visit_id": "434906",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895951",
+      "visit_id": "482621",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333125",
+      "visit_id": "469424",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431186",
+      "visit_id": "481762",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334713",
+      "visit_id": "481511",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458610",
+      "visit_id": "484262",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796392",
+      "visit_id": "464790",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430850",
+      "visit_id": "469609",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261397",
+      "visit_id": "466832",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649714",
+      "visit_id": "437221",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261087",
+      "visit_id": "466656",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897455",
+      "visit_id": "422862",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358111",
+      "visit_id": "438778",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41048103",
+      "visit_id": "381449",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895472",
+      "visit_id": "478017",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431031",
+      "visit_id": "470110",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41418138",
+      "visit_id": "416418",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895662",
+      "visit_id": "482134",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334879",
+      "visit_id": "481786",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899515",
+      "visit_id": "435367",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331931",
+      "visit_id": "470891",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895623",
+      "visit_id": "482323",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897840",
+      "visit_id": "423321",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445896",
+      "visit_id": "422589",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204761",
+      "visit_id": "472475",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332401",
+      "visit_id": "472042",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261323",
+      "visit_id": "466828",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45662951",
+      "visit_id": "468650",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358257",
+      "visit_id": "438802",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331409",
+      "visit_id": "470494",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444719",
+      "visit_id": "421005",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445498",
+      "visit_id": "421853",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261294",
+      "visit_id": "466965",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895789",
+      "visit_id": "482339",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332635",
+      "visit_id": "472580",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45663330",
+      "visit_id": "469403",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45662996",
+      "visit_id": "468779",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458203",
+      "visit_id": "483075",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331536",
+      "visit_id": "466908",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159865",
+      "visit_id": "382620",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333753",
+      "visit_id": "467298",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895593",
+      "visit_id": "482298",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47669911",
+      "visit_id": "481477",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331938",
+      "visit_id": "470868",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796744",
+      "visit_id": "466238",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332083",
+      "visit_id": "471106",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333974",
+      "visit_id": "467337",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446068",
+      "visit_id": "422521",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898191",
+      "visit_id": "426247",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115300",
+      "visit_id": "470046",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018399",
+      "visit_id": "483298",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261689",
+      "visit_id": "468410",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445055",
+      "visit_id": "421656",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444501",
+      "visit_id": "421065",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431138",
+      "visit_id": "481495",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333351",
+      "visit_id": "467180",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261343",
+      "visit_id": "466896",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261265",
+      "visit_id": "466739",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895520",
+      "visit_id": "482115",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261499",
+      "visit_id": "467102",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444924",
+      "visit_id": "421393",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431120",
+      "visit_id": "481524",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334194",
+      "visit_id": "470111",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899065",
+      "visit_id": "434623",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334005",
+      "visit_id": "467296",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41165735",
+      "visit_id": "385414",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431090",
+      "visit_id": "468283",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895448",
+      "visit_id": "478025",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018276",
+      "visit_id": "483103",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45663258",
+      "visit_id": "469238",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48017814",
+      "visit_id": "482603",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45662796",
+      "visit_id": "468509",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897607",
+      "visit_id": "422376",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895910",
+      "visit_id": "482587",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458503",
+      "visit_id": "483935",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48017984",
+      "visit_id": "482876",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018331",
+      "visit_id": "483304",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895609",
+      "visit_id": "482330",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115415",
+      "visit_id": "470445",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42447258",
+      "visit_id": "422389",
+      "sky_direction": "Left",
+      "fold": "Training"
+    }
+  ],
+  "test": [
+    {
+      "video_id": "41048085",
+      "visit_id": "381454",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331084",
+      "visit_id": "470297",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333370",
+      "visit_id": "467166",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331390",
+      "visit_id": "470499",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430140",
+      "visit_id": "470812",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126589",
+      "visit_id": "382968",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358599",
+      "visit_id": "464241",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204421",
+      "visit_id": "471306",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429844",
+      "visit_id": "471431",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126944",
+      "visit_id": "383232",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126859",
+      "visit_id": "382853",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204522",
+      "visit_id": "471655",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43895947",
+      "visit_id": "437833",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898751",
+      "visit_id": "426150",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45260946",
+      "visit_id": "466176",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828421",
+      "visit_id": "437528",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649609",
+      "visit_id": "437167",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41254564",
+      "visit_id": "383721",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332452",
+      "visit_id": "472317",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331560",
+      "visit_id": "466876",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429833",
+      "visit_id": "471368",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261644",
+      "visit_id": "468402",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358474",
+      "visit_id": "455338",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899642",
+      "visit_id": "435731",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41098106",
+      "visit_id": "381874",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261533",
+      "visit_id": "467334",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331891",
+      "visit_id": "470871",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41007613",
+      "visit_id": "380022",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895184",
+      "visit_id": "471687",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444750",
+      "visit_id": "421259",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458561",
+      "visit_id": "484269",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430637",
+      "visit_id": "472353",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446468",
+      "visit_id": "422523",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796379",
+      "visit_id": "464792",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334028",
+      "visit_id": "469832",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126901",
+      "visit_id": "382843",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649647",
+      "visit_id": "437253",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115316",
+      "visit_id": "470334",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896089",
+      "visit_id": "438122",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261252",
+      "visit_id": "466750",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47669960",
+      "visit_id": "482120",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895197",
+      "visit_id": "471672",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331240",
+      "visit_id": "471374",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43895920",
+      "visit_id": "437829",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899312",
+      "visit_id": "435326",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897829",
+      "visit_id": "423327",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445462",
+      "visit_id": "421382",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431113",
+      "visit_id": "481526",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898972",
+      "visit_id": "434978",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018778",
+      "visit_id": "483987",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334609",
+      "visit_id": "481529",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018894",
+      "visit_id": "483941",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895233",
+      "visit_id": "472058",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018211",
+      "visit_id": "483098",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897960",
+      "visit_id": "423324",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332204",
+      "visit_id": "471145",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334791",
+      "visit_id": "481772",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204589",
+      "visit_id": "471656",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261725",
+      "visit_id": "468380",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334809",
+      "visit_id": "481770",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828231",
+      "visit_id": "437448",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358234",
+      "visit_id": "438795",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333636",
+      "visit_id": "469654",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334565",
+      "visit_id": "468104",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333847",
+      "visit_id": "467367",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333659",
+      "visit_id": "469616",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334628",
+      "visit_id": "481523",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126498",
+      "visit_id": "382982",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446023",
+      "visit_id": "422007",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45662874",
+      "visit_id": "468496",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332598",
+      "visit_id": "472621",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896418",
+      "visit_id": "438369",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332777",
+      "visit_id": "469256",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896031",
+      "visit_id": "437985",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670122",
+      "visit_id": "482474",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41125303",
+      "visit_id": "382107",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897633",
+      "visit_id": "422354",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458639",
+      "visit_id": "484452",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445597",
+      "visit_id": "421602",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445611",
+      "visit_id": "422214",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018712",
+      "visit_id": "483603",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899532",
+      "visit_id": "435364",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430199",
+      "visit_id": "470996",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41125972",
+      "visit_id": "382699",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430269",
+      "visit_id": "470985",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898711",
+      "visit_id": "426131",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898765",
+      "visit_id": "426143",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431148",
+      "visit_id": "481490",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828391",
+      "visit_id": "437709",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334345",
+      "visit_id": "468099",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446078",
+      "visit_id": "421948",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896477",
+      "visit_id": "438425",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204494",
+      "visit_id": "471304",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334420",
+      "visit_id": "468090",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458260",
+      "visit_id": "483084",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899185",
+      "visit_id": "434888",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "40958737",
+      "visit_id": "379801",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334167",
+      "visit_id": "470130",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018405",
+      "visit_id": "483297",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261357",
+      "visit_id": "466879",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261203",
+      "visit_id": "466741",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899814",
+      "visit_id": "435734",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430688",
+      "visit_id": "472314",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126383",
+      "visit_id": "382303",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331815",
+      "visit_id": "470866",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896177",
+      "visit_id": "438118",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332462",
+      "visit_id": "472309",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445999",
+      "visit_id": "422010",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331771",
+      "visit_id": "466831",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018600",
+      "visit_id": "483623",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445149",
+      "visit_id": "420678",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430385",
+      "visit_id": "471163",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358118",
+      "visit_id": "438777",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204377",
+      "visit_id": "471100",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333117",
+      "visit_id": "469429",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895635",
+      "visit_id": "482322",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331158",
+      "visit_id": "470310",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41254682",
+      "visit_id": "383988",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898653",
+      "visit_id": "426157",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332384",
+      "visit_id": "472092",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331589",
+      "visit_id": "466841",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332115",
+      "visit_id": "471027",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332412",
+      "visit_id": "472034",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898458",
+      "visit_id": "426166",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45260952",
+      "visit_id": "466437",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204876",
+      "visit_id": "478016",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898756",
+      "visit_id": "426146",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115394",
+      "visit_id": "470293",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018312",
+      "visit_id": "483322",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898242",
+      "visit_id": "426253",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670105",
+      "visit_id": "482484",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41098062",
+      "visit_id": "381878",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670064",
+      "visit_id": "482315",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333873",
+      "visit_id": "467350",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332458",
+      "visit_id": "472313",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "40777069",
+      "visit_id": "369708",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41069115",
+      "visit_id": "381736",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331281",
+      "visit_id": "468282",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445177",
+      "visit_id": "420688",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47330995",
+      "visit_id": "470350",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898616",
+      "visit_id": "426133",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332563",
+      "visit_id": "472632",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899448",
+      "visit_id": "435329",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896263",
+      "visit_id": "438375",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261556",
+      "visit_id": "467324",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898571",
+      "visit_id": "434700",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458251",
+      "visit_id": "483244",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115177",
+      "visit_id": "469627",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334883",
+      "visit_id": "481783",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334318",
+      "visit_id": "468138",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261600",
+      "visit_id": "467330",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445590",
+      "visit_id": "421628",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670150",
+      "visit_id": "482293",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430818",
+      "visit_id": "469632",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204304",
+      "visit_id": "471103",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204408",
+      "visit_id": "471307",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332748",
+      "visit_id": "469278",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115156",
+      "visit_id": "469603",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115445",
+      "visit_id": "470515",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458297",
+      "visit_id": "483245",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334698",
+      "visit_id": "481534",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334616",
+      "visit_id": "481525",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334079",
+      "visit_id": "469819",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "40958756",
+      "visit_id": "379877",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333174",
+      "visit_id": "469443",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895818",
+      "visit_id": "482295",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430715",
+      "visit_id": "472631",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45662960",
+      "visit_id": "468649",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41098191",
+      "visit_id": "382113",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896379",
+      "visit_id": "438361",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899162",
+      "visit_id": "434903",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41048264",
+      "visit_id": "381650",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204816",
+      "visit_id": "472306",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115216",
+      "visit_id": "469807",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261675",
+      "visit_id": "468477",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331606",
+      "visit_id": "466835",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444695",
+      "visit_id": "421016",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261228",
+      "visit_id": "466717",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445633",
+      "visit_id": "421657",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204291",
+      "visit_id": "470975",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204736",
+      "visit_id": "472312",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649463",
+      "visit_id": "437134",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126757",
+      "visit_id": "382832",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333838",
+      "visit_id": "468071",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018426",
+      "visit_id": "483295",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897771",
+      "visit_id": "423335",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331899",
+      "visit_id": "470864",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444997",
+      "visit_id": "421772",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897738",
+      "visit_id": "423309",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358302",
+      "visit_id": "438963",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445445",
+      "visit_id": "421386",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796585",
+      "visit_id": "466160",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430294",
+      "visit_id": "470978",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334850",
+      "visit_id": "481802",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42447329",
+      "visit_id": "422377",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895614",
+      "visit_id": "482327",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649681",
+      "visit_id": "437159",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018508",
+      "visit_id": "483286",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445902",
+      "visit_id": "422149",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898407",
+      "visit_id": "423956",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41125451",
+      "visit_id": "382441",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41254925",
+      "visit_id": "383829",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261486",
+      "visit_id": "467105",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334057",
+      "visit_id": "469830",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444477",
+      "visit_id": "421069",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115362",
+      "visit_id": "470325",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895500",
+      "visit_id": "482124",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796691",
+      "visit_id": "466235",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897951",
+      "visit_id": "423305",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42447205",
+      "visit_id": "423070",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126305",
+      "visit_id": "382313",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018443",
+      "visit_id": "483324",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649634",
+      "visit_id": "437154",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670356",
+      "visit_id": "482977",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899270",
+      "visit_id": "434901",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444892",
+      "visit_id": "421260",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45662847",
+      "visit_id": "468514",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45260890",
+      "visit_id": "466433",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159850",
+      "visit_id": "382623",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126330",
+      "visit_id": "382307",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018833",
+      "visit_id": "483984",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899559",
+      "visit_id": "435345",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261158",
+      "visit_id": "466644",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899071",
+      "visit_id": "434975",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431166",
+      "visit_id": "481482",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358426",
+      "visit_id": "455337",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358207",
+      "visit_id": "438803",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115336",
+      "visit_id": "470313",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204888",
+      "visit_id": "472595",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458766",
+      "visit_id": "484724",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115621",
+      "visit_id": "470804",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333043",
+      "visit_id": "469460",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41069074",
+      "visit_id": "381615",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649763",
+      "visit_id": "437294",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43895977",
+      "visit_id": "437984",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430519",
+      "visit_id": "471676",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649688",
+      "visit_id": "437157",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333324",
+      "visit_id": "467109",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444859",
+      "visit_id": "421009",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445584",
+      "visit_id": "421644",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332481",
+      "visit_id": "472334",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649391",
+      "visit_id": "437126",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895221",
+      "visit_id": "472065",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159871",
+      "visit_id": "382975",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430747",
+      "visit_id": "472620",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334147",
+      "visit_id": "469810",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358341",
+      "visit_id": "438968",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333890",
+      "visit_id": "467341",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899574",
+      "visit_id": "435341",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444512",
+      "visit_id": "421063",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895967",
+      "visit_id": "482610",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430780",
+      "visit_id": "472578",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649484",
+      "visit_id": "437125",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45260999",
+      "visit_id": "466539",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332795",
+      "visit_id": "469226",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429720",
+      "visit_id": "471376",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115227",
+      "visit_id": "469800",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41048249",
+      "visit_id": "381652",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44796279",
+      "visit_id": "464754",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899358",
+      "visit_id": "434907",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430428",
+      "visit_id": "471200",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45663376",
+      "visit_id": "469434",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899287",
+      "visit_id": "435327",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333692",
+      "visit_id": "468215",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018514",
+      "visit_id": "483413",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458366",
+      "visit_id": "483606",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458569",
+      "visit_id": "484249",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458307",
+      "visit_id": "483613",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670182",
+      "visit_id": "482470",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115256",
+      "visit_id": "470039",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334694",
+      "visit_id": "481542",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898109",
+      "visit_id": "423613",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445864",
+      "visit_id": "422023",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429773",
+      "visit_id": "471411",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331105",
+      "visit_id": "470295",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898681",
+      "visit_id": "426145",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41097985",
+      "visit_id": "382152",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828272",
+      "visit_id": "437546",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41125638",
+      "visit_id": "382429",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018492",
+      "visit_id": "483288",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334311",
+      "visit_id": "468144",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358564",
+      "visit_id": "464242",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332469",
+      "visit_id": "472303",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41007582",
+      "visit_id": "380031",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333360",
+      "visit_id": "467173",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42447221",
+      "visit_id": "423511",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41069080",
+      "visit_id": "381614",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48017969",
+      "visit_id": "482881",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333206",
+      "visit_id": "469411",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126359",
+      "visit_id": "382304",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126466",
+      "visit_id": "382628",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48017887",
+      "visit_id": "482866",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898358",
+      "visit_id": "423943",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332622",
+      "visit_id": "472591",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41124891",
+      "visit_id": "382140",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895301",
+      "visit_id": "472347",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332758",
+      "visit_id": "469268",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430067",
+      "visit_id": "470807",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431046",
+      "visit_id": "470106",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43895895",
+      "visit_id": "437736",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670074",
+      "visit_id": "482306",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446105",
+      "visit_id": "422566",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895712",
+      "visit_id": "482101",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126742",
+      "visit_id": "382835",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895206",
+      "visit_id": "471664",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430832",
+      "visit_id": "469618",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41069161",
+      "visit_id": "381813",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895895",
+      "visit_id": "482592",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828463",
+      "visit_id": "437711",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45662884",
+      "visit_id": "468603",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445060",
+      "visit_id": "421652",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649409",
+      "visit_id": "436997",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898501",
+      "visit_id": "434689",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331508",
+      "visit_id": "470488",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670340",
+      "visit_id": "482984",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334205",
+      "visit_id": "470136",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899529",
+      "visit_id": "435358",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430732",
+      "visit_id": "472625",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897722",
+      "visit_id": "423325",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429692",
+      "visit_id": "470314",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898668",
+      "visit_id": "426151",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "44358620",
+      "visit_id": "464236",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45663051",
+      "visit_id": "468781",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334050",
+      "visit_id": "469837",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332243",
+      "visit_id": "471649",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "45261569",
+      "visit_id": "467312",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331598",
+      "visit_id": "466837",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444822",
+      "visit_id": "421255",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333224",
+      "visit_id": "469406",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444579",
+      "visit_id": "421062",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42899126",
+      "visit_id": "434959",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334325",
+      "visit_id": "468135",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429758",
+      "visit_id": "471422",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126554",
+      "visit_id": "382962",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430767",
+      "visit_id": "472584",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898677",
+      "visit_id": "426149",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43649660",
+      "visit_id": "437252",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47332644",
+      "visit_id": "472576",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41127025",
+      "visit_id": "383216",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331258",
+      "visit_id": "471370",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43896538",
+      "visit_id": "438419",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430392",
+      "visit_id": "471162",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898959",
+      "visit_id": "434625",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "40777063",
+      "visit_id": "369709",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430220",
+      "visit_id": "471028",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41048159",
+      "visit_id": "381435",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47429952",
+      "visit_id": "471399",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458452",
+      "visit_id": "484164",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018817",
+      "visit_id": "483950",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828262",
+      "visit_id": "437423",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331431",
+      "visit_id": "470547",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126453",
+      "visit_id": "382630",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895328",
+      "visit_id": "472333",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47331795",
+      "visit_id": "467254",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47670171",
+      "visit_id": "482489",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47204658",
+      "visit_id": "472055",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47895702",
+      "visit_id": "482105",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42897868",
+      "visit_id": "423315",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333463",
+      "visit_id": "467138",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334039",
+      "visit_id": "469806",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41159762",
+      "visit_id": "382322",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334966",
+      "visit_id": "482097",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41048120",
+      "visit_id": "381440",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42444793",
+      "visit_id": "421012",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48018107",
+      "visit_id": "483099",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334843",
+      "visit_id": "481804",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47333568",
+      "visit_id": "469644",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47115126",
+      "visit_id": "469635",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42445128",
+      "visit_id": "420687",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47430554",
+      "visit_id": "471666",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41098158",
+      "visit_id": "382145",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "43828456",
+      "visit_id": "437520",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42446450",
+      "visit_id": "422543",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "42898448",
+      "visit_id": "426262",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47669980",
+      "visit_id": "482090",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "41126521",
+      "visit_id": "382971",
+      "sky_direction": "Up",
+      "fold": "Training"
+    },
+    {
+      "video_id": "48458633",
+      "visit_id": "484455",
+      "sky_direction": "Down",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47334354",
+      "visit_id": "468094",
+      "sky_direction": "Left",
+      "fold": "Training"
+    },
+    {
+      "video_id": "47431072",
+      "visit_id": "468296",
+      "sky_direction": "Left",
+      "fold": "Training"
+    }
+  ]
+}

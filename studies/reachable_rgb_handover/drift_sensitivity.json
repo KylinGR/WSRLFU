@@ -1,0 +1,29 @@
+{
+  "registered_clean": {
+    "changed_calibration_visits": 0,
+    "changed_test_visits": 0,
+    "guarded_rank": 369,
+    "observed_unchanged_data_cutoff": 950,
+    "intact_supported": 882,
+    "intact_bad_visits": 13,
+    "intact_published": 910
+  },
+  "one_each": {
+    "changed_calibration_visits": 1,
+    "changed_test_visits": 1,
+    "guarded_rank": 371,
+    "observed_unchanged_data_cutoff": 966,
+    "intact_supported": 704,
+    "intact_bad_visits": 8,
+    "intact_published": 720
+  },
+  "about_one_percent": {
+    "changed_calibration_visits": 3,
+    "changed_test_visits": 4,
+    "guarded_rank": 375,
+    "observed_unchanged_data_cutoff": 977,
+    "intact_supported": 544,
+    "intact_bad_visits": 6,
+    "intact_published": 556
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "identical_reintegration_features": 7520,
+    "identical_reintegration_rgb": 7503,
+    "purchased": 7560,
+    "signed": 6200
+  },
+  "exact_signed_source_counts": {
+    "signed_identical": 6183,
+    "source_vote_at_least_20": 6183
+  },
+  "min_fraction_of_color_votes_on_the_correct_mesh": 0.6582661290322581,
+  "per_policy_verified_supported_reports": {
+    "always_one_pixel": 629,
+    "always_twenty_pixels": 629,
+    "four_worlds_one_pixel": 630,
+    "four_worlds_twenty_pixels": 630,
+    "pass_one_pixel": 499,
+    "pass_twenty_pixels": 499,
+    "resolve_current_one_pixel": 631,
+    "resolve_current_twenty_pixels": 631,
+    "selective_one_pixel": 631,
+    "selective_twenty_pixels": 631
+  },
+  "reintegrated_force_return_worlds": 320,
+  "unique_weak_positive_witnesses": []
+}

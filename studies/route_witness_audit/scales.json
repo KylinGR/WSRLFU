@@ -1,0 +1,169 @@
+{
+  "counts": {
+    "closure_checks": 10405
+  },
+  "cyclic": [
+    {
+      "exact_values": 55,
+      "graph": "cycle6",
+      "median_terminal_solver_s": 6.541401671711355e-05,
+      "n": 6,
+      "state_costs": 11,
+      "state_table_s": 0.00010682499851100147
+    },
+    {
+      "exact_values": 54,
+      "graph": "cycle9",
+      "median_terminal_solver_s": 7.231600466184318e-05,
+      "n": 9,
+      "state_costs": 29,
+      "state_table_s": 0.00032451297738589346
+    },
+    {
+      "exact_values": 52,
+      "graph": "ladder4",
+      "median_terminal_solver_s": 4.6902510803192854e-05,
+      "n": 8,
+      "state_costs": 20,
+      "state_table_s": 0.0004106219857931137
+    },
+    {
+      "exact_values": 61,
+      "graph": "ladder6",
+      "median_terminal_solver_s": 0.00016287449398078024,
+      "n": 12,
+      "state_costs": 119,
+      "state_table_s": 0.004299134016036987
+    },
+    {
+      "exact_values": 54,
+      "graph": "grid3",
+      "median_terminal_solver_s": 8.469299064017832e-05,
+      "n": 9,
+      "state_costs": 45,
+      "state_table_s": 0.0008894370112102479
+    },
+    {
+      "exact_values": 61,
+      "graph": "grid4by3",
+      "median_terminal_solver_s": 0.00017351900169160217,
+      "n": 12,
+      "state_costs": 234,
+      "state_table_s": 0.007832811999833211
+    }
+  ],
+  "tree": [
+    {
+      "candidates": 24,
+      "controls_20": 76,
+      "exact_state_construction_s": 0.01110530600999482,
+      "mean_s": 7.251960487337783e-05,
+      "median_s": 7.097750494722277e-05,
+      "n": 15
+    },
+    {
+      "candidates": 96,
+      "controls_20": 96,
+      "exact_state_construction_s": 0.01109263300895691,
+      "mean_s": 0.00021364054846344515,
+      "median_s": 0.00021704650134779513,
+      "n": 15
+    },
+    {
+      "candidates": 24,
+      "controls_20": 133,
+      "exact_state_construction_s": null,
+      "mean_s": 9.940815070876851e-05,
+      "median_s": 9.492349636275321e-05,
+      "n": 31
+    },
+    {
+      "candidates": 96,
+      "controls_20": 176,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0002754368018941022,
+      "median_s": 0.0002884069981519133,
+      "n": 31
+    },
+    {
+      "candidates": 24,
+      "controls_20": 118,
+      "exact_state_construction_s": null,
+      "mean_s": 0.00015760965034132822,
+      "median_s": 0.00016538449563086033,
+      "n": 63
+    },
+    {
+      "candidates": 96,
+      "controls_20": 202,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0003989205477409996,
+      "median_s": 0.00036529799399431795,
+      "n": 63
+    },
+    {
+      "candidates": 24,
+      "controls_20": 92,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0002636956996866502,
+      "median_s": 0.000257542502367869,
+      "n": 127
+    },
+    {
+      "candidates": 96,
+      "controls_20": 221,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0005931347506702878,
+      "median_s": 0.0005615650006802753,
+      "n": 127
+    },
+    {
+      "candidates": 24,
+      "controls_20": 80,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0004606305985362269,
+      "median_s": 0.0004553914914140478,
+      "n": 255
+    },
+    {
+      "candidates": 96,
+      "controls_20": 178,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0009986762001062744,
+      "median_s": 0.0009846579923760146,
+      "n": 255
+    },
+    {
+      "candidates": 24,
+      "controls_20": 44,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0008726747997570783,
+      "median_s": 0.0008812109881546348,
+      "n": 511
+    },
+    {
+      "candidates": 96,
+      "controls_20": 158,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0017886514979181811,
+      "median_s": 0.001736091508064419,
+      "n": 511
+    },
+    {
+      "candidates": 24,
+      "controls_20": 13,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0017617957448237576,
+      "median_s": 0.0017287154914811254,
+      "n": 1023
+    },
+    {
+      "candidates": 96,
+      "controls_20": 50,
+      "exact_state_construction_s": null,
+      "mean_s": 0.0028556713004945777,
+      "median_s": 0.0028204400005051866,
+      "n": 1023
+    }
+  ]
+}

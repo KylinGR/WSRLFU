@@ -1,0 +1,21 @@
+{
+  "utc": "2026-11-30T08:04:14.193969+00:00",
+  "files": {
+    "studies/active_vision_patrol/geometry.py": "b2c850b007d73fd9e731a3f07ecec4f60fc115048ebb4db981b279124772db83",
+    "studies/active_vision_patrol/geometry.json": "cb3a4717629afba0c453e529e84b387193fea8aee2a1dc39251a282b3e65cb17",
+    "studies/active_vision_patrol/PROTOCOL.md": "0ec18b5fa232b7a8c18dba0e721a69c8fbfc5aa76fa34f802b316abb3bb95952",
+    "studies/active_vision_patrol/sensor.py": "1bba63b566983edf0b887e35f3c29d73a1206f2aa99b904bfc85077d4829e91c",
+    "studies/active_vision_patrol/planner.py": "ebb392eb38777ad5f0e5bd5adcba73fd40b3bed63044d40c7ff54e11e5d6d9fb",
+    "studies/active_vision_patrol/trial.py": "4891bac46608dfc6b8e8d370e6ff0ed3ca65c86caf1408dedc277bdb4a8f6886",
+    "studies/active_vision_patrol/fit.json": "72da974f433c679b8ffde2c398ff3fe3cceec97a415262386c02910bcc8e4dc9",
+    "studies/active_vision_patrol/live.py": "b4c9c5c3a4ae25277a7f205b3a2510b8d6decb3f84d943270ea63a0dc46f5305",
+    "studies/active_vision_patrol/score.py": "7f6d498b1225d60629ed2f5ba7d081db739d4699b12a5e9e4597213d8a5bffdf",
+    "studies/active_vision_patrol/freeze.py": "38594fa31b21958b4b611d56013d3a6e812f7e5371ba8f0fe8360ca0df8db70c",
+    "studies/robot_home_rgb/observations.py": "0ea878f0f64f29f93d4a604c0051ed258a2f7b07aa206297bf87f54acae4f7b0",
+    "studies/robot_home_rgb/vision.py": "3fa72b82d42d51003f6738414d10c3880c2ffc2a86048ed0695229337f41cfd7",
+    "studies/robot_home_rgb/source.py": "216f5436a312be8053d464ebc569dd25cc68fdce13526c7ffe39d502db7f1177"
+  },
+  "detector_sha256": "dd69338a24b8d7381807e247652bdc356325bcbaf1cd3e092e00e0a1a58706bf",
+  "test_layouts": 87,
+  "train_layouts": 71
+}

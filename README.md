@@ -6,6 +6,18 @@ Research code for *Which Floor Can a Patrol Robot Leave Unknown? Agentic semanti
 
 ![Three landings, the simulated Go2 at dispatch, and the two possible return trajectories](studies/priority_patrol/figures/priority_patrol.png)
 
+## Route-constrained evidence and onboard inspection (v3)
+
+Changing a work order can change which camera image justifies an answer or whether a quadruped must return for another look. Three complementary experiments measure these effects. Each command runs its numerical checks locally after the dependencies in `requirements.txt` are installed.
+
+| Experiment | Run from the repository root | What the results establish |
+|---|---|---|
+| [Route-feasible visual witnesses](ROUTE_REPRODUCTION.md) | `python reproduce_route_witness.py` | On 379 held-out second ARKitScenes recordings, 13 visits had an unlicensed report and 882 of 2,274 answers were supported. Supported yield increased by 19.31 percentage points against a gate requiring every raw field to be reliable. The arbitrary-subset gate and the route gate issued the same answers at their primary cutoffs. Add `--full-graphs` for the exact graph controls. |
+| [View selection on a recorded mobile-robot trajectory](studies/active_vision_patrol/PUBLIC_REPRODUCTION.md) | `python reproduce_active.py` | Changing priority changed the first action in 66 of 174 matched order pairs and the selected endpoint in 30. Both answers were supported in one of those 30 pairs. The preregistered cost comparison did not establish an improvement over the fitted fixed schedule. |
+| [Temporal work orders on a simulated Go2](ONBOARD_REPRODUCE.md) | `python reproduce_onboard.py` | Changing the order from “ever occupied” to “ever empty” switched the return decision in 132 of 320 matched freight histories. Each order yielded 316 supported reports from 320 assignments, with four motor failures. Exact inference over the four possible histories matched the selective controller. |
+
+The handheld ARKitScenes and four-camera Robot@Home studies replay recorded visual observations. The onboard Go2 experiment executes camera and locomotion actions in MuJoCo. The visual release contains numerical sufficient statistics. Its optional [drift analysis](studies/reachable_rgb_handover/drift_sensitivity.py) examines sensitivity to a bounded number of changed visits.
+
 ## Experiments on changing buildings and real visual evidence
 
 A simulated Go2 keeps its earlier inspection and decides whether the current question needs a return. Across 128 new layouts, selective reinspection answered all 512 pairs of historical and current questions and used 256 return trips. A controller that rechecked every uncertain channel relevant to the requested predicate also answered all 512 and used 320 returns. The cameras in the independent Robot@Home study were mounted on a real mobile robot. ARKitScenes supplies prerecorded handheld observations. The visual experiments measure which acquired frames actually support a reported answer.

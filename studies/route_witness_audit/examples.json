@@ -1,0 +1,48 @@
+{
+  "cycle": {
+    "deterministic_short_route_wrong": false,
+    "reachable_ungrounded": true,
+    "selected_on_shortest": [
+      "located"
+    ],
+    "selected_with_budget_3": [
+      "located",
+      "mislocalized"
+    ],
+    "truth_only_wrong": false
+  },
+  "strict_decoys": {
+    "calibration_units": 19,
+    "cutoffs": {
+      "all_subsets": 1,
+      "route_inventory": 1,
+      "route_provenance": 0,
+      "truth": 0
+    },
+    "issued_and_grounded_on_identical_unit": {
+      "all_subsets": 0,
+      "route_inventory": 0,
+      "route_provenance": 1,
+      "truth": 1
+    }
+  },
+  "switch": {
+    "leave_one_out_failures_of_20": {
+      "first_safe": 10,
+      "safe_suffix": 0
+    },
+    "route_unsafe": [
+      false,
+      true,
+      false,
+      false
+    ]
+  },
+  "without_contraction": {
+    "closure_choice": "located",
+    "feasible_choices": [
+      "located",
+      "mislocalized"
+    ]
+  }
+}

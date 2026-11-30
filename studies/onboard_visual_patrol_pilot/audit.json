@@ -1,0 +1,41 @@
+{
+  "checks": {
+    "completed_lift_legs_checked": 2088,
+    "missions": 1152,
+    "native_track_samples": 524152,
+    "raw_png_and_rgb_features": 2772,
+    "route_choices_rebuilt": 1152
+  },
+  "complete_six_policy_identical_predispatch_camera_pairs": 189,
+  "failures": [],
+  "geometry_worlds": 192,
+  "max_measured_cargo_speed_m_s": 3.5396807193756104,
+  "platform_loaded_fraction_min_median_max": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "reconstructed_report_categories": {
+    "always": {
+      "supported": 192
+    },
+    "bayes": {
+      "supported": 192
+    },
+    "carry": {
+      "supported": 100,
+      "true_unsupported": 46,
+      "wrong": 46
+    },
+    "no_return": {
+      "supported": 100,
+      "unknown": 92
+    },
+    "selective": {
+      "supported": 192
+    },
+    "truth_bayes": {
+      "supported": 192
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "additional_source_pixels_or_robot_motor_outputs_generated_by_this_check": false,
+  "base_commit": "e3595fff6b51f50d2a88bbec958366b5862d84c4",
+  "base_tag": "patrol-v2.0.0",
+  "environment": "3.10.19 (main, Dec  2 2025, 19:44:39) [Clang 21.1.4 ] 1.26.4 1.15.3",
+  "official_metadata_sha256": "657020f2d1119220b5068176ffc7298a8585076468407b60d8f5e3e6223442ca",
+  "offline_network_guard": "blocked Python DNS and network connection events for all numerical subprocesses",
+  "summary": {
+    "calibration_levels": 32,
+    "exhaustive_graphs": 771,
+    "full_graphs": true,
+    "level_count": 1002,
+    "paired_supported": {
+      "all_subsets": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "inventory": [
+        0.19305189094107297,
+        0.17062445030782758,
+        0.21679859278803867
+      ],
+      "truth": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "primary_family_failures": [
+      13,
+      13,
+      14,
+      56
+    ],
+    "primary_issued": {
+      "abstain": 1364,
+      "early_supported": 30,
+      "indeterminate": 8,
+      "jobs": 2274,
+      "reads": 6204,
+      "supported": 882,
+      "supported_positive": 40,
+      "wrong": 20
+    },
+    "primary_level": 950,
+    "protocol_verified": true,
+    "records": [
+      378,
+      379
+    ]
+  },
+  "verified_default_and_full_graph_commands": true
+}

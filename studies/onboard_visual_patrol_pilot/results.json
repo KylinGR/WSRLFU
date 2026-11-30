@@ -1,0 +1,295 @@
+{
+  "blocked_open_return_rate_difference": 1.0,
+  "integrations": 1152,
+  "jobs_per_method": 192,
+  "matched_intervention": {
+    "both_returned": 24,
+    "both_supported_distinct_current": 24,
+    "distinct_near_camera_hash": 24,
+    "identical_early_and_balcony_pixels": 24,
+    "matched_hidden_state_pairs": 24
+  },
+  "paired_effects_estimate_low_high": {
+    "increase_unlicensed_vs_always": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "loss_vs_bayes": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "time_saved_vs_always": [
+      21.902083333344844,
+      15.800000000008266,
+      27.97127083334841
+    ]
+  },
+  "paired_layouts": 48,
+  "policy": {
+    "always": {
+      "counts": {
+        "images": 576,
+        "returned": 192,
+        "service_completed": 192,
+        "supported": 192
+      },
+      "mean_loss": 70.47416666668381,
+      "mean_seconds": 70.47416666668381,
+      "strata": {
+        "blocked": {
+          "cases": 48,
+          "returned": 48,
+          "supported": 48
+        },
+        "edge_inner": {
+          "cases": 48,
+          "returned": 48,
+          "supported": 48
+        },
+        "edge_outer": {
+          "cases": 48,
+          "returned": 48,
+          "supported": 48
+        },
+        "open": {
+          "cases": 48,
+          "returned": 48,
+          "supported": 48
+        }
+      },
+      "supported_fraction": 1.0,
+      "truth": {
+        "0": {
+          "supported": 96
+        },
+        "1": {
+          "supported": 96
+        }
+      }
+    },
+    "bayes": {
+      "counts": {
+        "images": 476,
+        "returned": 92,
+        "service_completed": 192,
+        "supported": 192
+      },
+      "mean_loss": 48.57208333333898,
+      "mean_seconds": 48.57208333333898,
+      "strata": {
+        "blocked": {
+          "cases": 48,
+          "returned": 48,
+          "supported": 48
+        },
+        "edge_inner": {
+          "cases": 48,
+          "returned": 32,
+          "supported": 48
+        },
+        "edge_outer": {
+          "cases": 48,
+          "returned": 12,
+          "supported": 48
+        },
+        "open": {
+          "cases": 48,
+          "returned": 0,
+          "supported": 48
+        }
+      },
+      "supported_fraction": 1.0,
+      "truth": {
+        "0": {
+          "supported": 96
+        },
+        "1": {
+          "supported": 96
+        }
+      }
+    },
+    "carry": {
+      "counts": {
+        "images": 384,
+        "returned": 0,
+        "service_completed": 192,
+        "supported": 100,
+        "true_unsupported": 46,
+        "wrong": 46
+      },
+      "mean_loss": 85.7912499999952,
+      "mean_seconds": 28.2912499999952,
+      "strata": {
+        "blocked": {
+          "cases": 48,
+          "returned": 0,
+          "true_unsupported": 24,
+          "wrong": 24
+        },
+        "edge_inner": {
+          "cases": 48,
+          "returned": 0,
+          "supported": 16,
+          "true_unsupported": 16,
+          "wrong": 16
+        },
+        "edge_outer": {
+          "cases": 48,
+          "returned": 0,
+          "supported": 36,
+          "true_unsupported": 6,
+          "wrong": 6
+        },
+        "open": {
+          "cases": 48,
+          "returned": 0,
+          "supported": 48
+        }
+      },
+      "supported_fraction": 0.5208333333333334,
+      "truth": {
+        "0": {
+          "supported": 50,
+          "true_unsupported": 23,
+          "wrong": 23
+        },
+        "1": {
+          "supported": 50,
+          "true_unsupported": 23,
+          "wrong": 23
+        }
+      }
+    },
+    "no_return": {
+      "counts": {
+        "images": 384,
+        "returned": 0,
+        "service_completed": 192,
+        "supported": 100,
+        "unknown": 92
+      },
+      "mean_loss": 66.62458333332853,
+      "mean_seconds": 28.2912499999952,
+      "strata": {
+        "blocked": {
+          "cases": 48,
+          "returned": 0,
+          "unknown": 48
+        },
+        "edge_inner": {
+          "cases": 48,
+          "returned": 0,
+          "supported": 16,
+          "unknown": 32
+        },
+        "edge_outer": {
+          "cases": 48,
+          "returned": 0,
+          "supported": 36,
+          "unknown": 12
+        },
+        "open": {
+          "cases": 48,
+          "returned": 0,
+          "supported": 48
+        }
+      },
+      "supported_fraction": 0.5208333333333334,
+      "truth": {
+        "0": {
+          "supported": 50,
+          "unknown": 46
+        },
+        "1": {
+          "supported": 50,
+          "unknown": 46
+        }
+      }
+    },
+    "selective": {
+      "counts": {
+        "images": 476,
+        "returned": 92,
+        "service_completed": 192,
+        "supported": 192
+      },
+      "mean_loss": 48.57208333333898,
+      "mean_seconds": 48.57208333333898,
+      "strata": {
+        "blocked": {
+          "cases": 48,
+          "returned": 48,
+          "supported": 48
+        },
+        "edge_inner": {
+          "cases": 48,
+          "returned": 32,
+          "supported": 48
+        },
+        "edge_outer": {
+          "cases": 48,
+          "returned": 12,
+          "supported": 48
+        },
+        "open": {
+          "cases": 48,
+          "returned": 0,
+          "supported": 48
+        }
+      },
+      "supported_fraction": 1.0,
+      "truth": {
+        "0": {
+          "supported": 96
+        },
+        "1": {
+          "supported": 96
+        }
+      }
+    },
+    "truth_bayes": {
+      "counts": {
+        "images": 476,
+        "returned": 92,
+        "service_completed": 192,
+        "supported": 192
+      },
+      "mean_loss": 48.57208333333898,
+      "mean_seconds": 48.57208333333898,
+      "strata": {
+        "blocked": {
+          "cases": 48,
+          "returned": 48,
+          "supported": 48
+        },
+        "edge_inner": {
+          "cases": 48,
+          "returned": 32,
+          "supported": 48
+        },
+        "edge_outer": {
+          "cases": 48,
+          "returned": 12,
+          "supported": 48
+        },
+        "open": {
+          "cases": 48,
+          "returned": 0,
+          "supported": 48
+        }
+      },
+      "supported_fraction": 1.0,
+      "truth": {
+        "0": {
+          "supported": 96
+        },
+        "1": {
+          "supported": 96
+        }
+      }
+    }
+  },
+  "prospective_primary_passed": true
+}

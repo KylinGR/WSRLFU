@@ -1,0 +1,216 @@
+{
+  "counts": {
+    "implied_integer_level_mask_checks": 145634688,
+    "matched_cutoffs": 32,
+    "matched_family_counts": 128,
+    "matched_schedule_tables": 64,
+    "matched_visit_entrance_vectors": 3028,
+    "representative_mask_claim_status_checks": 717488
+  },
+  "entrance_score_differences": {
+    "blind": {
+      "calibration": {
+        "all_subset_above_reachable": 0,
+        "inventory_above_reachable": 0,
+        "reachable_above_truth": 0
+      },
+      "test": {
+        "all_subset_above_reachable": 0,
+        "inventory_above_reachable": 0,
+        "reachable_above_truth": 0
+      }
+    },
+    "context": {
+      "calibration": {
+        "all_subset_above_reachable": 4,
+        "inventory_above_reachable": 91,
+        "reachable_above_truth": 18
+      },
+      "test": {
+        "all_subset_above_reachable": 2,
+        "inventory_above_reachable": 105,
+        "reachable_above_truth": 22
+      }
+    },
+    "raw": {
+      "calibration": {
+        "all_subset_above_reachable": 11,
+        "inventory_above_reachable": 47,
+        "reachable_above_truth": 43
+      },
+      "test": {
+        "all_subset_above_reachable": 13,
+        "inventory_above_reachable": 47,
+        "reachable_above_truth": 43
+      }
+    },
+    "target": {
+      "calibration": {
+        "all_subset_above_reachable": 5,
+        "inventory_above_reachable": 82,
+        "reachable_above_truth": 15
+      },
+      "test": {
+        "all_subset_above_reachable": 3,
+        "inventory_above_reachable": 100,
+        "reachable_above_truth": 13
+      }
+    }
+  },
+  "exact_batch_failure_bound": 0.04129812778760061,
+  "hashes": {
+    "calibration_packet.json": "5348d7fe59706b26a7df8026eafc6eb5eb683961e9ab8b10e4b0d1c099d4efa6",
+    "calibration_values.jsonl": "4d1844b16a0bd158a21ddf025888a6eba4220668c83bc9b6a03deb0e35c56632",
+    "results.json": "12e6d1a652f61bc077812132de439aba3197e0a61c6a6a6ee86bdb4e93e0eb2e",
+    "test_values.jsonl": "3488f1f36c726359ff0aafb4f559b10494d004fa513237748370a12336a50b8a"
+  },
+  "independent_source_overlap_check": null,
+  "nonidentifying_examples": {
+    "context_first_witness_switch_at_primary": {
+      "category": "sofa",
+      "feasible_AB_ABC_proofs": [
+        [
+          1,
+          [
+            1
+          ]
+        ],
+        [
+          1,
+          [
+            2
+          ]
+        ]
+      ],
+      "feasible_statuses": [
+        "supported",
+        "supported"
+      ],
+      "query": "exists"
+    },
+    "context_subset_only_violations_at_primary": [
+      {
+        "assumed_subset_witness": [
+          1,
+          [
+            1
+          ]
+        ],
+        "category": "sofa",
+        "feasible_AB_ABC_proofs": [
+          [
+            1,
+            [
+              0
+            ]
+          ],
+          [
+            1,
+            [
+              0
+            ]
+          ]
+        ],
+        "feasible_statuses": [
+          "supported",
+          "supported"
+        ],
+        "mask": 2,
+        "query": "exists",
+        "unreachable_status": "true_unsupported"
+      }
+    ]
+  },
+  "one_looser_batch_failure_probability": 0.06516886621183926,
+  "primary_family_failures": [
+    13,
+    13,
+    14,
+    56
+  ],
+  "primary_joint_pass": true,
+  "primary_threshold": 950,
+  "primary_totals": {
+    "abstain": 1364,
+    "early_supported": 30,
+    "indeterminate": 8,
+    "jobs": 2274,
+    "reads": 6204,
+    "supported": 882,
+    "supported_positive": 40,
+    "wrong": 20
+  },
+  "ranks": {
+    "batch": 369,
+    "marginal": 361
+  },
+  "same_answer_different_witness": {
+    "batch/blind/all_subsets": {},
+    "batch/blind/inventory": {},
+    "batch/blind/reachable": {},
+    "batch/blind/truth": {},
+    "batch/context/all_subsets": {
+      "same_answer_switched_witness": 1,
+      "supported->supported": 1
+    },
+    "batch/context/inventory": {},
+    "batch/context/reachable": {
+      "same_answer_switched_witness": 1,
+      "supported->supported": 1
+    },
+    "batch/context/truth": {
+      "same_answer_switched_witness": 1,
+      "supported->supported": 1
+    },
+    "batch/raw/all_subsets": {},
+    "batch/raw/inventory": {},
+    "batch/raw/reachable": {},
+    "batch/raw/truth": {
+      "same_answer_switched_witness": 2,
+      "supported->supported": 1,
+      "true_unsupported->supported": 1
+    },
+    "batch/target/all_subsets": {},
+    "batch/target/inventory": {},
+    "batch/target/reachable": {},
+    "batch/target/truth": {},
+    "marginal/blind/all_subsets": {},
+    "marginal/blind/inventory": {},
+    "marginal/blind/reachable": {},
+    "marginal/blind/truth": {},
+    "marginal/context/all_subsets": {
+      "same_answer_switched_witness": 2,
+      "supported->supported": 2
+    },
+    "marginal/context/inventory": {},
+    "marginal/context/reachable": {
+      "same_answer_switched_witness": 2,
+      "supported->supported": 2
+    },
+    "marginal/context/truth": {
+      "same_answer_switched_witness": 2,
+      "supported->supported": 2
+    },
+    "marginal/raw/all_subsets": {
+      "same_answer_switched_witness": 1,
+      "true_unsupported->supported": 1
+    },
+    "marginal/raw/inventory": {
+      "same_answer_switched_witness": 1,
+      "true_unsupported->supported": 1
+    },
+    "marginal/raw/reachable": {
+      "same_answer_switched_witness": 1,
+      "true_unsupported->supported": 1
+    },
+    "marginal/raw/truth": {
+      "same_answer_switched_witness": 3,
+      "supported->supported": 2,
+      "true_unsupported->supported": 1
+    },
+    "marginal/target/all_subsets": {},
+    "marginal/target/inventory": {},
+    "marginal/target/reachable": {},
+    "marginal/target/truth": {}
+  }
+}

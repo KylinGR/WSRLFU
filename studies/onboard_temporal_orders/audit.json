@@ -1,0 +1,81 @@
+{
+  "checks": {
+    "20ms_rail_bound_points": 3136160,
+    "audited_lift_legs": 5480,
+    "completed_episodes": 3160,
+    "failed_motion_track_points": 9000,
+    "failed_run_20ms_rail_bound_points": 40,
+    "failed_run_loaded_legs": 40,
+    "failed_run_moving_platform_samples": 1360,
+    "historical_witness_current_unresolved_no_return": 132,
+    "incomplete_motor_episodes": 40,
+    "matched_policy_reads_and_decisions": 3160,
+    "motion_track_points": 1388304,
+    "moving_platform_samples": 207672,
+    "reopened_rgb_images": 7520
+  },
+  "failures": [],
+  "largest_post_dispatch_endpoint_deviation_m": 4.6629367034256575e-15,
+  "minimum_fraction_of_moving_samples_with_foot_support": 1.0,
+  "outcomes": {
+    "always_0": {
+      "motor_failure": 4,
+      "supported": 316
+    },
+    "always_1": {
+      "motor_failure": 4,
+      "supported": 316
+    },
+    "four_worlds_0": {
+      "motor_failure": 4,
+      "supported": 316
+    },
+    "four_worlds_1": {
+      "motor_failure": 4,
+      "supported": 316
+    },
+    "pass_0": {
+      "motor_failure": 4,
+      "supported": 250,
+      "unknown": 66
+    },
+    "pass_1": {
+      "motor_failure": 4,
+      "supported": 250,
+      "unknown": 66
+    },
+    "resolve_current_0": {
+      "motor_failure": 4,
+      "supported": 316
+    },
+    "resolve_current_1": {
+      "motor_failure": 4,
+      "supported": 316
+    },
+    "selective_0": {
+      "motor_failure": 4,
+      "supported": 316
+    },
+    "selective_1": {
+      "motor_failure": 4,
+      "supported": 316
+    }
+  },
+  "pixel_discrepancies": [
+    {
+      "different_pixels": 1,
+      "frame": "historical",
+      "layout": 57,
+      "max_channel_difference": 1,
+      "world": 3
+    }
+  ],
+  "polarity_intervention": {
+    "incomplete_two_query_prefixes": 4,
+    "pixel_identical_two_query_prefixes": 315,
+    "same_rgb_features_in_two_queries": 316,
+    "two_query_route_changes": 132,
+    "worlds": 316
+  },
+  "unique_images_recomputed": 457
+}

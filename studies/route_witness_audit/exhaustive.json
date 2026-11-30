@@ -1,0 +1,10 @@
+{
+  "budget_cells": 181232,
+  "connected_graphs": 771,
+  "empty_choice_cells": 67781,
+  "graph_query_level_cells": 15224,
+  "literal_walk_graphs": 43,
+  "proof_minima_checked": 57278,
+  "tree_query_level_cells": 2800,
+  "trees": 145
+}

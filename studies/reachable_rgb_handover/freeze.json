@@ -1,0 +1,19 @@
+{
+  "time_utc": "2026-11-30T07:54:00.423241+00:00",
+  "sources": {
+    "PROTOCOL.md": "fd8124ef9b93ad6b7a940c5d5e8f8d51d179cffa34696eea5eaf5ef2d29cf6be",
+    "evaluate_routes.py": "c81f5c31905b0f8e778665475401e0dd2b95c26a4b77eaa4c797351f22f351bc",
+    "acquisition.py": "28eba14c4c2ea90687eccd504bec06b953aea4aa10a50baa96064f40564ff655",
+    "register_new.py": "dd5ac77c11c6bb085574792bee944c3b9934ff7f951f299a5588d2b33e0e72b8",
+    "observer.joblib": "100842f1f0cde5ebdd3b6918b3c5accb21d31579b210cd7dcb439d24be93917f",
+    "../learned_view_evidence/acquire.py": "69c58ccb3325687f3482b0708818e85afbf06e427a5b4f661f070c080143bd13",
+    "../learned_view_evidence/model.py": "19c797adb044e48e466cd889d25e783f56af52e250ee3d5ed56f21027dbff0e9",
+    "../learned_view_evidence/views.py": "ac9d562ab279dd8f728ea13c0442a4600aeecdb914b08ea9e4296761d84a5410",
+    "../mobile_view_risk/source.py": "fb82e45f50b03b604896401ae4f3b34799ad97abe1007e4cd9c66eb996fc7e24",
+    "../mobile_view_risk/reference.py": "834da952655fb95a1feb3637a5ed762a8693aaa56666bdc92829e155c86057f3",
+    "../mobile_view_risk/vision.py": "cc4e5fd879d5c8cfcfc4d29f7d9907607e2ef3edbad1ea911c01211ae27b746a",
+    "../learned_view_evidence/registry.json": "d933a0e529e61871599a74336f73b8bd3bbcbd72b94471fe10fd0496696c5f84"
+  },
+  "registry_sha256": "723725a561354cc369284ba72b994377c0a34fc026823617a3a65ed98d56f9d0",
+  "registered_visits": 757
+}

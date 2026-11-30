@@ -1,0 +1,168 @@
+{
+  "baseline": {
+    "always": {
+      "high95": [
+        35.277143750018325,
+        0.8375,
+        0.0
+      ],
+      "identical_per_640": {
+        "declared": 640,
+        "final_memory": 508,
+        "returned": 140,
+        "service": 640
+      },
+      "low95": [
+        30.49299375001606,
+        0.725,
+        0.0
+      ],
+      "point": [
+        32.90000000001714,
+        0.78125,
+        0.0
+      ],
+      "saving_and_gain_order": [
+        "elapsed_seconds_saved",
+        "returns_avoided",
+        "supported_fraction_gain"
+      ]
+    },
+    "four_worlds": {
+      "high95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "identical_per_640": {
+        "declared": 640,
+        "final_memory": 640,
+        "returned": 640,
+        "service": 640
+      },
+      "low95": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "point": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "saving_and_gain_order": [
+        "elapsed_seconds_saved",
+        "returns_avoided",
+        "supported_fraction_gain"
+      ]
+    },
+    "pass": {
+      "high95": [
+        -6.350996875003181,
+        -0.15,
+        0.2625
+      ],
+      "identical_per_640": {
+        "declared": 508,
+        "final_memory": 508,
+        "returned": 508,
+        "service": 640
+      },
+      "low95": [
+        -11.035637500005748,
+        -0.2625,
+        0.15
+      ],
+      "point": [
+        -8.69725000000446,
+        -0.20625,
+        0.20625
+      ],
+      "saving_and_gain_order": [
+        "elapsed_seconds_saved",
+        "returns_avoided",
+        "supported_fraction_gain"
+      ]
+    },
+    "resolve_current": {
+      "high95": [
+        11.035637500005747,
+        0.2625,
+        0.0
+      ],
+      "identical_per_640": {
+        "declared": 640,
+        "final_memory": 508,
+        "returned": 508,
+        "service": 640
+      },
+      "low95": [
+        6.350996875003181,
+        0.15,
+        0.0
+      ],
+      "point": [
+        8.69725000000446,
+        0.20625,
+        0.0
+      ],
+      "saving_and_gain_order": [
+        "elapsed_seconds_saved",
+        "returns_avoided",
+        "supported_fraction_gain"
+      ]
+    }
+  },
+  "descriptive": true,
+  "fail_reasons": {
+    "always": {
+      "unstable_pose_or_corridor_exit": 8
+    },
+    "four_worlds": {
+      "unstable_pose_or_corridor_exit": 8
+    },
+    "pass": {
+      "unstable_pose_or_corridor_exit": 8
+    },
+    "resolve_current": {
+      "unstable_pose_or_corridor_exit": 8
+    },
+    "selective": {
+      "unstable_pose_or_corridor_exit": 8
+    }
+  },
+  "selective_by_stratum": {
+    "blocked": {
+      "jobs": 160,
+      "match_returns": 0,
+      "match_unknown_kept_supported": 80,
+      "mismatch_returns": 80,
+      "returns": 80,
+      "supported": 160
+    },
+    "edge_inner": {
+      "jobs": 160,
+      "match_returns": 0,
+      "match_unknown_kept_supported": 52,
+      "mismatch_returns": 52,
+      "returns": 52,
+      "supported": 160
+    },
+    "edge_outer": {
+      "jobs": 160,
+      "match_returns": 0,
+      "match_unknown_kept_supported": 0,
+      "mismatch_returns": 0,
+      "returns": 0,
+      "supported": 160
+    },
+    "open": {
+      "jobs": 160,
+      "match_returns": 0,
+      "match_unknown_kept_supported": 0,
+      "mismatch_returns": 0,
+      "returns": 0,
+      "supported": 152
+    }
+  }
+}

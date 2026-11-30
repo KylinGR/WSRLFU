@@ -1,0 +1,354 @@
+{
+  "assigned_per_target": 320,
+  "blocked": {
+    "exact_in_both_polarities": 40,
+    "joint": 40,
+    "pairs": 40,
+    "supported_distinct_return_current": 40
+  },
+  "gates": [
+    true,
+    true,
+    true,
+    true
+  ],
+  "integrations": 3200,
+  "layouts": 80,
+  "paired_effects": {
+    "always": {
+      "0_elapsed": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      },
+      "0_returned": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      },
+      "1_elapsed": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      },
+      "1_returned": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      }
+    },
+    "four_worlds": {
+      "0_elapsed": {
+        "ci95": [
+          12.75257500000616,
+          22.075543750011533
+        ],
+        "delta": 17.394500000008925,
+        "simultaneous_lower": 12.167225000006182
+      },
+      "0_returned": {
+        "ci95": [
+          0.3,
+          0.525
+        ],
+        "delta": 0.4125,
+        "simultaneous_lower": 0.2875
+      },
+      "1_elapsed": {
+        "ci95": [
+          12.75257500000616,
+          22.075543750011533
+        ],
+        "delta": 17.394500000008925,
+        "simultaneous_lower": 12.167225000006182
+      },
+      "1_returned": {
+        "ci95": [
+          0.3,
+          0.525
+        ],
+        "delta": 0.4125,
+        "simultaneous_lower": 0.2875
+      }
+    },
+    "pass": {
+      "0_elapsed": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      },
+      "0_returned": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      },
+      "1_elapsed": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      },
+      "1_returned": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      }
+    },
+    "resolve_current": {
+      "0_elapsed": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      },
+      "0_returned": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      },
+      "1_elapsed": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      },
+      "1_returned": {
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "simultaneous_lower": 0.0
+      }
+    },
+    "selective": {
+      "0_elapsed": {
+        "ci95": [
+          12.75257500000616,
+          22.075543750011533
+        ],
+        "delta": 17.394500000008925,
+        "simultaneous_lower": 12.167225000006182
+      },
+      "0_returned": {
+        "ci95": [
+          0.3,
+          0.525
+        ],
+        "delta": 0.4125,
+        "simultaneous_lower": 0.2875
+      },
+      "1_elapsed": {
+        "ci95": [
+          12.75257500000616,
+          22.075543750011533
+        ],
+        "delta": 17.394500000008925,
+        "simultaneous_lower": 12.167225000006182
+      },
+      "1_returned": {
+        "ci95": [
+          0.3,
+          0.525
+        ],
+        "delta": 0.4125,
+        "simultaneous_lower": 0.2875
+      }
+    }
+  },
+  "pairs": {
+    "enumeration_matches_route_report_memory": 640,
+    "exact_predispatch_images_same_polarity_switch": 319,
+    "route_changed": 132,
+    "worlds": 320
+  },
+  "policy": {
+    "always": {
+      "0": {
+        "adverse_layouts": 1,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 0,
+          "images": 956,
+          "motor_failure": 4,
+          "reported_no": 79,
+          "reported_yes": 237,
+          "returned": 316,
+          "supported": 316
+        },
+        "mean_seconds": 69.94475000001675,
+        "one_sided_975_layout_failure_upper": 0.0676877844639224
+      },
+      "1": {
+        "adverse_layouts": 1,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 0,
+          "images": 956,
+          "motor_failure": 4,
+          "reported_no": 79,
+          "reported_yes": 237,
+          "returned": 316,
+          "supported": 316
+        },
+        "mean_seconds": 69.94475000001675,
+        "one_sided_975_layout_failure_upper": 0.0676877844639224
+      }
+    },
+    "four_worlds": {
+      "0": {
+        "adverse_layouts": 1,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 66,
+          "images": 706,
+          "motor_failure": 4,
+          "reported_no": 79,
+          "reported_yes": 237,
+          "returned": 66,
+          "supported": 316
+        },
+        "mean_seconds": 37.044749999999624,
+        "one_sided_975_layout_failure_upper": 0.0676877844639224
+      },
+      "1": {
+        "adverse_layouts": 1,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 66,
+          "images": 706,
+          "motor_failure": 4,
+          "reported_no": 79,
+          "reported_yes": 237,
+          "returned": 66,
+          "supported": 316
+        },
+        "mean_seconds": 37.044749999999624,
+        "one_sided_975_layout_failure_upper": 0.0676877844639224
+      }
+    },
+    "pass": {
+      "0": {
+        "adverse_layouts": 34,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 66,
+          "images": 640,
+          "motor_failure": 4,
+          "reported_no": 46,
+          "reported_yes": 204,
+          "returned": 0,
+          "supported": 250,
+          "unknown": 66
+        },
+        "mean_seconds": 28.347499999995165,
+        "one_sided_975_layout_failure_upper": 0.5406111885690619
+      },
+      "1": {
+        "adverse_layouts": 34,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 66,
+          "images": 640,
+          "motor_failure": 4,
+          "reported_no": 46,
+          "reported_yes": 204,
+          "returned": 0,
+          "supported": 250,
+          "unknown": 66
+        },
+        "mean_seconds": 28.347499999995165,
+        "one_sided_975_layout_failure_upper": 0.5406111885690619
+      }
+    },
+    "resolve_current": {
+      "0": {
+        "adverse_layouts": 1,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 0,
+          "images": 772,
+          "motor_failure": 4,
+          "reported_no": 79,
+          "reported_yes": 237,
+          "returned": 132,
+          "supported": 316
+        },
+        "mean_seconds": 45.74200000000409,
+        "one_sided_975_layout_failure_upper": 0.0676877844639224
+      },
+      "1": {
+        "adverse_layouts": 1,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 0,
+          "images": 772,
+          "motor_failure": 4,
+          "reported_no": 79,
+          "reported_yes": 237,
+          "returned": 132,
+          "supported": 316
+        },
+        "mean_seconds": 45.74200000000409,
+        "one_sided_975_layout_failure_upper": 0.0676877844639224
+      }
+    },
+    "selective": {
+      "0": {
+        "adverse_layouts": 1,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 66,
+          "images": 706,
+          "motor_failure": 4,
+          "reported_no": 79,
+          "reported_yes": 237,
+          "returned": 66,
+          "supported": 316
+        },
+        "mean_seconds": 37.044749999999624,
+        "one_sided_975_layout_failure_upper": 0.0676877844639224
+      },
+      "1": {
+        "adverse_layouts": 1,
+        "counts": {
+          "historical_match_current_unresolved_supported_direct": 66,
+          "images": 706,
+          "motor_failure": 4,
+          "reported_no": 79,
+          "reported_yes": 237,
+          "returned": 66,
+          "supported": 316
+        },
+        "mean_seconds": 37.044749999999624,
+        "one_sided_975_layout_failure_upper": 0.0676877844639224
+      }
+    }
+  },
+  "preserved_unknown_initial_matches": [
+    132,
+    320
+  ],
+  "prospective_joint_passed": true
+}

@@ -1,0 +1,54 @@
+{
+  "batch": {
+    "blind": {
+      "all_subsets": 934,
+      "inventory": 934,
+      "reachable": 934,
+      "truth": 934
+    },
+    "context": {
+      "all_subsets": 950,
+      "inventory": 982,
+      "reachable": 950,
+      "truth": 950
+    },
+    "raw": {
+      "all_subsets": 990,
+      "inventory": 990,
+      "reachable": 990,
+      "truth": 975
+    },
+    "target": {
+      "all_subsets": 939,
+      "inventory": 978,
+      "reachable": 939,
+      "truth": 939
+    }
+  },
+  "marginal": {
+    "blind": {
+      "all_subsets": 934,
+      "inventory": 934,
+      "reachable": 934,
+      "truth": 934
+    },
+    "context": {
+      "all_subsets": 924,
+      "inventory": 974,
+      "reachable": 924,
+      "truth": 924
+    },
+    "raw": {
+      "all_subsets": 981,
+      "inventory": 981,
+      "reachable": 980,
+      "truth": 957
+    },
+    "target": {
+      "all_subsets": 939,
+      "inventory": 964,
+      "reachable": 939,
+      "truth": 939
+    }
+  }
+}
