@@ -1,0 +1,14 @@
+{
+  "separate": {
+    "assigned": 576,
+    "compound_deferred": 567,
+    "deferred_with_0_grounded_individual_selected_boxes": 483,
+    "deferred_with_1_grounded_individual_selected_boxes": 84
+  },
+  "joint": {
+    "assigned": 576,
+    "compound_deferred": 567,
+    "deferred_with_0_grounded_individual_selected_boxes": 484,
+    "deferred_with_1_grounded_individual_selected_boxes": 83
+  }
+}

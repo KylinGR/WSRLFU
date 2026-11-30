@@ -1,0 +1,9 @@
+{
+  "files": {
+    "studies/rgb_alias_option/acquisition_lock.json": "24322794f8fd2206ba7160051d96e1a283db731cd213dbf076f16e778ae98fc9",
+    "studies/rgb_alias_option/calibration.json": "1280bcf52d8b3289dc08752850369a9940ae3d8d05db07b679ee04d1dcf2c6b9",
+    "studies/rgb_alias_option/fit_records.json": "d75f01b205c41bd7fc34ff90025f463a0e6b9fc7afa4945df8d3c36f04bc698b",
+    "studies/rgb_alias_option/plans.json": "dfaf93c1802fb37888c4c93b05971b6621704ac9b5108a51942f396e4480bfce"
+  },
+  "utc": "2026-11-30T10:41:49.727285+00:00"
+}

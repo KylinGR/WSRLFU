@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-11-30T10:43:21.579902+00:00",
+  "previously_acquired_live_roots": 112,
+  "unchosen_evaluation_trees_available": 0,
+  "registered_native_primary_complete": false,
+  "sha256": {
+    "CEILING_AUDIT.md": "ea8ae11c1c045b83b2d25db956696ab9ffe64f6202d7b063f4e7053631a64efb",
+    "BRANCH_POOL.md": "b59fd940901d41186c6cfa24907243f183abcb4734d5bf044c3aeafd584eb034",
+    "IMAGE_AUDIT.md": "ba80fe5ae4840c15fc71b050340bd789e8cbe7cc95c832222774c63963afbff8",
+    "full_tree_attribution.py": "c5b74124abeca7032806f8855c8957a72039ef5df36224136da929a02e743963",
+    "branch_pool.py": "05725187f78bd0b1ff2a311bff0a2481f330844caf6eef3278a4b06682616f17",
+    "availability_value.py": "02fd5592f7b5c841fbf232323da3631e456e3defb89350aa5e7a81b5b59c2244",
+    "retained.py": "873a4464ad210323a8ac28047b0c84a8d0c8854ea38a0236ca33f7ea2246a166",
+    "components.py": "3eb8f87547ce4c2442b1adee23ad42997f3d2684266b579302375dd7bca8df3e",
+    "case_readout.py": "041c99b2fc71d289b8c05c8c684eff794fe709d29fc56ec66902405ecae43c64",
+    "ceiling.py": "e8d2624db1b8efc92b96b12cc5f206096d78546e100b767848e3e3333a95d983"
+  }
+}

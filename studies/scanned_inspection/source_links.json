@@ -1,0 +1,32 @@
+{
+  "hm3d_repository_commit": "9b74d5aa58e371c9bc16b2ccb64748cddf9bf1c6",
+  "hm3d_source": "https://github.com/matterport/habitat-matterport-3dresearch",
+  "files": [
+    {
+      "name": "hm3d-example-configs.tar",
+      "bytes": 10240,
+      "sha256": "b81722f17f6710b33e45e33439f107eacd9c881bdc5e3040034846cb0d8810f4"
+    },
+    {
+      "name": "hm3d-example-habitat-v0.2.tar",
+      "bytes": 161792000,
+      "sha256": "bbafcfb13e84f404e95fb99022f0d6702571be795f3f711ad396d0bae5b33ef7"
+    },
+    {
+      "name": "hm3d-example-semantic-annots-v0.2.tar",
+      "bytes": 62955520,
+      "sha256": "3d7a1bfeeba7da3757dfa46383af77fe497813de80d931d072cbba18a979a48c"
+    },
+    {
+      "name": "hm3d-example-semantic-configs-v0.2.tar",
+      "bytes": 30720,
+      "sha256": "7fb824cf53d39511165cebff9954573939da90e5a3119b78b546827f6f1f5b84"
+    }
+  ],
+  "replica_release_url": "https://github.com/facebookresearch/Replica-Dataset/releases/tag/v1.0",
+  "replica_author_config": {
+    "url": "https://dl.fbaipublicfiles.com/habitat/Replica/additional_habitat_configs.zip",
+    "bytes": 40793904,
+    "sha256": "253a179e638ddadcbcb6fc694d9aeb607e37386376ec4db37d7d92eebc62afdf"
+  }
+}

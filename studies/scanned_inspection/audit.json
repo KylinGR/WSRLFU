@@ -1,0 +1,32 @@
+{
+  "checks": {
+    "starts": 192,
+    "distinct_demanded_route_prefixes": 267,
+    "independent_region_and_symbol_checks": 1068,
+    "contract_policy_jobs": 5760,
+    "purchased_photos_charged_including_shared_origins": 6151,
+    "multiple_paid_next_actions": 65
+  },
+  "by_policy": {
+    "fixed": {
+      "issued": 17,
+      "supported": 4
+    },
+    "greedy": {
+      "issued": 17,
+      "supported": 4
+    },
+    "stay": {
+      "issued": 16,
+      "supported": 4
+    },
+    "specific": {
+      "issued": 18,
+      "supported": 4
+    },
+    "shared_first": {
+      "issued": 18,
+      "supported": 4
+    }
+  }
+}

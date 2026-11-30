@@ -1,0 +1,1302 @@
+{
+  "starts": 192,
+  "scenes": [
+    "apartment_2",
+    "frl_apartment_0",
+    "hm3d:GLAQ4DNUx5U",
+    "hotel_0",
+    "office_0",
+    "office_1",
+    "office_2",
+    "office_3",
+    "office_4",
+    "room_0",
+    "room_1",
+    "room_2"
+  ],
+  "source_families": [
+    "apartment",
+    "frl_apartment",
+    "hm3d",
+    "hotel",
+    "office",
+    "room"
+  ],
+  "policies": {
+    "specific": {
+      "assigned": 1152,
+      "supported": 4,
+      "unsupported": 14,
+      "issued": 18,
+      "deferred": 1134,
+      "paid_images": 131,
+      "metres": 52.90288574621081,
+      "blocked_microsteps": 62,
+      "mean_utility": -0.014956722471623734
+    },
+    "shared_first": {
+      "assigned": 1152,
+      "supported": 4,
+      "unsupported": 14,
+      "issued": 18,
+      "deferred": 1134,
+      "paid_images": 130,
+      "metres": 52.40288556739688,
+      "blocked_microsteps": 62,
+      "mean_utility": -0.014904639130529378
+    },
+    "fixed": {
+      "assigned": 1152,
+      "supported": 4,
+      "unsupported": 13,
+      "issued": 17,
+      "deferred": 1135,
+      "paid_images": 87,
+      "metres": 35.90444456972182,
+      "blocked_microsteps": 39,
+      "mean_utility": -0.012014081795560842
+    },
+    "greedy": {
+      "assigned": 1152,
+      "supported": 4,
+      "unsupported": 13,
+      "issued": 17,
+      "deferred": 1135,
+      "paid_images": 43,
+      "metres": 19.327205071225762,
+      "blocked_microsteps": 12,
+      "mean_utility": -0.009957777997883062
+    },
+    "stay": {
+      "assigned": 1152,
+      "supported": 4,
+      "unsupported": 12,
+      "issued": 16,
+      "deferred": 1136,
+      "paid_images": 0,
+      "metres": 0,
+      "blocked_microsteps": 0,
+      "mean_utility": -0.006944444444444444
+    }
+  },
+  "scope_swaps": {
+    "specific": {
+      "all": 576,
+      "different_path": 49,
+      "first_action_changed": 42,
+      "both_supported": 2,
+      "neither_contract_has_two_initial_accepted_boxes": 567,
+      "first_change_when_both_initially_lack_boxes": 41,
+      "different_endpoints_over_10cm": 41,
+      "different_first_turn_while_both_move": 1,
+      "different_first_physical_positions_over_10cm": 1,
+      "distributed_issued_with_different_sources": 1
+    },
+    "shared_first": {
+      "all": 576,
+      "different_path": 48,
+      "first_action_changed": 41,
+      "both_supported": 2,
+      "neither_contract_has_two_initial_accepted_boxes": 567,
+      "first_change_when_both_initially_lack_boxes": 41,
+      "different_endpoints_over_10cm": 40,
+      "distributed_issued_with_different_sources": 1
+    },
+    "fixed": {
+      "all": 576,
+      "different_path": 59,
+      "first_action_changed": 57,
+      "both_supported": 2,
+      "neither_contract_has_two_initial_accepted_boxes": 567,
+      "different_endpoints_over_10cm": 54,
+      "first_change_when_both_initially_lack_boxes": 56,
+      "distributed_issued_with_different_sources": 1
+    },
+    "greedy": {
+      "all": 576,
+      "different_path": 36,
+      "first_action_changed": 36,
+      "both_supported": 2,
+      "neither_contract_has_two_initial_accepted_boxes": 567,
+      "different_endpoints_over_10cm": 35,
+      "first_change_when_both_initially_lack_boxes": 35,
+      "distributed_issued_with_different_sources": 1
+    },
+    "stay": {
+      "all": 576,
+      "different_path": 0,
+      "first_action_changed": 0,
+      "both_supported": 2,
+      "neither_contract_has_two_initial_accepted_boxes": 567
+    }
+  },
+  "by_contract": {
+    "specific": {
+      "separate": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 7,
+        "issued": 9,
+        "deferred": 567,
+        "paid_images": 98,
+        "metres": 38.212163576856256,
+        "blocked_microsteps": 54,
+        "mean_utility": -0.017952444754935442
+      },
+      "joint": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 7,
+        "issued": 9,
+        "deferred": 567,
+        "paid_images": 33,
+        "metres": 14.690722169354558,
+        "blocked_microsteps": 8,
+        "mean_utility": -0.011961000188312027
+      }
+    },
+    "shared_first": {
+      "separate": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 7,
+        "issued": 9,
+        "deferred": 567,
+        "paid_images": 97,
+        "metres": 37.71216339804232,
+        "blocked_microsteps": 54,
+        "mean_utility": -0.01784827807274673
+      },
+      "joint": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 7,
+        "issued": 9,
+        "deferred": 567,
+        "paid_images": 33,
+        "metres": 14.690722169354558,
+        "blocked_microsteps": 8,
+        "mean_utility": -0.011961000188312027
+      }
+    },
+    "fixed": {
+      "separate": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 7,
+        "issued": 9,
+        "deferred": 567,
+        "paid_images": 83,
+        "metres": 33.86507391370833,
+        "blocked_microsteps": 39,
+        "mean_utility": -0.016663634888342736
+      },
+      "joint": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 568,
+        "paid_images": 4,
+        "metres": 2.0393706560134888,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.007364528702778949
+      }
+    },
+    "greedy": {
+      "separate": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 7,
+        "issued": 9,
+        "deferred": 567,
+        "paid_images": 43,
+        "metres": 19.327205071225762,
+        "blocked_microsteps": 12,
+        "mean_utility": -0.012971111551321683
+      },
+      "joint": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 568,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.006944444444444444
+      }
+    },
+    "stay": {
+      "separate": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 568,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.006944444444444444
+      },
+      "joint": {
+        "assigned": 576,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 568,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.006944444444444444
+      }
+    }
+  },
+  "by_scene": {
+    "specific": {
+      "apartment_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 1,
+        "metres": 0.4999997019767761,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.000624999844779571
+      },
+      "frl_apartment_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 9,
+        "metres": 4.499999523162842,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.005624999751647313
+      },
+      "hm3d:GLAQ4DNUx5U": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 16,
+        "metres": 5.9779718816280365,
+        "blocked_microsteps": 10,
+        "mean_utility": -0.029780193688347934
+      },
+      "hotel_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 6,
+        "metres": 2.0404582917690277,
+        "blocked_microsteps": 4,
+        "mean_utility": -0.0032502386936297026
+      },
+      "office_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "office_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 8,
+        "metres": 3.383759170770645,
+        "blocked_microsteps": 4,
+        "mean_utility": -0.004679041234776378
+      },
+      "office_2": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 88,
+        "paid_images": 22,
+        "metres": 10.752554513514042,
+        "blocked_microsteps": 2,
+        "mean_utility": -0.05528778880912189
+      },
+      "office_3": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 17,
+        "metres": 3.4883034378290176,
+        "blocked_microsteps": 25,
+        "mean_utility": -0.00801474137386928
+      },
+      "office_4": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 30,
+        "metres": 14.221028789877892,
+        "blocked_microsteps": 4,
+        "mean_utility": -0.018344285828061403
+      },
+      "room_0": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 0,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 5,
+        "metres": 0.10562403872609138,
+        "blocked_microsteps": 10,
+        "mean_utility": 0.018955404146496827
+      },
+      "room_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "room_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 6,
+        "issued": 6,
+        "deferred": 90,
+        "paid_images": 17,
+        "metres": 7.933186396956444,
+        "blocked_microsteps": 3,
+        "mean_utility": -0.07282978458174814
+      }
+    },
+    "shared_first": {
+      "apartment_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 1,
+        "metres": 0.4999997019767761,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.000624999844779571
+      },
+      "frl_apartment_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 8,
+        "metres": 3.9999993443489075,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.004999999658515056
+      },
+      "hm3d:GLAQ4DNUx5U": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 16,
+        "metres": 5.9779718816280365,
+        "blocked_microsteps": 10,
+        "mean_utility": -0.029780193688347934
+      },
+      "hotel_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 6,
+        "metres": 2.0404582917690277,
+        "blocked_microsteps": 4,
+        "mean_utility": -0.0032502386936297026
+      },
+      "office_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "office_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 8,
+        "metres": 3.383759170770645,
+        "blocked_microsteps": 4,
+        "mean_utility": -0.004679041234776378
+      },
+      "office_2": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 88,
+        "paid_images": 22,
+        "metres": 10.752554513514042,
+        "blocked_microsteps": 2,
+        "mean_utility": -0.05528778880912189
+      },
+      "office_3": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 17,
+        "metres": 3.4883034378290176,
+        "blocked_microsteps": 25,
+        "mean_utility": -0.00801474137386928
+      },
+      "office_4": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 30,
+        "metres": 14.221028789877892,
+        "blocked_microsteps": 4,
+        "mean_utility": -0.018344285828061403
+      },
+      "room_0": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 0,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 5,
+        "metres": 0.10562403872609138,
+        "blocked_microsteps": 10,
+        "mean_utility": 0.018955404146496827
+      },
+      "room_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "room_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 6,
+        "issued": 6,
+        "deferred": 90,
+        "paid_images": 17,
+        "metres": 7.933186396956444,
+        "blocked_microsteps": 3,
+        "mean_utility": -0.07282978458174814
+      }
+    },
+    "fixed": {
+      "apartment_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "frl_apartment_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 2,
+        "metres": 1.0000001192092896,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.0012500000620881717
+      },
+      "hm3d:GLAQ4DNUx5U": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 10,
+        "metres": 3.865124747157097,
+        "blocked_microsteps": 6,
+        "mean_utility": -0.02649225247247765
+      },
+      "hotel_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 3,
+        "metres": 1.0202291458845139,
+        "blocked_microsteps": 2,
+        "mean_utility": -0.0016251193468148513
+      },
+      "office_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "office_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 5,
+        "metres": 2.216182067990303,
+        "blocked_microsteps": 2,
+        "mean_utility": -0.0029771781604116163
+      },
+      "office_2": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 5,
+        "issued": 7,
+        "deferred": 89,
+        "paid_images": 13,
+        "metres": 6.266639910638332,
+        "blocked_microsteps": 1,
+        "mean_utility": -0.0392534582867908
+      },
+      "office_3": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 13,
+        "metres": 2.8984620720148087,
+        "blocked_microsteps": 19,
+        "mean_utility": -0.006249198995841046
+      },
+      "office_4": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 26,
+        "metres": 12.205960556864738,
+        "blocked_microsteps": 4,
+        "mean_utility": -0.015836437790033717
+      },
+      "room_0": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 0,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 1,
+        "metres": 0.010399164631962776,
+        "blocked_microsteps": 2,
+        "mean_utility": 0.02046333376842085
+      },
+      "room_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "room_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 6,
+        "issued": 6,
+        "deferred": 90,
+        "paid_images": 14,
+        "metres": 6.421446785330772,
+        "blocked_microsteps": 3,
+        "mean_utility": -0.0709486702006931
+      }
+    },
+    "greedy": {
+      "apartment_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "frl_apartment_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 2,
+        "metres": 0.9999999701976776,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.0012499999844779572
+      },
+      "hm3d:GLAQ4DNUx5U": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 6,
+        "metres": 2.7522767186164856,
+        "blocked_microsteps": 2,
+        "mean_utility": -0.02445431079094609
+      },
+      "hotel_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 2,
+        "metres": 1.0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.00125
+      },
+      "office_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "office_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 2,
+        "metres": 1.048604965209961,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.0012753150860468547
+      },
+      "office_2": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 5,
+        "issued": 7,
+        "deferred": 89,
+        "paid_images": 9,
+        "metres": 4.266640298068523,
+        "blocked_microsteps": 1,
+        "mean_utility": -0.036753458488577355
+      },
+      "office_3": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 5,
+        "metres": 1.2017934918403625,
+        "blocked_microsteps": 7,
+        "mean_utility": -0.002448850777000189
+      },
+      "office_4": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 12,
+        "metres": 6.030136749148369,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.007515696223514776
+      },
+      "room_0": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 0,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 1,
+        "metres": 0.010399164631962776,
+        "blocked_microsteps": 2,
+        "mean_utility": 0.02046333376842085
+      },
+      "room_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "room_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 6,
+        "issued": 6,
+        "deferred": 90,
+        "paid_images": 4,
+        "metres": 2.0173537135124207,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.06500903839245438
+      }
+    },
+    "stay": {
+      "apartment_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "frl_apartment_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "hm3d:GLAQ4DNUx5U": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.020833333333333332
+      },
+      "hotel_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "office_0": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "office_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "office_2": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 4,
+        "issued": 6,
+        "deferred": 90,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.020833333333333332
+      },
+      "office_3": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "office_4": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "room_0": {
+        "assigned": 96,
+        "supported": 2,
+        "unsupported": 0,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.020833333333333332
+      },
+      "room_1": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "room_2": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 6,
+        "issued": 6,
+        "deferred": 90,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.0625
+      }
+    }
+  },
+  "by_family": {
+    "specific": {
+      "apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 1,
+        "metres": 0.4999997019767761,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.000624999844779571
+      },
+      "frl_apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 9,
+        "metres": 4.499999523162842,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.005624999751647313
+      },
+      "hm3d": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 16,
+        "metres": 5.9779718816280365,
+        "blocked_microsteps": 10,
+        "mean_utility": -0.029780193688347934
+      },
+      "hotel": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 6,
+        "metres": 2.0404582917690277,
+        "blocked_microsteps": 4,
+        "mean_utility": -0.0032502386936297026
+      },
+      "office": {
+        "assigned": 480,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 472,
+        "paid_images": 77,
+        "metres": 31.845645911991596,
+        "blocked_microsteps": 35,
+        "mean_utility": -0.01726517144916579
+      },
+      "room": {
+        "assigned": 288,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 280,
+        "paid_images": 22,
+        "metres": 8.038810435682535,
+        "blocked_microsteps": 13,
+        "mean_utility": -0.01795812681175044
+      }
+    },
+    "shared_first": {
+      "apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 1,
+        "metres": 0.4999997019767761,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.000624999844779571
+      },
+      "frl_apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 8,
+        "metres": 3.9999993443489075,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.004999999658515056
+      },
+      "hm3d": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 16,
+        "metres": 5.9779718816280365,
+        "blocked_microsteps": 10,
+        "mean_utility": -0.029780193688347934
+      },
+      "hotel": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 6,
+        "metres": 2.0404582917690277,
+        "blocked_microsteps": 4,
+        "mean_utility": -0.0032502386936297026
+      },
+      "office": {
+        "assigned": 480,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 472,
+        "paid_images": 77,
+        "metres": 31.845645911991596,
+        "blocked_microsteps": 35,
+        "mean_utility": -0.01726517144916579
+      },
+      "room": {
+        "assigned": 288,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 280,
+        "paid_images": 22,
+        "metres": 8.038810435682535,
+        "blocked_microsteps": 13,
+        "mean_utility": -0.01795812681175044
+      }
+    },
+    "fixed": {
+      "apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "frl_apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 2,
+        "metres": 1.0000001192092896,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.0012500000620881717
+      },
+      "hm3d": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 10,
+        "metres": 3.865124747157097,
+        "blocked_microsteps": 6,
+        "mean_utility": -0.02649225247247765
+      },
+      "hotel": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 3,
+        "metres": 1.0202291458845139,
+        "blocked_microsteps": 2,
+        "mean_utility": -0.0016251193468148513
+      },
+      "office": {
+        "assigned": 480,
+        "supported": 2,
+        "unsupported": 5,
+        "issued": 7,
+        "deferred": 473,
+        "paid_images": 57,
+        "metres": 23.587244607508183,
+        "blocked_microsteps": 26,
+        "mean_utility": -0.012863254646615438
+      },
+      "room": {
+        "assigned": 288,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 280,
+        "paid_images": 15,
+        "metres": 6.431845949962735,
+        "blocked_microsteps": 5,
+        "mean_utility": -0.016828445477424084
+      }
+    },
+    "greedy": {
+      "apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "frl_apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 2,
+        "metres": 0.9999999701976776,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.0012499999844779572
+      },
+      "hm3d": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 6,
+        "metres": 2.7522767186164856,
+        "blocked_microsteps": 2,
+        "mean_utility": -0.02445431079094609
+      },
+      "hotel": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 2,
+        "metres": 1.0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.00125
+      },
+      "office": {
+        "assigned": 480,
+        "supported": 2,
+        "unsupported": 5,
+        "issued": 7,
+        "deferred": 473,
+        "paid_images": 28,
+        "metres": 12.547175504267216,
+        "blocked_microsteps": 8,
+        "mean_utility": -0.009598664115027836
+      },
+      "room": {
+        "assigned": 288,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 280,
+        "paid_images": 5,
+        "metres": 2.0277528781443834,
+        "blocked_microsteps": 2,
+        "mean_utility": -0.014848568208011177
+      }
+    },
+    "stay": {
+      "apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "frl_apartment": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "hm3d": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 2,
+        "issued": 2,
+        "deferred": 94,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.020833333333333332
+      },
+      "hotel": {
+        "assigned": 96,
+        "supported": 0,
+        "unsupported": 0,
+        "issued": 0,
+        "deferred": 96,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": 0.0
+      },
+      "office": {
+        "assigned": 480,
+        "supported": 2,
+        "unsupported": 4,
+        "issued": 6,
+        "deferred": 474,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.004166666666666667
+      },
+      "room": {
+        "assigned": 288,
+        "supported": 2,
+        "unsupported": 6,
+        "issued": 8,
+        "deferred": 280,
+        "paid_images": 0,
+        "metres": 0,
+        "blocked_microsteps": 0,
+        "mean_utility": -0.013888888888888888
+      }
+    }
+  },
+  "primary": {
+    "shared_first": {
+      "mean": -5.208334109435553e-05,
+      "simultaneous_95": [
+        -0.00031250004656612883,
+        0.0
+      ],
+      "by_family": {
+        "apartment": 0.0,
+        "frl_apartment": -0.0006250000931322577,
+        "hm3d": 0.0,
+        "hotel": 0.0,
+        "office": 0.0,
+        "room": 0.0
+      }
+    },
+    "fixed": {
+      "mean": -0.0029426406760628913,
+      "simultaneous_95": [
+        -0.004225063482440554,
+        -0.0011941028756167127
+      ],
+      "by_family": {
+        "apartment": -0.000624999844779571,
+        "frl_apartment": -0.004374999689559142,
+        "hm3d": -0.0032879412158702825,
+        "hotel": -0.0016251193468148513,
+        "office": -0.004401916802550353,
+        "room": -0.0011296813343263552
+      }
+    }
+  },
+  "registered_joint_positive": false
+}

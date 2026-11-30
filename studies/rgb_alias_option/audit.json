@@ -1,0 +1,26 @@
+{
+  "fit": {
+    "common_sampled_trace": 216,
+    "completed": 216,
+    "front_hash_pose_time_equal": 216,
+    "initial_hash_pose_time_equal": 216,
+    "new_direct_branches": 216,
+    "png_checked": 576,
+    "same_front_decision_time": 216
+  },
+  "independent": {
+    "calibration_root_disagreements": 0,
+    "front_bins": 1,
+    "registered_modes": 7
+  },
+  "test": {
+    "common_20ms_hash_to_front_action": 720,
+    "common_sampled_trace": 720,
+    "completed": 720,
+    "front_hash_pose_time_equal": 720,
+    "initial_hash_pose_time_equal": 720,
+    "new_direct_branches": 720,
+    "png_checked": 1920,
+    "same_front_decision_time": 720
+  }
+}

@@ -1,0 +1,264 @@
+{
+  "all": {
+    "reference": {
+      "assigned_pairs": 576,
+      "marginal_pool": 215,
+      "single_route": 205,
+      "single_photo": 185,
+      "lost_at_route_compatibility": 10,
+      "lost_at_single_source_requirement": 20
+    },
+    "localized_detector": {
+      "assigned_pairs": 576,
+      "marginal_pool": 77,
+      "single_route": 62,
+      "single_photo": 35,
+      "lost_at_route_compatibility": 15,
+      "lost_at_single_source_requirement": 27
+    }
+  },
+  "per_scene": {
+    "apartment_2": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 14,
+        "single_route": 14,
+        "single_photo": 14,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 0
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 7,
+        "single_route": 5,
+        "single_photo": 5,
+        "lost_at_route_compatibility": 2,
+        "lost_at_single_source_requirement": 0
+      }
+    },
+    "frl_apartment_0": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 38,
+        "single_route": 38,
+        "single_photo": 32,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 6
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 18,
+        "single_route": 16,
+        "single_photo": 6,
+        "lost_at_route_compatibility": 2,
+        "lost_at_single_source_requirement": 10
+      }
+    },
+    "hm3d:GLAQ4DNUx5U": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 8,
+        "single_route": 7,
+        "single_photo": 5,
+        "lost_at_route_compatibility": 1,
+        "lost_at_single_source_requirement": 2
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 1,
+        "single_route": 1,
+        "single_photo": 0,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 1
+      }
+    },
+    "hotel_0": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 8,
+        "single_route": 8,
+        "single_photo": 8,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 0
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 3,
+        "single_route": 3,
+        "single_photo": 3,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 0
+      }
+    },
+    "office_0": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 38,
+        "single_route": 35,
+        "single_photo": 28,
+        "lost_at_route_compatibility": 3,
+        "lost_at_single_source_requirement": 7
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 5,
+        "single_route": 4,
+        "single_photo": 1,
+        "lost_at_route_compatibility": 1,
+        "lost_at_single_source_requirement": 3
+      }
+    },
+    "office_1": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 0,
+        "single_route": 0,
+        "single_photo": 0,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 0
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 0,
+        "single_route": 0,
+        "single_photo": 0,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 0
+      }
+    },
+    "office_2": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 32,
+        "single_route": 30,
+        "single_photo": 26,
+        "lost_at_route_compatibility": 2,
+        "lost_at_single_source_requirement": 4
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 23,
+        "single_route": 17,
+        "single_photo": 11,
+        "lost_at_route_compatibility": 6,
+        "lost_at_single_source_requirement": 6
+      }
+    },
+    "office_3": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 16,
+        "single_route": 14,
+        "single_photo": 14,
+        "lost_at_route_compatibility": 2,
+        "lost_at_single_source_requirement": 0
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 3,
+        "single_route": 2,
+        "single_photo": 1,
+        "lost_at_route_compatibility": 1,
+        "lost_at_single_source_requirement": 1
+      }
+    },
+    "office_4": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 16,
+        "single_route": 16,
+        "single_photo": 16,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 0
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 6,
+        "single_route": 3,
+        "single_photo": 1,
+        "lost_at_route_compatibility": 3,
+        "lost_at_single_source_requirement": 2
+      }
+    },
+    "room_0": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 30,
+        "single_route": 30,
+        "single_photo": 29,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 1
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 6,
+        "single_route": 6,
+        "single_photo": 4,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 2
+      }
+    },
+    "room_1": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 0,
+        "single_route": 0,
+        "single_photo": 0,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 0
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 0,
+        "single_route": 0,
+        "single_photo": 0,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 0
+      }
+    },
+    "room_2": {
+      "reference": {
+        "assigned_pairs": 48,
+        "marginal_pool": 15,
+        "single_route": 13,
+        "single_photo": 13,
+        "lost_at_route_compatibility": 2,
+        "lost_at_single_source_requirement": 0
+      },
+      "localized_detector": {
+        "assigned_pairs": 48,
+        "marginal_pool": 5,
+        "single_route": 5,
+        "single_photo": 3,
+        "lost_at_route_compatibility": 0,
+        "lost_at_single_source_requirement": 2
+      }
+    }
+  },
+  "first_incompatible_branch_examples": {
+    "localized_detector": {
+      "scene": "apartment_2",
+      "seed": 18830003,
+      "targets": [
+        "chair",
+        "plant"
+      ],
+      "marginal_class_prefixes": [
+        "LR",
+        "RRR"
+      ]
+    },
+    "reference": {
+      "scene": "hm3d:GLAQ4DNUx5U",
+      "seed": 18841005,
+      "targets": [
+        "chair",
+        "sofa"
+      ],
+      "marginal_class_prefixes": [
+        "RRR",
+        "LLL"
+      ]
+    }
+  }
+}

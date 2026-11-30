@@ -1,0 +1,18 @@
+{
+  "all_36_layout_differences_reproduced": true,
+  "common_root": "side",
+  "contracts": [
+    "forecast",
+    "signed"
+  ],
+  "exhaustive_routing_candidates_per_contract": 12,
+  "interval95": [
+    2.409722222222083,
+    2.567499999999742
+  ],
+  "primary_mean": 2.4927777777776194,
+  "sides": [
+    0,
+    1
+  ]
+}

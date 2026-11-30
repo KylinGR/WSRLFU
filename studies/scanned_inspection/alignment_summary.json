@@ -1,0 +1,200 @@
+{
+  "apartment_2": {
+    "rays": 4096,
+    "source_hits": 3112,
+    "source_face_id_matches": 3112,
+    "distinct_matched_original_instances": 51,
+    "source_depth_within_2cm": 3112,
+    "median_source_depth_error_m": 5.767704813974817e-06,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "frl_apartment_0": {
+    "rays": 4096,
+    "source_hits": 3691,
+    "source_face_id_matches": 3691,
+    "distinct_matched_original_instances": 104,
+    "source_depth_within_2cm": 3690,
+    "median_source_depth_error_m": 8.074587023454427e-06,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "hotel_0": {
+    "rays": 4096,
+    "source_hits": 4096,
+    "source_face_id_matches": 4096,
+    "distinct_matched_original_instances": 76,
+    "source_depth_within_2cm": 4096,
+    "median_source_depth_error_m": 5.920829660333027e-06,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "office_0": {
+    "rays": 4096,
+    "source_hits": 4096,
+    "source_face_id_matches": 4093,
+    "distinct_matched_original_instances": 41,
+    "source_depth_within_2cm": 4092,
+    "median_source_depth_error_m": 6.517199780287086e-06,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "office_1": {
+    "rays": 4096,
+    "source_hits": 4096,
+    "source_face_id_matches": 4096,
+    "distinct_matched_original_instances": 36,
+    "source_depth_within_2cm": 4096,
+    "median_source_depth_error_m": 5.03618526792593e-06,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "office_2": {
+    "rays": 4096,
+    "source_hits": 4030,
+    "source_face_id_matches": 4030,
+    "distinct_matched_original_instances": 49,
+    "source_depth_within_2cm": 4030,
+    "median_source_depth_error_m": 1.345586932754994e-05,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "office_3": {
+    "rays": 4096,
+    "source_hits": 4079,
+    "source_face_id_matches": 4079,
+    "distinct_matched_original_instances": 55,
+    "source_depth_within_2cm": 4079,
+    "median_source_depth_error_m": 5.088235657813023e-06,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "office_4": {
+    "rays": 4096,
+    "source_hits": 4096,
+    "source_face_id_matches": 4096,
+    "distinct_matched_original_instances": 38,
+    "source_depth_within_2cm": 4096,
+    "median_source_depth_error_m": 6.721402866560755e-06,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "room_0": {
+    "rays": 4096,
+    "source_hits": 4096,
+    "source_face_id_matches": 4096,
+    "distinct_matched_original_instances": 70,
+    "source_depth_within_2cm": 4096,
+    "median_source_depth_error_m": 9.740317108097862e-06,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "room_1": {
+    "rays": 4096,
+    "source_hits": 4096,
+    "source_face_id_matches": 4096,
+    "distinct_matched_original_instances": 48,
+    "source_depth_within_2cm": 4096,
+    "median_source_depth_error_m": 1.022299823227879e-05,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  },
+  "room_2": {
+    "rays": 4096,
+    "source_hits": 4096,
+    "source_face_id_matches": 4092,
+    "distinct_matched_original_instances": 55,
+    "source_depth_within_2cm": 4092,
+    "median_source_depth_error_m": 9.305656702207621e-06,
+    "color_depth_axis_order": [
+      0,
+      2,
+      1
+    ],
+    "color_depth_signs": [
+      1,
+      -1,
+      1
+    ]
+  }
+}

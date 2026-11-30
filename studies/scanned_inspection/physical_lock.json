@@ -1,0 +1,110 @@
+{
+  "temporary_trial_records_preserved_without_inspecting_scientific_results": 16,
+  "original_test_files_sha256": {
+    "test/hm3d:GLAQ4DNUx5U/16841001.json": "ed6e190a13a35230ecf0cdc54141ced1c37c1ffdf417be589ca31e503bf81e6e",
+    "test/hm3d:GLAQ4DNUx5U/16841002.json": "4c83c6d032a497d6efaa1a936dc032b4c463ccfec6a1dfb4184950b11c733f35",
+    "test/hm3d:GLAQ4DNUx5U/16841003.json": "46588f7178ee43ca9008bf3611cfd9f71f5f24e348c25ce55f1ce0cc5bec706b",
+    "test/hm3d:GLAQ4DNUx5U/16841004.json": "9465732355b1bbb5226bca1884c4047e3548cdb871d98bed18a70178002c6bcf",
+    "test/hm3d:GLAQ4DNUx5U/16841005.json": "8b483597707aa3b821939357acb36a4d3a9fadcda882bab8f5fe75b927bdaf20",
+    "test/hm3d:GLAQ4DNUx5U/16841006.json": "dc20a63c76a39ac3342082a877607a8bb147ce37982b4fdeb31d7c702f6ab84f",
+    "test/hm3d:GLAQ4DNUx5U/16841007.json": "d7bd2d8eed003d2e30b3eedf8d1a12f9d89d1736cb2f860f6f11e1d2e5830ca9",
+    "test/hm3d:GLAQ4DNUx5U/16841008.json": "039c7031a0e15961ec4e125bad463bb8be03d9df8b5882d306a3fd0dea9618ba",
+    "test/hm3d:GLAQ4DNUx5U/16841009.json": "64586f32f458c232d7bd176946df23e5ff62094835960194aebdbaff08b1850e",
+    "test/hm3d:GLAQ4DNUx5U/16841010.json": "6594378ab97f4157a0999a6cd88899699a4832aeb42a9785842615d8499c76a2",
+    "test/hm3d:GLAQ4DNUx5U/16841011.json": "9d3547cee67aa52b87163444947e3b92ea11f28fbee13e2a52b5aa1ce4642d22",
+    "test/hm3d:GLAQ4DNUx5U/16841012.json": "2d871c7caf5cc2688019b304799c388c61f26519f83ce30617727966ee7b6fa4",
+    "test/hm3d:GLAQ4DNUx5U/16841013.json": "6f63edd2b07831447da1ad5cbf166a1ab4061dbc90e5ee27d3aec175df0b2f00",
+    "test/hm3d:GLAQ4DNUx5U/16841014.json": "01665b1cec1299ec4cd34cd92e7fb2943470cefde013199ae14eca6348bb4eb3",
+    "test/hm3d:GLAQ4DNUx5U/16841015.json": "817ef0e4866d7b9e70f78e8484347bbaf01cd14e2ba15096ff24ea3f985e856c",
+    "test/hm3d:GLAQ4DNUx5U/16841016.json": "a96b81c4567ba622bc8739a3f9a490adb705a9824c276ef32ed3202c5ba8b3f3"
+  },
+  "development": {
+    "apartment_0": [
+      16801001,
+      2
+    ]
+  },
+  "training": {
+    "hm3d:CFVBbU9Rsyb": [
+      16810001,
+      24
+    ],
+    "hm3d:NBg5UqG3di3": [
+      16811001,
+      24
+    ],
+    "apartment_0": [
+      16812001,
+      24
+    ],
+    "apartment_1": [
+      16813001,
+      24
+    ]
+  },
+  "test": {
+    "apartment_2": [
+      18830001,
+      16
+    ],
+    "frl_apartment_0": [
+      18831001,
+      16
+    ],
+    "hotel_0": [
+      18832001,
+      16
+    ],
+    "office_0": [
+      18833001,
+      16
+    ],
+    "office_1": [
+      18834001,
+      16
+    ],
+    "office_2": [
+      18835001,
+      16
+    ],
+    "office_3": [
+      18836001,
+      16
+    ],
+    "office_4": [
+      18837001,
+      16
+    ],
+    "room_0": [
+      18838001,
+      16
+    ],
+    "room_1": [
+      18839001,
+      16
+    ],
+    "room_2": [
+      18840001,
+      16
+    ],
+    "hm3d:GLAQ4DNUx5U": [
+      18841001,
+      16
+    ]
+  },
+  "sha256": {
+    "freeze.json": "5dac0594d187aa87572bb764ca7a065177224d938d84dda9dfc5b4bac8a790de",
+    "fit_lock.json": "324d4da9728509c60607258170c95d03acbd7989d7c560e52e716d7a9f73a79c",
+    "COORDINATES.md": "a21c278e19f299166233c3a9b91b37790972743396ef41f246fe106e38555af5",
+    "canonicalize.py": "4da89efabb4a6cb325c048014581853208fa7bac9d85dce8e16600e32c0d998a",
+    "development_rays.py": "cb4a35d6c4eb40cc4a533fcc7c84eef48c6fbf50d4f2c1c8b5a96aaec6ef7d6e",
+    "audit_replica_coordinates.py": "fec3b8c8d99a8907e970462366641ba7add644136a4e4f8585ea59eee36fc905",
+    "hm3d_development_alignment.py": "44aef23a53b6e9b8b46869561e7d4bb55df3adfbe13678ecd0159cef5fd403e4",
+    "axis_development_corrected.json": "d5db297f38c2a16e7895aa5348153cf2dc164b7e9a43289e3b8304464754285a",
+    "axis_development_visual_only.json": "3bb7822bfb11fe09db8ef55a8916c374f425f98c44c3e21f7b1d5cc71e3bec27",
+    "hm3d_axis_development.json": "81f50f80b0f0e2598df9a699c25e4fb337c29e27142ed2d3164beb0808ece6c3",
+    "physical_amendment.py": "53cd3ae312ffd7c45317ab9402b7b14e571ba0da2c1753446f20a84c93bc326f",
+    "evaluate.py": "fbeb1d1e862ed5f831c1e7b0e56aae70c40a56f447733ed66af046c323313e80",
+    "audit.py": "90e6fed32244f9b44a4ef0f580e646b262029a2802ad2a52ac3960b0f9a2238a"
+  }
+}

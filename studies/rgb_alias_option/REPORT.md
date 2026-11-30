@@ -1,0 +1,22 @@
+# Should the simulated patrol buy the lateral photograph?
+
+This secondary extension completes the three previously unobserved direct branches for each world of the published fixed-optics apparatus. It retains the same 18 fitted and 60 assessed nuisance settings. The earlier compulsory-side comparison and its side trajectories were known before registration. The new direct outcomes, the optional-purchase comparison, and the six-route masked lower bound were unknown. The original three lateral branches per world were reused without modification. The new 216 direct calibration and 720 direct assessment branches were integrated separately. Every physical world combines the two wing positions, two cargo identities and 31-second notice with equal weight.
+
+The frozen calibrated direct policy chose to descend. When allowed to pay for the lateral movement and to read its image, the robot chose to buy. A policy allowed to buy exactly the same opportunity while committing to its next route before seeing the image chose direct descent. All assessed initial frontal symbols were 0, so the fitted root choice was constant across the registered input histories. These choices were locked before generating any new direct assessment branch.
+
+| Fitted policy | Elapsed seconds | Priced seconds | Side purchases / 240 | Valid signed / 240 | Abstain / failure / wrong or unsupported |
+|---|---:|---:|---:|---:|---:|
+| Direct only | 54.178 | 54.178 | 0 | 240 | 0/0/0 |
+| May buy, continuation fixed before seeing | 54.178 | 54.178 | 0 | 240 | 0/0/0 |
+| May buy, image fully masked | 54.178 | 54.178 | 0 | 240 | 0/0/0 |
+| May buy and condition next action | 46.350 | 46.350 | 240 | 240 | 0/0/0 |
+| Must move sideways, image masked | 54.184 | 54.184 | 240 | 240 | 0/0/0 |
+| Must move sideways, may use image | 46.350 | 46.350 | 240 | 240 | 0/0/0 |
+
+The two registered comparisons in this extension saved **7.828 s [7.757, 7.899]** against direct-only and **7.828 s [7.757, 7.899]** against optional blind continuation. Intervals are two-sided 97.5%, jointly adjusted across the two questions using 20,000 stratified paired layout resamples. The two contrasts coincide when both comparison policies select the same direct route. The marginal 95% interval for optional purchase against direct-only is **7.828 s [7.766, 7.890]**. Each of the 240 missions starts at the common frontal decision. The sighted policy subsequently waited upstairs 120 times and descended 120 times.
+
+Forcing the lateral motion while masking the photograph changed mean priced cost by a direct-minus-masked saving of **-0.006 s [-0.080, 0.065]**. The separate return on exposing an already purchased side image was **7.834 s [7.790, 7.877]**. The extra additive price per lateral purchase that would make the frozen sighted and best direct continuations equally costly in this cohort is **7.828 s [7.766, 7.890]**, beyond all native movement, stance and waiting costs. Calibration's corresponding purchase threshold was 7.799 s. The surcharge is a decision price with no physical delay inserted in the 31-second transfer window. A task with a different release time or a different price schedule needs its own route model.
+
+Giving the blind policy the true nuisance setting, the actual cargo, all six route outcomes from both shutter states and perfect terminal reading wherever eligible yielded an optimistic shared-route lower bound of **54.064** priced seconds per job. It can choose among all six distinct direct or lateral routes for each seed and cargo but must use one common route across the two indistinguishable wings. It may customize this choice across pairs and need not generalize from calibration. Its lower bound exceeded actual optional sighted loss by **7.714 s [7.673, 7.756]**. This bound assumes the specified purchased-frame interface with no extra unmasked sensing during the shared patrol.
+
+All 720 new test branch records had the same configuration as their matched original lateral world except for action choice. At the frontal decision, 720/720 matched the archived frontal image, pose and time, 720 matched the sampled approach motion and 720 matched the complete recorded 20 ms motor/control-clock prefix. All 720 completed. Independent normal-form enumeration returned the same calibration root decisions for all seven policies. The downloadable native archive contains only the new direct branches. The simulated result addresses voluntary purchase on this designed distribution. It supplies no estimate for an unobserved hardware patrol.

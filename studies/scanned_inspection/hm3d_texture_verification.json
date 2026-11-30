@@ -1,0 +1,13 @@
+{
+  "rays": 4096,
+  "surface_hits": 4059,
+  "source_labeled": 4058,
+  "all_labeled_id_matches": 3972,
+  "uniform_3by3_source_labeled": 4014,
+  "uniform_source_id_matches": 3930,
+  "distinct_matched_uniform_instances": 88,
+  "unmapped_including_void": 1,
+  "uniform_front_facing_source_labeled": 3930,
+  "matched_uniform_front_facing": 3930,
+  "uniform_conflicts_native_zero": 0
+}

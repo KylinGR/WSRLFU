@@ -1,0 +1,16 @@
+{
+  "eight_motor_prefixes_equal_in_one_world": 144,
+  "equal_to_independent_native_branch": 288,
+  "front_four_states_identical": 36,
+  "initial_four_states_identical": 36,
+  "live_callbacks": 720,
+  "live_dispatches": 288,
+  "matched_images_changed_first_action": 144,
+  "mistimed_early_frames": 0,
+  "native_completed": 1152,
+  "native_integrations": 1152,
+  "png_hash_verified": 3600,
+  "pre_release_frames": 2880,
+  "pre_release_with_cargo_mesh": 0,
+  "side_matches_across_cargo_distinguishes_wing_in_both": 36
+}

@@ -1,0 +1,92 @@
+{
+  "source": "https://github.com/facebookresearch/Replica-Dataset/releases/tag/v1.0",
+  "total_bytes": 33859047808,
+  "official_release_parts": [
+    {
+      "file": "replica_v1_0.tar.gz.partaa",
+      "bytes": 2000000000,
+      "sha256": "96b64143d21d1630125c33f355e3f0c4ec5aef98ad88295316d9ac4f79d61d9a"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partab",
+      "bytes": 2000000000,
+      "sha256": "eb930c383565894d75220d2562a93619bbb57a2793bf2d81c846eff58338104f"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partac",
+      "bytes": 2000000000,
+      "sha256": "641461fb7887829e529c2e2d885bbc9390711b8c558ba656f5e5d8072748ee7c"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partad",
+      "bytes": 2000000000,
+      "sha256": "17ff7bac3962289a894624529b001fd747a5fb26fef8070cf52fac156d57b91b"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partae",
+      "bytes": 2000000000,
+      "sha256": "528c9dff1ec11756a3ef6d4a1e3d8fc507f763979fc342019c6a77acbcafc514"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partaf",
+      "bytes": 2000000000,
+      "sha256": "758e42e6c8378f78c1c719dd22ea2624f0ef0081a1d7ba88ef0c30f87c2d5f1c"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partag",
+      "bytes": 2000000000,
+      "sha256": "3402380cfd29e79a361380334bd3fb98b798984a934bc780f7c2f36414925eb4"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partah",
+      "bytes": 2000000000,
+      "sha256": "87be7ceb51dd82227c8e4e14887c34b2252d2b0e968059896a16027266107119"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partai",
+      "bytes": 2000000000,
+      "sha256": "9240664291c7f1b5d9796a00d47f4016324af3ec0cc5f94f3d1ec7b252af3a9b"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partaj",
+      "bytes": 2000000000,
+      "sha256": "932d5024985a9a2942553ea422ebbf709f4d254e08d1d35902fb100d4ebcc6b2"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partak",
+      "bytes": 2000000000,
+      "sha256": "a7d1aef7489dde4e7f5fa92d8db3022ce36060da520847e4bb8faf903202c66d"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partal",
+      "bytes": 2000000000,
+      "sha256": "5158d3f502c9c145bb34e32b65db9a4caf6176709988fb56ea1119f60e51e6d3"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partam",
+      "bytes": 2000000000,
+      "sha256": "6975a2e4c5774801de8a0df5b93bb553c47e70110c8e532bda1c59c21b6bac72"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partan",
+      "bytes": 2000000000,
+      "sha256": "0c78039eb0b254ba88f925db06c62163f78e10f5dbf3dbf655725b692560aba6"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partao",
+      "bytes": 2000000000,
+      "sha256": "c43de2b75d578dcb8b89d5669d0f23e85813d68f38d539860bb12580a40de633"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partap",
+      "bytes": 2000000000,
+      "sha256": "f37fb2fcf2df99b327cbeb27190f7c29c4693fe6e9ed66e27c254bd44da00eed"
+    },
+    {
+      "file": "replica_v1_0.tar.gz.partaq",
+      "bytes": 1859047808,
+      "sha256": "c2d520b6ed67714ce1ccacfa80e4a834f567307817c3179f3b3bc58bf033e18b"
+    }
+  ],
+  "concatenated_gzip_crc_and_length_verified": true
+}

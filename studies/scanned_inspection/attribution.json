@@ -1,0 +1,80 @@
+{
+  "jobs": {
+    "separate": {
+      "source": 205,
+      "detector": 62,
+      "registered_reader": 49,
+      "origin_source": 59,
+      "origin_reader": 2,
+      "assigned": 576,
+      "actual_supported": 2,
+      "actual_unsupported": 7,
+      "online_without_complete_reachable_proof": 371,
+      "lost_at_detector": 143,
+      "lost_at_evidence_selection_or_confidence_gate": 13,
+      "lost_at_route_or_stopping": 47
+    },
+    "joint": {
+      "source": 185,
+      "detector": 35,
+      "registered_reader": 27,
+      "origin_source": 59,
+      "origin_reader": 2,
+      "assigned": 576,
+      "actual_supported": 2,
+      "actual_unsupported": 7,
+      "online_without_complete_reachable_proof": 391,
+      "lost_at_detector": 150,
+      "lost_at_evidence_selection_or_confidence_gate": 8,
+      "lost_at_route_or_stopping": 25
+    }
+  },
+  "scope": {
+    "paired_orders": 576,
+    "source_both_feasible": 185,
+    "correct_frozen_reader_separate_only": 22,
+    "source_separate_only": 20,
+    "source_minimum_price_strictly_lower_for_separate": 5,
+    "source_disjoint_optimal_first_choices_both_feasible": 2
+  },
+  "native_tree_replay": {
+    "demanded_prefixes": 267,
+    "identical_rgb": 267,
+    "identical_semantic": 267,
+    "identical_detected_symbols": 267,
+    "identical_localized_flags": 267,
+    "identical_pose": 267
+  },
+  "lexicographically_first_source_examples": {
+    "distributed_only": {
+      "scene": "frl_apartment_0",
+      "seed": 18831004,
+      "categories": [
+        "chair",
+        "tv"
+      ],
+      "separate_min_cost": 0.18000001192092896,
+      "joint_min_cost": null,
+      "separate_first": [
+        "R"
+      ],
+      "joint_first": []
+    },
+    "different_optimal_first": {
+      "scene": "frl_apartment_0",
+      "seed": 18831005,
+      "categories": [
+        "chair",
+        "tv"
+      ],
+      "separate_min_cost": 0.06000000298023224,
+      "joint_min_cost": 0.1358260850608349,
+      "separate_first": [
+        "L"
+      ],
+      "joint_first": [
+        "R"
+      ]
+    }
+  }
+}

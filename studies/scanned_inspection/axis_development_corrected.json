@@ -1,0 +1,359 @@
+{
+  "registered": {
+    "rays": 4096,
+    "offset_counts": {
+      "-3": 0,
+      "-2": 0,
+      "-1": 0,
+      "0": 4096,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "largest_native_source_pairs": [
+      [
+        [
+          226,
+          226
+        ],
+        727
+      ],
+      [
+        [
+          220,
+          220
+        ],
+        544
+      ],
+      [
+        [
+          75,
+          75
+        ],
+        315
+      ],
+      [
+        [
+          162,
+          162
+        ],
+        303
+      ],
+      [
+        [
+          14,
+          14
+        ],
+        265
+      ],
+      [
+        [
+          125,
+          125
+        ],
+        239
+      ],
+      [
+        [
+          271,
+          271
+        ],
+        183
+      ],
+      [
+        [
+          103,
+          103
+        ],
+        142
+      ],
+      [
+        [
+          77,
+          77
+        ],
+        125
+      ],
+      [
+        [
+          366,
+          366
+        ],
+        107
+      ],
+      [
+        [
+          15,
+          15
+        ],
+        89
+      ],
+      [
+        [
+          17,
+          17
+        ],
+        88
+      ]
+    ],
+    "source_hits": 4096,
+    "instance_identity_matches": 4096,
+    "distinct_matched_original_instances": 75,
+    "top_instance_match_counts": [
+      [
+        226,
+        727
+      ],
+      [
+        220,
+        544
+      ],
+      [
+        75,
+        315
+      ],
+      [
+        162,
+        303
+      ],
+      [
+        14,
+        265
+      ],
+      [
+        125,
+        239
+      ],
+      [
+        271,
+        183
+      ],
+      [
+        103,
+        142
+      ],
+      [
+        77,
+        125
+      ],
+      [
+        366,
+        107
+      ],
+      [
+        15,
+        89
+      ],
+      [
+        17,
+        88
+      ]
+    ],
+    "rgb_vertex_interpolant_raw_channel_correlation": 0.630116800281103,
+    "median_raw_vertex_color_difference": 95.45887756347656
+  },
+  "omitting_axis_change": {
+    "rays": 4096,
+    "offset_counts": {
+      "-3": 0,
+      "-2": 0,
+      "-1": 0,
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    },
+    "largest_native_source_pairs": [
+      [
+        [
+          81,
+          226
+        ],
+        289
+      ],
+      [
+        [
+          81,
+          271
+        ],
+        183
+      ],
+      [
+        [
+          81,
+          162
+        ],
+        140
+      ],
+      [
+        [
+          240,
+          220
+        ],
+        99
+      ],
+      [
+        [
+          261,
+          14
+        ],
+        96
+      ],
+      [
+        [
+          73,
+          226
+        ],
+        94
+      ],
+      [
+        [
+          125,
+          226
+        ],
+        93
+      ],
+      [
+        [
+          95,
+          226
+        ],
+        91
+      ],
+      [
+        [
+          240,
+          75
+        ],
+        88
+      ],
+      [
+        [
+          139,
+          125
+        ],
+        79
+      ],
+      [
+        [
+          81,
+          103
+        ],
+        60
+      ],
+      [
+        [
+          95,
+          103
+        ],
+        58
+      ]
+    ],
+    "source_hits": 2968,
+    "instance_identity_matches": 0,
+    "distinct_matched_original_instances": 0,
+    "top_instance_match_counts": [],
+    "rgb_vertex_interpolant_raw_channel_correlation": 0.07730135079768284,
+    "median_raw_vertex_color_difference": 142.0615997314453
+  },
+  "semantic_orientation": [
+    {
+      "axis_order": [
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "ID_matches": 4096,
+      "source_hits": 4096,
+      "median_depth_error_m": 5.752925051449864e-06,
+      "depth_within_2cm": 4096
+    },
+    {
+      "axis_order": [
+        0,
+        1,
+        2
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "ID_matches": 949,
+      "source_hits": 4096,
+      "median_depth_error_m": 0.6771993838853423,
+      "depth_within_2cm": 124
+    },
+    {
+      "axis_order": [
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "ID_matches": 507,
+      "source_hits": 2872,
+      "median_depth_error_m": 0.3195005704542354,
+      "depth_within_2cm": 480
+    }
+  ],
+  "color_depth_orientation": [
+    {
+      "axis_order": [
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        1,
+        -1,
+        1
+      ],
+      "ID_matches": 4096,
+      "source_hits": 4096,
+      "median_depth_error_m": 5.752925051449864e-06,
+      "depth_within_2cm": 4096
+    },
+    {
+      "axis_order": [
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        1,
+        1,
+        1
+      ],
+      "ID_matches": 507,
+      "source_hits": 2872,
+      "median_depth_error_m": 0.3195005704542354,
+      "depth_within_2cm": 480
+    },
+    {
+      "axis_order": [
+        0,
+        2,
+        1
+      ],
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "ID_matches": 439,
+      "source_hits": 4096,
+      "median_depth_error_m": 1.083123511960676,
+      "depth_within_2cm": 171
+    }
+  ]
+}

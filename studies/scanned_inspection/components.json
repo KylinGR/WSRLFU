@@ -1,0 +1,166 @@
+{
+  "per_pair_across_both_contracts": {
+    "specific": {
+      "chair+sofa": {
+        "assigned": 384,
+        "supported": 4,
+        "unsupported": 4,
+        "deferred": 376,
+        "issued": 8,
+        "unsupported_given_issued": 0.5
+      },
+      "chair+plant": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 6,
+        "deferred": 378,
+        "issued": 6,
+        "unsupported_given_issued": 1.0
+      },
+      "chair+tv": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 4,
+        "deferred": 380,
+        "issued": 4,
+        "unsupported_given_issued": 1.0
+      }
+    },
+    "shared_first": {
+      "chair+sofa": {
+        "assigned": 384,
+        "supported": 4,
+        "unsupported": 4,
+        "deferred": 376,
+        "issued": 8,
+        "unsupported_given_issued": 0.5
+      },
+      "chair+plant": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 6,
+        "deferred": 378,
+        "issued": 6,
+        "unsupported_given_issued": 1.0
+      },
+      "chair+tv": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 4,
+        "deferred": 380,
+        "issued": 4,
+        "unsupported_given_issued": 1.0
+      }
+    },
+    "fixed": {
+      "chair+sofa": {
+        "assigned": 384,
+        "supported": 4,
+        "unsupported": 3,
+        "deferred": 377,
+        "issued": 7,
+        "unsupported_given_issued": 0.42857142857142855
+      },
+      "chair+plant": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 6,
+        "deferred": 378,
+        "issued": 6,
+        "unsupported_given_issued": 1.0
+      },
+      "chair+tv": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 4,
+        "deferred": 380,
+        "issued": 4,
+        "unsupported_given_issued": 1.0
+      }
+    },
+    "greedy": {
+      "chair+sofa": {
+        "assigned": 384,
+        "supported": 4,
+        "unsupported": 3,
+        "deferred": 377,
+        "issued": 7,
+        "unsupported_given_issued": 0.42857142857142855
+      },
+      "chair+plant": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 6,
+        "deferred": 378,
+        "issued": 6,
+        "unsupported_given_issued": 1.0
+      },
+      "chair+tv": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 4,
+        "deferred": 380,
+        "issued": 4,
+        "unsupported_given_issued": 1.0
+      }
+    },
+    "stay": {
+      "chair+sofa": {
+        "assigned": 384,
+        "supported": 4,
+        "unsupported": 2,
+        "deferred": 378,
+        "issued": 6,
+        "unsupported_given_issued": 0.3333333333333333
+      },
+      "chair+plant": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 6,
+        "deferred": 378,
+        "issued": 6,
+        "unsupported_given_issued": 1.0
+      },
+      "chair+tv": {
+        "assigned": 384,
+        "supported": 0,
+        "unsupported": 4,
+        "deferred": 380,
+        "issued": 4,
+        "unsupported_given_issued": 1.0
+      }
+    }
+  },
+  "number_of_paid_additional_actions": {
+    "specific": {
+      "0": 1053,
+      "1": 77,
+      "2": 12,
+      "3": 10
+    },
+    "shared_first": {
+      "0": 1053,
+      "1": 78,
+      "2": 11,
+      "3": 10
+    },
+    "fixed": {
+      "0": 1087,
+      "1": 50,
+      "2": 8,
+      "3": 7
+    },
+    "greedy": {
+      "0": 1116,
+      "1": 29,
+      "2": 7,
+      "3": 0
+    },
+    "stay": {
+      "0": 1152,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "direct": {
+    "fitted_prices": {
+      "0": {
+        "direct": 54.15111111111115,
+        "extra_fee": -0.10111111111086046,
+        "lateral": 54.25222222222201
+      }
+    },
+    "mode": "direct",
+    "roots": {
+      "0": "descend"
+    },
+    "routes": {
+      "0/0": "s_descend",
+      "0/1": "s_descend"
+    },
+    "terminal": {
+      "0/descend/-2/0": 0,
+      "0/descend/-2/1": 1,
+      "0/pass/-2/-1": -1,
+      "0/s_descend/0/0": 0,
+      "0/s_descend/0/1": 1,
+      "0/s_descend/1/0": 0,
+      "0/s_descend/1/1": 1,
+      "0/s_pass/0/-1": -1,
+      "0/s_pass/1/-1": -1,
+      "0/s_wait/0/-1": -1,
+      "0/s_wait/1/0": 0,
+      "0/s_wait/1/1": 1,
+      "0/wait/-2/-1": -1
+    }
+  },
+  "forced_blind": {
+    "fitted_prices": {
+      "0": {
+        "direct": 54.15111111111115,
+        "extra_fee": -0.10111111111086046,
+        "lateral": 54.25222222222201
+      }
+    },
+    "mode": "forced_blind",
+    "roots": {
+      "0": "side"
+    },
+    "routes": {
+      "0/0": "s_descend",
+      "0/1": "s_descend"
+    },
+    "terminal": {
+      "0/descend/-2/0": 0,
+      "0/descend/-2/1": 1,
+      "0/pass/-2/-1": -1,
+      "0/s_descend/0/0": 0,
+      "0/s_descend/0/1": 1,
+      "0/s_descend/1/0": 0,
+      "0/s_descend/1/1": 1,
+      "0/s_pass/0/-1": -1,
+      "0/s_pass/1/-1": -1,
+      "0/s_wait/0/-1": -1,
+      "0/s_wait/1/0": 0,
+      "0/s_wait/1/1": 1,
+      "0/wait/-2/-1": -1
+    }
+  },
+  "forced_masked": {
+    "fitted_prices": {
+      "0": {
+        "direct": 54.15111111111115,
+        "extra_fee": -0.10111111111086046,
+        "lateral": 54.25222222222201
+      }
+    },
+    "mode": "forced_masked",
+    "roots": {
+      "0": "side"
+    },
+    "routes": {
+      "0/0": "s_descend",
+      "0/1": "s_descend"
+    },
+    "terminal": {
+      "0/descend/-2/0": 0,
+      "0/descend/-2/1": 1,
+      "0/pass/-2/-1": -1,
+      "0/s_descend/-2/0": 0,
+      "0/s_descend/-2/1": 1,
+      "0/s_pass/-2/-1": -1,
+      "0/s_wait/-2/-1": -1,
+      "0/s_wait/-2/0": 0,
+      "0/s_wait/-2/1": 1,
+      "0/wait/-2/-1": -1
+    }
+  },
+  "forced_sighted": {
+    "fitted_prices": {
+      "0": {
+        "direct": 54.15111111111115,
+        "extra_fee": 7.799444444427408,
+        "lateral": 46.35166666668374
+      }
+    },
+    "mode": "forced_sighted",
+    "roots": {
+      "0": "side"
+    },
+    "routes": {
+      "0/0": "s_descend",
+      "0/1": "s_wait"
+    },
+    "terminal": {
+      "0/descend/-2/0": 0,
+      "0/descend/-2/1": 1,
+      "0/pass/-2/-1": -1,
+      "0/s_descend/0/0": 0,
+      "0/s_descend/0/1": 1,
+      "0/s_descend/1/0": 0,
+      "0/s_descend/1/1": 1,
+      "0/s_pass/0/-1": -1,
+      "0/s_pass/1/-1": -1,
+      "0/s_wait/0/-1": -1,
+      "0/s_wait/1/0": 0,
+      "0/s_wait/1/1": 1,
+      "0/wait/-2/-1": -1
+    }
+  },
+  "optional_blind": {
+    "fitted_prices": {
+      "0": {
+        "direct": 54.15111111111115,
+        "extra_fee": -0.10111111111086046,
+        "lateral": 54.25222222222201
+      }
+    },
+    "mode": "optional_blind",
+    "roots": {
+      "0": "descend"
+    },
+    "routes": {
+      "0/0": "s_descend",
+      "0/1": "s_descend"
+    },
+    "terminal": {
+      "0/descend/-2/0": 0,
+      "0/descend/-2/1": 1,
+      "0/pass/-2/-1": -1,
+      "0/s_descend/0/0": 0,
+      "0/s_descend/0/1": 1,
+      "0/s_descend/1/0": 0,
+      "0/s_descend/1/1": 1,
+      "0/s_pass/0/-1": -1,
+      "0/s_pass/1/-1": -1,
+      "0/s_wait/0/-1": -1,
+      "0/s_wait/1/0": 0,
+      "0/s_wait/1/1": 1,
+      "0/wait/-2/-1": -1
+    }
+  },
+  "optional_masked": {
+    "fitted_prices": {
+      "0": {
+        "direct": 54.15111111111115,
+        "extra_fee": -0.10111111111086046,
+        "lateral": 54.25222222222201
+      }
+    },
+    "mode": "optional_masked",
+    "roots": {
+      "0": "descend"
+    },
+    "routes": {
+      "0/0": "s_descend",
+      "0/1": "s_descend"
+    },
+    "terminal": {
+      "0/descend/-2/0": 0,
+      "0/descend/-2/1": 1,
+      "0/pass/-2/-1": -1,
+      "0/s_descend/-2/0": 0,
+      "0/s_descend/-2/1": 1,
+      "0/s_pass/-2/-1": -1,
+      "0/s_wait/-2/-1": -1,
+      "0/s_wait/-2/0": 0,
+      "0/s_wait/-2/1": 1,
+      "0/wait/-2/-1": -1
+    }
+  },
+  "optional_sighted": {
+    "fitted_prices": {
+      "0": {
+        "direct": 54.15111111111115,
+        "extra_fee": 7.799444444427408,
+        "lateral": 46.35166666668374
+      }
+    },
+    "mode": "optional_sighted",
+    "roots": {
+      "0": "side"
+    },
+    "routes": {
+      "0/0": "s_descend",
+      "0/1": "s_wait"
+    },
+    "terminal": {
+      "0/descend/-2/0": 0,
+      "0/descend/-2/1": 1,
+      "0/pass/-2/-1": -1,
+      "0/s_descend/0/0": 0,
+      "0/s_descend/0/1": 1,
+      "0/s_descend/1/0": 0,
+      "0/s_descend/1/1": 1,
+      "0/s_pass/0/-1": -1,
+      "0/s_pass/1/-1": -1,
+      "0/s_wait/0/-1": -1,
+      "0/s_wait/1/0": 0,
+      "0/s_wait/1/1": 1,
+      "0/wait/-2/-1": -1
+    }
+  }
+}

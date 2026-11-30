@@ -1,0 +1,101 @@
+{
+  "development": {
+    "apartment_0": [
+      16801001,
+      2
+    ]
+  },
+  "training": {
+    "hm3d:CFVBbU9Rsyb": [
+      16810001,
+      24
+    ],
+    "hm3d:NBg5UqG3di3": [
+      16811001,
+      24
+    ],
+    "apartment_0": [
+      16812001,
+      24
+    ],
+    "apartment_1": [
+      16813001,
+      24
+    ]
+  },
+  "test": {
+    "apartment_2": [
+      16830001,
+      16
+    ],
+    "frl_apartment_0": [
+      16831001,
+      16
+    ],
+    "hotel_0": [
+      16832001,
+      16
+    ],
+    "office_0": [
+      16833001,
+      16
+    ],
+    "office_1": [
+      16834001,
+      16
+    ],
+    "office_2": [
+      16835001,
+      16
+    ],
+    "office_3": [
+      16836001,
+      16
+    ],
+    "office_4": [
+      16837001,
+      16
+    ],
+    "room_0": [
+      16838001,
+      16
+    ],
+    "room_1": [
+      16839001,
+      16
+    ],
+    "room_2": [
+      16840001,
+      16
+    ],
+    "hm3d:GLAQ4DNUx5U": [
+      16841001,
+      16
+    ]
+  },
+  "test_families": {
+    "apartment_2": "apartment",
+    "frl_apartment_0": "frl_apartment",
+    "hotel_0": "hotel",
+    "office_0": "office",
+    "office_1": "office",
+    "office_2": "office",
+    "office_3": "office",
+    "office_4": "office",
+    "room_0": "room",
+    "room_1": "room",
+    "room_2": "room",
+    "hm3d:GLAQ4DNUx5U": "hm3d"
+  },
+  "sha256": {
+    "analysis_plan.md": "360b0795205f54572987d9653d7ad7d250168c70b0fb573373aaa318b4843b7e",
+    "PROTOCOL.md": "6f12f5c3afba32da5838adbcea279f2b5d9a429f2a26c341600d852c784c8593",
+    "camera.py": "e4497d872696dcb8645be91f1ecf22eb91b6cc494b629e7e0269bccdf195bd6b",
+    "observer.py": "28cabf4ae8563bab8b08e51e9152af14b138c6c1bf0fcca7cb7b3af8df9c3015",
+    "receipts.py": "c71bbe40c8642a915ddcfdd3a1c04f58ab2b79bfb182c1af27d7c2718939e832",
+    "inspect_scene.py": "bd3a8afd5838e9c35cf4bb2de23bb0877a9718f23640bd72d596eb7cb52d2507",
+    "planner.py": "d01eacfcc194d58e07552e983f2581ce378adf7fac28906b9a10341edf5e9437",
+    "service.py": "02598a245197324c26836a69e3df405babd9467c9f9ede5b848bf0c286f9a1bf",
+    "registry.py": "00625899e11b69acaa61ca84bbd28e0a5aed3c5e90784b66137e2bfdbb1a37b2"
+  }
+}

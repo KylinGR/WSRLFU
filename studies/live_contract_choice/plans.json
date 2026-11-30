@@ -1,0 +1,356 @@
+{
+  "forecast": {
+    "always": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": 1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": 1,
+        "0/s_pass/1/-1": 1,
+        "0/s_wait/0/-1": 1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": 1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_pass",
+        "0/1": "s_pass"
+      },
+      "root": {
+        "0": "side"
+      }
+    },
+    "common_first": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": 1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": 1,
+        "0/s_pass/1/-1": 1,
+        "0/s_wait/0/-1": 1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": 1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_pass",
+        "0/1": "s_pass"
+      },
+      "root": {
+        "0": "side"
+      }
+    },
+    "common_motor": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": 1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": 1,
+        "0/s_pass/1/-1": 1,
+        "0/s_wait/0/-1": 1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": 1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_descend",
+        "0/1": "s_wait"
+      },
+      "root": {
+        "0": "side"
+      }
+    },
+    "free": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": 1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": 1,
+        "0/s_pass/1/-1": 1,
+        "0/s_wait/0/-1": 1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": 1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_pass",
+        "0/1": "s_pass"
+      },
+      "root": {
+        "0": "pass"
+      }
+    },
+    "never": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": 1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": 1,
+        "0/s_pass/1/-1": 1,
+        "0/s_wait/0/-1": 1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": 1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_pass",
+        "0/1": "s_pass"
+      },
+      "root": {
+        "0": "pass"
+      }
+    },
+    "no_omit": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": 1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": 1,
+        "0/s_pass/1/-1": 1,
+        "0/s_wait/0/-1": 1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": 1
+      },
+      "force": true,
+      "next": {
+        "0/0": "s_pass",
+        "0/1": "s_pass"
+      },
+      "root": {
+        "0": "pass"
+      }
+    },
+    "truth_fill": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": 1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": 1,
+        "0/s_pass/1/-1": 1,
+        "0/s_wait/0/-1": 1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": 1
+      },
+      "force": true,
+      "next": {
+        "0/0": "s_pass",
+        "0/1": "s_pass"
+      },
+      "root": {
+        "0": "pass"
+      }
+    }
+  },
+  "signed": {
+    "always": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": -1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": -1,
+        "0/s_pass/1/-1": -1,
+        "0/s_wait/0/-1": -1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": -1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_descend",
+        "0/1": "s_wait"
+      },
+      "root": {
+        "0": "side"
+      }
+    },
+    "common_first": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": -1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": -1,
+        "0/s_pass/1/-1": -1,
+        "0/s_wait/0/-1": -1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": -1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_descend",
+        "0/1": "s_wait"
+      },
+      "root": {
+        "0": "side"
+      }
+    },
+    "common_motor": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": -1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": -1,
+        "0/s_pass/1/-1": -1,
+        "0/s_wait/0/-1": -1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": -1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_descend",
+        "0/1": "s_wait"
+      },
+      "root": {
+        "0": "side"
+      }
+    },
+    "free": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": -1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": -1,
+        "0/s_pass/1/-1": -1,
+        "0/s_wait/0/-1": -1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": -1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_descend",
+        "0/1": "s_wait"
+      },
+      "root": {
+        "0": "side"
+      }
+    },
+    "never": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": -1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": -1,
+        "0/s_pass/1/-1": -1,
+        "0/s_wait/0/-1": -1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": -1
+      },
+      "force": false,
+      "next": {
+        "0/0": "s_descend",
+        "0/1": "s_wait"
+      },
+      "root": {
+        "0": "descend"
+      }
+    },
+    "no_omit": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": 0,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": 0,
+        "0/s_pass/1/-1": 0,
+        "0/s_wait/0/-1": 0,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": 0
+      },
+      "force": true,
+      "next": {
+        "0/0": "s_descend",
+        "0/1": "s_wait"
+      },
+      "root": {
+        "0": "side"
+      }
+    },
+    "truth_fill": {
+      "answer": {
+        "0/descend/-2/0": 0,
+        "0/descend/-2/1": 1,
+        "0/pass/-2/-1": 1,
+        "0/s_descend/0/0": 0,
+        "0/s_descend/0/1": 1,
+        "0/s_descend/1/0": 0,
+        "0/s_descend/1/1": 1,
+        "0/s_pass/0/-1": 1,
+        "0/s_pass/1/-1": 1,
+        "0/s_wait/0/-1": 1,
+        "0/s_wait/1/0": 0,
+        "0/s_wait/1/1": 1,
+        "0/wait/-2/-1": 1
+      },
+      "force": true,
+      "next": {
+        "0/0": "s_pass",
+        "0/1": "s_pass"
+      },
+      "root": {
+        "0": "pass"
+      }
+    }
+  }
+}

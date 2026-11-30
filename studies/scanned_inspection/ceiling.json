@@ -1,0 +1,39 @@
+{
+  "starts": 192,
+  "by_scope": {
+    "separate": {
+      "assigned": 576,
+      "reference": 205,
+      "detector": 62,
+      "compulsory_reference": 59,
+      "compulsory_detector": 2,
+      "reference_min_paid_2": 60,
+      "detector_min_paid_None": 514,
+      "detector_min_paid_3": 33,
+      "reference_min_paid_None": 371,
+      "reference_min_paid_1": 50,
+      "detector_min_paid_2": 16,
+      "reference_min_paid_3": 36,
+      "reference_min_paid_0": 59,
+      "detector_min_paid_1": 11,
+      "detector_min_paid_0": 2
+    },
+    "joint": {
+      "assigned": 576,
+      "reference": 185,
+      "detector": 35,
+      "compulsory_reference": 59,
+      "compulsory_detector": 2,
+      "reference_min_paid_2": 53,
+      "detector_min_paid_None": 541,
+      "detector_min_paid_3": 18,
+      "reference_min_paid_None": 391,
+      "reference_min_paid_1": 43,
+      "detector_min_paid_2": 10,
+      "reference_min_paid_3": 30,
+      "reference_min_paid_0": 59,
+      "detector_min_paid_1": 5,
+      "detector_min_paid_0": 2
+    }
+  }
+}

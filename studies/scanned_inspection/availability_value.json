@@ -1,0 +1,54 @@
+{
+  "separate": {
+    "source": {
+      "assigned": 576,
+      "origin_groundable": 59,
+      "additional_groundable_after_motion": 146,
+      "sum_additional_utility": 131.3872144751967,
+      "sum_extra_photos_of_least_cost_witness": 278,
+      "additional_utility_per_assigned": 0.22810280290832763
+    },
+    "qualified_localization": {
+      "assigned": 576,
+      "origin_groundable": 2,
+      "additional_groundable_after_motion": 60,
+      "sum_additional_utility": 52.55940121467689,
+      "sum_extra_photos_of_least_cost_witness": 142,
+      "additional_utility_per_assigned": 0.09124896044214738
+    },
+    "frozen_reader": {
+      "assigned": 576,
+      "origin_groundable": 2,
+      "additional_groundable_after_motion": 47,
+      "sum_additional_utility": 40.91201171942519,
+      "sum_extra_photos_of_least_cost_witness": 115,
+      "additional_utility_per_assigned": 0.07102779812400206
+    }
+  },
+  "joint": {
+    "source": {
+      "assigned": 576,
+      "origin_groundable": 59,
+      "additional_groundable_after_motion": 126,
+      "sum_additional_utility": 113.50309242325542,
+      "sum_extra_photos_of_least_cost_witness": 239,
+      "additional_utility_per_assigned": 0.1970539799014851
+    },
+    "qualified_localization": {
+      "assigned": 576,
+      "origin_groundable": 2,
+      "additional_groundable_after_motion": 33,
+      "sum_additional_utility": 28.65561951630749,
+      "sum_extra_photos_of_least_cost_witness": 79,
+      "additional_utility_per_assigned": 0.049749339438033835
+    },
+    "frozen_reader": {
+      "assigned": 576,
+      "origin_groundable": 2,
+      "additional_groundable_after_motion": 25,
+      "sum_additional_utility": 21.48010675328784,
+      "sum_extra_photos_of_least_cost_witness": 64,
+      "additional_utility_per_assigned": 0.03729185200223583
+    }
+  }
+}

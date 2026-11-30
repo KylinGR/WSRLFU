@@ -1,0 +1,59 @@
+{
+  "source_separate_only": {
+    "scene": "frl_apartment_0",
+    "seed": 18831004,
+    "categories": [
+      "chair",
+      "tv"
+    ],
+    "reference_lowest_price_path": "RFL",
+    "reference_price": 0.18000001192092896,
+    "metres": 1.500000238418579,
+    "per_class_cited_prefixes": [
+      "R",
+      "RFL"
+    ],
+    "actual": {
+      "separate": {
+        "path": "",
+        "proof": null,
+        "metres": 0,
+        "supported": false,
+        "unsupported": false
+      },
+      "joint": {
+        "path": "",
+        "proof": null,
+        "metres": 0,
+        "supported": false,
+        "unsupported": false
+      }
+    }
+  },
+  "live_different_first_directions": {
+    "scene": "frl_apartment_0",
+    "seed": 18831016,
+    "categories": [
+      "chair",
+      "sofa"
+    ],
+    "first_physical_separation_metres": 0.7071067578925649,
+    "actual": {
+      "separate": {
+        "path": "LR",
+        "proof": null,
+        "metres": 1.0000000894069672,
+        "supported": false,
+        "unsupported": false
+      },
+      "joint": {
+        "path": "R",
+        "proof": null,
+        "metres": 0.49999991059303284,
+        "supported": false,
+        "unsupported": false
+      }
+    }
+  },
+  "live_both_supported_after_different_first_directions": null
+}
