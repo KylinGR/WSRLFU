@@ -1,0 +1,7 @@
+# An archive entry that might produce a wrong signed report
+
+The registered four-entry source model charged either 0 for success or 90 for an omission at an eligible source. All four stored conditional averages happened to be 0, although an unopened value ranged across the full [0,90] interval for certification. This analysis, developed after seeing the original results, widens that uncertainty to include an incorrect apparently qualified reading at the fixed terminal decoder. A wrong reading can incur the full 180 price. Actions, fitted source-reaching probabilities, motion costs, evidence price, priors, query interface and actual stored values are otherwise identical. The test prices the deployed fixed decoder; allowing a different terminal declaration rule after querying a model is a different action space.
+
+Enumerate all 16 subsets and continuously optimize over the independent unknown intervals. At drum prior 7/8, the registered [0,90] cap admits a single-entry certificate and the three-point ordering finds it. At [0,180] no singleton suffices, both upper-camera rows form the unique smallest pair and the unchanged ordering reads all four at the root. This limits extrapolation of the four-row omission result to new readers that can confidently sign wrong.
+
+Run `python studies/deferred_receipt_model/fixed_decoder_stress.py` to print both priors, four caps, exact retrospective minima and the realized query costs.

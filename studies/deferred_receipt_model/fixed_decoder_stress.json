@@ -1,0 +1,102 @@
+{
+  "0.5": {
+    "90.0": {
+      "minimum": 2,
+      "attaining_subsets": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "online_order_reads": 2
+    },
+    "120.0": {
+      "minimum": 2,
+      "attaining_subsets": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "online_order_reads": 2
+    },
+    "150.0": {
+      "minimum": 2,
+      "attaining_subsets": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "online_order_reads": 4
+    },
+    "180.0": {
+      "minimum": 2,
+      "attaining_subsets": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "online_order_reads": 4
+    }
+  },
+  "0.875": {
+    "90.0": {
+      "minimum": 1,
+      "attaining_subsets": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "online_order_reads": 1
+    },
+    "120.0": {
+      "minimum": 1,
+      "attaining_subsets": [
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "online_order_reads": 1
+    },
+    "150.0": {
+      "minimum": 2,
+      "attaining_subsets": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "online_order_reads": 4
+    },
+    "180.0": {
+      "minimum": 2,
+      "attaining_subsets": [
+        [
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "online_order_reads": 4
+    }
+  }
+}
