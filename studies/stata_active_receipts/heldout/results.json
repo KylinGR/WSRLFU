@@ -1,0 +1,186 @@
+{
+  "totals": {
+    "status": {
+      "scope": {
+        "jobs": 60,
+        "reported": 33,
+        "frames": 34733,
+        "packets": 1751,
+        "known_components": 133,
+        "disagree_with_dense": 2
+      },
+      "fields": {
+        "jobs": 60,
+        "reported": 33,
+        "frames": 34733,
+        "packets": 1749,
+        "known_components": 137,
+        "disagree_with_dense": 2
+      },
+      "any_new": {
+        "jobs": 60,
+        "reported": 33,
+        "frames": 34797,
+        "packets": 1753,
+        "known_components": 138,
+        "disagree_with_dense": 2
+      },
+      "phase0": {
+        "jobs": 60,
+        "reported": 32,
+        "frames": 35466,
+        "packets": 1776,
+        "known_components": 138,
+        "disagree_with_dense": 2
+      },
+      "phase1": {
+        "jobs": 60,
+        "reported": 30,
+        "frames": 36053,
+        "packets": 1813,
+        "known_components": 127,
+        "disagree_with_dense": 2
+      },
+      "phase2": {
+        "jobs": 60,
+        "reported": 30,
+        "frames": 35115,
+        "packets": 1763,
+        "known_components": 124,
+        "disagree_with_dense": 4
+      },
+      "phase3": {
+        "jobs": 60,
+        "reported": 32,
+        "frames": 33776,
+        "packets": 1705,
+        "known_components": 124,
+        "disagree_with_dense": 4
+      },
+      "dense": {
+        "jobs": 60,
+        "reported": 32,
+        "frames": 141134,
+        "packets": 7091,
+        "known_components": 136,
+        "disagree_with_dense": 0
+      }
+    },
+    "raw": {
+      "scope": {
+        "jobs": 60,
+        "reported": 13,
+        "frames": 41060,
+        "packets": 2073,
+        "known_components": 152,
+        "disagree_with_dense": 0
+      },
+      "fields": {
+        "jobs": 60,
+        "reported": 13,
+        "frames": 41060,
+        "packets": 2073,
+        "known_components": 152,
+        "disagree_with_dense": 0
+      },
+      "any_new": {
+        "jobs": 60,
+        "reported": 13,
+        "frames": 41044,
+        "packets": 2073,
+        "known_components": 152,
+        "disagree_with_dense": 0
+      },
+      "phase0": {
+        "jobs": 60,
+        "reported": 14,
+        "frames": 41588,
+        "packets": 2083,
+        "known_components": 153,
+        "disagree_with_dense": 0
+      },
+      "phase1": {
+        "jobs": 60,
+        "reported": 11,
+        "frames": 41414,
+        "packets": 2082,
+        "known_components": 142,
+        "disagree_with_dense": 1
+      },
+      "phase2": {
+        "jobs": 60,
+        "reported": 10,
+        "frames": 41309,
+        "packets": 2078,
+        "known_components": 143,
+        "disagree_with_dense": 1
+      },
+      "phase3": {
+        "jobs": 60,
+        "reported": 13,
+        "frames": 40525,
+        "packets": 2053,
+        "known_components": 143,
+        "disagree_with_dense": 1
+      },
+      "dense": {
+        "jobs": 60,
+        "reported": 14,
+        "frames": 163014,
+        "packets": 8201,
+        "known_components": 155,
+        "disagree_with_dense": 0
+      }
+    }
+  },
+  "by_date_status_reports": {
+    "2012-01-28": {
+      "scope": 3,
+      "fields": 3,
+      "any_new": 3,
+      "phase0": 3,
+      "phase1": 1,
+      "phase2": 2,
+      "phase3": 3,
+      "dense": 2
+    },
+    "2012-04-03": {
+      "scope": 14,
+      "fields": 14,
+      "any_new": 14,
+      "phase0": 14,
+      "phase1": 13,
+      "phase2": 12,
+      "phase3": 13,
+      "dense": 14
+    },
+    "2012-04-04": {
+      "scope": 13,
+      "fields": 13,
+      "any_new": 13,
+      "phase0": 13,
+      "phase1": 13,
+      "phase2": 13,
+      "phase3": 13,
+      "dense": 13
+    },
+    "2012-04-06": {
+      "scope": 3,
+      "fields": 3,
+      "any_new": 3,
+      "phase0": 2,
+      "phase1": 3,
+      "phase2": 3,
+      "phase3": 3,
+      "dense": 3
+    }
+  },
+  "best_generic": "fields",
+  "predeclared_gate": false,
+  "oracle": {
+    "status": 36,
+    "raw": 14
+  },
+  "guards": 960,
+  "confirmed_receipts": 2249
+}

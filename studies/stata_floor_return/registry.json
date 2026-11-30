@@ -1,0 +1,238 @@
+[
+  {
+    "log": "2012-01-27-07-37-01",
+    "levels": [
+      "2",
+      "3",
+      "2"
+    ],
+    "parts": [
+      1,
+      3
+    ],
+    "eligible": true,
+    "files": [
+      {
+        "poses": "10ncCNbw0pnsQ6PQVBZdIwNW96pxmMdEk",
+        "scans": "1Er6phxUeIZpvLe70Bu1_caFyxzl5bZ3Y"
+      },
+      {
+        "poses": "1ljiyCKPo7JTGcdLj74NqvHKZTSPMh9ui",
+        "scans": "1Af0m0eXlfvmTNaZtvYLA7ui64QJ7U1hg"
+      }
+    ]
+  },
+  {
+    "log": "2012-01-28-12-38-24",
+    "levels": [
+      "2",
+      "3",
+      "1",
+      "2"
+    ],
+    "parts": [
+      1,
+      4
+    ],
+    "eligible": true,
+    "files": [
+      {
+        "poses": "1S3jsunPIk-DMB-biM_ACBOZpg7SVwK7Z",
+        "scans": "1D5Y3pkN9zg2WJyxz7awx4OBEiFdHFI9Z"
+      },
+      {
+        "poses": "1zY8AemYXw00QeuVgmCSXrMuAbJc_g6Gz",
+        "scans": "1KP0LMzGgBL2Lz9ueq9CLYPk28F9nvDYW"
+      }
+    ]
+  },
+  {
+    "log": "2012-04-03-07-28-17",
+    "levels": [
+      "2",
+      "4",
+      "2"
+    ],
+    "parts": [
+      1,
+      3
+    ],
+    "eligible": true,
+    "files": [
+      {
+        "poses": "1gk3UfBoelDpY-FoNsRpWu49iJn2KDwcr",
+        "scans": "1Kjm1d1SRe5muuloXUFWUpRhGWs9Sfn6n"
+      },
+      {
+        "poses": "13JgA-llMQgBZUcRRg91QxB2QBh_HvpRd",
+        "scans": "1N6SwZBbGVXCKKYnX4BSvmbpmpiw5tEq1"
+      }
+    ]
+  },
+  {
+    "log": "2012-04-03-07-56-24",
+    "levels": [
+      "2",
+      "5",
+      "4",
+      "2"
+    ],
+    "parts": [
+      1,
+      4
+    ],
+    "eligible": true,
+    "files": [
+      {
+        "poses": "1Y0GVna1fMWcXuo3AIFjloo17xUzECXWQ",
+        "scans": "1S3yKRYDkih1X8FA54g-1HyrUiYPnXJM3"
+      },
+      {
+        "poses": "1Q_kmOhiuzgcNSHQmNaV4St2ah5os56NJ",
+        "scans": "1GHhLfvOspuOcaKlaCnIMIBXss9rlOJ1z"
+      }
+    ]
+  },
+  {
+    "log": "2012-04-04-07-15-50",
+    "levels": [
+      "2",
+      "6",
+      "2"
+    ],
+    "parts": [
+      1,
+      3
+    ],
+    "eligible": true,
+    "files": [
+      {
+        "poses": "1TNTV50wxo5TwT-lTNJLVuupLxnIBRRKI",
+        "scans": "14ZO9yMXsn23pxYyoKSM0KwVKn34mnYpd"
+      },
+      {
+        "poses": "1-bGYwgnRKx-9DDJrKldcN190q1dFzVPM",
+        "scans": "1_OV5SIwiPXyIfx-lGQXduFfMgDjY67Jb"
+      }
+    ]
+  },
+  {
+    "log": "2012-04-04-07-41-00",
+    "levels": [
+      "2",
+      "3",
+      "2"
+    ],
+    "parts": [
+      1,
+      3
+    ],
+    "eligible": true,
+    "files": [
+      {
+        "poses": "1cYsccPvuuAr7Re7L6YforR-AC8vNtoZx",
+        "scans": "1JNFOZeW_RR1oBO7Q59WmaAdJs4gVJ9vh"
+      },
+      {
+        "poses": "1-B6ytAtAn-LKkP-5s9byIc7_5PUFaGvE",
+        "scans": "1aQQasmkQD0Xwqk9LPl834QWyyWlcVVWC"
+      }
+    ]
+  },
+  {
+    "log": "2012-04-06-11-52-49",
+    "levels": [
+      "2",
+      "7G",
+      "8G",
+      "2"
+    ],
+    "parts": [
+      1,
+      4
+    ],
+    "eligible": true,
+    "files": [
+      {
+        "poses": "1pCpYs3oEtEue77NOGAQKKdhRfgMrVGOg",
+        "scans": "1GlNQzF3506PIIJGIm--GogyT7NXfvnbP"
+      },
+      {
+        "poses": "10Ca3tXKh9_FtTiE4QpL1SSFhXDdFLAu-",
+        "scans": "1raHlAQcb-qNfk6ZgqF8j6BX9k7whK7B_"
+      }
+    ]
+  },
+  {
+    "log": "2012-04-10-13-26-13",
+    "levels": [
+      "2",
+      "6",
+      "7",
+      "6",
+      "2"
+    ],
+    "parts": [
+      1,
+      5
+    ],
+    "eligible": false,
+    "files": [
+      {},
+      {}
+    ]
+  },
+  {
+    "log": "2012-04-10-14-03-27",
+    "levels": [
+      "2",
+      "9G",
+      "2"
+    ],
+    "parts": [
+      1,
+      3
+    ],
+    "eligible": false,
+    "files": [
+      {},
+      {}
+    ]
+  },
+  {
+    "log": "2012-04-12-06-15-37",
+    "levels": [
+      "2",
+      "5D",
+      "9D",
+      "5D",
+      "2"
+    ],
+    "parts": [
+      1,
+      5
+    ],
+    "eligible": false,
+    "files": [
+      {},
+      {}
+    ]
+  },
+  {
+    "log": "2012-04-12-06-59-57",
+    "levels": [
+      "2",
+      "1",
+      "2"
+    ],
+    "parts": [
+      1,
+      3
+    ],
+    "eligible": false,
+    "files": [
+      {},
+      {}
+    ]
+  }
+]

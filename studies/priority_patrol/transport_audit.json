@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "started_legs": 4948,
+    "legs_1_2": 960,
+    "completed_legs": 4948,
+    "sampled_transport_points": 234404,
+    "points_with_foot_contact": 234402,
+    "legs_with_positive_mean_load": 4948,
+    "legs_2_3": 960,
+    "legs_3_1": 558,
+    "legs_1_3": 559,
+    "legs_3_2": 960,
+    "legs_2_1": 951,
+    "paired_prefixes": 640,
+    "matched_pre_dispatch_samples": 296653
+  },
+  "largest_abs_closed_gate_during_motion_m": 0.005004572216421366,
+  "largest_body_minus_lift_displacement_error_m": 0.0700834778024606,
+  "minimum_leg_mean_foot_normal_load_N": 133.87307739257812,
+  "minimum_leg_fraction_positive_foot_contact": 0.9714285714285714
+}

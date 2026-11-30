@@ -1,0 +1,10 @@
+{
+  "physical_endings": 298,
+  "additional_probes": 126,
+  "cartesian_transforms": 29256,
+  "definite_surface_checks": 2780,
+  "definite_clear_checks": 10874,
+  "possible_surface_checks": 5041,
+  "possible_clear_checks": 15370,
+  "global_rigid_checks": 424
+}

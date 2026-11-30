@@ -1,0 +1,26 @@
+{
+  "up_lowest": {
+    "common_early_minus_direct": 5.237375000002274,
+    "avoided_contingent_revisit": -9.905687499987602,
+    "additional_answer_bill": 0.0,
+    "early_minus_pass": -4.668312499985328
+  },
+  "up_highest": {
+    "common_early_minus_direct": 5.237375000002274,
+    "avoided_contingent_revisit": -0.49553124999936304,
+    "additional_answer_bill": 0.0,
+    "early_minus_pass": 4.741843750002911
+  },
+  "down_lowest": {
+    "common_early_minus_direct": 0.8543750000021715,
+    "avoided_contingent_revisit": -0.8102343749990567,
+    "additional_answer_bill": 0.0,
+    "early_minus_pass": 0.044140625003114775
+  },
+  "down_highest": {
+    "common_early_minus_direct": 0.8543750000021715,
+    "avoided_contingent_revisit": -12.845312499984598,
+    "additional_answer_bill": 0.0,
+    "early_minus_pass": -11.990937499982426
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "N": 320,
+  "paths": 1920,
+  "failed_paths": 226,
+  "reasons": {
+    "walk_timeout": 214,
+    "unstable_pose_or_corridor_exit": 12
+  },
+  "primary": {
+    "critical": 2.381134585283267,
+    "estimates": {
+      "up relative value high-origin minus low-origin need": {
+        "point": 9.805999999987877,
+        "se": 0.3000441066613082,
+        "lo": 9.091554600506214,
+        "hi": 10.52044539946954
+      },
+      "down relative value high-origin minus low-origin need": {
+        "point": 12.053906249985607,
+        "se": 0.06128399785869112,
+        "lo": 11.907980803159852,
+        "hi": 12.199831696811362
+      },
+      "route-by-priority interaction": {
+        "point": 21.859906249973484,
+        "se": 0.309563076117748,
+        "lo": 21.12279490310284,
+        "hi": 22.59701759684413
+      },
+      "up conditional return difference": {
+        "point": 0.9484126984126984,
+        "se": 0.008532984953044161,
+        "lo": 0.9280945128253032,
+        "hi": 0.9687308840000936
+      },
+      "down conditional return difference": {
+        "point": 0.9400630914826499,
+        "se": 0.002977529451832322,
+        "lo": 0.9329731931261924,
+        "hi": 0.9471529898391073
+      },
+      "up successful abstention difference": {
+        "point": 0.746875,
+        "se": 0.02153757617514097,
+        "lo": 0.6955911324861989,
+        "hi": 0.798158867513801
+      },
+      "down successful abstention difference": {
+        "point": 0.93125,
+        "se": 0.004419417382415922,
+        "lo": 0.9207267724239274,
+        "hi": 0.9417732275760726
+      }
+    }
+  },
+  "joint_primary_pass": true,
+  "secondary": {
+    "critical": 2.5122307711464984,
+    "estimates": {
+      "up lowest early-pass": {
+        "point": -5.112421874984948,
+        "se": 3.4153781244769044,
+        "lo": -13.692639894396443,
+        "hi": 3.467796144426547
+      },
+      "up highest early-pass": {
+        "point": 4.693578125002934,
+        "se": 3.572466601423448,
+        "lo": -4.281282399986204,
+        "hi": 13.668438649992073
+      },
+      "down lowest early-pass": {
+        "point": 1.9756875000030607,
+        "se": 0.8140515723983643,
+        "lo": -0.06939790947630153,
+        "hi": 4.020772909482423
+      },
+      "down highest early-pass": {
+        "point": -10.078218749982545,
+        "se": 0.7862521117940918,
+        "lo": -12.05346549911058,
+        "hi": -8.10297200085451
+      },
+      "adaptive minus nominal": {
+        "point": 1.9482656249991919,
+        "se": 0.7246475450273532,
+        "lo": 0.12778376414570758,
+        "hi": 3.768747485852676
+      },
+      "shared minus nominal": {
+        "point": 2.063499999998608,
+        "se": 0.8439665704543099,
+        "lo": -0.05673878811568844,
+        "hi": 4.183738788112905
+      },
+      "shared minus adaptive": {
+        "point": 0.11523437499941636,
+        "se": 0.4547482155234855,
+        "lo": -1.0271980851626434,
+        "hi": 1.2576668351614764
+      }
+    }
+  },
+  "method_bills": {
+    "adaptive": 65.02794921876203,
+    "shared": 65.14318359376145,
+    "nominal": 63.079683593762844
+  },
+  "method_disagreement": {
+    "adaptive": 365,
+    "shared": 640,
+    "nominal": 0
+  },
+  "cells": {
+    "up/lowest": {
+      "assigned": 320,
+      "dispatch": 252,
+      "return_chosen": 252,
+      "return_then_physical_finish": 251,
+      "physical_finish": 251,
+      "correct_supported_service": 251,
+      "correct_supported_service_origin_unknown": 0,
+      "wrong_supported_answers": 0,
+      "return_fraction_assigned": 0.7875,
+      "return_fraction_reached": 1.0,
+      "successful_abstention_per_issued": 0.0,
+      "successful_issued_abstention_per_shift": 0.0,
+      "early_bill": 78.46668750001464,
+      "pass_bill": 83.5791093749996
+    },
+    "up/highest": {
+      "assigned": 320,
+      "dispatch": 252,
+      "return_chosen": 13,
+      "return_then_physical_finish": 13,
+      "physical_finish": 252,
+      "correct_supported_service": 252,
+      "correct_supported_service_origin_unknown": 239,
+      "wrong_supported_answers": 0,
+      "return_fraction_assigned": 0.040625,
+      "return_fraction_reached": 0.051587301587301584,
+      "successful_abstention_per_issued": 0.746875,
+      "successful_issued_abstention_per_shift": 0.18671875,
+      "early_bill": 78.46668750001464,
+      "pass_bill": 73.77310937501173
+    },
+    "down/lowest": {
+      "assigned": 320,
+      "dispatch": 317,
+      "return_chosen": 19,
+      "return_then_physical_finish": 19,
+      "physical_finish": 317,
+      "correct_supported_service": 317,
+      "correct_supported_service_origin_unknown": 298,
+      "wrong_supported_answers": 0,
+      "return_fraction_assigned": 0.059375,
+      "return_fraction_reached": 0.05993690851735016,
+      "successful_abstention_per_issued": 0.93125,
+      "successful_issued_abstention_per_shift": 0.2328125,
+      "early_bill": 51.02731250001405,
+      "pass_bill": 49.051625000010986
+    },
+    "down/highest": {
+      "assigned": 320,
+      "dispatch": 317,
+      "return_chosen": 317,
+      "return_then_physical_finish": 317,
+      "physical_finish": 317,
+      "correct_supported_service": 317,
+      "correct_supported_service_origin_unknown": 0,
+      "wrong_supported_answers": 0,
+      "return_fraction_assigned": 0.990625,
+      "return_fraction_reached": 1.0,
+      "successful_abstention_per_issued": 0.0,
+      "successful_issued_abstention_per_shift": 0.0,
+      "early_bill": 51.02731250001405,
+      "pass_bill": 61.1055312499966
+    }
+  }
+}

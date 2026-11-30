@@ -1,0 +1,1018 @@
+{
+  "chosen": 100,
+  "mean_seconds": {
+    "5": 0.25002226536637834,
+    "25": 0.19071558268364,
+    "100": 0.15569651176755614
+  },
+  "rows": [
+    {
+      "c": 5,
+      "cell": 0,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 5,
+      "cell": 0,
+      "seed": 1,
+      "action": "B",
+      "root_regret": 0.4793041123156856
+    },
+    {
+      "c": 5,
+      "cell": 0,
+      "seed": 2,
+      "action": "B",
+      "root_regret": 0.4793041123156856
+    },
+    {
+      "c": 5,
+      "cell": 0,
+      "seed": 3,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 0,
+      "seed": 4,
+      "action": "B",
+      "root_regret": 0.4793041123156856
+    },
+    {
+      "c": 5,
+      "cell": 0,
+      "seed": 5,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 0,
+      "seed": 6,
+      "action": "B",
+      "root_regret": 0.4793041123156856
+    },
+    {
+      "c": 5,
+      "cell": 0,
+      "seed": 7,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 5,
+      "cell": 1,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 1,
+      "seed": 1,
+      "action": "B",
+      "root_regret": 0.10666666666660762
+    },
+    {
+      "c": 5,
+      "cell": 1,
+      "seed": 2,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 1,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 1,
+      "seed": 4,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 1,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 1,
+      "seed": 6,
+      "action": "B",
+      "root_regret": 0.10666666666660762
+    },
+    {
+      "c": 5,
+      "cell": 1,
+      "seed": 7,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 2,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 2,
+      "seed": 1,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 2,
+      "seed": 2,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 2,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 2,
+      "seed": 4,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 2,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 2,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 2,
+      "seed": 7,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 3,
+      "seed": 0,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 3,
+      "seed": 1,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 5,
+      "cell": 3,
+      "seed": 2,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 5,
+      "cell": 3,
+      "seed": 3,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 3,
+      "seed": 4,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 5,
+      "cell": 3,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 5,
+      "cell": 3,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 5,
+      "cell": 3,
+      "seed": 7,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 4,
+      "seed": 0,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 4,
+      "seed": 1,
+      "action": "B",
+      "root_regret": 0.8156333476077329
+    },
+    {
+      "c": 5,
+      "cell": 4,
+      "seed": 2,
+      "action": "A",
+      "root_regret": 0.8156333476077329
+    },
+    {
+      "c": 5,
+      "cell": 4,
+      "seed": 3,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 4,
+      "seed": 4,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 4,
+      "seed": 5,
+      "action": "B",
+      "root_regret": 0.8156333476077329
+    },
+    {
+      "c": 5,
+      "cell": 4,
+      "seed": 6,
+      "action": "B",
+      "root_regret": 0.8156333476077329
+    },
+    {
+      "c": 5,
+      "cell": 4,
+      "seed": 7,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 5,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.6626050695272554
+    },
+    {
+      "c": 5,
+      "cell": 5,
+      "seed": 1,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 5,
+      "seed": 2,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 5,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.6626050695272554
+    },
+    {
+      "c": 5,
+      "cell": 5,
+      "seed": 4,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 5,
+      "seed": 5,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 5,
+      "cell": 5,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.6626050695272554
+    },
+    {
+      "c": 5,
+      "cell": 5,
+      "seed": 7,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 0,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 25,
+      "cell": 0,
+      "seed": 1,
+      "action": "B",
+      "root_regret": 0.4793041123156856
+    },
+    {
+      "c": 25,
+      "cell": 0,
+      "seed": 2,
+      "action": "B",
+      "root_regret": 0.4793041123156856
+    },
+    {
+      "c": 25,
+      "cell": 0,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 25,
+      "cell": 0,
+      "seed": 4,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 0,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 25,
+      "cell": 0,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 25,
+      "cell": 0,
+      "seed": 7,
+      "action": "B",
+      "root_regret": 0.4793041123156856
+    },
+    {
+      "c": 25,
+      "cell": 1,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 1,
+      "seed": 1,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 1,
+      "seed": 2,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 1,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 1,
+      "seed": 4,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 1,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 1,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 1,
+      "seed": 7,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 2,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 2,
+      "seed": 1,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 2,
+      "seed": 2,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 2,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 2,
+      "seed": 4,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 2,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 2,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 2,
+      "seed": 7,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 3,
+      "seed": 0,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 3,
+      "seed": 1,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 3,
+      "seed": 2,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 25,
+      "cell": 3,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 25,
+      "cell": 3,
+      "seed": 4,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 3,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 25,
+      "cell": 3,
+      "seed": 6,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 3,
+      "seed": 7,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 4,
+      "seed": 0,
+      "action": "B",
+      "root_regret": 0.8156333476077329
+    },
+    {
+      "c": 25,
+      "cell": 4,
+      "seed": 1,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 4,
+      "seed": 2,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 4,
+      "seed": 3,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 4,
+      "seed": 4,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 4,
+      "seed": 5,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 4,
+      "seed": 6,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 4,
+      "seed": 7,
+      "action": "A",
+      "root_regret": 0.8156333476077329
+    },
+    {
+      "c": 25,
+      "cell": 5,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.6626050695272554
+    },
+    {
+      "c": 25,
+      "cell": 5,
+      "seed": 1,
+      "action": "A",
+      "root_regret": 0.6626050695272554
+    },
+    {
+      "c": 25,
+      "cell": 5,
+      "seed": 2,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 5,
+      "seed": 3,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 5,
+      "seed": 4,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 5,
+      "seed": 5,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 25,
+      "cell": 5,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.6626050695272554
+    },
+    {
+      "c": 25,
+      "cell": 5,
+      "seed": 7,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 0,
+      "seed": 0,
+      "action": "B",
+      "root_regret": 0.4793041123156856
+    },
+    {
+      "c": 100,
+      "cell": 0,
+      "seed": 1,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 100,
+      "cell": 0,
+      "seed": 2,
+      "action": "B",
+      "root_regret": 0.4793041123156856
+    },
+    {
+      "c": 100,
+      "cell": 0,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 100,
+      "cell": 0,
+      "seed": 4,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 0,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 100,
+      "cell": 0,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.4733041123156889
+    },
+    {
+      "c": 100,
+      "cell": 0,
+      "seed": 7,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 1,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 1,
+      "seed": 1,
+      "action": "B",
+      "root_regret": 0.10666666666660762
+    },
+    {
+      "c": 100,
+      "cell": 1,
+      "seed": 2,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 1,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 1,
+      "seed": 4,
+      "action": "B",
+      "root_regret": 0.10666666666660762
+    },
+    {
+      "c": 100,
+      "cell": 1,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 1,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 1,
+      "seed": 7,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 2,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 2,
+      "seed": 1,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 2,
+      "seed": 2,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 2,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 2,
+      "seed": 4,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 2,
+      "seed": 5,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 2,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 2,
+      "seed": 7,
+      "action": "A",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 3,
+      "seed": 0,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 100,
+      "cell": 3,
+      "seed": 1,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 100,
+      "cell": 3,
+      "seed": 2,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 3,
+      "seed": 3,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 100,
+      "cell": 3,
+      "seed": 4,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 100,
+      "cell": 3,
+      "seed": 5,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 3,
+      "seed": 6,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 100,
+      "cell": 3,
+      "seed": 7,
+      "action": "A",
+      "root_regret": 0.7347124262692254
+    },
+    {
+      "c": 100,
+      "cell": 4,
+      "seed": 0,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 4,
+      "seed": 1,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 4,
+      "seed": 2,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 4,
+      "seed": 3,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 4,
+      "seed": 4,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 4,
+      "seed": 5,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 4,
+      "seed": 6,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 4,
+      "seed": 7,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 5,
+      "seed": 0,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 5,
+      "seed": 1,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 5,
+      "seed": 2,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 5,
+      "seed": 3,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 5,
+      "seed": 4,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 5,
+      "seed": 5,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 5,
+      "seed": 6,
+      "action": "D",
+      "root_regret": 0.0
+    },
+    {
+      "c": 100,
+      "cell": 5,
+      "seed": 7,
+      "action": "D",
+      "root_regret": 0.0
+    }
+  ]
+}

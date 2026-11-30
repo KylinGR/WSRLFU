@@ -1,0 +1,2698 @@
+{
+  "missions": 96,
+  "completed": 96,
+  "real_online_planner_calls": 157,
+  "trajectory_samples": 27394,
+  "all_events_receipts_and_trajectories_exact": true,
+  "rows": [
+    {
+      "layout": 0,
+      "cell": 0,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 1), ('B', 3))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 232,
+      "seconds": 23.19999999999802,
+      "trace_sha256": "05de0252386bb1c542d980dd1993fa268426d023e750e10a8f6246852d058bca"
+    },
+    {
+      "layout": 0,
+      "cell": 0,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 1), ('B', 3))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 232,
+      "seconds": 23.19999999999802,
+      "trace_sha256": "05de0252386bb1c542d980dd1993fa268426d023e750e10a8f6246852d058bca"
+    },
+    {
+      "layout": 0,
+      "cell": 0,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 1), ('B', 3))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 1), ('B', 3), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 232,
+      "seconds": 23.19999999999802,
+      "trace_sha256": "05de0252386bb1c542d980dd1993fa268426d023e750e10a8f6246852d058bca"
+    },
+    {
+      "layout": 0,
+      "cell": 0,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 1), ('B', 3))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 1), ('B', 3), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 232,
+      "seconds": 23.19999999999802,
+      "trace_sha256": "05de0252386bb1c542d980dd1993fa268426d023e750e10a8f6246852d058bca"
+    },
+    {
+      "layout": 0,
+      "cell": 1,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 226,
+      "seconds": 22.599999999998353,
+      "trace_sha256": "64ffc65c3db4bf56eec4cba4cab18da614b8a109411c457c40c3f4c53f7d4b7d"
+    },
+    {
+      "layout": 0,
+      "cell": 1,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 226,
+      "seconds": 22.599999999998353,
+      "trace_sha256": "64ffc65c3db4bf56eec4cba4cab18da614b8a109411c457c40c3f4c53f7d4b7d"
+    },
+    {
+      "layout": 0,
+      "cell": 1,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 1), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 226,
+      "seconds": 22.599999999998353,
+      "trace_sha256": "64ffc65c3db4bf56eec4cba4cab18da614b8a109411c457c40c3f4c53f7d4b7d"
+    },
+    {
+      "layout": 0,
+      "cell": 1,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 1), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 226,
+      "seconds": 22.599999999998353,
+      "trace_sha256": "64ffc65c3db4bf56eec4cba4cab18da614b8a109411c457c40c3f4c53f7d4b7d"
+    },
+    {
+      "layout": 0,
+      "cell": 2,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 210,
+      "seconds": 20.959999999999262,
+      "trace_sha256": "99ac9980ec4a9843c20f5e614a32bc0b3bc1c40c3d85a9c3347ef5da8c0b1e63"
+    },
+    {
+      "layout": 0,
+      "cell": 2,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 226,
+      "seconds": 22.599999999998353,
+      "trace_sha256": "64ffc65c3db4bf56eec4cba4cab18da614b8a109411c457c40c3f4c53f7d4b7d"
+    },
+    {
+      "layout": 0,
+      "cell": 2,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "|BA",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3))",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3), ('A', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 643,
+      "seconds": 64.26000000003164,
+      "trace_sha256": "f0b35b7dacd7ad62b5ca9c5e0c6181ca16416b8a6aa360f45cc3b830925ba525"
+    },
+    {
+      "layout": 0,
+      "cell": 2,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 1), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 1), ('D', 1), ('B', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 238,
+      "seconds": 23.719999999997732,
+      "trace_sha256": "ece306b0457cebda6fd63cb4ce5242db99ae2090844bde7f7639e248d30b8192"
+    },
+    {
+      "layout": 0,
+      "cell": 3,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 226,
+      "seconds": 22.599999999998353,
+      "trace_sha256": "64ffc65c3db4bf56eec4cba4cab18da614b8a109411c457c40c3f4c53f7d4b7d"
+    },
+    {
+      "layout": 0,
+      "cell": 3,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 210,
+      "seconds": 20.959999999999262,
+      "trace_sha256": "99ac9980ec4a9843c20f5e614a32bc0b3bc1c40c3d85a9c3347ef5da8c0b1e63"
+    },
+    {
+      "layout": 0,
+      "cell": 3,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 1), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 226,
+      "seconds": 22.599999999998353,
+      "trace_sha256": "64ffc65c3db4bf56eec4cba4cab18da614b8a109411c457c40c3f4c53f7d4b7d"
+    },
+    {
+      "layout": 0,
+      "cell": 3,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030001,
+      "service": true,
+      "tag": "|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 219,
+      "seconds": 21.839999999998774,
+      "trace_sha256": "cb0cc270bdcc5db859d2b275375d83fd5b8761c2f2eaec23156b2f1a904e7f91"
+    },
+    {
+      "layout": 1,
+      "cell": 0,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "BA|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 3),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('B', 3), ('A', 1))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 236,
+      "seconds": 23.539999999997832,
+      "trace_sha256": "4ed582f13fb4455d2c7440f7c4a5d9abb114c98ce7fd8f6a409ce84a64644014"
+    },
+    {
+      "layout": 1,
+      "cell": 0,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 212,
+      "seconds": 21.17999999999914,
+      "trace_sha256": "ed7e5fc73cfea20534fecb258bc436eebc99ffaa2d2e75f25c68abbaaa4ea858"
+    },
+    {
+      "layout": 1,
+      "cell": 0,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "BA|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 3),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('B', 3), ('A', 1))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('B', 3), ('A', 1), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 236,
+      "seconds": 23.539999999997832,
+      "trace_sha256": "4ed582f13fb4455d2c7440f7c4a5d9abb114c98ce7fd8f6a409ce84a64644014"
+    },
+    {
+      "layout": 1,
+      "cell": 0,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "|BA",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3))",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3), ('A', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 651,
+      "seconds": 65.10000000002968,
+      "trace_sha256": "d9e718ba339da8ce8f5403a3b1caacead05546ebe2e8803498f40ecbf07df01a"
+    },
+    {
+      "layout": 1,
+      "cell": 1,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "B|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 3),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 226,
+      "seconds": 22.579999999998364,
+      "trace_sha256": "ffd3beda3a59bb8b2fe96ce99f6220990060b25ee941bb3e07425e8a408c9491"
+    },
+    {
+      "layout": 1,
+      "cell": 1,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 224,
+      "seconds": 22.379999999998475,
+      "trace_sha256": "c1f9f51d7f06d90d8ab57b42983babc9fb49911958213a7d660b35d5e82ec2da"
+    },
+    {
+      "layout": 1,
+      "cell": 1,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "B|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 3),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('B', 3), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 226,
+      "seconds": 22.579999999998364,
+      "trace_sha256": "ffd3beda3a59bb8b2fe96ce99f6220990060b25ee941bb3e07425e8a408c9491"
+    },
+    {
+      "layout": 1,
+      "cell": 1,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 1), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 224,
+      "seconds": 22.379999999998475,
+      "trace_sha256": "c1f9f51d7f06d90d8ab57b42983babc9fb49911958213a7d660b35d5e82ec2da"
+    },
+    {
+      "layout": 1,
+      "cell": 2,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 212,
+      "seconds": 21.17999999999914,
+      "trace_sha256": "ed7e5fc73cfea20534fecb258bc436eebc99ffaa2d2e75f25c68abbaaa4ea858"
+    },
+    {
+      "layout": 1,
+      "cell": 2,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 224,
+      "seconds": 22.379999999998475,
+      "trace_sha256": "c1f9f51d7f06d90d8ab57b42983babc9fb49911958213a7d660b35d5e82ec2da"
+    },
+    {
+      "layout": 1,
+      "cell": 2,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "|BA",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3))",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3), ('A', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 655,
+      "seconds": 65.4800000000288,
+      "trace_sha256": "0a002a2e8d46651e5239ee1b6ad1cc3149307922aeddd42c89f33b31f657e039"
+    },
+    {
+      "layout": 1,
+      "cell": 2,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 1), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 1), ('D', 1), ('B', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 238,
+      "seconds": 23.75999999999771,
+      "trace_sha256": "383edb65da9945aed86f44a304024763ddd6955ce0b536e26aa42cfac05961b4"
+    },
+    {
+      "layout": 1,
+      "cell": 3,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 224,
+      "seconds": 22.379999999998475,
+      "trace_sha256": "c1f9f51d7f06d90d8ab57b42983babc9fb49911958213a7d660b35d5e82ec2da"
+    },
+    {
+      "layout": 1,
+      "cell": 3,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 212,
+      "seconds": 21.17999999999914,
+      "trace_sha256": "ed7e5fc73cfea20534fecb258bc436eebc99ffaa2d2e75f25c68abbaaa4ea858"
+    },
+    {
+      "layout": 1,
+      "cell": 3,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 1),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 1), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 224,
+      "seconds": 22.379999999998475,
+      "trace_sha256": "c1f9f51d7f06d90d8ab57b42983babc9fb49911958213a7d660b35d5e82ec2da"
+    },
+    {
+      "layout": 1,
+      "cell": 3,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030002,
+      "service": true,
+      "tag": "|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 225,
+      "seconds": 22.45999999999843,
+      "trace_sha256": "0f05b441a1047e88c6a2dc728c7396f581a5fe2f3a366114ef15563815bb0150"
+    },
+    {
+      "layout": 2,
+      "cell": 0,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 3), ('B', 0))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 245,
+      "seconds": 24.47999999999731,
+      "trace_sha256": "12b1a1d6a6b58866a9b6ef9c4facb8874581d86d287f9e1b91329a9f630ba568"
+    },
+    {
+      "layout": 2,
+      "cell": 0,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 218,
+      "seconds": 21.71999999999884,
+      "trace_sha256": "5867b17fc04c6a77c0cb666a8f24204c01986cbf61fe6c0a1bed954647b94fe4"
+    },
+    {
+      "layout": 2,
+      "cell": 0,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 3), ('B', 0))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 3), ('B', 0), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 245,
+      "seconds": 24.47999999999731,
+      "trace_sha256": "12b1a1d6a6b58866a9b6ef9c4facb8874581d86d287f9e1b91329a9f630ba568"
+    },
+    {
+      "layout": 2,
+      "cell": 0,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "|BA",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0))",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0), ('A', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 660,
+      "seconds": 66.00000000002758,
+      "trace_sha256": "49e779cdd5a7ae2f01bce49b6e513703a7f26409b17f58e06ac196c0b93eb140"
+    },
+    {
+      "layout": 2,
+      "cell": 1,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "BA|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 0),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('B', 0), ('A', 3))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 244,
+      "seconds": 24.33999999999739,
+      "trace_sha256": "37698f2708247953a6a733bc6ae00626db4bc3878a3e435d69ca921df76d005c"
+    },
+    {
+      "layout": 2,
+      "cell": 1,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.65999999999832,
+      "trace_sha256": "9d2c1e9072d228d6d374fec0c8be24a0b4104c5a9fba42d4ce518d0547a8a7b3"
+    },
+    {
+      "layout": 2,
+      "cell": 1,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "BA|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 0),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('B', 0), ('A', 3))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('B', 0), ('A', 3), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 244,
+      "seconds": 24.33999999999739,
+      "trace_sha256": "37698f2708247953a6a733bc6ae00626db4bc3878a3e435d69ca921df76d005c"
+    },
+    {
+      "layout": 2,
+      "cell": 1,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 3), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.65999999999832,
+      "trace_sha256": "9d2c1e9072d228d6d374fec0c8be24a0b4104c5a9fba42d4ce518d0547a8a7b3"
+    },
+    {
+      "layout": 2,
+      "cell": 2,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.65999999999832,
+      "trace_sha256": "9d2c1e9072d228d6d374fec0c8be24a0b4104c5a9fba42d4ce518d0547a8a7b3"
+    },
+    {
+      "layout": 2,
+      "cell": 2,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.65999999999832,
+      "trace_sha256": "9d2c1e9072d228d6d374fec0c8be24a0b4104c5a9fba42d4ce518d0547a8a7b3"
+    },
+    {
+      "layout": 2,
+      "cell": 2,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 3), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 3), ('D', 1), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 241,
+      "seconds": 24.09999999999752,
+      "trace_sha256": "6c064afc63d704a3a6049b8c246b2171099632e85f07a909b266cbadb895913a"
+    },
+    {
+      "layout": 2,
+      "cell": 2,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 3), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 3), ('D', 1), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 241,
+      "seconds": 24.09999999999752,
+      "trace_sha256": "6c064afc63d704a3a6049b8c246b2171099632e85f07a909b266cbadb895913a"
+    },
+    {
+      "layout": 2,
+      "cell": 3,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.65999999999832,
+      "trace_sha256": "9d2c1e9072d228d6d374fec0c8be24a0b4104c5a9fba42d4ce518d0547a8a7b3"
+    },
+    {
+      "layout": 2,
+      "cell": 3,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 218,
+      "seconds": 21.71999999999884,
+      "trace_sha256": "5867b17fc04c6a77c0cb666a8f24204c01986cbf61fe6c0a1bed954647b94fe4"
+    },
+    {
+      "layout": 2,
+      "cell": 3,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 3),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 3), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.65999999999832,
+      "trace_sha256": "9d2c1e9072d228d6d374fec0c8be24a0b4104c5a9fba42d4ce518d0547a8a7b3"
+    },
+    {
+      "layout": 2,
+      "cell": 3,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030003,
+      "service": true,
+      "tag": "|BA",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0))",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0), ('A', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 666,
+      "seconds": 66.54000000002632,
+      "trace_sha256": "a51662575efad67271ed0504ea4458a91287dbd19055a9034a1571ea8195e2da"
+    },
+    {
+      "layout": 3,
+      "cell": 0,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 209,
+      "seconds": 20.859999999999317,
+      "trace_sha256": "45474a28afc7ab0cafd47e7e097ad94db470ef50b76627258ce37bd0a17e4bfc"
+    },
+    {
+      "layout": 3,
+      "cell": 0,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 209,
+      "seconds": 20.859999999999317,
+      "trace_sha256": "45474a28afc7ab0cafd47e7e097ad94db470ef50b76627258ce37bd0a17e4bfc"
+    },
+    {
+      "layout": 3,
+      "cell": 0,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "|AB",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('A', 0))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('A', 0), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 642,
+      "seconds": 64.16000000003187,
+      "trace_sha256": "0ea91f90249a21b82f7e6c5d553f8d18e77d04034afaafefef41cd993308ca97"
+    },
+    {
+      "layout": 3,
+      "cell": 0,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "|BA",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0))",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0), ('A', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 638,
+      "seconds": 63.72000000003191,
+      "trace_sha256": "afe00c5fabe825218217689e84a64da2531550a17e6e869fc87d4dd7a481f276"
+    },
+    {
+      "layout": 3,
+      "cell": 1,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "BA|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 0),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('B', 0), ('A', 0))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 237,
+      "seconds": 23.699999999997743,
+      "trace_sha256": "85507ed24152ba4716aee07eaf9ec5ab4ef09456129e37c7572b1e13f960bbc3"
+    },
+    {
+      "layout": 3,
+      "cell": 1,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('B', 0))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 231,
+      "seconds": 23.099999999998076,
+      "trace_sha256": "ebb0fbf1d2d8d0e42f414ec9d689177be0db8322557ce01ac96bb958c570099d"
+    },
+    {
+      "layout": 3,
+      "cell": 1,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "BA|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 0),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('B', 0), ('A', 0))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('B', 0), ('A', 0), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 237,
+      "seconds": 23.699999999997743,
+      "trace_sha256": "85507ed24152ba4716aee07eaf9ec5ab4ef09456129e37c7572b1e13f960bbc3"
+    },
+    {
+      "layout": 3,
+      "cell": 1,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('B', 0))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 0), ('B', 0), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 231,
+      "seconds": 23.099999999998076,
+      "trace_sha256": "ebb0fbf1d2d8d0e42f414ec9d689177be0db8322557ce01ac96bb958c570099d"
+    },
+    {
+      "layout": 3,
+      "cell": 2,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 224,
+      "seconds": 22.399999999998464,
+      "trace_sha256": "4d2f1ac9474d2430a07a0938cf1421cec00896680298add81cce9fe5c0dc10f3"
+    },
+    {
+      "layout": 3,
+      "cell": 2,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 224,
+      "seconds": 22.399999999998464,
+      "trace_sha256": "4d2f1ac9474d2430a07a0938cf1421cec00896680298add81cce9fe5c0dc10f3"
+    },
+    {
+      "layout": 3,
+      "cell": 2,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 0), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('D', 1), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 233,
+      "seconds": 23.239999999998,
+      "trace_sha256": "cc534a6cab9796e27336dc33bd5eb1e54ce1bf0ddee327ccdb93fb7ffe2a2558"
+    },
+    {
+      "layout": 3,
+      "cell": 2,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 0), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('D', 1), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 233,
+      "seconds": 23.239999999998,
+      "trace_sha256": "cc534a6cab9796e27336dc33bd5eb1e54ce1bf0ddee327ccdb93fb7ffe2a2558"
+    },
+    {
+      "layout": 3,
+      "cell": 3,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 224,
+      "seconds": 22.399999999998464,
+      "trace_sha256": "4d2f1ac9474d2430a07a0938cf1421cec00896680298add81cce9fe5c0dc10f3"
+    },
+    {
+      "layout": 3,
+      "cell": 3,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 209,
+      "seconds": 20.859999999999317,
+      "trace_sha256": "45474a28afc7ab0cafd47e7e097ad94db470ef50b76627258ce37bd0a17e4bfc"
+    },
+    {
+      "layout": 3,
+      "cell": 3,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 0), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('D', 1), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 233,
+      "seconds": 23.239999999998,
+      "trace_sha256": "cc534a6cab9796e27336dc33bd5eb1e54ce1bf0ddee327ccdb93fb7ffe2a2558"
+    },
+    {
+      "layout": 3,
+      "cell": 3,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030004,
+      "service": true,
+      "tag": "|BA",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0))",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0), ('A', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 644,
+      "seconds": 64.3600000000314,
+      "trace_sha256": "30115b5d673eaa24decec83a3beef4a8a28b135ead302eca6ffd9618fd71bb3b"
+    },
+    {
+      "layout": 4,
+      "cell": 0,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "d75cb9efbf1441434515964d2fe0a13661f9624a0e6737ca9b08a9396c8688f1"
+    },
+    {
+      "layout": 4,
+      "cell": 0,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 211,
+      "seconds": 21.039999999999218,
+      "trace_sha256": "82c873655471dc102191facadbdee70170fc0d2a4e821a0b056a086ce493931d"
+    },
+    {
+      "layout": 4,
+      "cell": 0,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('D', 1), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 653,
+      "seconds": 65.28000000002926,
+      "trace_sha256": "2d4b6ae11115d392bb61310baa9c92f48d3132e6080cb6820a2fec2f883442c3"
+    },
+    {
+      "layout": 4,
+      "cell": 0,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "|BA",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0))",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0), ('A', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 648,
+      "seconds": 64.72000000003057,
+      "trace_sha256": "4d023df6b5bd165f6a35ae91dd2da7c5d27314b4694710107933969b79bfd0cb"
+    },
+    {
+      "layout": 4,
+      "cell": 1,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "BA|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 0),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('B', 0), ('A', 0))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 239,
+      "seconds": 23.899999999997632,
+      "trace_sha256": "589aff057d3b923f4f0cd243124143ddc33c419dea46e4c14b44c1f56da7c037"
+    },
+    {
+      "layout": 4,
+      "cell": 1,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('B', 0))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 245,
+      "seconds": 24.459999999997322,
+      "trace_sha256": "a89fdebe113bae336f0de16e60e3f941113c13b9c794e75b592ed8bab6a7adac"
+    },
+    {
+      "layout": 4,
+      "cell": 1,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "BA|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('B', 0),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('B', 0), ('A', 0))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('B', 0), ('A', 0), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 239,
+      "seconds": 23.899999999997632,
+      "trace_sha256": "589aff057d3b923f4f0cd243124143ddc33c419dea46e4c14b44c1f56da7c037"
+    },
+    {
+      "layout": 4,
+      "cell": 1,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('B', 0))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 0), ('B', 0), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 245,
+      "seconds": 24.459999999997322,
+      "trace_sha256": "a89fdebe113bae336f0de16e60e3f941113c13b9c794e75b592ed8bab6a7adac"
+    },
+    {
+      "layout": 4,
+      "cell": 2,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "d75cb9efbf1441434515964d2fe0a13661f9624a0e6737ca9b08a9396c8688f1"
+    },
+    {
+      "layout": 4,
+      "cell": 2,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "d75cb9efbf1441434515964d2fe0a13661f9624a0e6737ca9b08a9396c8688f1"
+    },
+    {
+      "layout": 4,
+      "cell": 2,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 0), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('D', 1), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 234,
+      "seconds": 23.339999999997943,
+      "trace_sha256": "9500535fa0fba4f2e9622df83ee68b52160a60d2417746ad8a541903a7738928"
+    },
+    {
+      "layout": 4,
+      "cell": 2,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 0), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('D', 1), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 234,
+      "seconds": 23.339999999997943,
+      "trace_sha256": "9500535fa0fba4f2e9622df83ee68b52160a60d2417746ad8a541903a7738928"
+    },
+    {
+      "layout": 4,
+      "cell": 3,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "d75cb9efbf1441434515964d2fe0a13661f9624a0e6737ca9b08a9396c8688f1"
+    },
+    {
+      "layout": 4,
+      "cell": 3,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 211,
+      "seconds": 21.039999999999218,
+      "trace_sha256": "82c873655471dc102191facadbdee70170fc0d2a4e821a0b056a086ce493931d"
+    },
+    {
+      "layout": 4,
+      "cell": 3,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 0),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 0), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 0), ('D', 1), ('B', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 234,
+      "seconds": 23.339999999997943,
+      "trace_sha256": "9500535fa0fba4f2e9622df83ee68b52160a60d2417746ad8a541903a7738928"
+    },
+    {
+      "layout": 4,
+      "cell": 3,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030005,
+      "service": true,
+      "tag": "|BA",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0))",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 0), ('A', 0))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 649,
+      "seconds": 64.86000000003024,
+      "trace_sha256": "967799b35f3a5d163a3c417e6702d3af41c0f005ac74ab4afdab5e50f1bf5df0"
+    },
+    {
+      "layout": 5,
+      "cell": 0,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 4), ('B', 3))",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 241,
+      "seconds": 24.079999999997533,
+      "trace_sha256": "c40848539ce6d2584367f065757f9847673c163902f95aa1b40dafbf3a05d0de"
+    },
+    {
+      "layout": 5,
+      "cell": 0,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 216,
+      "seconds": 21.51999999999895,
+      "trace_sha256": "c0586369fe32d2ed21891ccb10f7d81b5cea87e2565349d6eb3c87714b32498c"
+    },
+    {
+      "layout": 5,
+      "cell": 0,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "AB|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 4), ('B', 3))",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 4), ('B', 3), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 241,
+      "seconds": 24.079999999997533,
+      "trace_sha256": "c40848539ce6d2584367f065757f9847673c163902f95aa1b40dafbf3a05d0de"
+    },
+    {
+      "layout": 5,
+      "cell": 0,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "|AB",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('A', 4))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('A', 4), ('B', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 667,
+      "seconds": 66.70000000002595,
+      "trace_sha256": "e657e4014adbcfa4d7ff0b092c940405c66305faa396283d24233160435274c3"
+    },
+    {
+      "layout": 5,
+      "cell": 1,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 216,
+      "seconds": 21.51999999999895,
+      "trace_sha256": "c0586369fe32d2ed21891ccb10f7d81b5cea87e2565349d6eb3c87714b32498c"
+    },
+    {
+      "layout": 5,
+      "cell": 1,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "5555f456e5364af9ba396ad8f95c0a83b40c9d904a9cda9776d87b199dc11cad"
+    },
+    {
+      "layout": 5,
+      "cell": 1,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 656,
+      "seconds": 65.5200000000287,
+      "trace_sha256": "1cae98ca7fa0ca238045d5788c6ed2325a2324985313f5e02122a502f46c1f5f"
+    },
+    {
+      "layout": 5,
+      "cell": 1,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 4), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "5555f456e5364af9ba396ad8f95c0a83b40c9d904a9cda9776d87b199dc11cad"
+    },
+    {
+      "layout": 5,
+      "cell": 2,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "5555f456e5364af9ba396ad8f95c0a83b40c9d904a9cda9776d87b199dc11cad"
+    },
+    {
+      "layout": 5,
+      "cell": 2,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "5555f456e5364af9ba396ad8f95c0a83b40c9d904a9cda9776d87b199dc11cad"
+    },
+    {
+      "layout": 5,
+      "cell": 2,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 4), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 4), ('D', 1), ('B', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 240,
+      "seconds": 23.9599999999976,
+      "trace_sha256": "94a3efda190ea49ec21c3db05a9f9f7810a02e50a6e61e2201e9d32dd2c97c48"
+    },
+    {
+      "layout": 5,
+      "cell": 2,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "A|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 4), ('D', 1))",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('A', 4), ('D', 1), ('B', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 240,
+      "seconds": 23.9599999999976,
+      "trace_sha256": "94a3efda190ea49ec21c3db05a9f9f7810a02e50a6e61e2201e9d32dd2c97c48"
+    },
+    {
+      "layout": 5,
+      "cell": 3,
+      "requested": false,
+      "budget": 128,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "D",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "5555f456e5364af9ba396ad8f95c0a83b40c9d904a9cda9776d87b199dc11cad"
+    },
+    {
+      "layout": 5,
+      "cell": 3,
+      "requested": false,
+      "budget": 8192,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        }
+      ],
+      "samples": 216,
+      "seconds": 21.51999999999895,
+      "trace_sha256": "c0586369fe32d2ed21891ccb10f7d81b5cea87e2565349d6eb3c87714b32498c"
+    },
+    {
+      "layout": 5,
+      "cell": 3,
+      "requested": true,
+      "budget": 128,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "A|",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "A",
+          "search": true
+        },
+        {
+          "h": "(('A', 4),)",
+          "a": "D",
+          "search": false
+        },
+        {
+          "h": "(('A', 4), ('D', 1))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 227,
+      "seconds": 22.63999999999833,
+      "trace_sha256": "5555f456e5364af9ba396ad8f95c0a83b40c9d904a9cda9776d87b199dc11cad"
+    },
+    {
+      "layout": 5,
+      "cell": 3,
+      "requested": true,
+      "budget": 8192,
+      "seed": 1342030006,
+      "service": true,
+      "tag": "|B",
+      "decisions": [
+        {
+          "h": "()",
+          "a": "D",
+          "search": true
+        },
+        {
+          "h": "(('D', 1),)",
+          "a": "B",
+          "search": true
+        },
+        {
+          "h": "(('D', 1), ('B', 3))",
+          "a": "F",
+          "search": false
+        }
+      ],
+      "samples": 228,
+      "seconds": 22.799999999998242,
+      "trace_sha256": "dff45812ddddc4d785b6de72735b860df6d2bc9732f4a16c2adf36658881d35c"
+    }
+  ]
+}

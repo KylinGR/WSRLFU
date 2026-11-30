@@ -1,0 +1,68 @@
+{
+  "n_train": 1420,
+  "n_test": 240,
+  "priors_bit_identical": true,
+  "maximum_independent_plan_error": 2.842170943040401e-14,
+  "coverage": {
+    "complete": {
+      "yes": 81,
+      "surveys_3": 240,
+      "no": 159
+    },
+    "short_stop": {
+      "yes": 81,
+      "surveys_1": 20,
+      "partial_yes": 60,
+      "surveys_2": 40,
+      "no": 159,
+      "surveys_3": 180
+    },
+    "best_order": {
+      "yes": 81,
+      "surveys_1": 21,
+      "partial_yes": 54,
+      "surveys_2": 33,
+      "no": 159,
+      "surveys_3": 186
+    },
+    "adaptive": {
+      "yes": 81,
+      "surveys_1": 20,
+      "partial_yes": 55,
+      "surveys_2": 35,
+      "no": 159,
+      "surveys_3": 185
+    }
+  },
+  "changed_order": 18,
+  "changed_first": 3,
+  "mean_m": {
+    "complete": 33.08964561046985,
+    "short_stop": 30.900513645239,
+    "best_order": 30.937358502833924,
+    "adaptive": 30.89752385432947
+  },
+  "baseline_minus_adaptive": {
+    "complete": {
+      "mean": 2.1921217561403745,
+      "ci95": [
+        1.13724313848072,
+        3.435029967664491
+      ]
+    },
+    "short_stop": {
+      "mean": 0.0029897909095279117,
+      "ci95": [
+        -0.2460563825068209,
+        0.2339642800447308
+      ]
+    },
+    "best_order": {
+      "mean": 0.03983464850444065,
+      "ci95": [
+        -0.11340495470564668,
+        0.21439748818631263
+      ]
+    }
+  }
+}

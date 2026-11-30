@@ -1,0 +1,192 @@
+{
+  "preprocessing_and_oracle": [
+    {
+      "cell": 0,
+      "train_preprocess_cpu": 0.11600450900000003,
+      "exact_bellman_cpu": 0.0005180900000000266,
+      "generic_adapter_cpu": 0.0023597330000000305,
+      "test_preprocess_cpu": 0.453155384
+    },
+    {
+      "cell": 1,
+      "train_preprocess_cpu": 0.0019196169999999846,
+      "exact_bellman_cpu": 0.0002218950000001385,
+      "generic_adapter_cpu": 0.045269940999999925,
+      "test_preprocess_cpu": 0.006019854999999907
+    },
+    {
+      "cell": 2,
+      "train_preprocess_cpu": 0.10198517799999984,
+      "exact_bellman_cpu": 0.00023788499999999324,
+      "generic_adapter_cpu": 0.0011002279999998699,
+      "test_preprocess_cpu": 0.4314984660000001
+    },
+    {
+      "cell": 3,
+      "train_preprocess_cpu": 0.001041140000000107,
+      "exact_bellman_cpu": 0.00013685099999993788,
+      "generic_adapter_cpu": 0.000877425999999959,
+      "test_preprocess_cpu": 0.0037211990000001194
+    },
+    {
+      "cell": 4,
+      "train_preprocess_cpu": 0.011705199999999971,
+      "exact_bellman_cpu": 0.0014818919999999292,
+      "generic_adapter_cpu": 0.01929893700000007,
+      "test_preprocess_cpu": 0.011686228999999937
+    },
+    {
+      "cell": 5,
+      "train_preprocess_cpu": 0.0017971709999999863,
+      "exact_bellman_cpu": 0.00022121200000002617,
+      "generic_adapter_cpu": 0.001054554999999846,
+      "test_preprocess_cpu": 0.0017991080000001602
+    }
+  ],
+  "groups": [
+    {
+      "cell": 0,
+      "budget": 128,
+      "root_cpu_median": 0.0021263749999999026,
+      "root_wall_median": 0.0021278650092426687,
+      "decision_cpu_median": 0.0014753304999999273,
+      "decision_wall_median": 0.0014768645050935447
+    },
+    {
+      "cell": 0,
+      "budget": 1024,
+      "root_cpu_median": 0.010934806000000019,
+      "root_wall_median": 0.010936158505501226,
+      "decision_cpu_median": 0.007319149000000191,
+      "decision_wall_median": 0.007320136995986104
+    },
+    {
+      "cell": 0,
+      "budget": 8192,
+      "root_cpu_median": 0.08594194549999995,
+      "root_wall_median": 0.0859396404994186,
+      "decision_cpu_median": 0.08106050999999992,
+      "decision_wall_median": 0.0810568279994186
+    },
+    {
+      "cell": 1,
+      "budget": 128,
+      "root_cpu_median": 0.0012603420000000254,
+      "root_wall_median": 0.0012615844898391515,
+      "decision_cpu_median": 0.0011897979999999642,
+      "decision_wall_median": 0.0011915659997612238
+    },
+    {
+      "cell": 1,
+      "budget": 1024,
+      "root_cpu_median": 0.009445204000000151,
+      "root_wall_median": 0.009446889496757649,
+      "decision_cpu_median": 0.007431177999999927,
+      "decision_wall_median": 0.007432330516166985
+    },
+    {
+      "cell": 1,
+      "budget": 8192,
+      "root_cpu_median": 0.07420241700000008,
+      "root_wall_median": 0.07419974150252528,
+      "decision_cpu_median": 0.059962027499999904,
+      "decision_wall_median": 0.05995977349812165
+    },
+    {
+      "cell": 2,
+      "budget": 128,
+      "root_cpu_median": 0.0009824800000002298,
+      "root_wall_median": 0.0009835370001383126,
+      "decision_cpu_median": 0.0010242879999997623,
+      "decision_wall_median": 0.001025136501993984
+    },
+    {
+      "cell": 2,
+      "budget": 1024,
+      "root_cpu_median": 0.007493780999999755,
+      "root_wall_median": 0.007494489502278157,
+      "decision_cpu_median": 0.008151639499999863,
+      "decision_wall_median": 0.008152301496011205
+    },
+    {
+      "cell": 2,
+      "budget": 8192,
+      "root_cpu_median": 0.05729704300000016,
+      "root_wall_median": 0.05729554400022607,
+      "decision_cpu_median": 0.06121573499999977,
+      "decision_wall_median": 0.06121440899732988
+    },
+    {
+      "cell": 3,
+      "budget": 128,
+      "root_cpu_median": 0.0008143179999999806,
+      "root_wall_median": 0.0008154745009960607,
+      "decision_cpu_median": 0.0008892010000001171,
+      "decision_wall_median": 0.000890344992512837
+    },
+    {
+      "cell": 3,
+      "budget": 1024,
+      "root_cpu_median": 0.0070757944999999545,
+      "root_wall_median": 0.007076670503010973,
+      "decision_cpu_median": 0.007217422000000084,
+      "decision_wall_median": 0.007218360507977195
+    },
+    {
+      "cell": 3,
+      "budget": 8192,
+      "root_cpu_median": 0.05339800249999982,
+      "root_wall_median": 0.05339620399172418,
+      "decision_cpu_median": 0.06234596849999985,
+      "decision_wall_median": 0.06234322601812892
+    },
+    {
+      "cell": 4,
+      "budget": 128,
+      "root_cpu_median": 0.001294956999999819,
+      "root_wall_median": 0.001296088012168184,
+      "decision_cpu_median": 0.0009840930000000192,
+      "decision_wall_median": 0.0009848669869825244
+    },
+    {
+      "cell": 4,
+      "budget": 1024,
+      "root_cpu_median": 0.01030281650000009,
+      "root_wall_median": 0.01030339501448907,
+      "decision_cpu_median": 0.008055691000000031,
+      "decision_wall_median": 0.008056030987063423
+    },
+    {
+      "cell": 4,
+      "budget": 8192,
+      "root_cpu_median": 0.0777051510000002,
+      "root_wall_median": 0.07770414999686182,
+      "decision_cpu_median": 0.06888696100000002,
+      "decision_wall_median": 0.06888415601861198
+    },
+    {
+      "cell": 5,
+      "budget": 128,
+      "root_cpu_median": 0.0008390875000001685,
+      "root_wall_median": 0.0008399354992434382,
+      "decision_cpu_median": 0.0007966885000003643,
+      "decision_wall_median": 0.0007974750042194501
+    },
+    {
+      "cell": 5,
+      "budget": 1024,
+      "root_cpu_median": 0.006933069000000236,
+      "root_wall_median": 0.006933823504368775,
+      "decision_cpu_median": 0.006905538500000086,
+      "decision_wall_median": 0.006906226015416905
+    },
+    {
+      "cell": 5,
+      "budget": 8192,
+      "root_cpu_median": 0.05205981550000005,
+      "root_wall_median": 0.052060754504054785,
+      "decision_cpu_median": 0.05587046500000015,
+      "decision_wall_median": 0.05586795600538608
+    }
+  ]
+}

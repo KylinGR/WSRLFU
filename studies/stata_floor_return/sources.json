@@ -1,0 +1,170 @@
+[
+  {
+    "file": "2012-01-27-07-37-01_part1.poses",
+    "bytes": 92955,
+    "sha256": "51333af3affa2e529dc5efde0827c4f6fe564b948a0e67c7300d39bc2095edcb",
+    "public_drive_id": "10ncCNbw0pnsQ6PQVBZdIwNW96pxmMdEk"
+  },
+  {
+    "file": "2012-01-27-07-37-01_part1.scans",
+    "bytes": 13885546,
+    "sha256": "c16eb054c5dd7fa003f10a34565cfcd0411568e44c09c1ad6f70547a5847eb47",
+    "public_drive_id": "1Er6phxUeIZpvLe70Bu1_caFyxzl5bZ3Y"
+  },
+  {
+    "file": "2012-01-27-07-37-01_part3.poses",
+    "bytes": 72731,
+    "sha256": "6c6091d9d4f06a551b7c85144ecffebe46e94e46130dc64c6153b7b03b3b3027",
+    "public_drive_id": "1ljiyCKPo7JTGcdLj74NqvHKZTSPMh9ui"
+  },
+  {
+    "file": "2012-01-27-07-37-01_part3.scans",
+    "bytes": 10867173,
+    "sha256": "9153996b568647b2f045b48737660be0fa4f6af29b1cd1a47cff5d65f29a2855",
+    "public_drive_id": "1Af0m0eXlfvmTNaZtvYLA7ui64QJ7U1hg"
+  },
+  {
+    "file": "2012-01-28-12-38-24_part1.poses",
+    "bytes": 446889,
+    "sha256": "c1043ecb2ea249686b902e427eb86ffb3eecfb712dbb7727fc514d08a5cae788",
+    "public_drive_id": "1S3jsunPIk-DMB-biM_ACBOZpg7SVwK7Z"
+  },
+  {
+    "file": "2012-01-28-12-38-24_part1.scans",
+    "bytes": 66433923,
+    "sha256": "f088e093397a1326df829d29891fb907c68917e1d59c89f847f5905cc4a431d5",
+    "public_drive_id": "1D5Y3pkN9zg2WJyxz7awx4OBEiFdHFI9Z"
+  },
+  {
+    "file": "2012-01-28-12-38-24_part4.poses",
+    "bytes": 241440,
+    "sha256": "aa686463549326413393af9ae6928a44bffa561d58e306f1edf129d87de908cd",
+    "public_drive_id": "1zY8AemYXw00QeuVgmCSXrMuAbJc_g6Gz"
+  },
+  {
+    "file": "2012-01-28-12-38-24_part4.scans",
+    "bytes": 35960571,
+    "sha256": "fe354d1f0338a9d128244a968a81f8da8d4d522d78a7227486d2f971c45543be",
+    "public_drive_id": "1KP0LMzGgBL2Lz9ueq9CLYPk28F9nvDYW"
+  },
+  {
+    "file": "2012-04-03-07-28-17_part1.poses",
+    "bytes": 173121,
+    "sha256": "db53a0a937df0a20156c6f5e45c904275225c065222a0de141999052c805c140",
+    "public_drive_id": "1gk3UfBoelDpY-FoNsRpWu49iJn2KDwcr"
+  },
+  {
+    "file": "2012-04-03-07-28-17_part1.scans",
+    "bytes": 25856034,
+    "sha256": "cbef63b24df323b3ebd516c57a5db007a4bc7aac34215d8d5f93898dbc19acfa",
+    "public_drive_id": "1Kjm1d1SRe5muuloXUFWUpRhGWs9Sfn6n"
+  },
+  {
+    "file": "2012-04-03-07-28-17_part3.poses",
+    "bytes": 78146,
+    "sha256": "01e128818721912777929d9bb8a9728ff5344e344818a4cfe0dd886a2d19c3eb",
+    "public_drive_id": "13JgA-llMQgBZUcRRg91QxB2QBh_HvpRd"
+  },
+  {
+    "file": "2012-04-03-07-28-17_part3.scans",
+    "bytes": 11611799,
+    "sha256": "9ff64a68b4e57a48842065af3cb6e07b8f818d3ca33df072bc4d2b99b23dfd05",
+    "public_drive_id": "1N6SwZBbGVXCKKYnX4BSvmbpmpiw5tEq1"
+  },
+  {
+    "file": "2012-04-03-07-56-24_part1.poses",
+    "bytes": 68154,
+    "sha256": "b096174b0a8f82234e0dab5f0e7cfdf804c93dd60e8d7704de60a046603cfabe",
+    "public_drive_id": "1Y0GVna1fMWcXuo3AIFjloo17xUzECXWQ"
+  },
+  {
+    "file": "2012-04-03-07-56-24_part1.scans",
+    "bytes": 10187017,
+    "sha256": "ee6fb744ea5acdfa1a959664ceee837736c3d720a80546cc44ce27fcb3699e78",
+    "public_drive_id": "1S3yKRYDkih1X8FA54g-1HyrUiYPnXJM3"
+  },
+  {
+    "file": "2012-04-03-07-56-24_part4.poses",
+    "bytes": 82260,
+    "sha256": "830af43617f0f7043e3c7e817e7039709b87ae2b2eb06ec575d99be0d32204a3",
+    "public_drive_id": "1Q_kmOhiuzgcNSHQmNaV4St2ah5os56NJ"
+  },
+  {
+    "file": "2012-04-03-07-56-24_part4.scans",
+    "bytes": 12234916,
+    "sha256": "0ee97b524ac4b24ead4db80786c97ac3e233691da3e9889ed7b1c0375e44d262",
+    "public_drive_id": "1GHhLfvOspuOcaKlaCnIMIBXss9rlOJ1z"
+  },
+  {
+    "file": "2012-04-04-07-15-50_part1.poses",
+    "bytes": 98961,
+    "sha256": "5b60d6f17890b6e376dd1feb1a69ffe3989bd90c91de9d99d38f02ecc859fb7f",
+    "public_drive_id": "1TNTV50wxo5TwT-lTNJLVuupLxnIBRRKI"
+  },
+  {
+    "file": "2012-04-04-07-15-50_part1.scans",
+    "bytes": 14720765,
+    "sha256": "6a15d6e851e496253bd6549bd793d8b914a127102f71569c0c6d93b1c6124b26",
+    "public_drive_id": "14ZO9yMXsn23pxYyoKSM0KwVKn34mnYpd"
+  },
+  {
+    "file": "2012-04-04-07-15-50_part3.poses",
+    "bytes": 82257,
+    "sha256": "d023b488f33b7a1bba10ee719b54641469a69d153f0409b0652b83d4b59d09a8",
+    "public_drive_id": "1-bGYwgnRKx-9DDJrKldcN190q1dFzVPM"
+  },
+  {
+    "file": "2012-04-04-07-15-50_part3.scans",
+    "bytes": 12238167,
+    "sha256": "2219ddea9d6021cf2745c30c4f62dd75526b44a8120aa4eadfa87c4b7a92b344",
+    "public_drive_id": "1_OV5SIwiPXyIfx-lGQXduFfMgDjY67Jb"
+  },
+  {
+    "file": "2012-04-04-07-41-00_part1.poses",
+    "bytes": 125081,
+    "sha256": "f85f544335e9ad7f792858c6540d2caaf2877a5ab97c8936a95872812fdfff7e",
+    "public_drive_id": "1cYsccPvuuAr7Re7L6YforR-AC8vNtoZx"
+  },
+  {
+    "file": "2012-04-04-07-41-00_part1.scans",
+    "bytes": 18563663,
+    "sha256": "edc76dfc43fcdd501f7097112ce40cdad375c44eaaa74478a36c68b408d406e3",
+    "public_drive_id": "1JNFOZeW_RR1oBO7Q59WmaAdJs4gVJ9vh"
+  },
+  {
+    "file": "2012-04-04-07-41-00_part3.poses",
+    "bytes": 85528,
+    "sha256": "5f353e6f5bf4aa5d68c92f845d3efa102a68e767068246de1666efd6fd0c800d",
+    "public_drive_id": "1-B6ytAtAn-LKkP-5s9byIc7_5PUFaGvE"
+  },
+  {
+    "file": "2012-04-04-07-41-00_part3.scans",
+    "bytes": 12751876,
+    "sha256": "7177db047cd5c0ca11d20505044d3da660f77e6dd9759ef51a4eb2ff48195326",
+    "public_drive_id": "1aQQasmkQD0Xwqk9LPl834QWyyWlcVVWC"
+  },
+  {
+    "file": "2012-04-06-11-52-49_part1.poses",
+    "bytes": 146544,
+    "sha256": "8204e9de64ecc96e504fb971618c11f6a49f4e0c0c0d02ad9e2ed339f57a065e",
+    "public_drive_id": "1pCpYs3oEtEue77NOGAQKKdhRfgMrVGOg"
+  },
+  {
+    "file": "2012-04-06-11-52-49_part1.scans",
+    "bytes": 21912431,
+    "sha256": "b56eead38f609ca2e6bb66331112b6233c19be406aa234af7df5d0c77bb50b18",
+    "public_drive_id": "1GlNQzF3506PIIJGIm--GogyT7NXfvnbP"
+  },
+  {
+    "file": "2012-04-06-11-52-49_part4.poses",
+    "bytes": 145520,
+    "sha256": "6d40f034d31678c95e25a014a59260a51b70b332f68ab88ff7af3cdce384b957",
+    "public_drive_id": "10Ca3tXKh9_FtTiE4QpL1SSFhXDdFLAu-"
+  },
+  {
+    "file": "2012-04-06-11-52-49_part4.scans",
+    "bytes": 21728305,
+    "sha256": "a29bf5101fdf63e62a048d49a4fa7c0ed963acdbb67e92bb90c74f7e025277c7",
+    "public_drive_id": "1raHlAQcb-qNfk6ZgqF8j6BX9k7whK7B_"
+  }
+]

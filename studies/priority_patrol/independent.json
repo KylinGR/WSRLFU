@@ -1,0 +1,158 @@
+{
+  "N": 320,
+  "p": 0.25,
+  "failure_bill": 120,
+  "stats": {
+    "verified_ray_channels": 19120,
+    "wrong_ray_channels": 0,
+    "motor_branches": 1920,
+    "failed_branches": 250,
+    "identical_dispatch_prefixes": 640,
+    "successful_dispatch_up": 243,
+    "successful_dispatch_down": 316
+  },
+  "floor_labels_123none": {
+    "lowest": [
+      240,
+      60,
+      15,
+      5
+    ],
+    "highest": [
+      15,
+      60,
+      240,
+      5
+    ]
+  },
+  "cell_axes": [
+    [
+      "up",
+      "down"
+    ],
+    [
+      "lowest",
+      "highest"
+    ]
+  ],
+  "need_origin_if_ordered": [
+    [
+      243,
+      12
+    ],
+    [
+      20,
+      316
+    ]
+  ],
+  "d0": [
+    [
+      5.237375000002274,
+      5.237375000002274
+    ],
+    [
+      0.8543750000021715,
+      0.8543750000021715
+    ]
+  ],
+  "d1": [
+    [
+      -34.38537499994813,
+      3.2552500000048257
+    ],
+    [
+      -2.386562499994054,
+      -50.52687499993624
+    ]
+  ],
+  "mixed": [
+    [
+      -4.668312499985325,
+      4.74184375000291
+    ],
+    [
+      0.04414062500311523,
+      -11.990937499982433
+    ]
+  ],
+  "post_hoc_priority_interaction": {
+    "labels": [
+      "up lowest-highest",
+      "down lowest-highest",
+      "up contrast minus down contrast"
+    ],
+    "mean": [
+      -9.410156249988235,
+      12.035078124985542,
+      -21.445234374973772
+    ],
+    "critical": 2.225225897737559,
+    "simultaneous95": [
+      [
+        -10.086617223729016,
+        -8.733695276247454
+      ],
+      [
+        11.772786025211056,
+        12.297370224760028
+      ],
+      [
+        -22.177991001034243,
+        -20.7124777489133
+      ]
+    ],
+    "status": "Post hoc paired signed contrast; its success cannot satisfy the prospective four-sign test."
+  },
+  "conditional_SE": [
+    [
+      3.483545712920947,
+      3.6582636874991845
+    ],
+    [
+      0.6461990730923001,
+      0.5713995857298887
+    ]
+  ],
+  "simultaneous": {
+    "critical": 2.2392014123268944,
+    "bounds_lo": [
+      [
+        -12.468672980263207,
+        -3.449745465709456
+      ],
+      [
+        -1.402829252109493,
+        -13.270416259351801
+      ]
+    ],
+    "bounds_hi": [
+      [
+        3.1320479802925574,
+        12.933432965715276
+      ],
+      [
+        1.4911105021157236,
+        -10.711458740613065
+      ]
+    ]
+  },
+  "four_sign_open_windows": [
+    [
+      0.1321810071236557,
+      0.26361970880437113
+    ]
+  ],
+  "predictive_rule_shared_minus_semantic": [
+    2.3341562499927306,
+    0.022070312501554668
+  ],
+  "clairvoyant_layout_shared_minus_semantic": [
+    -15.99596875000027,
+    -0.24694531249842902
+  ],
+  "per_route_shared_regret": [
+    2.334156249992702,
+    0.022070312501540457
+  ],
+  "best_route_only_regret_equal_weights": 1.1781132812471213
+}

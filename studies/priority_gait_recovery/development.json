@@ -1,0 +1,483 @@
+[
+  {
+    "layout": 0,
+    "tag": "up_early",
+    "old": true,
+    "new": false,
+    "original_seconds": 50.060000000015215,
+    "seconds": 54.200000000020275,
+    "reason": "walk_timeout",
+    "recovery": [
+      {
+        "time": 39.36000000000214,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.9005604350011724,
+        "y": 0.05087501996947207,
+        "yaw": 0.20590309586883548,
+        "prior_signed_progress_m": 0.007848229067421109,
+        "waypoint_reached_s": null
+      }
+    ]
+  },
+  {
+    "layout": 0,
+    "tag": "up_pass",
+    "old": true,
+    "new": true,
+    "original_seconds": 45.46000000000959,
+    "seconds": 45.46000000000959,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 0,
+    "tag": "up_return",
+    "old": true,
+    "new": true,
+    "original_seconds": 96.43999999995664,
+    "seconds": 96.43999999995664,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 0,
+    "tag": "down_early",
+    "old": true,
+    "new": true,
+    "original_seconds": 47.900000000012575,
+    "seconds": 47.900000000012575,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 0,
+    "tag": "down_pass",
+    "old": true,
+    "new": true,
+    "original_seconds": 48.06000000001277,
+    "seconds": 48.06000000001277,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 0,
+    "tag": "down_return",
+    "old": true,
+    "new": true,
+    "original_seconds": 96.77999999995585,
+    "seconds": 96.77999999995585,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 1,
+    "tag": "up_early",
+    "old": false,
+    "new": true,
+    "original_seconds": 47.220000000011744,
+    "seconds": 58.5600000000256,
+    "reason": null,
+    "recovery": [
+      {
+        "time": 39.40000000000219,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.8963183495500575,
+        "y": 0.0568337397410096,
+        "yaw": 0.18228831070998125,
+        "prior_signed_progress_m": 0.00932355609414559,
+        "waypoint_reached_s": 49.8000000000149
+      }
+    ]
+  },
+  {
+    "layout": 1,
+    "tag": "up_pass",
+    "old": true,
+    "new": true,
+    "original_seconds": 46.100000000010375,
+    "seconds": 46.100000000010375,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 1,
+    "tag": "up_return",
+    "old": true,
+    "new": true,
+    "original_seconds": 96.89999999995557,
+    "seconds": 96.89999999995557,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 1,
+    "tag": "down_early",
+    "old": true,
+    "new": true,
+    "original_seconds": 48.54000000001336,
+    "seconds": 48.54000000001336,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 1,
+    "tag": "down_pass",
+    "old": true,
+    "new": true,
+    "original_seconds": 48.32000000001309,
+    "seconds": 48.32000000001309,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 1,
+    "tag": "down_return",
+    "old": true,
+    "new": true,
+    "original_seconds": 96.7599999999559,
+    "seconds": 96.7599999999559,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 2,
+    "tag": "up_early",
+    "old": true,
+    "new": false,
+    "original_seconds": 51.84000000001739,
+    "seconds": 56.0200000000225,
+    "reason": "walk_timeout",
+    "recovery": [
+      {
+        "time": 41.18000000000436,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.9004995496895186,
+        "y": 0.0501281754704296,
+        "yaw": 0.20645125050927493,
+        "prior_signed_progress_m": 0.009247694496317349,
+        "waypoint_reached_s": null
+      }
+    ]
+  },
+  {
+    "layout": 2,
+    "tag": "up_pass",
+    "old": true,
+    "new": false,
+    "original_seconds": 49.6400000000147,
+    "seconds": 53.90000000001991,
+    "reason": "walk_timeout",
+    "recovery": [
+      {
+        "time": 39.06000000000177,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.8993014860899792,
+        "y": 0.04856998399443519,
+        "yaw": 0.20519494669304872,
+        "prior_signed_progress_m": 0.010539376122852051,
+        "waypoint_reached_s": null
+      }
+    ]
+  },
+  {
+    "layout": 2,
+    "tag": "up_return",
+    "old": true,
+    "new": false,
+    "original_seconds": 104.09999999993879,
+    "seconds": 53.90000000001991,
+    "reason": "walk_timeout",
+    "recovery": [
+      {
+        "time": 39.06000000000177,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.8993014860899792,
+        "y": 0.04856998399443519,
+        "yaw": 0.20519494669304872,
+        "prior_signed_progress_m": 0.010539376122852051,
+        "waypoint_reached_s": null
+      }
+    ]
+  },
+  {
+    "layout": 2,
+    "tag": "down_early",
+    "old": true,
+    "new": true,
+    "original_seconds": 49.920000000015044,
+    "seconds": 49.920000000015044,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 2,
+    "tag": "down_pass",
+    "old": true,
+    "new": true,
+    "original_seconds": 47.720000000012355,
+    "seconds": 47.720000000012355,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 2,
+    "tag": "down_return",
+    "old": true,
+    "new": true,
+    "original_seconds": 101.87999999994396,
+    "seconds": 101.87999999994396,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 3,
+    "tag": "up_early",
+    "old": true,
+    "new": false,
+    "original_seconds": 51.680000000017195,
+    "seconds": 56.0200000000225,
+    "reason": "walk_timeout",
+    "recovery": [
+      {
+        "time": 41.16000000000434,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.8951094483314334,
+        "y": 0.04125433117261097,
+        "yaw": 0.1947652621067497,
+        "prior_signed_progress_m": 0.01879416841659709,
+        "waypoint_reached_s": null
+      }
+    ]
+  },
+  {
+    "layout": 3,
+    "tag": "up_pass",
+    "old": true,
+    "new": false,
+    "original_seconds": 50.100000000015264,
+    "seconds": 53.980000000020006,
+    "reason": "walk_timeout",
+    "recovery": [
+      {
+        "time": 39.14000000000187,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.8849949500626221,
+        "y": 0.03423471249593349,
+        "yaw": 0.18914855604275732,
+        "prior_signed_progress_m": 0.02369202580837948,
+        "waypoint_reached_s": null
+      }
+    ]
+  },
+  {
+    "layout": 3,
+    "tag": "up_return",
+    "old": true,
+    "new": false,
+    "original_seconds": 103.85999999993935,
+    "seconds": 53.980000000020006,
+    "reason": "walk_timeout",
+    "recovery": [
+      {
+        "time": 39.14000000000187,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.8849949500626221,
+        "y": 0.03423471249593349,
+        "yaw": 0.18914855604275732,
+        "prior_signed_progress_m": 0.02369202580837948,
+        "waypoint_reached_s": null
+      }
+    ]
+  },
+  {
+    "layout": 3,
+    "tag": "down_early",
+    "old": true,
+    "new": true,
+    "original_seconds": 49.98000000001512,
+    "seconds": 49.98000000001512,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 3,
+    "tag": "down_pass",
+    "old": true,
+    "new": true,
+    "original_seconds": 47.720000000012355,
+    "seconds": 47.720000000012355,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 3,
+    "tag": "down_return",
+    "old": true,
+    "new": true,
+    "original_seconds": 101.61999999994457,
+    "seconds": 101.61999999994457,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 4,
+    "tag": "up_early",
+    "old": true,
+    "new": true,
+    "original_seconds": 48.800000000013675,
+    "seconds": 48.800000000013675,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 4,
+    "tag": "up_pass",
+    "old": false,
+    "new": false,
+    "original_seconds": 46.36000000001069,
+    "seconds": 53.36000000001925,
+    "reason": "walk_timeout",
+    "recovery": [
+      {
+        "time": 38.540000000001136,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.895160928495237,
+        "y": 0.05606953955788754,
+        "yaw": 0.1837692281806462,
+        "prior_signed_progress_m": 0.009426574221360617,
+        "waypoint_reached_s": null
+      }
+    ]
+  },
+  {
+    "layout": 4,
+    "tag": "up_return",
+    "old": false,
+    "new": false,
+    "original_seconds": 46.36000000001069,
+    "seconds": 53.36000000001925,
+    "reason": "walk_timeout",
+    "recovery": [
+      {
+        "time": 38.540000000001136,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.895160928495237,
+        "y": 0.05606953955788754,
+        "yaw": 0.1837692281806462,
+        "prior_signed_progress_m": 0.009426574221360617,
+        "waypoint_reached_s": null
+      }
+    ]
+  },
+  {
+    "layout": 4,
+    "tag": "down_early",
+    "old": true,
+    "new": true,
+    "original_seconds": 50.68000000001597,
+    "seconds": 50.68000000001597,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 4,
+    "tag": "down_pass",
+    "old": true,
+    "new": true,
+    "original_seconds": 49.40000000001441,
+    "seconds": 49.40000000001441,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 4,
+    "tag": "down_return",
+    "old": true,
+    "new": true,
+    "original_seconds": 100.15999999994797,
+    "seconds": 100.15999999994797,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 5,
+    "tag": "up_early",
+    "old": false,
+    "new": true,
+    "original_seconds": 48.260000000013015,
+    "seconds": 60.76000000002829,
+    "reason": null,
+    "recovery": [
+      {
+        "time": 40.420000000003434,
+        "target": -0.48,
+        "deck": 2,
+        "x": 0.8992193492780161,
+        "y": 0.054607474678013024,
+        "yaw": 0.17705428844465754,
+        "prior_signed_progress_m": 0.009016520259039984,
+        "waypoint_reached_s": 50.84000000001617
+      }
+    ]
+  },
+  {
+    "layout": 5,
+    "tag": "up_pass",
+    "old": true,
+    "new": true,
+    "original_seconds": 46.820000000011255,
+    "seconds": 46.820000000011255,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 5,
+    "tag": "up_return",
+    "old": true,
+    "new": true,
+    "original_seconds": 99.17999999995025,
+    "seconds": 99.17999999995025,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 5,
+    "tag": "down_early",
+    "old": true,
+    "new": true,
+    "original_seconds": 48.56000000001338,
+    "seconds": 48.56000000001338,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 5,
+    "tag": "down_pass",
+    "old": true,
+    "new": true,
+    "original_seconds": 47.16000000001167,
+    "seconds": 47.16000000001167,
+    "reason": null,
+    "recovery": []
+  },
+  {
+    "layout": 5,
+    "tag": "down_return",
+    "old": true,
+    "new": true,
+    "original_seconds": 99.719999999949,
+    "seconds": 99.719999999949,
+    "reason": null,
+    "recovery": []
+  }
+]

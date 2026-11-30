@@ -1,0 +1,8 @@
+{
+  "episodes_checked": 960,
+  "scope_status_reports": 33,
+  "original_partial_at_emit": 22,
+  "atomic_partial_at_emit": 22,
+  "partial_at_end_of_reserved_packet": 22,
+  "ordering_changed_snapshot": 1
+}

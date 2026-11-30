@@ -1,0 +1,16 @@
+Source collection: The MIT Stata Center Dataset.
+Authors: Maurice Fallon, Hordur Johannsson, Michael Kaess and John J. Leonard, MIT.
+Official collection and attributed license notice: https://projects.csail.mit.edu/stata/
+Official downloads and linked public file catalogue: https://projects.csail.mit.edu/stata/downloads.html
+Author description of the registered LiDAR poses: https://projects.csail.mit.edu/stata/groundtruth.html
+Reference: M.F. Fallon et al., The MIT Stata Center Dataset, IJRR 32(14), 1695-1699 (2013), DOI 10.1177/0278364913509035.
+Author project notice: Creative Commons Attribution 3.0 Unported (CC BY 3.0).
+License and terms: https://creativecommons.org/licenses/by/3.0/ and https://creativecommons.org/licenses/by/3.0/legalcode
+Subset selection and packaging: semantic-abstention study, studies/stata_floor_return.
+Changes: 28 publicly supplied source files selected and compressed without edits; no values, timestamps or text bytes changed.
+No affiliation or endorsement by the dataset creators is implied.
+The original public file identifier, byte count and SHA-256 for each file are in sources.json.
+
+Extract with: tar -xJf stata-floor-return-sources.tar.xz
+Check with: (cd stata-floor-return-sources && sha256sum -c SHA256SUMS)
+Run the released observer from its study directory with STATA_RETURN_CACHE set to the absolute extracted data directory.

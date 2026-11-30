@@ -1,0 +1,970 @@
+{
+  "missions": 96,
+  "completed": 81,
+  "matched_missions": 96,
+  "dispatch_calls": 81,
+  "returns": 27,
+  "verified_samples": 58071,
+  "by_mission": [
+    {
+      "layout": 0,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 468,
+      "service": true
+    },
+    {
+      "layout": 0,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 995,
+      "service": true
+    },
+    {
+      "layout": 0,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 468,
+      "service": true
+    },
+    {
+      "layout": 0,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 486,
+      "service": true
+    },
+    {
+      "layout": 0,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 486,
+      "service": true
+    },
+    {
+      "layout": 0,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 986,
+      "service": true
+    },
+    {
+      "layout": 1,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 490,
+      "service": true
+    },
+    {
+      "layout": 1,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 999,
+      "service": true
+    },
+    {
+      "layout": 1,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 490,
+      "service": true
+    },
+    {
+      "layout": 1,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 457,
+      "service": true
+    },
+    {
+      "layout": 1,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 457,
+      "service": true
+    },
+    {
+      "layout": 1,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 961,
+      "service": true
+    },
+    {
+      "layout": 2,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 485,
+      "service": true
+    },
+    {
+      "layout": 2,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 993,
+      "service": true
+    },
+    {
+      "layout": 2,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 485,
+      "service": true
+    },
+    {
+      "layout": 2,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 470,
+      "service": true
+    },
+    {
+      "layout": 2,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 470,
+      "service": true
+    },
+    {
+      "layout": 2,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 973,
+      "service": true
+    },
+    {
+      "layout": 3,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 516,
+      "service": true
+    },
+    {
+      "layout": 3,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1057,
+      "service": true
+    },
+    {
+      "layout": 3,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 516,
+      "service": true
+    },
+    {
+      "layout": 3,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 476,
+      "service": true
+    },
+    {
+      "layout": 3,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 476,
+      "service": true
+    },
+    {
+      "layout": 3,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1016,
+      "service": true
+    },
+    {
+      "layout": 4,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 478,
+      "service": true
+    },
+    {
+      "layout": 4,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1001,
+      "service": true
+    },
+    {
+      "layout": 4,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 478,
+      "service": true
+    },
+    {
+      "layout": 4,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 469,
+      "service": true
+    },
+    {
+      "layout": 4,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 469,
+      "service": true
+    },
+    {
+      "layout": 4,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 992,
+      "service": true
+    },
+    {
+      "layout": 5,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 490,
+      "service": true
+    },
+    {
+      "layout": 5,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1015,
+      "service": true
+    },
+    {
+      "layout": 5,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 490,
+      "service": true
+    },
+    {
+      "layout": 5,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 469,
+      "service": true
+    },
+    {
+      "layout": 5,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 469,
+      "service": true
+    },
+    {
+      "layout": 5,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 991,
+      "service": true
+    },
+    {
+      "layout": 6,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 454,
+      "service": false
+    },
+    {
+      "layout": 6,
+      "route": "up",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 454,
+      "service": false
+    },
+    {
+      "layout": 6,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 454,
+      "service": false
+    },
+    {
+      "layout": 6,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 178,
+      "service": false
+    },
+    {
+      "layout": 6,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 178,
+      "service": false
+    },
+    {
+      "layout": 6,
+      "route": "down",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 178,
+      "service": false
+    },
+    {
+      "layout": 7,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 501,
+      "service": true
+    },
+    {
+      "layout": 7,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1024,
+      "service": true
+    },
+    {
+      "layout": 7,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 501,
+      "service": true
+    },
+    {
+      "layout": 7,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 476,
+      "service": true
+    },
+    {
+      "layout": 7,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 476,
+      "service": true
+    },
+    {
+      "layout": 7,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1005,
+      "service": true
+    },
+    {
+      "layout": 8,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 454,
+      "service": false
+    },
+    {
+      "layout": 8,
+      "route": "up",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 454,
+      "service": false
+    },
+    {
+      "layout": 8,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 454,
+      "service": false
+    },
+    {
+      "layout": 8,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 491,
+      "service": true
+    },
+    {
+      "layout": 8,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 491,
+      "service": true
+    },
+    {
+      "layout": 8,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 973,
+      "service": true
+    },
+    {
+      "layout": 9,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 475,
+      "service": true
+    },
+    {
+      "layout": 9,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1002,
+      "service": true
+    },
+    {
+      "layout": 9,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 475,
+      "service": true
+    },
+    {
+      "layout": 9,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 469,
+      "service": true
+    },
+    {
+      "layout": 9,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 469,
+      "service": true
+    },
+    {
+      "layout": 9,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 993,
+      "service": true
+    },
+    {
+      "layout": 10,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 488,
+      "service": true
+    },
+    {
+      "layout": 10,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 990,
+      "service": true
+    },
+    {
+      "layout": 10,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 488,
+      "service": true
+    },
+    {
+      "layout": 10,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 462,
+      "service": true
+    },
+    {
+      "layout": 10,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 462,
+      "service": true
+    },
+    {
+      "layout": 10,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 958,
+      "service": true
+    },
+    {
+      "layout": 11,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 457,
+      "service": false
+    },
+    {
+      "layout": 11,
+      "route": "up",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 457,
+      "service": false
+    },
+    {
+      "layout": 11,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 457,
+      "service": false
+    },
+    {
+      "layout": 11,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 488,
+      "service": true
+    },
+    {
+      "layout": 11,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 488,
+      "service": true
+    },
+    {
+      "layout": 11,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 958,
+      "service": true
+    },
+    {
+      "layout": 12,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 497,
+      "service": true
+    },
+    {
+      "layout": 12,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1043,
+      "service": true
+    },
+    {
+      "layout": 12,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 497,
+      "service": true
+    },
+    {
+      "layout": 12,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 476,
+      "service": true
+    },
+    {
+      "layout": 12,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 476,
+      "service": true
+    },
+    {
+      "layout": 12,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1014,
+      "service": true
+    },
+    {
+      "layout": 13,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 477,
+      "service": true
+    },
+    {
+      "layout": 13,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1019,
+      "service": true
+    },
+    {
+      "layout": 13,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 477,
+      "service": true
+    },
+    {
+      "layout": 13,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 496,
+      "service": true
+    },
+    {
+      "layout": 13,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 496,
+      "service": true
+    },
+    {
+      "layout": 13,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1017,
+      "service": true
+    },
+    {
+      "layout": 14,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 460,
+      "service": true
+    },
+    {
+      "layout": 14,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 970,
+      "service": true
+    },
+    {
+      "layout": 14,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 460,
+      "service": true
+    },
+    {
+      "layout": 14,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 179,
+      "service": false
+    },
+    {
+      "layout": 14,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 179,
+      "service": false
+    },
+    {
+      "layout": 14,
+      "route": "down",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 0,
+      "returned": false,
+      "frames": 179,
+      "service": false
+    },
+    {
+      "layout": 15,
+      "route": "up",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 475,
+      "service": true
+    },
+    {
+      "layout": 15,
+      "route": "up",
+      "order": "lowest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1018,
+      "service": true
+    },
+    {
+      "layout": 15,
+      "route": "up",
+      "order": "highest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 475,
+      "service": true
+    },
+    {
+      "layout": 15,
+      "route": "down",
+      "order": "none",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 477,
+      "service": true
+    },
+    {
+      "layout": 15,
+      "route": "down",
+      "order": "lowest",
+      "branch": "pass",
+      "callbacks": 1,
+      "returned": false,
+      "frames": 477,
+      "service": true
+    },
+    {
+      "layout": 15,
+      "route": "down",
+      "order": "highest",
+      "branch": "return",
+      "callbacks": 1,
+      "returned": true,
+      "frames": 1018,
+      "service": true
+    }
+  ]
+}

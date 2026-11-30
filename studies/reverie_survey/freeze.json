@@ -1,0 +1,23 @@
+{
+  "time_utc": "2026-11-30T05:49:02.565146+00:00",
+  "files": {
+    "PROTOCOL.md": "0b86000a9205831566ad6b256655c017e3ded77f6de49588fd32cd3ba0c7c344",
+    "corpus.py": "2fde13bb347cf944d83349cbff0d831655e5b492ce15810483e50910987c067f",
+    "evaluate.py": "339751a3f67b349f0b33e9cd7ce603310d2fcd302e1cc32c990109928917889b",
+    "law.npy": "7ab26135b57f3ea3f26e000baaaec6036d98b6d8651493b89e9453cabe784fa1",
+    "fit.json": "1b04334b5af56316040e727b9f74b37cd24f5f5fd13e669e00cc44804d3c14fc",
+    "prepare.py": "3b9abff466e33b5068c3a66987c14cceac0aa6a465b0580052b2558ca4ad88d4"
+  },
+  "heldout_buildings": [
+    "2azQ1b91cZZ",
+    "8194nk5LbLH",
+    "EU6Fwq7SyZv",
+    "QUCTc6BB5sX",
+    "TbHJrupSAjP",
+    "X7HyMhZNoso",
+    "Z6MFQCViBuw",
+    "oLBMNvg9in8",
+    "x8F5xyUWy9e",
+    "zsNo4HB9uLZ"
+  ]
+}

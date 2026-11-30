@@ -1,0 +1,20 @@
+{
+  "external_search_binary_sha256": "048e1d14935dca1ade10e23e95cedf60fc79a290f9ab6aea6ee5199d4efeb044",
+  "upstream_cython_sha256": "94654f7e9d7decea1c9a6df35ae1778a0db5be8edd12c7ff15b59749026f3dd7",
+  "upstream_license_sha256": "9ccee3304fa430b96ba361ec5aa7e9bbf0e18e2226dbf2371e617afa1d3b1173",
+  "policies_recomputed": 432,
+  "physical_paired_order_outcomes": 138240,
+  "full_noisy_policy_trees_recomputed": 144,
+  "largest_absolute_numeric_discrepancy": 4.263256414560601e-14,
+  "noisy_independent_root_prices": [
+    {
+      "D": 22.952101941808735,
+      "A": 23.767735289416468,
+      "B": 23.767735289416464
+    },
+    {
+      "D": 22.103813139583274,
+      "A": 22.76641820911053
+    }
+  ]
+}

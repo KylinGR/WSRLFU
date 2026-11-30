@@ -1,0 +1,35 @@
+{
+  "action_codes": {
+    "0": "pass",
+    "1": "early"
+  },
+  "source_n": 320,
+  "source_ordered_sha256": "4087e1d37e87fb6620824e163cbe80a3c7f0b9a8c789d52c8068195adc2524a7",
+  "height_route_order": {
+    "up/lowest/2.4": 0,
+    "up/highest/2.4": 0,
+    "down/lowest/2.4": 1,
+    "down/highest/2.4": 1,
+    "up/lowest/2.7": 1,
+    "up/highest/2.7": 0,
+    "down/lowest/2.7": 0,
+    "down/highest/2.7": 1,
+    "up/lowest/3.0": 1,
+    "up/highest/3.0": 1,
+    "down/lowest/3.0": 0,
+    "down/highest/3.0": 1
+  },
+  "height_route_shared": {
+    "up/shared/2.4": 0,
+    "down/shared/2.4": 1,
+    "up/shared/2.7": 0,
+    "down/shared/2.7": 1,
+    "up/shared/3.0": 1,
+    "down/shared/3.0": 1
+  },
+  "height_counts": {
+    "2.4": 110,
+    "2.7": 104,
+    "3.0": 106
+  }
+}

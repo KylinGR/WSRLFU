@@ -1,0 +1,12 @@
+{
+  "time_utc": "2026-11-30T05:36:27.210733+00:00",
+  "files": {
+    "PROTOCOL.md": "f7d0b55495ef63a4f611842b385ce4e172bdddb7cd82ead8ea8aaa99c273336c",
+    "run.py": "a0dee7a512fb181d493416f3fa379c8e553f98aead85d20810b2a09da7d6322e",
+    "beam_bounds.cpp": "dd6d55473eaff222a4b23c738fc78742c182d73d680fe04b6a2ca369464b48f2",
+    "../stata_floor_return/receipts_0.20.json": "b7c1029dbf5ceb0bf4affea77486f3fd74e08c904a724be75da466d6ed3372d1",
+    "../stata_floor_return/registry.json": "c9cf42121370fc2d7f6612271eed052ca66d6d6c22ac87ef67e195ace893d4c8",
+    "../stata_floor_return/sources.json": "ad25ce785f253558c2cc4dda4a61fb3fe779f8e98b6cda472648d802c8fb21d1",
+    "../stata_floor_return/audit.py": "e2abb9de1592708134f8655355c25f225c0e814dc0ee98a033932bd95f6f7161"
+  }
+}

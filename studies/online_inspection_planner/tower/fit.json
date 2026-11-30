@@ -1,0 +1,95 @@
+{
+  "layouts": 60,
+  "cost": {
+    "up": {
+      "a": 7.6063333333353,
+      "b": 43.47566666661143,
+      "mean_physical_bills": {
+        "early": 75.73166666668149,
+        "pass": 68.12533333334619,
+        "return": 111.60099999995762
+      },
+      "services": {
+        "early": 47,
+        "pass": 50,
+        "return": 50
+      }
+    },
+    "down": {
+      "a": 1.9656666666690654,
+      "b": 51.875999999937505,
+      "mean_physical_bills": {
+        "early": 49.52233333334789,
+        "pass": 47.55666666667882,
+        "return": 99.43266666661633
+      },
+      "services": {
+        "early": 60,
+        "pass": 60,
+        "return": 60
+      }
+    }
+  },
+  "json_sha256": {
+    "layout_000.json": "fe33d69d549e574c0a7c7bf61418c9a5b3aa565424b1668da0a0a5b1d8b7fb9b",
+    "layout_001.json": "41370e5f48e925dd2d652e4fcb4fd62806db8a121582a5da28d746e9fdd72652",
+    "layout_002.json": "10501b7dbdc1a49647e96fc12eaf226dfbfb01eb4cba5b5db93ff3dc286c713f",
+    "layout_003.json": "6534574bff480c22511c13d0c7ef3c8738400ad3f78b27be6c39a38a2a0f4847",
+    "layout_004.json": "e1675514f9af2881e26d8661778845df7ed1880186ae970676b1da9008f007dd",
+    "layout_005.json": "e5e3990ff77c017ff38086be26046e592a42ffbcdaf7e5410c209c092ea33d7f",
+    "layout_006.json": "ea7078c2a6c96af859d7c9bb14bc4605e309c82e3ffd7adea9e6916373b6f445",
+    "layout_007.json": "cf97c66e42e7c4df5e69155cbe196e311ceb431c9fb1d66841512f7f4fd653fe",
+    "layout_008.json": "5340f56bdaa99264a6a00285dac6b99af2c68ef210dc3a8b852c0e7a0fce34a1",
+    "layout_009.json": "a67938a6a1f53306421dd8d7e40c5b3987fedf257f043212b2e3b4935f95e917",
+    "layout_010.json": "6990110347f6f8217d7edf00130c07d38930f8f688a033b08442ce111473b0d9",
+    "layout_011.json": "d66bdcd026fdd82e43cb824b49a8af30980a0d9f3e25788050698028d266fedc",
+    "layout_012.json": "000705c8d2556bbb6ed870655dd440cd01ac8ed078add47cb311e79b45d7bc52",
+    "layout_013.json": "d803b29cf24d36d16e1fa9658708551dc5459165069030612272d2e9f9c5c8f0",
+    "layout_014.json": "6ff4fd74a8e3c0898986295a1b284f0b5ec892179f8da601c4cea1c941c4d542",
+    "layout_015.json": "74b4deadf7171e7df74ee3f7d830d22a7c9b73cbed1aa81cf1c8a09e3a3d2a5b",
+    "layout_016.json": "c635bc9e1b80ac53456b75153bf6e1e660f2830b0f7cfdb9d00a4122a215b15b",
+    "layout_017.json": "903dfddcb11502a6c414d4d503cd92591fd4164f3391fbac6cca668ba77c2fc1",
+    "layout_018.json": "6f089188a618d3ee633effccd3502e2a854fbd8173cd2a79994e3a3279a08c95",
+    "layout_019.json": "ab9096d3f72524add5fcdcf6fe03d5076395c5144ddfba487706075d7d68c65a",
+    "layout_020.json": "8bbb72deef8839bf70e96319c651a4561f9f58a1dcf412c9c2a5fa3f45343fbb",
+    "layout_021.json": "c763b4d40f73d9614092d6f432f3f66d2dbf18072e707d20f07e87533735fa2e",
+    "layout_022.json": "c2f09af326fcee5934b2af97c7d8c8ccd145361b28194d06614ee545d632e08f",
+    "layout_023.json": "319d35ae84fa987c60222a3fc44f93aacc996f1334830a5d11cc20605cce5816",
+    "layout_024.json": "56ad8be918abfc4004d9fcfe8c76638064ad7144c517bb751bc3b29bbff56f5b",
+    "layout_025.json": "d2477fd6102bfc8176eddfcb5004130d6e9f7e191c94ed7fdbbcca2fed7e975d",
+    "layout_026.json": "086de9d88eb6880627da466c6ffba7cb5f44a8844b97e2d2378ea06e9431a061",
+    "layout_027.json": "6be9b6c70a1506113d4eae70d39cbfdc7d8c110a342e07fee53d742500ba4bcf",
+    "layout_028.json": "8437a8aeeeb177d4fa64d92e06dc21cf3509923060845cc5df8df93d4d97fc00",
+    "layout_029.json": "e60497f8c05110b88f6f0e241785c468e7c6f0a51d1544e192da72f8d69a5110",
+    "layout_030.json": "4724ee7eb1c1ae6d1bb26b827ecc8841ec7eab097a128be6e56081e9b095ee95",
+    "layout_031.json": "48fcfeb29d1e843383a7ab0bb6890646b852b32bedb9d06509d793a78349af1b",
+    "layout_032.json": "67421eec98bf9134474c5e8da1d0f3f23d9438201fd01772b99f3ade58609f8b",
+    "layout_033.json": "23d457ec4b8af7fc14be82005ec9b555c17c1145ca0399aa987442683cd917f3",
+    "layout_034.json": "259c5e62f50006a1060427bd758f79c905fe0e3b190102087ac0dbd18c9b60d8",
+    "layout_035.json": "be1525b1b6351ad3dc14b1d1471429b26f600e8c9d2ded013d0cb4e7d046193a",
+    "layout_036.json": "166065d58a1607df40614fd606ddc8c1c46de1a63b5f7cb72fb807074e4c25e9",
+    "layout_037.json": "edeb742933a1a7a51bf6e8edc3d0b897bd1a2e45c1f60584858b6fe5b7697bf4",
+    "layout_038.json": "c84a606014731c373269afa84e5d0b213f5128cfa55b69f3cc8db9eb939eef45",
+    "layout_039.json": "8a5995422775b0ea31922e6655ffa2a89c1d391260db86d86f70a4991d6c6e71",
+    "layout_040.json": "2381232855a6b18c5ceefdf1416be44d89983b8b49f9126aeb59188fc5f8b32e",
+    "layout_041.json": "ed1c300580536f373557db0b6297d10dd07b50dd8b0672f7c11f8a4412d126ea",
+    "layout_042.json": "f4e5df445cb4534f8f04ba0f23f31deee917190d439759860b07c3ac3d83734b",
+    "layout_043.json": "b14807769c00321e9492f9cdbc9d893ab3dd9dd5efb0fabb601abd75fc27a4f6",
+    "layout_044.json": "a4d7fc130763120f9d795f42eb63cc637fdf611e909a0363cf2615f8959877b9",
+    "layout_045.json": "eb1feb3321d8bcec7dc06bd615e251b80ae2551b9c85e5edc4d1be13f341b7b4",
+    "layout_046.json": "155362ff17f72550a7572ba2788b425de7a3b841b33f1f2b41970cc8b2d4154c",
+    "layout_047.json": "015599c488b17e1772d2417c80193a341e5e3240b38e40bf0fdbfde7922866e8",
+    "layout_048.json": "7cc8603ed56c3a64580bc2195be13ce71e330ed16897e3d7880fd388cd41e1e9",
+    "layout_049.json": "7257b6d44682cb7f036f521f3c005c87aac57cc3bab028fac0a484fa88477d9d",
+    "layout_050.json": "eef56897bc2e50e065b692bf12df251570eebd80a991cf37ed9781cbe65601d1",
+    "layout_051.json": "42c483a236adce237f7064714ad72e484e63c2a42a4ba48ed6194434e41745d0",
+    "layout_052.json": "078e7d8563307ba9f9b50d389949e4e580aa2f611c1917e790ff40b8c4b7d916",
+    "layout_053.json": "74201ab18a627cf367375fd385a50f8bc5befc7f04c3772e91d146e1ed23b5d6",
+    "layout_054.json": "a6693e23e3bb55a6a5a643d851f9abbc2e4cdd483232747acb551a5e0d8230dd",
+    "layout_055.json": "ab3ae1f27354b8b132ba70af37a9c6d0d240079bdbfa5e32409530bda3b8cb2b",
+    "layout_056.json": "a166839f0f1031de06c654d43a37361ec941cf42b3105985daa5402b3ca69a29",
+    "layout_057.json": "986470c778af21f2d178c6fad23022933591666955b15d1da0479a555b54f8d6",
+    "layout_058.json": "c7d59bdff68970d0a3b3adba5e9af0ac629edcfb65ad4cd4038d7ed4c311ed1e",
+    "layout_059.json": "b99da192881b3fb1d59127d9ab1271dfe4909521b3d5fc815e9b985aeabe1067"
+  }
+}

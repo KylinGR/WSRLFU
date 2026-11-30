@@ -1,0 +1,24 @@
+{
+  "utc": "2026-11-30T04:57:47.408099+00:00",
+  "local_sources": {
+    "PROTOCOL.md": "ab80f809e5cf0d22ae962665c83a1eb1fdd06a1db5e6d82fb1025d610482a2f4",
+    "THEORY.md": "7a63d212b197522e2276dfdc4f76ea7ef4d84ead16a58d56ce5b23f5132ec8ff",
+    "scene.py": "bdcf420524e20eb2e29a13e021c8e4dab6280e764c72257714f9c825a28849c1",
+    "collect.py": "3f5269aa7cbe3acb65b3e4e2d423fa23652a67caf6f588bc03cb73958cc54cec",
+    "policy.py": "a268e8b75601bda57fbca00b48ae7f1232949fda0e1d21e79bce30329164320f",
+    "score.py": "270014f425f4535d174ec226fdf9aa2484eb873285d128e3f7f99673aee156ee",
+    "verify.py": "c82c8e6ccfa9a630ac6f7d304906801c7f041226f1886c1c36c76afcb4cb6a00",
+    "physics_audit.py": "4301c57c9a3fe6ba7b9adab7fdd45e30e8250c0d2229c97e02e777234fb50bef",
+    "upstream_check.py": "2c23d9ea1cd81fdde73cb0a4a4cea1872dc552c1999d52599788cb6f9404065c"
+  },
+  "original_go2_source_manifest": "89321842f3b9b681ea590f690f9d10ae936f10460928a349e26ebafba5da3501",
+  "calibration_layouts": 60,
+  "held_out_layouts": 240,
+  "development_only": 6,
+  "decision_classes": [
+    "together raw +",
+    "together verdict \u2212",
+    "split raw \u2212",
+    "split verdict +"
+  ]
+}

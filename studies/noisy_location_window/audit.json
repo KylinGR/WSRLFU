@@ -1,0 +1,8 @@
+{
+  "symbolic_scalar_checks": 10800,
+  "symbolic_max_error": 3.552713678800501e-15,
+  "priority_null_identity_checks": 540,
+  "four_sign_continuous_regions_checked_at": 79344,
+  "motor_endpoint_and_original_primary_max_error": 1.7763568394002505e-14,
+  "protocol_sha256": "b2734aabc33a34e93a445ed3d21fc0853bd570bf78d0409c0be2022a26a0d8f0"
+}

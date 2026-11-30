@@ -1,0 +1,9 @@
+{
+  "jobs": 240,
+  "unique_designated_panorama_nodes": 416,
+  "unique_positive_label_strings": 213,
+  "matched_policy_executions": 960,
+  "verified_positive_name_viewpoint_pairs": 648,
+  "max_distance_discrepancy_m": 7.105427357601002e-15,
+  "matching_designated_inventories": 720
+}

@@ -1,0 +1,71 @@
+{
+  "train": {
+    "registered_buildings_checked": 60,
+    "eligible_buildings": 15,
+    "native_station_inventories_checked": 1080,
+    "buy_or_pass_paths_checked": 2880,
+    "max_distance_error_m": 2.842170943040401e-14,
+    "first_registered_differentiating_example": {
+      "house": "1LXtFkjw3qL",
+      "job": 2,
+      "elevations": [
+        -3.048274577397634,
+        0.019379428769836338,
+        3.3467385701878505
+      ],
+      "marked": [
+        1,
+        0,
+        0
+      ],
+      "required_tour_m": 45.411023303475986,
+      "origin_roundtrip_m": 75.61951051780346
+    }
+  },
+  "val_unseen": {
+    "registered_buildings_checked": 10,
+    "eligible_buildings": 3,
+    "native_station_inventories_checked": 216,
+    "buy_or_pass_paths_checked": 576,
+    "max_distance_error_m": 1.4210854715202004e-14,
+    "first_registered_differentiating_example": {
+      "house": "EU6Fwq7SyZv",
+      "job": 3,
+      "elevations": [
+        -2.507872818042409,
+        -0.030556360732938215,
+        3.627159101619847
+      ],
+      "marked": [
+        0,
+        1,
+        0
+      ],
+      "required_tour_m": 42.17035151481265,
+      "origin_roundtrip_m": 57.19682743015384
+    }
+  },
+  "test": {
+    "registered_buildings_checked": 16,
+    "eligible_buildings": 4,
+    "native_station_inventories_checked": 288,
+    "buy_or_pass_paths_checked": 768,
+    "max_distance_error_m": 1.4210854715202004e-14,
+    "first_registered_differentiating_example": {
+      "house": "WYY7iVyf5p8",
+      "job": 5,
+      "elevations": [
+        -0.010949729306700906,
+        2.78389022979365,
+        5.613623322828185
+      ],
+      "marked": [
+        0,
+        1,
+        0
+      ],
+      "required_tour_m": 36.93168285661869,
+      "origin_roundtrip_m": 50.50132497154721
+    }
+  }
+}

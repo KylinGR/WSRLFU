@@ -1,0 +1,68 @@
+# Which Floor Can a Patrol Robot Leave Unknown?
+
+[中文说明](README.zh-CN.md)
+
+Research code for *Which Floor Can a Patrol Robot Leave Unknown? Agentic semantic abstention on multi-storey service routes*. A mobile Go2 inspects a three-landing building. Two maintenance orders use precisely the same six alert bits and robot routes, but ask for the lowest or highest floor that needs attention. The experiment measures when paid evidence at the starting floor can prevent an actual return journey. A separate 320-layout confirmation tests the interaction between the task and the route.
+
+![Three landings, the simulated Go2 at dispatch, and the two possible return trajectories](studies/priority_patrol/figures/priority_patrol.png)
+
+## Run the principal numerical experiments
+
+Use Linux and Python 3.10. For the statistical analyses, NumPy, SciPy and Matplotlib are sufficient. The releases hold separate, checksummed data archives so that cloning the source stays small.
+
+```sh
+python3.10 -m venv .venv
+. .venv/bin/activate
+python -m pip install -r requirements.txt
+python fetch.py primary
+python reproduce.py primary
+python reproduce.py anonymous
+```
+
+`fetch.py primary` downloads the first and confirmation cohorts from this repository's latest GitHub Release, verifies their archive hashes and every contained JSON and trajectory array, and installs them under the original scientific paths. To use a specific release, append `--release-tag TAG`. For already acquired archives, append `--from-directory DIRECTORY`. The anonymous REVERIE comparison runs directly from the small checked-in inputs.
+
+| Question | Source and records | Reproduction |
+|---|---|---|
+| Does a priority change alter the value of an early look? | [Main cohort and its failed four-direction gate](studies/priority_patrol/REPORT.md), [independent confirmation](studies/priority_confirmation/REPORT.md) | `reproduce.py primary` checks the paired mission costs, original bootstrap, transport telemetry and supported answers from the two 320-layout cohorts. |
+| Can these actions drive a simulated robot? | [Frozen plant and controller](studies/priority_patrol/scene.py), [original public dependency](https://github.com/FERBIN12/go2-quadruped-locomotion-mujoco/tree/211d5bff1f5ca371b1876a30d2357873fce7a65b) | With the physics setup below, `reproduce.py physics` re-integrates 96 Go2 missions and rerenders both figures. |
+| Can a generic online solver match the rules? | [Three-storey PO-UCT](studies/online_inspection_planner/tower/REPORT.md), [two-floor and noisy models](studies/online_inspection_planner/REPORT.md) | `reproduce.py planner` refits and scores the 432 two-floor/noisy policies and 288 three-floor policies. |
+| How do imperfect readings change the result? | [Symbolic and motor comparisons](studies/noisy_location_window/REPORT.md) | `reproduce.py symbolic`, with all three simulation archives installed. |
+| Do public observation inventories support the two priority reports? | [REVERIE priority](studies/reverie_priority/REPORT.md), [separate category inventory](studies/reverie_survey/REPORT.md) | `reproduce.py anonymous` reruns two independent analyses from anonymous distance/count arrays. |
+| Can evidence be recovered after physical floor returns? | [MIT packet selection](studies/stata_active_receipts/REPORT.md), [sensor sensitivity](studies/stata_return_robustness/REPORT.md) | Use the fixed source hashes and Stata commands below. |
+| Did the gated locomotion fallback improve service? | [Development-only negative result](studies/priority_gait_recovery/REPORT.md) | After installing the physics environment, run `python studies/priority_gait_recovery/develop.py` and `python studies/priority_gait_recovery/development_audit.py`. |
+
+## Native Go2 dynamics and figures
+
+```sh
+python -m pip install -r requirements-physics.txt
+python fetch.py go2
+python reproduce.py physics --workers 6
+```
+
+The setup retrieves the pinned controller repository directly from its authors, validates the archive and checks the runtime, ONNX model, Go2 geometry and meshes against the hashes fixed by the experiment. The renderer needs a functioning headless EGL backend. The direct scientific scorer and native collector enforce their full original material inventory when all these upstream files are present. A numerical-only entry point checks the original analyzed source and all simulation files and allows absent external graphics/physics assets. It calls the original scoring calculation.
+
+## Extra numerical and online planning studies
+
+```sh
+python fetch.py simulation
+python reproduce.py symbolic
+python fetch.py planner
+python -m pip install --no-index --no-deps studies/online_inspection_planner/vendor/*.whl
+python reproduce.py planner --workers 6
+```
+
+The supplied fetcher retrieves the unmodified Linux CPython 3.10 x86-64 PO-UCT distribution and tqdm from PyPI and verifies their SHA-256 pins. With physics also installed, the two-storey and three-storey live planner checks are available as `python studies/online_inspection_planner/live.py`, `python studies/online_inspection_planner/tower/live.py` and `python studies/online_inspection_planner/tower/live_fullblock.py`. The executable planner is provided by its upstream authors. The measured search times depend on the host.
+
+## MIT Stata and REVERIE source access
+
+The real mobile-base analysis uses 28 public Stata Center pose and lidar files. Its two independent analyzers scan the registered measurements directly. Download the files into your own local directory and verify each against [the exact source manifest](studies/stata_floor_return/sources.json).
+
+```sh
+export STATA_RETURN_CACHE="$PWD/.inputs/stata-return"
+python studies/stata_floor_return/acquire.py
+python reproduce.py stata --stata-dir "$STATA_RETURN_CACHE" --workers 6
+```
+
+For REVERIE, the authors' original bounding boxes, graph files, instructions and camera images are obtained from their source when running a source-level audit. The offline analyses need only the anonymous geometry and paid-observation summaries included here. [Priority audit](studies/reverie_priority/REPRODUCE.md) · [Inventory audit](studies/reverie_survey/REPRODUCE.md) · [Source and attribution](THIRD_PARTY.md)
+
+The three data attachments contain only trajectories and event logs generated by our simulators. No source data from another robot dataset is collected inside them. Their precise sizes, SHA-256 hashes and all 2,024 member hashes are recorded in [the simulation data manifest](data_manifest.json).

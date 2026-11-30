@@ -1,0 +1,302 @@
+{
+  "raw_file_sha256s_verified": 28,
+  "implementation": "Independent world-coordinate Cartesian endpoint and ray traversal; every valid beam considered for every nontrivially eligible site. All three radii, all jobs, both legs.",
+  "per_session_native": {
+    "2012-01-27-07-37-01": [
+      {
+        "rows": 2243,
+        "nonempty_rows": 2242,
+        "beams": 2331680,
+        "valid_beams": 2282134,
+        "native_start_us": 1327678621454971,
+        "native_end_us": 1327678733988436,
+        "largest_pose_gap_us": 76011
+      },
+      {
+        "rows": 1753,
+        "nonempty_rows": 1752,
+        "beams": 1822080,
+        "valid_beams": 1782414,
+        "native_start_us": 1327678923873520,
+        "native_end_us": 1327679011748094,
+        "largest_pose_gap_us": 74997
+      }
+    ],
+    "2012-01-28-12-38-24": [
+      {
+        "rows": 10701,
+        "nonempty_rows": 10700,
+        "beams": 11128000,
+        "valid_beams": 10887995,
+        "native_start_us": 1327783104486495,
+        "native_end_us": 1327783641092296,
+        "largest_pose_gap_us": 76009
+      },
+      {
+        "rows": 5779,
+        "nonempty_rows": 5778,
+        "beams": 6009120,
+        "valid_beams": 5873294,
+        "native_start_us": 1327784607206370,
+        "native_end_us": 1327784896661185,
+        "largest_pose_gap_us": 75018
+      }
+    ],
+    "2012-04-03-07-28-17": [
+      {
+        "rows": 4183,
+        "nonempty_rows": 4182,
+        "beams": 4349280,
+        "valid_beams": 4259089,
+        "native_start_us": 1333463297682030,
+        "native_end_us": 1333463507471054,
+        "largest_pose_gap_us": 76020
+      },
+      {
+        "rows": 1877,
+        "nonempty_rows": 1876,
+        "beams": 1951040,
+        "valid_beams": 1924820,
+        "native_start_us": 1333464811487069,
+        "native_end_us": 1333464905677642,
+        "largest_pose_gap_us": 75996
+      }
+    ],
+    "2012-04-03-07-56-24": [
+      {
+        "rows": 1647,
+        "nonempty_rows": 1646,
+        "beams": 1711840,
+        "valid_beams": 1674369,
+        "native_start_us": 1333464984690283,
+        "native_end_us": 1333465067280901,
+        "largest_pose_gap_us": 74982
+      },
+      {
+        "rows": 1977,
+        "nonempty_rows": 1976,
+        "beams": 2055040,
+        "valid_beams": 2020935,
+        "native_start_us": 1333466402510784,
+        "native_end_us": 1333466502216298,
+        "largest_pose_gap_us": 76015
+      }
+    ],
+    "2012-04-04-07-15-50": [
+      {
+        "rows": 2381,
+        "nonempty_rows": 2380,
+        "beams": 2475200,
+        "valid_beams": 2428566,
+        "native_start_us": 1333548951205875,
+        "native_end_us": 1333549070563343,
+        "largest_pose_gap_us": 75005
+      },
+      {
+        "rows": 1978,
+        "nonempty_rows": 1977,
+        "beams": 2056080,
+        "valid_beams": 2024450,
+        "native_start_us": 1333550310849778,
+        "native_end_us": 1333550410053328,
+        "largest_pose_gap_us": 75000
+      }
+    ],
+    "2012-04-04-07-41-00": [
+      {
+        "rows": 3005,
+        "nonempty_rows": 3004,
+        "beams": 3124160,
+        "valid_beams": 3083760,
+        "native_start_us": 1333550460471108,
+        "native_end_us": 1333550611185438,
+        "largest_pose_gap_us": 75000
+      },
+      {
+        "rows": 2061,
+        "nonempty_rows": 2060,
+        "beams": 2142400,
+        "valid_beams": 2110661,
+        "native_start_us": 1333552226715244,
+        "native_end_us": 1333552329965798,
+        "largest_pose_gap_us": 74999
+      }
+    ],
+    "2012-04-06-11-52-49": [
+      {
+        "rows": 3533,
+        "nonempty_rows": 3532,
+        "beams": 3673280,
+        "valid_beams": 3602500,
+        "native_start_us": 1333738369924137,
+        "native_end_us": 1333738546983358,
+        "largest_pose_gap_us": 74998
+      },
+      {
+        "rows": 3505,
+        "nonempty_rows": 3504,
+        "beams": 3644160,
+        "valid_beams": 3563802,
+        "native_start_us": 1333740297834411,
+        "native_end_us": 1333740472941644,
+        "largest_pose_gap_us": 75005
+      }
+    ]
+  },
+  "total_posed_scans": 46623,
+  "total_valid_beams": 47518789,
+  "primary_and_sensitivity_counts": {
+    "0.15": {
+      "outbound": {
+        "surface": 30,
+        "clear": 82,
+        "unresolved": 168
+      },
+      "returning": {
+        "surface": 31,
+        "clear": 143,
+        "unresolved": 106
+      }
+    },
+    "0.20": {
+      "outbound": {
+        "surface": 36,
+        "clear": 82,
+        "unresolved": 162
+      },
+      "returning": {
+        "surface": 40,
+        "clear": 140,
+        "unresolved": 100
+      }
+    },
+    "0.25": {
+      "outbound": {
+        "surface": 42,
+        "clear": 79,
+        "unresolved": 159
+      },
+      "returning": {
+        "surface": 43,
+        "clear": 141,
+        "unresolved": 96
+      }
+    }
+  },
+  "reconstructed_aggregate": {
+    "0.15": {
+      "sessions": 7,
+      "jobs": 70,
+      "fields": 280,
+      "initially_read": 112,
+      "fresh_on_return": 174,
+      "fresh_both_legs": 98,
+      "same_value": 93,
+      "different_value": 5,
+      "status_only": 18,
+      "both": 12,
+      "neither": 40,
+      "status_sooner_in_both": 4,
+      "status_headstart_median_s": 0.0,
+      "completion_by_return_second": {
+        "0": {
+          "at_risk": 70,
+          "status": 0,
+          "raw": 0
+        },
+        "10": {
+          "at_risk": 70,
+          "status": 2,
+          "raw": 0
+        },
+        "30": {
+          "at_risk": 70,
+          "status": 10,
+          "raw": 1
+        },
+        "60": {
+          "at_risk": 70,
+          "status": 14,
+          "raw": 1
+        }
+      }
+    },
+    "0.20": {
+      "sessions": 7,
+      "jobs": 70,
+      "fields": 280,
+      "initially_read": 118,
+      "fresh_on_return": 180,
+      "fresh_both_legs": 103,
+      "same_value": 94,
+      "different_value": 9,
+      "status_only": 21,
+      "both": 14,
+      "neither": 35,
+      "status_sooner_in_both": 5,
+      "status_headstart_median_s": 0.0,
+      "completion_by_return_second": {
+        "0": {
+          "at_risk": 70,
+          "status": 0,
+          "raw": 0
+        },
+        "10": {
+          "at_risk": 70,
+          "status": 2,
+          "raw": 0
+        },
+        "30": {
+          "at_risk": 70,
+          "status": 9,
+          "raw": 1
+        },
+        "60": {
+          "at_risk": 70,
+          "status": 16,
+          "raw": 1
+        }
+      }
+    },
+    "0.25": {
+      "sessions": 7,
+      "jobs": 70,
+      "fields": 280,
+      "initially_read": 121,
+      "fresh_on_return": 184,
+      "fresh_both_legs": 106,
+      "same_value": 93,
+      "different_value": 13,
+      "status_only": 21,
+      "both": 15,
+      "neither": 34,
+      "status_sooner_in_both": 7,
+      "status_headstart_median_s": 0.0,
+      "completion_by_return_second": {
+        "0": {
+          "at_risk": 70,
+          "status": 0,
+          "raw": 0
+        },
+        "10": {
+          "at_risk": 70,
+          "status": 2,
+          "raw": 0
+        },
+        "30": {
+          "at_risk": 70,
+          "status": 8,
+          "raw": 1
+        },
+        "60": {
+          "at_risk": 70,
+          "status": 17,
+          "raw": 3
+        }
+      }
+    }
+  },
+  "receipt_slots_rebuilt": 1680,
+  "summaries_checked": 24,
+  "all_agree": true
+}

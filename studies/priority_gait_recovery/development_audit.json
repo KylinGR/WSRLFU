@@ -1,0 +1,150 @@
+{
+  "unchanged_entire_branches": 25,
+  "identical_pretrigger_motor_samples": 4354,
+  "triggered": [
+    {
+      "layout": 0,
+      "branch": "up_early",
+      "prefix_samples": 394,
+      "baseline_success": true,
+      "recovery_success": false,
+      "trigger_time": 39.36000000000214,
+      "yaw_when_triggered": 0.20590309586883548,
+      "yaw_by_end_of_turn": 1.0271892547607422,
+      "x_by_end_of_turn": 0.9888737201690674,
+      "x_original_same_time": -0.491374135017395
+    },
+    {
+      "layout": 1,
+      "branch": "up_early",
+      "prefix_samples": 394,
+      "baseline_success": false,
+      "recovery_success": true,
+      "trigger_time": 39.40000000000219,
+      "yaw_when_triggered": 0.18228831070998125,
+      "yaw_by_end_of_turn": 0.9054532051086426,
+      "x_by_end_of_turn": 1.0369634628295898,
+      "x_original_same_time": 0.8928207159042358
+    },
+    {
+      "layout": 2,
+      "branch": "up_early",
+      "prefix_samples": 412,
+      "baseline_success": true,
+      "recovery_success": false,
+      "trigger_time": 41.18000000000436,
+      "yaw_when_triggered": 0.20645125050927493,
+      "yaw_by_end_of_turn": 1.6914682388305664,
+      "x_by_end_of_turn": 0.9886060953140259,
+      "x_original_same_time": -0.5108389258384705
+    },
+    {
+      "layout": 2,
+      "branch": "up_pass",
+      "prefix_samples": 391,
+      "baseline_success": true,
+      "recovery_success": false,
+      "trigger_time": 39.06000000000177,
+      "yaw_when_triggered": 0.20519494669304872,
+      "yaw_by_end_of_turn": 1.6087367534637451,
+      "x_by_end_of_turn": 0.960573136806488,
+      "x_original_same_time": -0.5271601676940918
+    },
+    {
+      "layout": 2,
+      "branch": "up_return",
+      "prefix_samples": 391,
+      "baseline_success": true,
+      "recovery_success": false,
+      "trigger_time": 39.06000000000177,
+      "yaw_when_triggered": 0.20519494669304872,
+      "yaw_by_end_of_turn": 1.6087367534637451,
+      "x_by_end_of_turn": 0.960573136806488,
+      "x_original_same_time": -0.5271601676940918
+    },
+    {
+      "layout": 3,
+      "branch": "up_early",
+      "prefix_samples": 412,
+      "baseline_success": true,
+      "recovery_success": false,
+      "trigger_time": 41.16000000000434,
+      "yaw_when_triggered": 0.1947652621067497,
+      "yaw_by_end_of_turn": 2.07035756111145,
+      "x_by_end_of_turn": 0.9130043983459473,
+      "x_original_same_time": -0.5646417140960693
+    },
+    {
+      "layout": 3,
+      "branch": "up_pass",
+      "prefix_samples": 392,
+      "baseline_success": true,
+      "recovery_success": false,
+      "trigger_time": 39.14000000000187,
+      "yaw_when_triggered": 0.18914855604275732,
+      "yaw_by_end_of_turn": 1.8002063035964966,
+      "x_by_end_of_turn": 0.9285138249397278,
+      "x_original_same_time": -0.5546480417251587
+    },
+    {
+      "layout": 3,
+      "branch": "up_return",
+      "prefix_samples": 392,
+      "baseline_success": true,
+      "recovery_success": false,
+      "trigger_time": 39.14000000000187,
+      "yaw_when_triggered": 0.18914855604275732,
+      "yaw_by_end_of_turn": 1.8002063035964966,
+      "x_by_end_of_turn": 0.9285138249397278,
+      "x_original_same_time": -0.5546480417251587
+    },
+    {
+      "layout": 4,
+      "branch": "up_pass",
+      "prefix_samples": 386,
+      "baseline_success": false,
+      "recovery_success": false,
+      "trigger_time": 38.540000000001136,
+      "yaw_when_triggered": 0.1837692281806462,
+      "yaw_by_end_of_turn": 1.1941509246826172,
+      "x_by_end_of_turn": 1.0239540338516235,
+      "x_original_same_time": 0.4537738561630249
+    },
+    {
+      "layout": 4,
+      "branch": "up_return",
+      "prefix_samples": 386,
+      "baseline_success": false,
+      "recovery_success": false,
+      "trigger_time": 38.540000000001136,
+      "yaw_when_triggered": 0.1837692281806462,
+      "yaw_by_end_of_turn": 1.1941509246826172,
+      "x_by_end_of_turn": 1.0239540338516235,
+      "x_original_same_time": 0.4537738561630249
+    },
+    {
+      "layout": 5,
+      "branch": "up_early",
+      "prefix_samples": 404,
+      "baseline_success": false,
+      "recovery_success": true,
+      "trigger_time": 40.420000000003434,
+      "yaw_when_triggered": 0.17705428844465754,
+      "yaw_by_end_of_turn": 0.8700816035270691,
+      "x_by_end_of_turn": 1.0389708280563354,
+      "x_original_same_time": 0.8957139253616333
+    }
+  ],
+  "excerpt_columns": [
+    "t",
+    "x",
+    "y",
+    "yaw",
+    "vx",
+    "vy",
+    "car_z",
+    "upper_gate",
+    "support_feet",
+    "load_N"
+  ]
+}

@@ -1,0 +1,1735 @@
+{
+  "missions": 96,
+  "served": 96,
+  "root_plans": 96,
+  "destination_plans": 0,
+  "dispatch_callbacks": 44,
+  "physical_returns": 0,
+  "telemetry_samples": 46744,
+  "rows": [
+    {
+      "layout": 0,
+      "cell": 0,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 486,
+      "trace_sha256": "6cace191271d80a63ba7e94d3b0966c88fc22cc5127008c381550c7fc0c6b666"
+    },
+    {
+      "layout": 0,
+      "cell": 0,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 486,
+      "trace_sha256": "6cace191271d80a63ba7e94d3b0966c88fc22cc5127008c381550c7fc0c6b666"
+    },
+    {
+      "layout": 0,
+      "cell": 0,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 486,
+      "trace_sha256": "6cace191271d80a63ba7e94d3b0966c88fc22cc5127008c381550c7fc0c6b666"
+    },
+    {
+      "layout": 0,
+      "cell": 0,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 486,
+      "trace_sha256": "6cace191271d80a63ba7e94d3b0966c88fc22cc5127008c381550c7fc0c6b666"
+    },
+    {
+      "layout": 0,
+      "cell": 1,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 468,
+      "trace_sha256": "40de749ae3842053cc00367bb13e841fb341cccd05088988d1632c69a2e7e996"
+    },
+    {
+      "layout": 0,
+      "cell": 1,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 468,
+      "trace_sha256": "40de749ae3842053cc00367bb13e841fb341cccd05088988d1632c69a2e7e996"
+    },
+    {
+      "layout": 0,
+      "cell": 1,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 468,
+      "trace_sha256": "40de749ae3842053cc00367bb13e841fb341cccd05088988d1632c69a2e7e996"
+    },
+    {
+      "layout": 0,
+      "cell": 1,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            1,
+            0,
+            0,
+            1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 468,
+      "trace_sha256": "40de749ae3842053cc00367bb13e841fb341cccd05088988d1632c69a2e7e996"
+    },
+    {
+      "layout": 0,
+      "cell": 2,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            1,
+            0,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 486,
+      "trace_sha256": "792c32e5594517c7e641bb535d662e6bc4177e1835123a51951c89694023ea46"
+    },
+    {
+      "layout": 0,
+      "cell": 2,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            1,
+            0,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 486,
+      "trace_sha256": "792c32e5594517c7e641bb535d662e6bc4177e1835123a51951c89694023ea46"
+    },
+    {
+      "layout": 0,
+      "cell": 2,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            1,
+            0,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 486,
+      "trace_sha256": "792c32e5594517c7e641bb535d662e6bc4177e1835123a51951c89694023ea46"
+    },
+    {
+      "layout": 0,
+      "cell": 2,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            1,
+            0,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 486,
+      "trace_sha256": "792c32e5594517c7e641bb535d662e6bc4177e1835123a51951c89694023ea46"
+    },
+    {
+      "layout": 0,
+      "cell": 3,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 508,
+      "trace_sha256": "7922536f4acf0693497e16b755fe331da7dddfb9f43ca855c348280a0fdfe762"
+    },
+    {
+      "layout": 0,
+      "cell": 3,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 508,
+      "trace_sha256": "7922536f4acf0693497e16b755fe331da7dddfb9f43ca855c348280a0fdfe762"
+    },
+    {
+      "layout": 0,
+      "cell": 3,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 508,
+      "trace_sha256": "7922536f4acf0693497e16b755fe331da7dddfb9f43ca855c348280a0fdfe762"
+    },
+    {
+      "layout": 0,
+      "cell": 3,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 508,
+      "trace_sha256": "7922536f4acf0693497e16b755fe331da7dddfb9f43ca855c348280a0fdfe762"
+    },
+    {
+      "layout": 1,
+      "cell": 0,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 479,
+      "trace_sha256": "4423eda5e7ee4b96b085cc99676067e04b5874f8b55ed29759dd4ca3e9dbc865"
+    },
+    {
+      "layout": 1,
+      "cell": 0,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 479,
+      "trace_sha256": "4423eda5e7ee4b96b085cc99676067e04b5874f8b55ed29759dd4ca3e9dbc865"
+    },
+    {
+      "layout": 1,
+      "cell": 0,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 479,
+      "trace_sha256": "4423eda5e7ee4b96b085cc99676067e04b5874f8b55ed29759dd4ca3e9dbc865"
+    },
+    {
+      "layout": 1,
+      "cell": 0,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 479,
+      "trace_sha256": "4423eda5e7ee4b96b085cc99676067e04b5874f8b55ed29759dd4ca3e9dbc865"
+    },
+    {
+      "layout": 1,
+      "cell": 1,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 490,
+      "trace_sha256": "b613802814466c2bdc366939690738a5e6b54548937e3a919276bc4c3a68bbe7"
+    },
+    {
+      "layout": 1,
+      "cell": 1,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 490,
+      "trace_sha256": "b613802814466c2bdc366939690738a5e6b54548937e3a919276bc4c3a68bbe7"
+    },
+    {
+      "layout": 1,
+      "cell": 1,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 490,
+      "trace_sha256": "b613802814466c2bdc366939690738a5e6b54548937e3a919276bc4c3a68bbe7"
+    },
+    {
+      "layout": 1,
+      "cell": 1,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 490,
+      "trace_sha256": "b613802814466c2bdc366939690738a5e6b54548937e3a919276bc4c3a68bbe7"
+    },
+    {
+      "layout": 1,
+      "cell": 2,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            1,
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 457,
+      "trace_sha256": "6629265f20b4d7631a84b0d01d2ebdf8a69c844c60c4f05081f8316ce798ccc4"
+    },
+    {
+      "layout": 1,
+      "cell": 2,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            1,
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 457,
+      "trace_sha256": "6629265f20b4d7631a84b0d01d2ebdf8a69c844c60c4f05081f8316ce798ccc4"
+    },
+    {
+      "layout": 1,
+      "cell": 2,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            1,
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 457,
+      "trace_sha256": "6629265f20b4d7631a84b0d01d2ebdf8a69c844c60c4f05081f8316ce798ccc4"
+    },
+    {
+      "layout": 1,
+      "cell": 2,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            1,
+            1,
+            0,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 457,
+      "trace_sha256": "6629265f20b4d7631a84b0d01d2ebdf8a69c844c60c4f05081f8316ce798ccc4"
+    },
+    {
+      "layout": 1,
+      "cell": 3,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 481,
+      "trace_sha256": "e8bb33585abb31671b741c43753f5547255f98e2391a52507734db5263de77d4"
+    },
+    {
+      "layout": 1,
+      "cell": 3,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 481,
+      "trace_sha256": "e8bb33585abb31671b741c43753f5547255f98e2391a52507734db5263de77d4"
+    },
+    {
+      "layout": 1,
+      "cell": 3,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 481,
+      "trace_sha256": "e8bb33585abb31671b741c43753f5547255f98e2391a52507734db5263de77d4"
+    },
+    {
+      "layout": 1,
+      "cell": 3,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 481,
+      "trace_sha256": "e8bb33585abb31671b741c43753f5547255f98e2391a52507734db5263de77d4"
+    },
+    {
+      "layout": 2,
+      "cell": 0,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 497,
+      "trace_sha256": "00ed6755b79256953c0bf002ec2cb3e942751d64febd6ed8f5df567426c0a77e"
+    },
+    {
+      "layout": 2,
+      "cell": 0,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 497,
+      "trace_sha256": "00ed6755b79256953c0bf002ec2cb3e942751d64febd6ed8f5df567426c0a77e"
+    },
+    {
+      "layout": 2,
+      "cell": 0,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 497,
+      "trace_sha256": "00ed6755b79256953c0bf002ec2cb3e942751d64febd6ed8f5df567426c0a77e"
+    },
+    {
+      "layout": 2,
+      "cell": 0,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 497,
+      "trace_sha256": "00ed6755b79256953c0bf002ec2cb3e942751d64febd6ed8f5df567426c0a77e"
+    },
+    {
+      "layout": 2,
+      "cell": 1,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 485,
+      "trace_sha256": "90a7e0b9074224988065a3cb5afab8135daeb4f1df859620ccf299a67e392fdb"
+    },
+    {
+      "layout": 2,
+      "cell": 1,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 485,
+      "trace_sha256": "90a7e0b9074224988065a3cb5afab8135daeb4f1df859620ccf299a67e392fdb"
+    },
+    {
+      "layout": 2,
+      "cell": 1,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 485,
+      "trace_sha256": "90a7e0b9074224988065a3cb5afab8135daeb4f1df859620ccf299a67e392fdb"
+    },
+    {
+      "layout": 2,
+      "cell": 1,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 485,
+      "trace_sha256": "90a7e0b9074224988065a3cb5afab8135daeb4f1df859620ccf299a67e392fdb"
+    },
+    {
+      "layout": 2,
+      "cell": 2,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            1,
+            0,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 470,
+      "trace_sha256": "a0e4e806a5739776f3041fac0c0ddfdab8b13c06750ba0873d516381e10df8f8"
+    },
+    {
+      "layout": 2,
+      "cell": 2,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            1,
+            0,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 470,
+      "trace_sha256": "a0e4e806a5739776f3041fac0c0ddfdab8b13c06750ba0873d516381e10df8f8"
+    },
+    {
+      "layout": 2,
+      "cell": 2,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            1,
+            0,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 470,
+      "trace_sha256": "a0e4e806a5739776f3041fac0c0ddfdab8b13c06750ba0873d516381e10df8f8"
+    },
+    {
+      "layout": 2,
+      "cell": 2,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            1,
+            0,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 470,
+      "trace_sha256": "a0e4e806a5739776f3041fac0c0ddfdab8b13c06750ba0873d516381e10df8f8"
+    },
+    {
+      "layout": 2,
+      "cell": 3,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 506,
+      "trace_sha256": "ed7bc0f9bbf6d781801195a8cca7db8e4f3455f29a2571122638e7000be1e8c8"
+    },
+    {
+      "layout": 2,
+      "cell": 3,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 506,
+      "trace_sha256": "ed7bc0f9bbf6d781801195a8cca7db8e4f3455f29a2571122638e7000be1e8c8"
+    },
+    {
+      "layout": 2,
+      "cell": 3,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 506,
+      "trace_sha256": "ed7bc0f9bbf6d781801195a8cca7db8e4f3455f29a2571122638e7000be1e8c8"
+    },
+    {
+      "layout": 2,
+      "cell": 3,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 506,
+      "trace_sha256": "ed7bc0f9bbf6d781801195a8cca7db8e4f3455f29a2571122638e7000be1e8c8"
+    },
+    {
+      "layout": 3,
+      "cell": 0,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 495,
+      "trace_sha256": "30f14363155e22dda07e00f7433923c3e49089052c2364b01db2805817d98ee4"
+    },
+    {
+      "layout": 3,
+      "cell": 0,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 495,
+      "trace_sha256": "30f14363155e22dda07e00f7433923c3e49089052c2364b01db2805817d98ee4"
+    },
+    {
+      "layout": 3,
+      "cell": 0,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 495,
+      "trace_sha256": "30f14363155e22dda07e00f7433923c3e49089052c2364b01db2805817d98ee4"
+    },
+    {
+      "layout": 3,
+      "cell": 0,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 495,
+      "trace_sha256": "30f14363155e22dda07e00f7433923c3e49089052c2364b01db2805817d98ee4"
+    },
+    {
+      "layout": 3,
+      "cell": 1,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 516,
+      "trace_sha256": "6604a8b0fd0a08227d6aa9656a337600028828426d7256e6c3358d7be16944b3"
+    },
+    {
+      "layout": 3,
+      "cell": 1,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 516,
+      "trace_sha256": "6604a8b0fd0a08227d6aa9656a337600028828426d7256e6c3358d7be16944b3"
+    },
+    {
+      "layout": 3,
+      "cell": 1,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 516,
+      "trace_sha256": "6604a8b0fd0a08227d6aa9656a337600028828426d7256e6c3358d7be16944b3"
+    },
+    {
+      "layout": 3,
+      "cell": 1,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            0,
+            1,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 516,
+      "trace_sha256": "6604a8b0fd0a08227d6aa9656a337600028828426d7256e6c3358d7be16944b3"
+    },
+    {
+      "layout": 3,
+      "cell": 2,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 496,
+      "trace_sha256": "f5187d6f5785ab6d86b5a19b9db53c088c66eab5f525c28ec696254176c2ed3a"
+    },
+    {
+      "layout": 3,
+      "cell": 2,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 496,
+      "trace_sha256": "f5187d6f5785ab6d86b5a19b9db53c088c66eab5f525c28ec696254176c2ed3a"
+    },
+    {
+      "layout": 3,
+      "cell": 2,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            1,
+            1,
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 476,
+      "trace_sha256": "9feafecfb5d83000761951979a1fd4e2ccb119ff7e23c9a8d44fdb83801ec062"
+    },
+    {
+      "layout": 3,
+      "cell": 2,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            1,
+            1,
+            0,
+            1,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 476,
+      "trace_sha256": "9feafecfb5d83000761951979a1fd4e2ccb119ff7e23c9a8d44fdb83801ec062"
+    },
+    {
+      "layout": 3,
+      "cell": 3,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 496,
+      "trace_sha256": "f5187d6f5785ab6d86b5a19b9db53c088c66eab5f525c28ec696254176c2ed3a"
+    },
+    {
+      "layout": 3,
+      "cell": 3,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 496,
+      "trace_sha256": "f5187d6f5785ab6d86b5a19b9db53c088c66eab5f525c28ec696254176c2ed3a"
+    },
+    {
+      "layout": 3,
+      "cell": 3,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 496,
+      "trace_sha256": "f5187d6f5785ab6d86b5a19b9db53c088c66eab5f525c28ec696254176c2ed3a"
+    },
+    {
+      "layout": 3,
+      "cell": 3,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 496,
+      "trace_sha256": "f5187d6f5785ab6d86b5a19b9db53c088c66eab5f525c28ec696254176c2ed3a"
+    },
+    {
+      "layout": 4,
+      "cell": 0,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 485,
+      "trace_sha256": "b2fd943d24daa9366b79c071c37a91bbfe8316303534b071dc870182c48bf383"
+    },
+    {
+      "layout": 4,
+      "cell": 0,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 485,
+      "trace_sha256": "b2fd943d24daa9366b79c071c37a91bbfe8316303534b071dc870182c48bf383"
+    },
+    {
+      "layout": 4,
+      "cell": 0,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 485,
+      "trace_sha256": "b2fd943d24daa9366b79c071c37a91bbfe8316303534b071dc870182c48bf383"
+    },
+    {
+      "layout": 4,
+      "cell": 0,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 485,
+      "trace_sha256": "b2fd943d24daa9366b79c071c37a91bbfe8316303534b071dc870182c48bf383"
+    },
+    {
+      "layout": 4,
+      "cell": 1,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 478,
+      "trace_sha256": "7820b325f6f83a234fe90a343e6405a38f39a51ca556a86f300bcfcd9a038300"
+    },
+    {
+      "layout": 4,
+      "cell": 1,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 478,
+      "trace_sha256": "7820b325f6f83a234fe90a343e6405a38f39a51ca556a86f300bcfcd9a038300"
+    },
+    {
+      "layout": 4,
+      "cell": 1,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 478,
+      "trace_sha256": "7820b325f6f83a234fe90a343e6405a38f39a51ca556a86f300bcfcd9a038300"
+    },
+    {
+      "layout": 4,
+      "cell": 1,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            1,
+            0,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 478,
+      "trace_sha256": "7820b325f6f83a234fe90a343e6405a38f39a51ca556a86f300bcfcd9a038300"
+    },
+    {
+      "layout": 4,
+      "cell": 2,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            0,
+            0,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 469,
+      "trace_sha256": "80bc126f2125d7985ff4b7c8f982a2f6d1c6cb8aedc7bc12ba180b4c7a80e800"
+    },
+    {
+      "layout": 4,
+      "cell": 2,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            0,
+            0,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 469,
+      "trace_sha256": "80bc126f2125d7985ff4b7c8f982a2f6d1c6cb8aedc7bc12ba180b4c7a80e800"
+    },
+    {
+      "layout": 4,
+      "cell": 2,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            0,
+            0,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 469,
+      "trace_sha256": "80bc126f2125d7985ff4b7c8f982a2f6d1c6cb8aedc7bc12ba180b4c7a80e800"
+    },
+    {
+      "layout": 4,
+      "cell": 2,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            0,
+            0,
+            1,
+            0,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 469,
+      "trace_sha256": "80bc126f2125d7985ff4b7c8f982a2f6d1c6cb8aedc7bc12ba180b4c7a80e800"
+    },
+    {
+      "layout": 4,
+      "cell": 3,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 483,
+      "trace_sha256": "ccfbbbc64fdd35e9ea5083a744f968e9a2f2e5edd2c43fa3bf86bf6b624d486b"
+    },
+    {
+      "layout": 4,
+      "cell": 3,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 483,
+      "trace_sha256": "ccfbbbc64fdd35e9ea5083a744f968e9a2f2e5edd2c43fa3bf86bf6b624d486b"
+    },
+    {
+      "layout": 4,
+      "cell": 3,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 483,
+      "trace_sha256": "ccfbbbc64fdd35e9ea5083a744f968e9a2f2e5edd2c43fa3bf86bf6b624d486b"
+    },
+    {
+      "layout": 4,
+      "cell": 3,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 483,
+      "trace_sha256": "ccfbbbc64fdd35e9ea5083a744f968e9a2f2e5edd2c43fa3bf86bf6b624d486b"
+    },
+    {
+      "layout": 5,
+      "cell": 0,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 510,
+      "trace_sha256": "f8810deafb2920cd2e511d1d542fc48e9d3e85dbe4aa78e5f5f9ae3e52d2f1fd"
+    },
+    {
+      "layout": 5,
+      "cell": 0,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 510,
+      "trace_sha256": "f8810deafb2920cd2e511d1d542fc48e9d3e85dbe4aa78e5f5f9ae3e52d2f1fd"
+    },
+    {
+      "layout": 5,
+      "cell": 0,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 510,
+      "trace_sha256": "f8810deafb2920cd2e511d1d542fc48e9d3e85dbe4aa78e5f5f9ae3e52d2f1fd"
+    },
+    {
+      "layout": 5,
+      "cell": 0,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 510,
+      "trace_sha256": "f8810deafb2920cd2e511d1d542fc48e9d3e85dbe4aa78e5f5f9ae3e52d2f1fd"
+    },
+    {
+      "layout": 5,
+      "cell": 1,
+      "budget": 128,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 490,
+      "trace_sha256": "f9f8dc2c5dad903587bc63695e661a75655218337b8bf3225c82a4349862e8fc"
+    },
+    {
+      "layout": 5,
+      "cell": 1,
+      "budget": 128,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 490,
+      "trace_sha256": "f9f8dc2c5dad903587bc63695e661a75655218337b8bf3225c82a4349862e8fc"
+    },
+    {
+      "layout": 5,
+      "cell": 1,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 490,
+      "trace_sha256": "f9f8dc2c5dad903587bc63695e661a75655218337b8bf3225c82a4349862e8fc"
+    },
+    {
+      "layout": 5,
+      "cell": 1,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            -1,
+            -1,
+            1,
+            1,
+            1,
+            0
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 490,
+      "trace_sha256": "f9f8dc2c5dad903587bc63695e661a75655218337b8bf3225c82a4349862e8fc"
+    },
+    {
+      "layout": 5,
+      "cell": 2,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 487,
+      "trace_sha256": "22b898720259ae1d43fb345a5e09fc2b936a97abe26150808824ef1e3255517d"
+    },
+    {
+      "layout": 5,
+      "cell": 2,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 487,
+      "trace_sha256": "22b898720259ae1d43fb345a5e09fc2b936a97abe26150808824ef1e3255517d"
+    },
+    {
+      "layout": 5,
+      "cell": 2,
+      "budget": 8192,
+      "issued": false,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": false,
+          "fields": [
+            1,
+            0,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 469,
+      "trace_sha256": "47cd2005daf7bdbcad6707b26df92e04218bb3f8fc7453ea337eeccba17a2a76"
+    },
+    {
+      "layout": 5,
+      "cell": 2,
+      "budget": 8192,
+      "issued": true,
+      "first": "D",
+      "branch": "pass",
+      "log": [
+        {
+          "issued": true,
+          "fields": [
+            1,
+            0,
+            1,
+            1,
+            -1,
+            -1
+          ],
+          "solver": false
+        }
+      ],
+      "service": true,
+      "samples": 469,
+      "trace_sha256": "47cd2005daf7bdbcad6707b26df92e04218bb3f8fc7453ea337eeccba17a2a76"
+    },
+    {
+      "layout": 5,
+      "cell": 3,
+      "budget": 128,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 487,
+      "trace_sha256": "22b898720259ae1d43fb345a5e09fc2b936a97abe26150808824ef1e3255517d"
+    },
+    {
+      "layout": 5,
+      "cell": 3,
+      "budget": 128,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 487,
+      "trace_sha256": "22b898720259ae1d43fb345a5e09fc2b936a97abe26150808824ef1e3255517d"
+    },
+    {
+      "layout": 5,
+      "cell": 3,
+      "budget": 8192,
+      "issued": false,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 487,
+      "trace_sha256": "22b898720259ae1d43fb345a5e09fc2b936a97abe26150808824ef1e3255517d"
+    },
+    {
+      "layout": 5,
+      "cell": 3,
+      "budget": 8192,
+      "issued": true,
+      "first": "A",
+      "branch": "early",
+      "log": [],
+      "service": true,
+      "samples": 487,
+      "trace_sha256": "22b898720259ae1d43fb345a5e09fc2b936a97abe26150808824ef1e3255517d"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "frozen_utc": "2026-11-30T05:30:53.186054+00:00",
+  "development": "2012-01-27-07-37-01",
+  "training_selected_phase": 1,
+  "policy_holdout_ids": [
+    "2012-01-28-12-38-24",
+    "2012-04-03-07-28-17",
+    "2012-04-03-07-56-24",
+    "2012-04-04-07-15-50",
+    "2012-04-04-07-41-00",
+    "2012-04-06-11-52-49"
+  ],
+  "code_sha256": {
+    "replay.py": "b3f76f21eecda0baffabafa63aeb8268ec10600a02bbbe43634e966591201ecc",
+    "oracle.py": "e0f5f9cf3778b1f1508d5b164e8a3ead16c10257c1c94b8fb3f46d4d8bce9c6b",
+    "heldout.py": "5c30d793cac5790e486d6ea9ae0cd3e432ba246a8fe3a3f3b7447534f1a57853",
+    "PROTOCOL.md": "a3c2c41c1f11f54bdab5c2d1e17d79e0a88f9ef1b8d5fba5ec1b3c6291eff117",
+    "DEVELOPMENT.md": "f80c383eba0360cbb27626417e5b1f0a038e039a44cc60886122e980308f5dd5",
+    "development.json": "bdaa9ec965b339be2162d19bca2e5d3eb61ed6f164e826f44a44af767673a457",
+    "../stata_floor_return/audit.py": "e2abb9de1592708134f8655355c25f225c0e814dc0ee98a033932bd95f6f7161",
+    "../stata_floor_return/sources.json": "ad25ce785f253558c2cc4dda4a61fb3fe779f8e98b6cda472648d802c8fb21d1",
+    "../stata_floor_return/registry.json": "c9cf42121370fc2d7f6612271eed052ca66d6d6c22ac87ef67e195ace893d4c8"
+  }
+}

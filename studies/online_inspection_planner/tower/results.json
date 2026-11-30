@@ -1,0 +1,608 @@
+{
+  "references": {
+    "0": {
+      "direction": "up",
+      "priority": "lowest",
+      "model_q": {
+        "D": 10.868916666652861,
+        "A": 7.6063333333353
+      },
+      "exact_root": "A",
+      "rule_root": "A",
+      "heldout_q": {
+        "A": 81.84893750001464,
+        "D": 86.51724999999996
+      },
+      "test_optimal": 81.84893750001464,
+      "exact_loss": 81.84893750001464,
+      "rule_loss": 81.84893750001464,
+      "requested_unresolved_by_paid_transcript": {
+        "9": 12,
+        "12": 17,
+        "3": 14,
+        "6": 18,
+        "5": 14,
+        "7": 16,
+        "14": 17,
+        "4": 15,
+        "11": 15,
+        "2": 15,
+        "1": 16,
+        "13": 14,
+        "8": 15,
+        "0": 12,
+        "15": 17,
+        "10": 16
+      }
+    },
+    "1": {
+      "direction": "up",
+      "priority": "highest",
+      "model_q": {
+        "D": 0.6793072916658036,
+        "A": 7.6063333333353
+      },
+      "exact_root": "D",
+      "rule_root": "D",
+      "heldout_q": {
+        "A": 81.84893750001464,
+        "D": 77.10709375001173
+      },
+      "test_optimal": 77.10709375001173,
+      "exact_loss": 77.10709375001173,
+      "rule_loss": 77.10709375001173,
+      "requested_unresolved_by_paid_transcript": {
+        "0": 12
+      }
+    },
+    "2": {
+      "direction": "down",
+      "priority": "lowest",
+      "model_q": {
+        "D": 0.8105624999990235,
+        "A": 1.9656666666690654
+      },
+      "exact_root": "D",
+      "rule_root": "D",
+      "heldout_q": {
+        "A": 49.6566250000143,
+        "D": 49.61248437501122
+      },
+      "test_optimal": 49.61248437501122,
+      "exact_loss": 49.61248437501122,
+      "rule_loss": 49.61248437501122,
+      "requested_unresolved_by_paid_transcript": {
+        "0": 20
+      }
+    },
+    "3": {
+      "direction": "down",
+      "priority": "highest",
+      "model_q": {
+        "D": 12.968999999984373,
+        "A": 1.9656666666690654
+      },
+      "exact_root": "A",
+      "rule_root": "A",
+      "heldout_q": {
+        "A": 49.6566250000143,
+        "D": 61.647562499996766
+      },
+      "test_optimal": 49.6566250000143,
+      "exact_loss": 49.6566250000143,
+      "rule_loss": 49.6566250000143,
+      "requested_unresolved_by_paid_transcript": {
+        "5": 20,
+        "12": 20,
+        "7": 19,
+        "14": 20,
+        "1": 19,
+        "11": 20,
+        "4": 20,
+        "10": 20,
+        "13": 19,
+        "2": 19,
+        "6": 20,
+        "9": 20,
+        "3": 20,
+        "0": 20,
+        "8": 20,
+        "15": 20
+      }
+    }
+  },
+  "groups": [
+    {
+      "cell": 0,
+      "budget": 128,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cell": 0,
+      "budget": 1024,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cell": 0,
+      "budget": 8192,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cell": 1,
+      "budget": 128,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 1.0,
+        "seed_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "cell": 1,
+      "budget": 1024,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 1.0,
+        "seed_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "cell": 1,
+      "budget": 8192,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 1.0,
+        "seed_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "cell": 2,
+      "budget": 128,
+      "correct": 18,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.2887760416675105,
+        "seed_95": [
+          0.09625868055583682,
+          0.48129340277918414
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.011035156250770228,
+        "seed_95": [
+          0.0036783854169234096,
+          0.01839192708461705
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.011035156250770228,
+        "seed_95": [
+          0.0036783854169234096,
+          0.01839192708461705
+        ]
+      },
+      "test_regret": {
+        "mean": 0.011035156250770228,
+        "seed_95": [
+          0.0036783854169234096,
+          0.01839192708461705
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 0.75,
+        "seed_95": [
+          0.5833333333333334,
+          0.9166666666666666
+        ]
+      }
+    },
+    {
+      "cell": 2,
+      "budget": 1024,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 1.0,
+        "seed_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "cell": 2,
+      "budget": 8192,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 1.0,
+        "seed_95": [
+          1.0,
+          1.0
+        ]
+      }
+    },
+    {
+      "cell": 3,
+      "budget": 128,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cell": 3,
+      "budget": 1024,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    {
+      "cell": 3,
+      "budget": 8192,
+      "correct": 24,
+      "n": 24,
+      "model_root_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_exact": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "delta_rule": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "test_regret": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "searched_destination_histories": {
+        "mean": 0.0,
+        "seed_95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  ]
+}

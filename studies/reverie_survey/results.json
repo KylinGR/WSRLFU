@@ -1,0 +1,67 @@
+{
+  "roster": [
+    "chair",
+    "picture",
+    "table",
+    "sink"
+  ],
+  "heldout_buildings": [
+    "2azQ1b91cZZ",
+    "8194nk5LbLH",
+    "EU6Fwq7SyZv",
+    "QUCTc6BB5sX",
+    "TbHJrupSAjP",
+    "X7HyMhZNoso",
+    "Z6MFQCViBuw",
+    "oLBMNvg9in8",
+    "x8F5xyUWy9e",
+    "zsNo4HB9uLZ"
+  ],
+  "jobs": 240,
+  "distinct_actual_names": 213,
+  "mean_m": {
+    "complete": 33.08964561046985,
+    "short_stop": 30.900513645239005,
+    "best_order": 30.937358502833924,
+    "adaptive": 30.89752385432947
+  },
+  "baseline_minus_adaptive": {
+    "complete": {
+      "mean": 2.192121756140374,
+      "ci95": [
+        1.13724313848072,
+        3.435029967664491
+      ],
+      "buildings_improve": 9,
+      "buildings_tie": 0,
+      "buildings_harm": 1
+    },
+    "short_stop": {
+      "mean": 0.002989790909526846,
+      "ci95": [
+        -0.24605638250682235,
+        0.23396428004473008
+      ],
+      "buildings_improve": 4,
+      "buildings_tie": 0,
+      "buildings_harm": 6
+    },
+    "best_order": {
+      "mean": 0.03983464850444065,
+      "ci95": [
+        -0.11340495470564668,
+        0.21439748818631263
+      ],
+      "buildings_improve": 5,
+      "buildings_tie": 2,
+      "buildings_harm": 3
+    }
+  },
+  "coverage": {
+    "policy_episodes": 960,
+    "raw_completions": 240,
+    "disclosed_raw_stations": 720,
+    "station_opportunities": 720
+  },
+  "pass_primary": false
+}

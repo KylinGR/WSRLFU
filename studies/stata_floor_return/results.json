@@ -1,0 +1,902 @@
+{
+  "0.20": {
+    "total": {
+      "sessions": 7,
+      "jobs": 70,
+      "fields": 280,
+      "initially_read": 118,
+      "fresh_on_return": 180,
+      "fresh_both_legs": 103,
+      "same_value": 94,
+      "different_value": 9,
+      "status_only": 21,
+      "both": 14,
+      "neither": 35,
+      "status_sooner_in_both": 5,
+      "status_headstart_median_s": 0.0,
+      "completion_by_return_second": {
+        "0": {
+          "at_risk": 70,
+          "status": 0,
+          "raw": 0
+        },
+        "10": {
+          "at_risk": 70,
+          "status": 2,
+          "raw": 0
+        },
+        "30": {
+          "at_risk": 70,
+          "status": 9,
+          "raw": 1
+        },
+        "60": {
+          "at_risk": 70,
+          "status": 16,
+          "raw": 1
+        }
+      }
+    },
+    "by_route": {
+      "2012-01-27-07-37-01": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 14,
+        "fresh_on_return": 24,
+        "fresh_both_legs": 12,
+        "same_value": 12,
+        "different_value": 0,
+        "status_only": 4,
+        "both": 0,
+        "neither": 6,
+        "status_sooner_in_both": 0,
+        "status_headstart_median_s": null,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          }
+        }
+      },
+      "2012-01-28-12-38-24": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 17,
+        "fresh_on_return": 18,
+        "fresh_both_legs": 9,
+        "same_value": 8,
+        "different_value": 1,
+        "status_only": 0,
+        "both": 2,
+        "neither": 8,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 0.6249965000000088,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-03-07-28-17": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 18,
+        "fresh_on_return": 32,
+        "fresh_both_legs": 18,
+        "same_value": 17,
+        "different_value": 1,
+        "status_only": 2,
+        "both": 5,
+        "neither": 3,
+        "status_sooner_in_both": 2,
+        "status_headstart_median_s": 0.0,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-03-07-56-24": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 17,
+        "fresh_on_return": 28,
+        "fresh_both_legs": 16,
+        "same_value": 15,
+        "different_value": 1,
+        "status_only": 6,
+        "both": 1,
+        "neither": 3,
+        "status_sooner_in_both": 0,
+        "status_headstart_median_s": 0.0,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 4,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-04-07-15-50": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 19,
+        "fresh_on_return": 32,
+        "fresh_both_legs": 19,
+        "same_value": 16,
+        "different_value": 3,
+        "status_only": 5,
+        "both": 3,
+        "neither": 2,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 0.0,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 1
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 5,
+            "raw": 1
+          }
+        }
+      },
+      "2012-04-04-07-41-00": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 18,
+        "fresh_on_return": 27,
+        "fresh_both_legs": 18,
+        "same_value": 16,
+        "different_value": 2,
+        "status_only": 3,
+        "both": 1,
+        "neither": 6,
+        "status_sooner_in_both": 0,
+        "status_headstart_median_s": 0.0,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-06-11-52-49": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 15,
+        "fresh_on_return": 19,
+        "fresh_both_legs": 11,
+        "same_value": 10,
+        "different_value": 1,
+        "status_only": 1,
+        "both": 2,
+        "neither": 7,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 0.8979984999999999,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          }
+        }
+      }
+    }
+  },
+  "0.15": {
+    "total": {
+      "sessions": 7,
+      "jobs": 70,
+      "fields": 280,
+      "initially_read": 112,
+      "fresh_on_return": 174,
+      "fresh_both_legs": 98,
+      "same_value": 93,
+      "different_value": 5,
+      "status_only": 18,
+      "both": 12,
+      "neither": 40,
+      "status_sooner_in_both": 4,
+      "status_headstart_median_s": 0.0,
+      "completion_by_return_second": {
+        "0": {
+          "at_risk": 70,
+          "status": 0,
+          "raw": 0
+        },
+        "10": {
+          "at_risk": 70,
+          "status": 2,
+          "raw": 0
+        },
+        "30": {
+          "at_risk": 70,
+          "status": 10,
+          "raw": 1
+        },
+        "60": {
+          "at_risk": 70,
+          "status": 14,
+          "raw": 1
+        }
+      }
+    },
+    "by_route": {
+      "2012-01-27-07-37-01": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 15,
+        "fresh_on_return": 23,
+        "fresh_both_legs": 13,
+        "same_value": 13,
+        "different_value": 0,
+        "status_only": 3,
+        "both": 0,
+        "neither": 7,
+        "status_sooner_in_both": 0,
+        "status_headstart_median_s": null,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 0
+          }
+        }
+      },
+      "2012-01-28-12-38-24": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 16,
+        "fresh_on_return": 18,
+        "fresh_both_legs": 9,
+        "same_value": 8,
+        "different_value": 1,
+        "status_only": 0,
+        "both": 2,
+        "neither": 8,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 0.599993999999981,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-03-07-28-17": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 18,
+        "fresh_on_return": 31,
+        "fresh_both_legs": 18,
+        "same_value": 18,
+        "different_value": 0,
+        "status_only": 3,
+        "both": 4,
+        "neither": 3,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 0.0,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-03-07-56-24": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 14,
+        "fresh_on_return": 27,
+        "fresh_both_legs": 13,
+        "same_value": 12,
+        "different_value": 1,
+        "status_only": 4,
+        "both": 1,
+        "neither": 5,
+        "status_sooner_in_both": 0,
+        "status_headstart_median_s": 0.0,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-04-07-15-50": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 18,
+        "fresh_on_return": 31,
+        "fresh_both_legs": 18,
+        "same_value": 17,
+        "different_value": 1,
+        "status_only": 4,
+        "both": 3,
+        "neither": 3,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 0.0,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 1
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 4,
+            "raw": 1
+          }
+        }
+      },
+      "2012-04-04-07-41-00": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 16,
+        "fresh_on_return": 26,
+        "fresh_both_legs": 16,
+        "same_value": 15,
+        "different_value": 1,
+        "status_only": 4,
+        "both": 0,
+        "neither": 6,
+        "status_sooner_in_both": 0,
+        "status_headstart_median_s": null,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-06-11-52-49": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 15,
+        "fresh_on_return": 18,
+        "fresh_both_legs": 11,
+        "same_value": 10,
+        "different_value": 1,
+        "status_only": 0,
+        "both": 2,
+        "neither": 8,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 0.922995499999999,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          }
+        }
+      }
+    }
+  },
+  "0.25": {
+    "total": {
+      "sessions": 7,
+      "jobs": 70,
+      "fields": 280,
+      "initially_read": 121,
+      "fresh_on_return": 184,
+      "fresh_both_legs": 106,
+      "same_value": 93,
+      "different_value": 13,
+      "status_only": 21,
+      "both": 15,
+      "neither": 34,
+      "status_sooner_in_both": 7,
+      "status_headstart_median_s": 0.0,
+      "completion_by_return_second": {
+        "0": {
+          "at_risk": 70,
+          "status": 0,
+          "raw": 0
+        },
+        "10": {
+          "at_risk": 70,
+          "status": 2,
+          "raw": 0
+        },
+        "30": {
+          "at_risk": 70,
+          "status": 8,
+          "raw": 1
+        },
+        "60": {
+          "at_risk": 70,
+          "status": 17,
+          "raw": 3
+        }
+      }
+    },
+    "by_route": {
+      "2012-01-27-07-37-01": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 15,
+        "fresh_on_return": 25,
+        "fresh_both_legs": 14,
+        "same_value": 13,
+        "different_value": 1,
+        "status_only": 5,
+        "both": 0,
+        "neither": 5,
+        "status_sooner_in_both": 0,
+        "status_headstart_median_s": null,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          }
+        }
+      },
+      "2012-01-28-12-38-24": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 17,
+        "fresh_on_return": 18,
+        "fresh_both_legs": 9,
+        "same_value": 7,
+        "different_value": 2,
+        "status_only": 1,
+        "both": 1,
+        "neither": 8,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 1.1999910000000114,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-03-07-28-17": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 18,
+        "fresh_on_return": 32,
+        "fresh_both_legs": 18,
+        "same_value": 17,
+        "different_value": 1,
+        "status_only": 2,
+        "both": 5,
+        "neither": 3,
+        "status_sooner_in_both": 2,
+        "status_headstart_median_s": 0.0,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-03-07-56-24": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 17,
+        "fresh_on_return": 29,
+        "fresh_both_legs": 16,
+        "same_value": 14,
+        "different_value": 2,
+        "status_only": 5,
+        "both": 2,
+        "neither": 3,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 5.130979,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 1
+          }
+        }
+      },
+      "2012-04-04-07-15-50": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 19,
+        "fresh_on_return": 33,
+        "fresh_both_legs": 19,
+        "same_value": 16,
+        "different_value": 3,
+        "status_only": 4,
+        "both": 4,
+        "neither": 2,
+        "status_sooner_in_both": 2,
+        "status_headstart_median_s": 3.310984999999995,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 3,
+            "raw": 1
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 5,
+            "raw": 1
+          }
+        }
+      },
+      "2012-04-04-07-41-00": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 19,
+        "fresh_on_return": 27,
+        "fresh_both_legs": 19,
+        "same_value": 16,
+        "different_value": 3,
+        "status_only": 2,
+        "both": 1,
+        "neither": 7,
+        "status_sooner_in_both": 0,
+        "status_headstart_median_s": 0.0,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 2,
+            "raw": 0
+          }
+        }
+      },
+      "2012-04-06-11-52-49": {
+        "sessions": 1,
+        "jobs": 10,
+        "fields": 40,
+        "initially_read": 16,
+        "fresh_on_return": 20,
+        "fresh_both_legs": 11,
+        "same_value": 10,
+        "different_value": 1,
+        "status_only": 2,
+        "both": 2,
+        "neither": 6,
+        "status_sooner_in_both": 1,
+        "status_headstart_median_s": 0.8979984999999999,
+        "completion_by_return_second": {
+          "0": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "10": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "30": {
+            "at_risk": 10,
+            "status": 0,
+            "raw": 0
+          },
+          "60": {
+            "at_risk": 10,
+            "status": 1,
+            "raw": 1
+          }
+        }
+      }
+    }
+  }
+}
