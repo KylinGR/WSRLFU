@@ -99,7 +99,8 @@ def main():
     errors={k:v for k,v in result['all']['controls'].items() if k.endswith(('minima_disagree','cost_violations')) and v}
     if errors:
         raise AssertionError(errors)
-    print(f'Checked {len(rows)} cases across {run["source_scans"]} buildings.')
+    eligible_buildings = len({row["scan_ordinal"] for row in rows})
+    print(f'Checked {len(rows)} cases in {eligible_buildings} eligible buildings from {run["source_scans"]} source scans.')
 
 
 if __name__=='__main__':
