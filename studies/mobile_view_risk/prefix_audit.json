@@ -1,0 +1,6 @@
+{
+  "visits": 182,
+  "matched_entrance_scores": 546,
+  "matched_heldout_family_counts": 27,
+  "calculation": "Only maximal full-priority prefixes; no subset or history loops."
+}

@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-30T07:15:56.699291+00:00",
+  "sha256": {
+    "registry.json": "d933a0e529e61871599a74336f73b8bd3bbcbd72b94471fe10fd0496696c5f84",
+    "registry.sha256": "bcde9d68a2b99e0a8927d8464205d165dc3229a11eb1e24b47f0a353b62cf181",
+    "register.py": "afce8fdc8f48e632c7de4506a4e40fdfe4e47830a56f653089b5a5812b58135f",
+    "acquire.py": "69c58ccb3325687f3482b0708818e85afbf06e427a5b4f661f070c080143bd13",
+    "views.py": "ac9d562ab279dd8f728ea13c0442a4600aeecdb914b08ea9e4296761d84a5410",
+    "PROTOCOL.md": "6c04d890110cc947292608f1dbcecc3513de589c9b724600b80830ab4f4eb1f2",
+    "model.py": "19c797adb044e48e466cd889d25e783f56af52e250ee3d5ed56f21027dbff0e9",
+    "observer.joblib": "100842f1f0cde5ebdd3b6918b3c5accb21d31579b210cd7dcb439d24be93917f",
+    "evaluate.py": "bee7e7d271aa0c4e395d3468b7f321bb1440f1e44b57516fb84c13819496432f",
+    "lock_experiment.py": "861037eb3343366874ff5a9dc597852b19faa890a7775fe59616cf9098795563",
+    "../mobile_view_risk/reference.py": "834da952655fb95a1feb3637a5ed762a8693aaa56666bdc92829e155c86057f3",
+    "../mobile_view_risk/source.py": "fb82e45f50b03b604896401ae4f3b34799ad97abe1007e4cd9c66eb996fc7e24",
+    "../mobile_view_risk/vision.py": "cc4e5fd879d5c8cfcfc4d29f7d9907607e2ef3edbad1ea911c01211ae27b746a"
+  }
+}

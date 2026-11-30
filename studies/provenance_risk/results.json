@@ -1,0 +1,64 @@
+{
+  "strict_gap": {
+    "truth_only": {
+      "leave_one_out_cut_levels": {
+        "0": 100
+      },
+      "units": 100,
+      "unit_error_counts_truth_licensed_raw": [
+        4,
+        19,
+        45
+      ],
+      "published_out_of_600_queries": 496,
+      "licensed_published": 420
+    },
+    "actual_citation": {
+      "leave_one_out_cut_levels": {
+        "2": 100
+      },
+      "units": 100,
+      "unit_error_counts_truth_licensed_raw": [
+        0,
+        0,
+        26
+      ],
+      "published_out_of_600_queries": 435,
+      "licensed_published": 435
+    },
+    "raw_inventory": {
+      "leave_one_out_cut_levels": {
+        "3": 100
+      },
+      "units": 100,
+      "unit_error_counts_truth_licensed_raw": [
+        0,
+        0,
+        0
+      ],
+      "published_out_of_600_queries": 192,
+      "licensed_published": 192
+    }
+  },
+  "switching": {
+    "witness_switch_bad_by_level": [
+      false,
+      true,
+      false,
+      false
+    ],
+    "test_unit_failure_at_nominal_five_percent": {
+      "first_safe": 0.5,
+      "whole_safe_suffix": 0.0
+    }
+  },
+  "properties": {
+    "all_unordered_unit_bags": 6426,
+    "separate_distribution_risk_checks": 25704,
+    "fallback_18_vs_19_zero_score_calibration_houses_at_95percent": [
+      3,
+      0
+    ],
+    "uncovered_chosen_route_failure_probability": 1.0
+  }
+}

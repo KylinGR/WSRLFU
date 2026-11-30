@@ -1,0 +1,1953 @@
+{
+  "split_counts": {
+    "development": 12,
+    "calibration": 91,
+    "evaluation": 91
+  },
+  "matched_frame_ids": 582,
+  "matched_formal_frame_ids": 546,
+  "sources": {
+    "421261": {
+      "video_id": "42444814",
+      "split": "development",
+      "source_times": [
+        54590.898,
+        54619.403,
+        54648.008
+      ],
+      "source_manifest_sha256": "3394bbc7be87bf8bf968cf025f9efef87b0c7744648d23fa4f135b9fe5b6fb75"
+    },
+    "469556": {
+      "video_id": "45663404",
+      "split": "development",
+      "source_times": [
+        95677.593,
+        95696.585,
+        95715.494
+      ],
+      "source_manifest_sha256": "5693e189a0803ea731e1b0c666f0c348d10c931967270c4362482dfcb9204913"
+    },
+    "464946": {
+      "video_id": "44796427",
+      "split": "development",
+      "source_times": [
+        15519.854,
+        15541.945,
+        15563.953
+      ],
+      "source_manifest_sha256": "2ac38b36531056bf8ccd9e15484be5793b383e71831a8159e7fa658847e81eb9"
+    },
+    "437450": {
+      "video_id": "43828149",
+      "split": "development",
+      "source_times": [
+        73324.417,
+        73346.225,
+        73368.116
+      ],
+      "source_manifest_sha256": "734b2de4b8ab18ecc989239d54eca991c8cb6e0282a8eebc82251682b4a86d6b"
+    },
+    "483601": {
+      "video_id": "48458329",
+      "split": "development",
+      "source_times": [
+        102786.638,
+        102804.031,
+        102821.44
+      ],
+      "source_manifest_sha256": "dc69c52d14d23c38b60b382f90f764ba8b5735fa99d4c3f5db64c47dabc152e5"
+    },
+    "483303": {
+      "video_id": "48018542",
+      "split": "development",
+      "source_times": [
+        829024.193,
+        829034.189,
+        829044.085
+      ],
+      "source_manifest_sha256": "97e3d4200185d14a47fd535f225203a3953525b1186246faff1113196e46ae97"
+    },
+    "438023": {
+      "video_id": "43896097",
+      "split": "development",
+      "source_times": [
+        145230.83,
+        145252.921,
+        145275.028
+      ],
+      "source_manifest_sha256": "f58e1f7796f0c3a42b4deb68a3cff4252166b869a1bdcad058ff03a9282d0938"
+    },
+    "481485": {
+      "video_id": "47431153",
+      "split": "development",
+      "source_times": [
+        351618.18,
+        351625.877,
+        351633.59
+      ],
+      "source_manifest_sha256": "b487d7207406c2bed153163e9ce18cbb12430f7358b1cce9abfd9152eacf4ee4"
+    },
+    "472074": {
+      "video_id": "47430574",
+      "split": "development",
+      "source_times": [
+        310131.174,
+        310148.367,
+        310165.477
+      ],
+      "source_manifest_sha256": "20b988f25bc9fcff859da8a94544d06ac11814226e698f9303ace3cdcb51a2b5"
+    },
+    "464975": {
+      "video_id": "44796505",
+      "split": "development",
+      "source_times": [
+        3343.734,
+        3379.736,
+        3415.739
+      ],
+      "source_manifest_sha256": "9694cb818926015e2083d18826fff88891f697e301a62b7953672a2135687f06"
+    },
+    "471372": {
+      "video_id": "47429824",
+      "split": "development",
+      "source_times": [
+        746579.812,
+        746596.605,
+        746613.315
+      ],
+      "source_manifest_sha256": "683fa26d5e8d7ac1f088be22d98941a6fb88e01dab5165b60bb78f5a4b3d83c7"
+    },
+    "438020": {
+      "video_id": "43896117",
+      "split": "development",
+      "source_times": [
+        145958.44,
+        145980.531,
+        146002.539
+      ],
+      "source_manifest_sha256": "3fbe4aa964f99f1222e1b12a09ec2a0ac710744b26cfc0a4ebdd0dde45432d5a"
+    },
+    "483313": {
+      "video_id": "48018367",
+      "split": "calibration",
+      "source_times": [
+        389454.374,
+        389467.569,
+        389480.78
+      ],
+      "source_manifest_sha256": "866181a0078dd11c72db5bf689e593b7253aaffd8e3f279718e6a0907c2f0e4d"
+    },
+    "426152": {
+      "video_id": "42898538",
+      "split": "calibration",
+      "source_times": [
+        751975.749,
+        752014.15,
+        752052.55
+      ],
+      "source_manifest_sha256": "db9097dbdf9555028605b9a7006e9b8c2fd04d6c1a92d81aeafc9ff8132afad9"
+    },
+    "421337": {
+      "video_id": "42444946",
+      "split": "calibration",
+      "source_times": [
+        223626.573,
+        223654.578,
+        223682.567
+      ],
+      "source_manifest_sha256": "026c080fe668ea0532954e6a5648bb10b1003001fabd1f57331cace119f60461"
+    },
+    "421380": {
+      "video_id": "42445021",
+      "split": "calibration",
+      "source_times": [
+        48889.756,
+        48904.067,
+        48918.361
+      ],
+      "source_manifest_sha256": "c71aafc0f0d5e7cc84dab0771e28e12d08d86e68a23500365059d41edb09063e"
+    },
+    "422386": {
+      "video_id": "42446527",
+      "split": "calibration",
+      "source_times": [
+        198643.744,
+        198669.051,
+        198694.34
+      ],
+      "source_manifest_sha256": "2fe5cce22e1e469cd8ef04398b3c8d42fd8cb73736fc236aeca23b7c65e5088c"
+    },
+    "469782": {
+      "video_id": "47334107",
+      "split": "calibration",
+      "source_times": [
+        93468.298,
+        93488.59,
+        93508.798
+      ],
+      "source_manifest_sha256": "3145e0bccc8cdd618ddea21375745ea433b8dfaf88f5b4ed16eb5ef71c2c6e36"
+    },
+    "468073": {
+      "video_id": "45261587",
+      "split": "calibration",
+      "source_times": [
+        78113.893,
+        78133.701,
+        78153.593
+      ],
+      "source_manifest_sha256": "ed71f9a7c45770b71d4f7f593c8e6a24dbb8d9718c957fa6ea02c848aa116fe8"
+    },
+    "472487": {
+      "video_id": "47895353",
+      "split": "calibration",
+      "source_times": [
+        98669.738,
+        98701.042,
+        98732.329
+      ],
+      "source_manifest_sha256": "6c804b49a20c0997e3010d425f7baa30bb01342c9e812bd539155726f4e2ae55"
+    },
+    "422826": {
+      "video_id": "42897538",
+      "split": "calibration",
+      "source_times": [
+        275513.629,
+        275544.933,
+        275576.236
+      ],
+      "source_manifest_sha256": "60f9f18d8c45afd59b6654a2168313308ca50c906aa4ab613fbc6b4f446e4ddb"
+    },
+    "423437": {
+      "video_id": "42897692",
+      "split": "calibration",
+      "source_times": [
+        480668.689,
+        480757.386,
+        480846.082
+      ],
+      "source_manifest_sha256": "fee485d0c2419871eb5b86e000499f237ec72620a2c76b8b4a0f0510eb3eebf3"
+    },
+    "460420": {
+      "video_id": "44358435",
+      "split": "calibration",
+      "source_times": [
+        42447.589,
+        42499.7,
+        42551.796
+      ],
+      "source_manifest_sha256": "6b4bbf9d24b19f80f910eb79d74e0b607ca24ef7a70538a45e9f25ff3d0a0415"
+    },
+    "470101": {
+      "video_id": "47334239",
+      "split": "calibration",
+      "source_times": [
+        111115.019,
+        111131.529,
+        111148.022
+      ],
+      "source_manifest_sha256": "2fc587fd999c999b7c5c0eb9e501712370e96d5abc87af6a7b357288fa82914e"
+    },
+    "435735": {
+      "video_id": "42899725",
+      "split": "calibration",
+      "source_times": [
+        799589.348,
+        799604.558,
+        799619.752
+      ],
+      "source_manifest_sha256": "7ff16bab813097bbd4227468ad4404070f762cbf2e672764aba2106c692280fc"
+    },
+    "482084": {
+      "video_id": "47895542",
+      "split": "calibration",
+      "source_times": [
+        455838.305,
+        455850.4,
+        455862.411
+      ],
+      "source_manifest_sha256": "113bbf0f93cbde5e991e8a04ffc9b7b33306f8a360306bd2960cf4d5146af6a6"
+    },
+    "382858": {
+      "video_id": "41254382",
+      "split": "calibration",
+      "source_times": [
+        94893.664,
+        94913.173,
+        94932.665
+      ],
+      "source_manifest_sha256": "4d4eadc6b262f48d750627eb00bf0a5aead5a6c89ccfdc0f31fe2aa102d44921"
+    },
+    "470543": {
+      "video_id": "47429987",
+      "split": "calibration",
+      "source_times": [
+        16730.287,
+        16741.183,
+        16752.095
+      ],
+      "source_manifest_sha256": "b571cc2306c01674e0d99a74deed1bddd96386c558766f9a8f68cb2262e78653"
+    },
+    "435343": {
+      "video_id": "42899712",
+      "split": "calibration",
+      "source_times": [
+        795970.804,
+        796004.307,
+        796037.909
+      ],
+      "source_manifest_sha256": "717666f009ab0ddf264d6918ebeed37ba2f44fec8cacd973ba860f94005d4911"
+    },
+    "435368": {
+      "video_id": "42899617",
+      "split": "calibration",
+      "source_times": [
+        228938.87,
+        228956.163,
+        228973.473
+      ],
+      "source_manifest_sha256": "8ae55c7f0b145a74bfb0a4ec448fe387d61b16e666746e01d85bc0d2ce7a0707"
+    },
+    "470821": {
+      "video_id": "47331971",
+      "split": "calibration",
+      "source_times": [
+        169026.173,
+        169115.969,
+        169205.666
+      ],
+      "source_manifest_sha256": "7e210e991acc8a826c9c6584df26b32875b4ab34c471f6a3f4bc59979a6d37ef"
+    },
+    "434641": {
+      "video_id": "42898818",
+      "split": "calibration",
+      "source_times": [
+        168161.277,
+        168174.771,
+        168188.382
+      ],
+      "source_manifest_sha256": "1f8248b14a09bab481662bf4cd45303df0972c092c64b1acdd686f43e628dba9"
+    },
+    "469011": {
+      "video_id": "45663164",
+      "split": "calibration",
+      "source_times": [
+        65953.526,
+        65986.213,
+        66018.817
+      ],
+      "source_manifest_sha256": "98d393c008339421333affeabfa269ffcb4acd88e764f049708b9e45c0769516"
+    },
+    "460413": {
+      "video_id": "44358513",
+      "split": "calibration",
+      "source_times": [
+        52648.604,
+        52666.413,
+        52684.205
+      ],
+      "source_manifest_sha256": "67dcc65ce7b1c9999f9fc8bf82d656d45e5dbf97205149ecdeb9270f895a836b"
+    },
+    "426161": {
+      "video_id": "42898519",
+      "split": "calibration",
+      "source_times": [
+        750495.87,
+        750531.972,
+        750568.074
+      ],
+      "source_manifest_sha256": "0a34b53df40dfae5a30d021b9886cb9210ff257395592b6cd89af1f6266e25ce"
+    },
+    "483632": {
+      "video_id": "48018730",
+      "split": "calibration",
+      "source_times": [
+        1691.765,
+        1726.667,
+        1761.57
+      ],
+      "source_manifest_sha256": "15db536d5364efae8163a4beb186e0f3d24361c9cee09fbf60c6b4dcd6832aee"
+    },
+    "468079": {
+      "video_id": "45261575",
+      "split": "calibration",
+      "source_times": [
+        77477.507,
+        77489.618,
+        77501.613
+      ],
+      "source_manifest_sha256": "413137f5cb87b9e00a4010be7fc4f4640c88281ecaeebe50909087fd3462e2f2"
+    },
+    "469784": {
+      "video_id": "47334102",
+      "split": "calibration",
+      "source_times": [
+        92794.455,
+        92826.959,
+        92859.546
+      ],
+      "source_manifest_sha256": "d21aa44469d6ec860ab659d4595dafca1539db19ccca84111ffd4db76a28cf82"
+    },
+    "483618": {
+      "video_id": "48018737",
+      "split": "calibration",
+      "source_times": [
+        3476.724,
+        3487.12,
+        3497.416
+      ],
+      "source_manifest_sha256": "ed635e85ef058d49b78f62ebf7b290c5cd5b4386e6a8a65fb0cb632600467d37"
+    },
+    "468709": {
+      "video_id": "45662942",
+      "split": "calibration",
+      "source_times": [
+        22892.671,
+        22907.664,
+        22922.558
+      ],
+      "source_manifest_sha256": "14b8a76a6f65f085a131be35339457f3d55cb25d9d095e44efc5522d34338895"
+    },
+    "382320": {
+      "video_id": "41125718",
+      "split": "calibration",
+      "source_times": [
+        4736.922,
+        4767.726,
+        4798.53
+      ],
+      "source_manifest_sha256": "6517b0a6d6a0bf5de81bac2412db07ff2bb5b50edfb56c1afc702eb4938dd226"
+    },
+    "467306": {
+      "video_id": "47333923",
+      "split": "calibration",
+      "source_times": [
+        83610.299,
+        83628.108,
+        83645.801
+      ],
+      "source_manifest_sha256": "5c4e80e84a6558f9985b62f4db606b2c0a8988229d93053d1bcf205b1d652690"
+    },
+    "483961": {
+      "video_id": "48458415",
+      "split": "calibration",
+      "source_times": [
+        115193.256,
+        115212.848,
+        115232.457
+      ],
+      "source_manifest_sha256": "5e8572203204b7d823c4373954616eeba189b65a66df17fe9c0fc17a9c227a1f"
+    },
+    "422381": {
+      "video_id": "42446540",
+      "split": "calibration",
+      "source_times": [
+        201469.945,
+        201496.251,
+        201522.54
+      ],
+      "source_manifest_sha256": "27a822d7b9e296ccc4c925da7af984fd9b46c719a260811888fb1612a11267d4"
+    },
+    "435733": {
+      "video_id": "42899729",
+      "split": "calibration",
+      "source_times": [
+        800869.873,
+        800889.165,
+        800908.474
+      ],
+      "source_manifest_sha256": "41f61f82f475d46c69505b21f3a1bd7c65cde180565e4badb3c688bcefa4e026"
+    },
+    "381888": {
+      "video_id": "41159553",
+      "split": "calibration",
+      "source_times": [
+        33353.765,
+        33392.85,
+        33431.851
+      ],
+      "source_manifest_sha256": "88bd35927799fe35caa89e8ab86447082c80c2d16f3362a5df6e401ddc8e06d1"
+    },
+    "434646": {
+      "video_id": "42898867",
+      "split": "calibration",
+      "source_times": [
+        197721.123,
+        197738.633,
+        197756.026
+      ],
+      "source_manifest_sha256": "cd95b0d558cfa45b3d66ea7db2f216f6819bc404f468267dc9ef0ae4ce13e257"
+    },
+    "483951": {
+      "video_id": "48458427",
+      "split": "calibration",
+      "source_times": [
+        116516.148,
+        116532.441,
+        116548.651
+      ],
+      "source_manifest_sha256": "5ec1979b0ba7f4a96c19b49bbb630807769e8f81ebc7515dddb35b4a3c1ceadf"
+    },
+    "471185": {
+      "video_id": "47430485",
+      "split": "calibration",
+      "source_times": [
+        313850.679,
+        313884.482,
+        313918.268
+      ],
+      "source_manifest_sha256": "e8d9bdc61934d98ffd06f7a1f0fbf66e4230a885b75690488e5bf35cda1e26c2"
+    },
+    "422382": {
+      "video_id": "42446533",
+      "split": "calibration",
+      "source_times": [
+        200403.094,
+        200414.706,
+        200426.301
+      ],
+      "source_manifest_sha256": "c1584fb9404ee9a13fda11d5a6440c5e712e7267d8eea6513e3d34e4ad3f6f1f"
+    },
+    "421372": {
+      "video_id": "42445429",
+      "split": "calibration",
+      "source_times": [
+        50333.783,
+        50358.889,
+        50383.896
+      ],
+      "source_manifest_sha256": "f0f2c9dae70926a3a6e46346a5f43a2e8268c6e036b2d3d616f2c6ac13fc944d"
+    },
+    "468137": {
+      "video_id": "47334367",
+      "split": "calibration",
+      "source_times": [
+        63194.886,
+        63223.891,
+        63252.896
+      ],
+      "source_manifest_sha256": "68fcdf52835233034e737ff0bcb5001dd4aa1df6f9e0199b114f43d62ccf785f"
+    },
+    "470811": {
+      "video_id": "47331988",
+      "split": "calibration",
+      "source_times": [
+        170631.359,
+        170685.154,
+        170738.849
+      ],
+      "source_manifest_sha256": "1a2e8d8dfcbc049ad42eab2f619d76a45e0c89e95381d5fa3edd96f1b32f88a4"
+    },
+    "434650": {
+      "video_id": "42898811",
+      "split": "calibration",
+      "source_times": [
+        167490.296,
+        167518.5,
+        167546.789
+      ],
+      "source_manifest_sha256": "c8d5de0a7b0e4c7b16e8075156a7954553b4c54f5f776883d572a55e752b012b"
+    },
+    "470516": {
+      "video_id": "47430023",
+      "split": "calibration",
+      "source_times": [
+        18873.135,
+        18892.943,
+        18912.735
+      ],
+      "source_manifest_sha256": "18fcff4d58470d6eb831c96e99c52d3ba33e60a016e8408abe4b0d85af2785f6"
+    },
+    "423441": {
+      "video_id": "42897672",
+      "split": "calibration",
+      "source_times": [
+        479379.484,
+        479444.074,
+        479508.58
+      ],
+      "source_manifest_sha256": "e6a39f474dd75297120e0a0ff3ed7d5926cf29221cbea623b15dff0e3602e3a3"
+    },
+    "421845": {
+      "video_id": "42444953",
+      "split": "calibration",
+      "source_times": [
+        224974.462,
+        224995.97,
+        225017.461
+      ],
+      "source_manifest_sha256": "7d7f99b6ee93139c2f68d90a545e66a8bf2fbe6313184e11b83b5a220350824b"
+    },
+    "467314": {
+      "video_id": "47333898",
+      "split": "calibration",
+      "source_times": [
+        81335.97,
+        81359.977,
+        81383.867
+      ],
+      "source_manifest_sha256": "3b5437a9ebe2af269103df22610ad2bdce0c127a619e03e82be544d76e64c905"
+    },
+    "435385": {
+      "video_id": "42899459",
+      "split": "calibration",
+      "source_times": [
+        195936.923,
+        195967.726,
+        195998.53
+      ],
+      "source_manifest_sha256": "20f79ae6d59413598c8d61569066e88408e99c612e2d7464b198f924571d9ad5"
+    },
+    "482296": {
+      "video_id": "47895779",
+      "split": "calibration",
+      "source_times": [
+        386977.661,
+        386985.258,
+        386992.755
+      ],
+      "source_manifest_sha256": "5825f7877aa498784e9317cb626e2f21199396edcf3c4dbc8cd43c13292c038a"
+    },
+    "468076": {
+      "video_id": "45261631",
+      "split": "calibration",
+      "source_times": [
+        56043.299,
+        56067.189,
+        56090.997
+      ],
+      "source_manifest_sha256": "6be10b9b08f7349a8641dd5270a18405f3b7476a6cf362a851c3de24fc667023"
+    },
+    "484540": {
+      "video_id": "48458654",
+      "split": "calibration",
+      "source_times": [
+        7553.084,
+        7560.498,
+        7567.895
+      ],
+      "source_manifest_sha256": "fef98454ce2444ecb19b963b5685741f60f7870e74741f087fd642a0eae3a131"
+    },
+    "435728": {
+      "video_id": "42899736",
+      "split": "calibration",
+      "source_times": [
+        801377.843,
+        801403.833,
+        801429.739
+      ],
+      "source_manifest_sha256": "13f4ed1cf7bfd8b87ff3063d35fa4db768abe351fcb60429ac01cd07606a602c"
+    },
+    "468280": {
+      "video_id": "47331331",
+      "split": "calibration",
+      "source_times": [
+        180743.708,
+        180756.303,
+        180768.915
+      ],
+      "source_manifest_sha256": "13d5523e5a0bf4971a5cba3d04cec30c1fa34fba8e48340636d98dd216f797f9"
+    },
+    "471952": {
+      "video_id": "47204552",
+      "split": "calibration",
+      "source_times": [
+        3381.499,
+        3424.098,
+        3466.697
+      ],
+      "source_manifest_sha256": "1257772138d2c53b43dc6da41d006905ff647dbedccfdac1b115de4d9b89d7fa"
+    },
+    "483953": {
+      "video_id": "48458481",
+      "split": "calibration",
+      "source_times": [
+        111509.906,
+        111518.203,
+        111526.5
+      ],
+      "source_manifest_sha256": "797e96d837e57566b5df9fa8a38cb05bd7bf0ab7d581a3042777999f46b3879e"
+    },
+    "483964": {
+      "video_id": "48018957",
+      "split": "calibration",
+      "source_times": [
+        556509.258,
+        556517.254,
+        556525.251
+      ],
+      "source_manifest_sha256": "b9754cce6ae124effb9c9637d86a3207290d3d6752edb5b4196ea19f4f6367c1"
+    },
+    "470655": {
+      "video_id": "47115543",
+      "split": "calibration",
+      "source_times": [
+        15635.726,
+        15656.818,
+        15677.926
+      ],
+      "source_manifest_sha256": "7a3ffaee2332258e94663ad5d5f4e96515b66bbf446d556b1a9d213dd9e44417"
+    },
+    "421383": {
+      "video_id": "42444966",
+      "split": "calibration",
+      "source_times": [
+        40352.189,
+        40385.792,
+        40419.378
+      ],
+      "source_manifest_sha256": "88f55d94dbba910f6204785be91f3c2a89abe50fa2b8510de2b52f16f934a1c7"
+    },
+    "472297": {
+      "video_id": "47895341",
+      "split": "calibration",
+      "source_times": [
+        96400.726,
+        96422.317,
+        96443.825
+      ],
+      "source_manifest_sha256": "eb9b807b21c01b5da8ae81ec59425cc1e09a7e0a54a385ab61fde54fbb477c98"
+    },
+    "467172": {
+      "video_id": "47333452",
+      "split": "calibration",
+      "source_times": [
+        54962.419,
+        54977.912,
+        54993.423
+      ],
+      "source_manifest_sha256": "eef66c18367a5b5688116abb538d8ae5f3fe7422a8d37e78a90cc56f7ad75959"
+    },
+    "471190": {
+      "video_id": "47430419",
+      "split": "calibration",
+      "source_times": [
+        696855.845,
+        696878.752,
+        696901.643
+      ],
+      "source_manifest_sha256": "66aa7440453908b9c2224453634a0fc66e8b59e6d2536014b7a63d02eec05f99"
+    },
+    "384651": {
+      "video_id": "41142278",
+      "split": "calibration",
+      "source_times": [
+        4015.875,
+        4036.683,
+        4057.475
+      ],
+      "source_manifest_sha256": "9eac01c6699b0b9b46db3e8c97766323c290dc139e6b5505303cc4bc23296403"
+    },
+    "381658": {
+      "video_id": "41069021",
+      "split": "calibration",
+      "source_times": [
+        342.962,
+        399.172,
+        455.566
+      ],
+      "source_manifest_sha256": "a5fef06c8e96226eea1f0f8ddb150ae7e2ad82cafba0d17a84bbcd1fbdc9c61d"
+    },
+    "472479": {
+      "video_id": "47895371",
+      "split": "calibration",
+      "source_times": [
+        102017.641,
+        102087.029,
+        102156.335
+      ],
+      "source_manifest_sha256": "65549f38d071f72fe7efef105dd2c15f2ea37931fe2ff553e395e5bd7f117c3d"
+    },
+    "469272": {
+      "video_id": "47332885",
+      "split": "calibration",
+      "source_times": [
+        7495.961,
+        7512.471,
+        7529.064
+      ],
+      "source_manifest_sha256": "17417a517679b012f8a5975dd986c1af52376f982ad77c97c0135efe10c0eb0f"
+    },
+    "460414": {
+      "video_id": "44358498",
+      "split": "calibration",
+      "source_times": [
+        50480.991,
+        50507.297,
+        50533.603
+      ],
+      "source_manifest_sha256": "e8da901181e002b06635928f8ac429a1772bb093cc17ecee4a0a2f5eedcd12ff"
+    },
+    "467182": {
+      "video_id": "47333431",
+      "split": "calibration",
+      "source_times": [
+        52258.111,
+        52274.204,
+        52290.314
+      ],
+      "source_manifest_sha256": "a236d1dea9b34e84ebded275c71a41cf435db0fcbbbaead362c1d4bdfbbc7a66"
+    },
+    "435361": {
+      "video_id": "42899698",
+      "split": "calibration",
+      "source_times": [
+        793210.26,
+        793223.954,
+        793237.549
+      ],
+      "source_manifest_sha256": "9720fea1409182c358f53138b8db921df2ec0f96cb1268adc014b578fd51dc80"
+    },
+    "422851": {
+      "video_id": "42897501",
+      "split": "calibration",
+      "source_times": [
+        270024.08,
+        270044.188,
+        270064.38
+      ],
+      "source_manifest_sha256": "67f707240b124b3039551c3553358b458605a500117178ab06d9fc8d5593bc96"
+    },
+    "422015": {
+      "video_id": "42446016",
+      "split": "calibration",
+      "source_times": [
+        348021.578,
+        348089.567,
+        348157.572
+      ],
+      "source_manifest_sha256": "606e107bc9f22fca17354d8048e93b51afe2dca4553d1c9f694383d434f35127"
+    },
+    "484543": {
+      "video_id": "48458647",
+      "split": "calibration",
+      "source_times": [
+        7020.505,
+        7033.316,
+        7046.211
+      ],
+      "source_manifest_sha256": "de05956958a29ba46ee46f695c6ed793972f55a2f0d61c716f60271d52707582"
+    },
+    "484534": {
+      "video_id": "48458660",
+      "split": "calibration",
+      "source_times": [
+        8249.853,
+        8258.65,
+        8267.463
+      ],
+      "source_manifest_sha256": "1f8cd29833e75e3b26c981944c1895a5f863482bc58ae6d49b849e1b0a9d2dfc"
+    },
+    "468132": {
+      "video_id": "47334379",
+      "split": "calibration",
+      "source_times": [
+        64569.392,
+        64627.585,
+        64685.694
+      ],
+      "source_manifest_sha256": "88747fc6392c9fa4ddd65bc217c4f2b2cab28e418c849a33c5419a61295d38fc"
+    },
+    "483621": {
+      "video_id": "48018559",
+      "split": "calibration",
+      "source_times": [
+        3350.146,
+        3362.441,
+        3374.853
+      ],
+      "source_manifest_sha256": "4623744f6d34c220abe97fa58141e47a9f19931d102483c820b1232d5e7fd623"
+    },
+    "471210": {
+      "video_id": "47430468",
+      "split": "calibration",
+      "source_times": [
+        311468.941,
+        311489.949,
+        311510.941
+      ],
+      "source_manifest_sha256": "79268e19599106833a10d827264d1d2de946f27a2c8f2caed50d67b992215acc"
+    },
+    "467311": {
+      "video_id": "47333916",
+      "split": "calibration",
+      "source_times": [
+        82385.667,
+        82411.456,
+        82437.163
+      ],
+      "source_manifest_sha256": "ea9580a7b7f384848c1cbdd311759d8bd7c5336069fde2311e3617bf2ca9a5aa"
+    },
+    "470541": {
+      "video_id": "47429998",
+      "split": "calibration",
+      "source_times": [
+        17251.159,
+        17262.954,
+        17274.649
+      ],
+      "source_manifest_sha256": "64e4a1352fa381b024a9b89a64e7088192d4cb9f518d2e437a83f3a956eb8206"
+    },
+    "471434": {
+      "video_id": "47429904",
+      "split": "calibration",
+      "source_times": [
+        135198.752,
+        135213.446,
+        135228.056
+      ],
+      "source_manifest_sha256": "05c4c1e712650ac45e954d865ca00f7d4c04a9eba1d96d5d5e350ca8bf4378b1"
+    },
+    "470652": {
+      "video_id": "47115469",
+      "split": "calibration",
+      "source_times": [
+        14021.889,
+        14037.682,
+        14053.493
+      ],
+      "source_manifest_sha256": "3f749723b738ffd7b4270f6524173188707e91b913ea4b69430bc92f2b5d40b6"
+    },
+    "422785": {
+      "video_id": "42897561",
+      "split": "calibration",
+      "source_times": [
+        278923.403,
+        278938.013,
+        278952.707
+      ],
+      "source_manifest_sha256": "8105b3697dbf8b1f835917db360beb1e70360b86cee18c2d629d3122b4b4af34"
+    },
+    "421378": {
+      "video_id": "42445028",
+      "split": "calibration",
+      "source_times": [
+        49615.794,
+        49635.503,
+        49655.095
+      ],
+      "source_manifest_sha256": "99209c1e567cfcef0086458030200e47e846a5bc1e0a27248f91c83420f9b431"
+    },
+    "469266": {
+      "video_id": "47332893",
+      "split": "calibration",
+      "source_times": [
+        9216.194,
+        9258.893,
+        9301.593
+      ],
+      "source_manifest_sha256": "8b6e60a8b74efebbe916e1c56d2b03945afcf6deb1d0e10862c15a4adf9a4366"
+    },
+    "467293": {
+      "video_id": "45261615",
+      "split": "calibration",
+      "source_times": [
+        55011.091,
+        55029.783,
+        55048.493
+      ],
+      "source_manifest_sha256": "7d46e43dbb5ac0f40f8e2677a15097ef28a66146b33d489865e60776964574b2"
+    },
+    "468286": {
+      "video_id": "47331319",
+      "split": "calibration",
+      "source_times": [
+        179050.141,
+        179066.834,
+        179083.427
+      ],
+      "source_manifest_sha256": "9c89f89b3d818bf34349cb7e4f38656a2c6d4c1e3c01dfe89218af819222bb98"
+    },
+    "471940": {
+      "video_id": "47204573",
+      "split": "calibration",
+      "source_times": [
+        4983.213,
+        5021.614,
+        5060.014
+      ],
+      "source_manifest_sha256": "582696c20b9bc494ccf92307832599f28665eb0e636b8ba1542dc956dec39001"
+    },
+    "470508": {
+      "video_id": "47430038",
+      "split": "calibration",
+      "source_times": [
+        20541.082,
+        20552.094,
+        20563.09
+      ],
+      "source_manifest_sha256": "0d8bb98b05650ed8bacbf2d3a6233098294c72b2f4db45e002218e0b0c96f77c"
+    },
+    "423448": {
+      "video_id": "42897647",
+      "split": "calibration",
+      "source_times": [
+        478152.582,
+        478186.185,
+        478219.888
+      ],
+      "source_manifest_sha256": "ded45771aff406bbde1c2174cb9e64019f61509be5ca602cb0d5e2a5005d0a7b"
+    },
+    "483314": {
+      "video_id": "48018345",
+      "split": "calibration",
+      "source_times": [
+        388674.637,
+        388688.948,
+        388703.242
+      ],
+      "source_manifest_sha256": "5a62e05846faada6f70699d5b50ebf9c8e1c4b2f74bff130139095fe37e7a8f2"
+    },
+    "470659": {
+      "video_id": "47115525",
+      "split": "calibration",
+      "source_times": [
+        14490.192,
+        14504.186,
+        14518.197
+      ],
+      "source_manifest_sha256": "b7f983728858134b78d2a9e05520887c6f0f26c4ed838ca681814e5350dffebc"
+    },
+    "423477": {
+      "video_id": "42897599",
+      "split": "calibration",
+      "source_times": [
+        476362.204,
+        476452.301,
+        476542.297
+      ],
+      "source_manifest_sha256": "60824ca816feef796537bac179fded1113f4ed12d560035ed5f9709f7fd517bd"
+    },
+    "483957": {
+      "video_id": "48018966",
+      "split": "calibration",
+      "source_times": [
+        556765.153,
+        556774.25,
+        556783.362
+      ],
+      "source_manifest_sha256": "cc8152a00f41512a97c349ff6b0d595ab0d463eb9e4d3598e46030ca3719af01"
+    },
+    "470512": {
+      "video_id": "47430033",
+      "split": "calibration",
+      "source_times": [
+        19415.686,
+        19426.582,
+        19437.477
+      ],
+      "source_manifest_sha256": "01fe6809875596e03b34990d7e8cd31b6deba04430bc884492c67694637552ad"
+    },
+    "483966": {
+      "video_id": "48018956",
+      "split": "evaluation",
+      "source_times": [
+        555997.421,
+        556009.616,
+        556021.828
+      ],
+      "source_manifest_sha256": "2ec5344b9c32216f3df9d789a07a7a7b5f4d8dc671741852819ce8f68c3f82a8"
+    },
+    "382851": {
+      "video_id": "41254432",
+      "split": "evaluation",
+      "source_times": [
+        96446.405,
+        96491.504,
+        96536.602
+      ],
+      "source_manifest_sha256": "6b9b5843b60008cd0b5e45f2d168430d89488d8e176ef732cb896ed5aca774df"
+    },
+    "422014": {
+      "video_id": "42446163",
+      "split": "evaluation",
+      "source_times": [
+        79580.618,
+        79601.826,
+        79622.918
+      ],
+      "source_manifest_sha256": "0aae337354c3c771c9e48919a2fe319c9affa5edb8de568edad013e50eea32b1"
+    },
+    "469013": {
+      "video_id": "45663113",
+      "split": "evaluation",
+      "source_times": [
+        55312.86,
+        55325.271,
+        55337.566
+      ],
+      "source_manifest_sha256": "a4fc5da38e59cc0843ed0d422b53f9e04f23a6a16e0881e9a08651dd10061379"
+    },
+    "471425": {
+      "video_id": "47429922",
+      "split": "evaluation",
+      "source_times": [
+        136627.855,
+        136645.347,
+        136662.74
+      ],
+      "source_manifest_sha256": "01660018d1b461fcce4965c11fe8bbc8d5343632bc07a0f4348e9225d0917591"
+    },
+    "472483": {
+      "video_id": "47895364",
+      "split": "evaluation",
+      "source_times": [
+        100203.632,
+        100254.245,
+        100304.741
+      ],
+      "source_manifest_sha256": "beec689ce8d588f30912386d4abcbdc162d053158726867418227cb9544affce"
+    },
+    "466849": {
+      "video_id": "47331651",
+      "split": "evaluation",
+      "source_times": [
+        22876.824,
+        22916.725,
+        22956.625
+      ],
+      "source_manifest_sha256": "6ed82a0b3bf430374e335dc855b07fc98049e20f877ac7b4818c0f7f3c52a898"
+    },
+    "468301": {
+      "video_id": "47331311",
+      "split": "evaluation",
+      "source_times": [
+        177581.073,
+        177600.066,
+        177618.975
+      ],
+      "source_manifest_sha256": "1c7fef1b695345168b2f50899f47945c947999c1a13d46fd97ae57fad219d743"
+    },
+    "435377": {
+      "video_id": "42899679",
+      "split": "evaluation",
+      "source_times": [
+        790379.712,
+        790412.216,
+        790444.619
+      ],
+      "source_manifest_sha256": "06630212b8a1ecec88e6fca9ea30cb97e26b53d4086af91d3578e84ddc0ae106"
+    },
+    "467301": {
+      "video_id": "47333934",
+      "split": "evaluation",
+      "source_times": [
+        85574.165,
+        85610.766,
+        85647.368
+      ],
+      "source_manifest_sha256": "8d74d833b8bd4ba32c34768d4922cccca819523a515e67be97f3308a98778315"
+    },
+    "482085": {
+      "video_id": "47895534",
+      "split": "evaluation",
+      "source_times": [
+        455568.645,
+        455582.739,
+        455596.833
+      ],
+      "source_manifest_sha256": "48946998b15bfb77edb6dbf38840863afdff4abe82a571902d39312b0198f55c"
+    },
+    "460419": {
+      "video_id": "44358442",
+      "split": "evaluation",
+      "source_times": [
+        42901.196,
+        42916.29,
+        42931.3
+      ],
+      "source_manifest_sha256": "7f5c6611b17c8606c666a9cb06c9c6969fd1692dc8fb117114dbeaddfe2b965f"
+    },
+    "469319": {
+      "video_id": "47331336",
+      "split": "evaluation",
+      "source_times": [
+        183444.532,
+        183451.529,
+        183458.427
+      ],
+      "source_manifest_sha256": "807105faf0cc4adf51c5b16eb0987e6fad3263b3c6940da4226ae25bf79779a1"
+    },
+    "483312": {
+      "video_id": "48018375",
+      "split": "evaluation",
+      "source_times": [
+        390071.439,
+        390102.327,
+        390133.131
+      ],
+      "source_manifest_sha256": "469f117c99f93919505aa13433fc8795cef86c6c05f2da0c50fd341b33ebbfed"
+    },
+    "466192": {
+      "video_id": "45260898",
+      "split": "evaluation",
+      "source_times": [
+        771.289,
+        780.585,
+        789.982
+      ],
+      "source_manifest_sha256": "9491e5fa59835fd72be8d91a32cb445b023a824173c62197a0b6793ac494bacb"
+    },
+    "469259": {
+      "video_id": "47332901",
+      "split": "evaluation",
+      "source_times": [
+        11029.395,
+        11047.188,
+        11064.897
+      ],
+      "source_manifest_sha256": "e9f1de5936c5f5c6ba7c6dabca2e4b2f5a227effcd1f4096e48aef83ae896e9e"
+    },
+    "471948": {
+      "video_id": "47204559",
+      "split": "evaluation",
+      "source_times": [
+        3995.651,
+        4006.347,
+        4017.042
+      ],
+      "source_manifest_sha256": "5fe86052db89647b6707546cb750551b5385307dffb637d42202b58c12a56a1d"
+    },
+    "470537": {
+      "video_id": "47430003",
+      "split": "evaluation",
+      "source_times": [
+        17591.363,
+        17596.561,
+        17601.659
+      ],
+      "source_manifest_sha256": "c98c03b296ff84e49e9b47def9d2855142740b953dd136be957fb26f1b32d4b5"
+    },
+    "470507": {
+      "video_id": "47430047",
+      "split": "evaluation",
+      "source_times": [
+        21098.636,
+        21108.832,
+        21118.927
+      ],
+      "source_manifest_sha256": "c5ffebba4d33f52e70f20682b8295a30d39c2b12d545c26143a39cf8e670042b"
+    },
+    "422391": {
+      "video_id": "42446517",
+      "split": "evaluation",
+      "source_times": [
+        197429.477,
+        197446.27,
+        197462.98
+      ],
+      "source_manifest_sha256": "e9de891946363a0e68b89854f790f48ebd707fa557e24776563be362c00c3808"
+    },
+    "466628": {
+      "video_id": "45261121",
+      "split": "evaluation",
+      "source_times": [
+        3427.454,
+        3446.163,
+        3464.756
+      ],
+      "source_manifest_sha256": "cfc3bc59636d6b62b617daf50688db0b1481bb460a05d34a0c02fb90193c001d"
+    },
+    "482328": {
+      "video_id": "47895732",
+      "split": "evaluation",
+      "source_times": [
+        384537.829,
+        384556.921,
+        384576.03
+      ],
+      "source_manifest_sha256": "7248872926206ef144e2b94bc738a184f633869b8b174d92c91d7bf3a87c2448"
+    },
+    "471428": {
+      "video_id": "47429912",
+      "split": "evaluation",
+      "source_times": [
+        136032.582,
+        136046.094,
+        136059.588
+      ],
+      "source_manifest_sha256": "deba382c579cabbb443d8b7cf05ffc808c3c8c7469efe263593660af285a9fe2"
+    },
+    "468712": {
+      "video_id": "45662970",
+      "split": "evaluation",
+      "source_times": [
+        26121.329,
+        26142.038,
+        26162.73
+      ],
+      "source_manifest_sha256": "3ce20f38073d03154029ced7a49284c325951fe48ce2a22f149b0212c004ba35"
+    },
+    "469255": {
+      "video_id": "47332908",
+      "split": "evaluation",
+      "source_times": [
+        12135.734,
+        12154.426,
+        12173.135
+      ],
+      "source_manifest_sha256": "67eafead11933c3e7ba83cf44010a33128a57615540ab1f37f1574227bb5f496"
+    },
+    "466803": {
+      "video_id": "45261133",
+      "split": "evaluation",
+      "source_times": [
+        4035.97,
+        4079.068,
+        4122.167
+      ],
+      "source_manifest_sha256": "2bcbdc2c87dd84e2ae7085fe2422e20db611a0c95a3a546dac88e60c48870566"
+    },
+    "434659": {
+      "video_id": "42898849",
+      "split": "evaluation",
+      "source_times": [
+        196474.824,
+        196518.123,
+        196561.323
+      ],
+      "source_manifest_sha256": "edf1e8ddf7f3dffe87088991efc181de02bc20847022e4ce272f51a051762404"
+    },
+    "482321": {
+      "video_id": "47895743",
+      "split": "evaluation",
+      "source_times": [
+        385150.552,
+        385159.348,
+        385168.045
+      ],
+      "source_manifest_sha256": "a3b65d8e90912194490afff2468ab58ed324732e66774edf04b313a5fd4cb47a"
+    },
+    "468646": {
+      "video_id": "45662921",
+      "split": "evaluation",
+      "source_times": [
+        21775.716,
+        21810.018,
+        21844.221
+      ],
+      "source_manifest_sha256": "73f2931c10da4a3cfcf10740d14b77dd6af0b369c650072d27ef7f1204e9fe53"
+    },
+    "482324": {
+      "video_id": "47895738",
+      "split": "evaluation",
+      "source_times": [
+        384967.15,
+        384979.345,
+        384991.54
+      ],
+      "source_manifest_sha256": "924927bbc850198c51526d1214d6dece21821a501dbf8365f113cf7738920913"
+    },
+    "381868": {
+      "video_id": "41159538",
+      "split": "evaluation",
+      "source_times": [
+        39689.828,
+        39720.032,
+        39750.236
+      ],
+      "source_manifest_sha256": "1920a95b125274e101822df51465b2cebabfaf211f2c43e4809942d1ffdd9e66"
+    },
+    "469021": {
+      "video_id": "45663149",
+      "split": "evaluation",
+      "source_times": [
+        63308.607,
+        63326.4,
+        63344.21
+      ],
+      "source_manifest_sha256": "0af74910163f5b5a83125982b6d37ccc341ad9f10670c2e6868b68f53fad81a2"
+    },
+    "467176": {
+      "video_id": "47333440",
+      "split": "evaluation",
+      "source_times": [
+        53804.726,
+        53820.419,
+        53836.029
+      ],
+      "source_manifest_sha256": "167a228c81711eea2efd6f8e46498edec4e96ca642259c2c3d7cee674fb6ea6d"
+    },
+    "482083": {
+      "video_id": "47895552",
+      "split": "evaluation",
+      "source_times": [
+        457695.95,
+        457710.744,
+        457725.555
+      ],
+      "source_manifest_sha256": "18e234e320d69c8186751b2cfd300255d6464668f27a1027e34e204713bddc01"
+    },
+    "470831": {
+      "video_id": "47331963",
+      "split": "evaluation",
+      "source_times": [
+        167653.142,
+        167718.249,
+        167783.439
+      ],
+      "source_manifest_sha256": "0fac645128ef0f543b56df8492808428c888ff0c2b1236e9ad2dfaad527ccbdc"
+    },
+    "422829": {
+      "video_id": "42897521",
+      "split": "evaluation",
+      "source_times": [
+        273966.692,
+        273984.301,
+        274001.994
+      ],
+      "source_manifest_sha256": "cdd7b70ddc0638a9c3f5d52bed360de6558c36c403e5709f3ed4c2ee61f739a6"
+    },
+    "435371": {
+      "video_id": "42899688",
+      "split": "evaluation",
+      "source_times": [
+        789323.403,
+        789339.713,
+        789356.006
+      ],
+      "source_manifest_sha256": "4edad72cbf7ecb4af58299aa79ef8927707f4bfe87db87003e725a7e0def36b3"
+    },
+    "470806": {
+      "video_id": "47332000",
+      "split": "evaluation",
+      "source_times": [
+        172013.435,
+        172031.727,
+        172050.136
+      ],
+      "source_manifest_sha256": "9f9ac5750c458ac3ac0fd6868ad73e92591f003fe78951b0f5a992b923bea5dd"
+    },
+    "483620": {
+      "video_id": "48018566",
+      "split": "evaluation",
+      "source_times": [
+        3864.636,
+        3875.331,
+        3886.044
+      ],
+      "source_manifest_sha256": "686697db1cf43a216f6ecc30aa02a677a5cefe6c3f1bb94c3488605825b21c21"
+    },
+    "460409": {
+      "video_id": "44358532",
+      "split": "evaluation",
+      "source_times": [
+        53605.173,
+        53633.378,
+        53661.467
+      ],
+      "source_manifest_sha256": "9a76d22a159708f403bd68105cc7d53551e108a1f12c2560006e10b033d9fc68"
+    },
+    "482299": {
+      "video_id": "47895771",
+      "split": "evaluation",
+      "source_times": [
+        386498.965,
+        386517.374,
+        386535.667
+      ],
+      "source_manifest_sha256": "2020c09cff01ff0167d7eb9b76aa00b6786f6ed5fa5308f678e58afe1f7291d5"
+    },
+    "469017": {
+      "video_id": "45663099",
+      "split": "evaluation",
+      "source_times": [
+        54888.947,
+        54913.154,
+        54937.244
+      ],
+      "source_manifest_sha256": "628183278f1e90a6bfc4bfad867844b5f0c4d71df995b4b9f4c316cbeaff95ec"
+    },
+    "381893": {
+      "video_id": "41159503",
+      "split": "evaluation",
+      "source_times": [
+        34967.183,
+        35015.979,
+        35064.776
+      ],
+      "source_manifest_sha256": "fce317bc8f477bdf550c5427e9fa0a2f11c948bd98da782c244f679499971919"
+    },
+    "466801": {
+      "video_id": "45261143",
+      "split": "evaluation",
+      "source_times": [
+        4592.901,
+        4612.71,
+        4632.501
+      ],
+      "source_manifest_sha256": "2ccaa050d6582cab5e7ecc6f21fd8ee53b9fd74e415746d23ad8e13196c470fb"
+    },
+    "382854": {
+      "video_id": "41254400",
+      "split": "evaluation",
+      "source_times": [
+        95678.291,
+        95694.485,
+        95710.695
+      ],
+      "source_manifest_sha256": "08e820c3a472bc6898634d5dedf422c590d6bdca2a02342afe25dde9533ce788"
+    },
+    "382319": {
+      "video_id": "41125756",
+      "split": "evaluation",
+      "source_times": [
+        5298.102,
+        5314.812,
+        5331.605
+      ],
+      "source_manifest_sha256": "72549fbcc62f106332aa50321f7500d36736e933993d1e5660e3cbb476309098"
+    },
+    "466193": {
+      "video_id": "45260854",
+      "split": "evaluation",
+      "source_times": [
+        569.987,
+        589.279,
+        608.588
+      ],
+      "source_manifest_sha256": "7548df1e515db13019db51384c3eb4b658a44957576a19f355fc76f527b80156"
+    },
+    "466183": {
+      "video_id": "45260920",
+      "split": "evaluation",
+      "source_times": [
+        2484.129,
+        2509.219,
+        2534.325
+      ],
+      "source_manifest_sha256": "4535793ab57c98ebfb39955f537edb35fd8a48edccb078e51d157763b41aaeeb"
+    },
+    "468141": {
+      "video_id": "47334360",
+      "split": "evaluation",
+      "source_times": [
+        61990.318,
+        62053.126,
+        62116.117
+      ],
+      "source_manifest_sha256": "e63148313ec27adb6db7aaff9bdbc8abfc1f23e38f35fe3e8bcc85a6ed458d02"
+    },
+    "382857": {
+      "video_id": "41254246",
+      "split": "evaluation",
+      "source_times": [
+        101402.108,
+        101429.297,
+        101456.502
+      ],
+      "source_manifest_sha256": "5ffa60b0affbfcd4751b093056cc1e511840928f03c424d8c2401c58d8c75189"
+    },
+    "469781": {
+      "video_id": "47334115",
+      "split": "evaluation",
+      "source_times": [
+        94136.547,
+        94160.954,
+        94185.244
+      ],
+      "source_manifest_sha256": "2b42ab4d136bfd56008eae50054e7316ebae373adde7183c865f67b806fc9f94"
+    },
+    "381872": {
+      "video_id": "41159566",
+      "split": "evaluation",
+      "source_times": [
+        35243.025,
+        35311.315,
+        35379.621
+      ],
+      "source_manifest_sha256": "a6396fb62c0acfed6ef65d2f31e45a8e34378e5b76bf152afdb4b1947e50495e"
+    },
+    "435340": {
+      "video_id": "42899720",
+      "split": "evaluation",
+      "source_times": [
+        797624.486,
+        797639.879,
+        797655.29
+      ],
+      "source_manifest_sha256": "49d1502fcf24c12df2e0d7b9071d6d326516508944769a86347dda1b4bcd8fce"
+    },
+    "381649": {
+      "video_id": "41069042",
+      "split": "evaluation",
+      "source_times": [
+        3063.531,
+        3092.535,
+        3121.423
+      ],
+      "source_manifest_sha256": "e19a1ee2bc660be06819e6fd5fee21318501c8e572ca5c53a9fab865048e80d5"
+    },
+    "483311": {
+      "video_id": "48018382",
+      "split": "evaluation",
+      "source_times": [
+        390473.034,
+        390486.246,
+        390499.54
+      ],
+      "source_manifest_sha256": "0f6a9c3ed0b48ff17f53b37ea66f436169dbc4067906dbfcb7b4b1e59dcbff1d"
+    },
+    "422803": {
+      "video_id": "42897552",
+      "split": "evaluation",
+      "source_times": [
+        277365.395,
+        277370.893,
+        277376.307
+      ],
+      "source_manifest_sha256": "f3208bd67d1b32c2735b9f0a91c6eb41423b8140ba42e78394fda0a05c8fc4b0"
+    },
+    "422022": {
+      "video_id": "42445966",
+      "split": "evaluation",
+      "source_times": [
+        347074.136,
+        347125.032,
+        347175.927
+      ],
+      "source_manifest_sha256": "415ea4fdc413291274bbd39bf892e7369f12fba0d662ab9c389c53ff5872cc72"
+    },
+    "468267": {
+      "video_id": "47331262",
+      "split": "evaluation",
+      "source_times": [
+        89927.202,
+        89946.194,
+        89965.203
+      ],
+      "source_manifest_sha256": "11df9b1f46e9f04c72383bf306e85281150d4702194bcf0633bff84ae2d45a33"
+    },
+    "381875": {
+      "video_id": "41159529",
+      "split": "evaluation",
+      "source_times": [
+        39103.914,
+        39122.007,
+        39140.016
+      ],
+      "source_manifest_sha256": "3da486d0612a1a6890e1e4f85609a2e8f66d5e3739d62f8a0954d3a06df8c6b1"
+    },
+    "435365": {
+      "video_id": "42899691",
+      "split": "evaluation",
+      "source_times": [
+        792278.485,
+        792303.675,
+        792328.781
+      ],
+      "source_manifest_sha256": "3f9fa9dd26a576219e25ffa9436f6ac0c8f90b73b212bf0a7c9ee98b824062d9"
+    },
+    "422012": {
+      "video_id": "42446056",
+      "split": "evaluation",
+      "source_times": [
+        349165.679,
+        349277.083,
+        349388.47
+      ],
+      "source_manifest_sha256": "d53ed7e7433820aa2c4ed64401ebb8817cbd83c0939ee6ae2ea6506a35edf41d"
+    },
+    "466802": {
+      "video_id": "45261179",
+      "split": "evaluation",
+      "source_times": [
+        2878.732,
+        2889.427,
+        2900.04
+      ],
+      "source_manifest_sha256": "887bb077c7ec14f8e2b4930058d22183a74e0f7d208147f5c8c780cf5d4f81f3"
+    },
+    "469786": {
+      "video_id": "47334091",
+      "split": "evaluation",
+      "source_times": [
+        92102.226,
+        92157.537,
+        92213.031
+      ],
+      "source_manifest_sha256": "901dbe4b220b72f90dff902d08c13e852e1d03191969974f23d73cdb79431ed4"
+    },
+    "381644": {
+      "video_id": "41069048",
+      "split": "evaluation",
+      "source_times": [
+        5009.015,
+        5018.911,
+        5028.707
+      ],
+      "source_manifest_sha256": "9b9bf6aa0fe618d838532b0210865c7b5ef7110515e672e8b97e5b6e06d3b5a0"
+    },
+    "422034": {
+      "video_id": "42446100",
+      "split": "evaluation",
+      "source_times": [
+        77933.986,
+        77973.987,
+        78013.988
+      ],
+      "source_manifest_sha256": "c293560c2991c221eba4e14949442dcdebb99f754e0258145118ade23e0a29ef"
+    },
+    "426167": {
+      "video_id": "42898486",
+      "split": "evaluation",
+      "source_times": [
+        749334.58,
+        749375.38,
+        749416.08
+      ],
+      "source_manifest_sha256": "b31da3c09a18a451f62ae62cc93e148fb94aa00261db1c7910e77e3840cc8520"
+    },
+    "470102": {
+      "video_id": "47334234",
+      "split": "evaluation",
+      "source_times": [
+        109681.174,
+        109772.671,
+        109864.183
+      ],
+      "source_manifest_sha256": "95ee5586048e2305118788e3b54775e3645d443c91e805797b65485951b00c64"
+    },
+    "470550": {
+      "video_id": "47429971",
+      "split": "evaluation",
+      "source_times": [
+        16295.865,
+        16319.972,
+        16344.062
+      ],
+      "source_manifest_sha256": "5ee76c93ea9d94a754ded36e5c5ab73e9eb816cc24c952e84d90ef29479ce960"
+    },
+    "484545": {
+      "video_id": "48458732",
+      "split": "evaluation",
+      "source_times": [
+        139109.584,
+        139129.393,
+        139149.285
+      ],
+      "source_manifest_sha256": "8fe21c14167f8c358043b508549086e29769f40d2b0f9d061564db0c0363e42f"
+    },
+    "466189": {
+      "video_id": "45260903",
+      "split": "evaluation",
+      "source_times": [
+        1535.99,
+        1561.397,
+        1586.787
+      ],
+      "source_manifest_sha256": "256a46c30fa9826a5ab4bcd6206843953f588ceed2ea3af11800d13ca31ec1e5"
+    },
+    "426147": {
+      "video_id": "42898570",
+      "split": "evaluation",
+      "source_times": [
+        752842.786,
+        752880.671,
+        752918.572
+      ],
+      "source_manifest_sha256": "36d4ff66832f601ee716f35c61e9515acc0766429853ef9e208ff9ff365d5387"
+    },
+    "467305": {
+      "video_id": "47333927",
+      "split": "evaluation",
+      "source_times": [
+        84004.412,
+        84025.704,
+        84046.912
+      ],
+      "source_manifest_sha256": "a06f70bf3cfacbd70c817150d714fdad752cc3c095589352b3a3dcb55313e05b"
+    },
+    "422018": {
+      "video_id": "42446137",
+      "split": "evaluation",
+      "source_times": [
+        79062.418,
+        79081.611,
+        79100.72
+      ],
+      "source_manifest_sha256": "16f9f174cb21a6a143161f391699976128dab8e880a9496c2930be6607fc2a1e"
+    },
+    "435374": {
+      "video_id": "42899611",
+      "split": "evaluation",
+      "source_times": [
+        228362.515,
+        228381.624,
+        228400.816
+      ],
+      "source_manifest_sha256": "7106c45c390e6bb3412dec0f5e4c53d33b4c0d1de555f32fd792f40341e7ebd2"
+    },
+    "460410": {
+      "video_id": "44358582",
+      "split": "evaluation",
+      "source_times": [
+        55782.824,
+        55803.933,
+        55825.024
+      ],
+      "source_manifest_sha256": "e4a0fee408c50a16adaf6e10f22079495cdf99437641b784eac2ed634277fc6c"
+    },
+    "422024": {
+      "video_id": "42445984",
+      "split": "evaluation",
+      "source_times": [
+        75165.129,
+        75194.334,
+        75223.438
+      ],
+      "source_manifest_sha256": "72a76416a6182082eb875a673f11194d8168e6c74cd135ff243f3ad2b6521105"
+    },
+    "470352": {
+      "video_id": "47331068",
+      "split": "evaluation",
+      "source_times": [
+        131080.664,
+        131103.954,
+        131127.262
+      ],
+      "source_manifest_sha256": "b7b45ddf10d8d99a3cf3e0af9bba687702656644845b867b35772085b6068e16"
+    },
+    "471198": {
+      "video_id": "47430475",
+      "split": "evaluation",
+      "source_times": [
+        310616.87,
+        310637.562,
+        310658.17
+      ],
+      "source_manifest_sha256": "238d0c101c21cfabfbf63563396870c9a85a60803ad218c5899dc0dc8aca503f"
+    },
+    "483971": {
+      "video_id": "48458456",
+      "split": "evaluation",
+      "source_times": [
+        110454.349,
+        110462.046,
+        110469.743
+      ],
+      "source_manifest_sha256": "07eb72f2e2123e301367827c69b546a561db2ebf2d100fbc0327a6bc250e97ae"
+    },
+    "470661": {
+      "video_id": "47115452",
+      "split": "evaluation",
+      "source_times": [
+        13071.878,
+        13094.869,
+        13117.776
+      ],
+      "source_manifest_sha256": "1fc24b2992382a2459dbf565e160d5a118cdc0522e60b28e6f987aadb24d7975"
+    },
+    "422813": {
+      "video_id": "42897545",
+      "split": "evaluation",
+      "source_times": [
+        276447.859,
+        276458.172,
+        276468.667
+      ],
+      "source_manifest_sha256": "0ecb180f6215b5185315440734c77358b9c4a047242827f2a7fcd1f1a2303749"
+    },
+    "466858": {
+      "video_id": "47331644",
+      "split": "evaluation",
+      "source_times": [
+        22160.41,
+        22239.811,
+        22319.212
+      ],
+      "source_manifest_sha256": "03078addf05796b78086d141329d90eee92ab6ba865d2ee17c7cb78e0fd366cd"
+    },
+    "471942": {
+      "video_id": "47204605",
+      "split": "evaluation",
+      "source_times": [
+        2411.596,
+        2423.991,
+        2436.403
+      ],
+      "source_manifest_sha256": "788f2f9604605ddf2dcfb3a082a9a307ecb4ff27648f1d28fd3fbb1165f0e236"
+    },
+    "470362": {
+      "video_id": "47331061",
+      "split": "evaluation",
+      "source_times": [
+        129548.053,
+        129589.953,
+        129631.853
+      ],
+      "source_manifest_sha256": "759e81adc634726bc317a631e421443f89500d5a264ec7574d31945837b2d9c2"
+    },
+    "469249": {
+      "video_id": "47332915",
+      "split": "evaluation",
+      "source_times": [
+        13487.765,
+        13518.869,
+        13549.973
+      ],
+      "source_manifest_sha256": "6f639a8ff8e28268091534993e4ed04838b1c2d175cd1df8893464a63144114d"
+    },
+    "382321": {
+      "video_id": "41125696",
+      "split": "evaluation",
+      "source_times": [
+        3600.15,
+        3636.452,
+        3672.837
+      ],
+      "source_manifest_sha256": "85a5d66b6dcd1423b925abbd43ca96679b7d0345941deb79f8dfe6c437f5b366"
+    },
+    "468711": {
+      "video_id": "45662981",
+      "split": "evaluation",
+      "source_times": [
+        27958.091,
+        27989.595,
+        28021.083
+      ],
+      "source_manifest_sha256": "682b579e68ca32cbeee3301dd14e1586bae046621f36c7f871681377fa76d1cf"
+    },
+    "460417": {
+      "video_id": "44358451",
+      "split": "evaluation",
+      "source_times": [
+        43628.182,
+        43661.685,
+        43695.188
+      ],
+      "source_manifest_sha256": "93ba96693c15b29c583932365e5753e2ee7e0f4c2fcc3a71fba0581531ab7b44"
+    },
+    "466846": {
+      "video_id": "47331661",
+      "split": "evaluation",
+      "source_times": [
+        23615.887,
+        23659.786,
+        23703.785
+      ],
+      "source_manifest_sha256": "fd34d6ef88840a45bc55351b898d8c63629cca0c3c1d9db7a939422c6ec3a283"
+    },
+    "422008": {
+      "video_id": "42446093",
+      "split": "evaluation",
+      "source_times": [
+        350150.358,
+        350232.158,
+        350313.958
+      ],
+      "source_manifest_sha256": "ccbd67011f0bcd6e013989e0e83e46c0e7f214b313bc5690917a5c603eabe572"
+    },
+    "470098": {
+      "video_id": "47334252",
+      "split": "evaluation",
+      "source_times": [
+        112118.794,
+        112175.588,
+        112232.298
+      ],
+      "source_manifest_sha256": "e1eb5411f0867b1cefa853ed1c9625b7bb8dede7be683200b50d51fc8c088feb"
+    }
+  },
+  "input_sha256": "46bc11e4c9cd0652211a0ece88f67c1a859bb9b49bb9107a770f2fc68c7822c4",
+  "registry_sha256": "1997b2aabe5fd273e0103be5352f6e21b0c3c0a49f00ae2f5eb9130a01dcb83a"
+}

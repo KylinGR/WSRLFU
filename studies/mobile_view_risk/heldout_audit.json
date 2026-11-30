@@ -1,0 +1,365 @@
+{
+  "evaluation_alpha": 0.05,
+  "every_change": [
+    {
+      "decisions": {
+        "naive": {
+          "answer": 2,
+          "level": 0,
+          "mask": 4,
+          "outcome": "supported"
+        },
+        "provenance": {
+          "answer": null,
+          "level": 93,
+          "mask": 4,
+          "outcome": "abstain"
+        },
+        "raw_joint": {
+          "answer": null,
+          "level": 96,
+          "mask": 4,
+          "outcome": "abstain"
+        },
+        "truth_only": {
+          "answer": 2,
+          "level": 88,
+          "mask": 4,
+          "outcome": "supported"
+        }
+      },
+      "frames": [
+        {
+          "cited_box_best_source_iou": 0.0,
+          "detector_score": 0.0,
+          "frame_id": "42445966_347074.136",
+          "qualifying_source": "negative"
+        },
+        {
+          "cited_box_best_source_iou": 0.0,
+          "detector_score": 0.0,
+          "frame_id": "42445966_347125.032",
+          "qualifying_source": "positive"
+        },
+        {
+          "cited_box_best_source_iou": 0.5527831691121015,
+          "detector_score": 0.8978234529495239,
+          "frame_id": "42445966_347175.927",
+          "qualifying_source": "positive"
+        }
+      ],
+      "query": "sofa/latest",
+      "video_id": "42445966",
+      "visit_id": "422022"
+    },
+    {
+      "decisions": {
+        "naive": {
+          "answer": 2,
+          "level": 0,
+          "mask": 4,
+          "outcome": "wrong"
+        },
+        "provenance": {
+          "answer": null,
+          "level": 93,
+          "mask": 4,
+          "outcome": "abstain"
+        },
+        "raw_joint": {
+          "answer": null,
+          "level": 96,
+          "mask": 4,
+          "outcome": "abstain"
+        },
+        "truth_only": {
+          "answer": 2,
+          "level": 88,
+          "mask": 4,
+          "outcome": "wrong"
+        }
+      },
+      "frames": [
+        {
+          "cited_box_best_source_iou": 0.0,
+          "detector_score": 0.7631077170372009,
+          "frame_id": "42446137_79062.418",
+          "qualifying_source": "negative"
+        },
+        {
+          "cited_box_best_source_iou": 0.0,
+          "detector_score": 0.05549244210124016,
+          "frame_id": "42446137_79081.611",
+          "qualifying_source": "negative"
+        },
+        {
+          "cited_box_best_source_iou": 0.0,
+          "detector_score": 0.9068030118942261,
+          "frame_id": "42446137_79100.720",
+          "qualifying_source": "negative"
+        }
+      ],
+      "query": "chair/latest",
+      "video_id": "42446137",
+      "visit_id": "422018"
+    }
+  ],
+  "explanation": "All changes in answer or audit status between truth-only and provenance calibration. First retained right-answer/wrong-witness example in registry and then alphabetical query order.",
+  "first_persisting_unsupported": {
+    "decisions": {
+      "naive": {
+        "answer": 0,
+        "level": 0,
+        "mask": 1,
+        "outcome": "true_unsupported"
+      },
+      "provenance": {
+        "answer": 0,
+        "level": 93,
+        "mask": 1,
+        "outcome": "true_unsupported"
+      },
+      "raw_joint": {
+        "answer": 0,
+        "level": 96,
+        "mask": 1,
+        "outcome": "true_unsupported"
+      },
+      "truth_only": {
+        "answer": 0,
+        "level": 88,
+        "mask": 1,
+        "outcome": "true_unsupported"
+      }
+    },
+    "frames": [
+      {
+        "cited_box_best_source_iou": 0.42551699722577574,
+        "detector_score": 0.9770569205284119,
+        "frame_id": "48018956_555997.421",
+        "qualifying_source": "positive"
+      },
+      {
+        "cited_box_best_source_iou": 0.0,
+        "detector_score": 0.0,
+        "frame_id": "48018956_556009.616",
+        "qualifying_source": "negative"
+      },
+      {
+        "cited_box_best_source_iou": 0.0,
+        "detector_score": 0.08244695514440536,
+        "frame_id": "48018956_556021.828",
+        "qualifying_source": "negative"
+      }
+    ],
+    "query": "chair/earliest",
+    "video_id": "48018956",
+    "visit_id": "483966"
+  },
+  "independent_source_geometry": {
+    "calibration": {
+      "counts": {
+        "finite_depth_pixels": 13418496,
+        "nonempty_target_point_rectangles": 114,
+        "official_target_boxes": 195,
+        "point_inside_obb_disagreements": 0,
+        "point_obb_pair_tests": 28753920,
+        "primary_frame_categories_verified": 819,
+        "primary_indeterminate": 14,
+        "primary_negative": 725,
+        "primary_positive": 80,
+        "rgb_depth_frames": 273
+      },
+      "max_error": {
+        "time_skew_seconds": 0.00053754000691697,
+        "world_box_corner_m": 0,
+        "world_depth_xyz_m": 6.217248937900877e-15
+      },
+      "nonzero_detector_fields": {
+        "chair": 143,
+        "sofa": 62,
+        "toilet": 67
+      },
+      "official_commit": "474aaa83d7b1c9080619d8485de2d7c885c01fc5",
+      "source_hashes_checked": {
+        "member_digests": 1001
+      },
+      "split": "calibration",
+      "vision_concatenated_sha256": "0ed2b83aa8b3a75cc7263842c73935b5e2543c93b02294f6d9c11011bd1b2e2b",
+      "visits": 91
+    },
+    "test": {
+      "counts": {
+        "finite_depth_pixels": 13418496,
+        "nonempty_target_point_rectangles": 159,
+        "official_target_boxes": 246,
+        "point_inside_obb_disagreements": 0,
+        "point_obb_pair_tests": 36274176,
+        "primary_frame_categories_verified": 819,
+        "primary_indeterminate": 9,
+        "primary_negative": 714,
+        "primary_positive": 96,
+        "rgb_depth_frames": 273
+      },
+      "max_error": {
+        "time_skew_seconds": 0.0005476200021803379,
+        "world_box_corner_m": 0,
+        "world_depth_xyz_m": 1.0658141036401503e-14
+      },
+      "nonzero_detector_fields": {
+        "chair": 146,
+        "sofa": 73,
+        "toilet": 69
+      },
+      "official_commit": "474aaa83d7b1c9080619d8485de2d7c885c01fc5",
+      "source_hashes_checked": {
+        "member_digests": 1001
+      },
+      "split": "test",
+      "vision_concatenated_sha256": "36d16e345c111d57bc4f92f3cc0c57a9f819a4fb2e28dc5f1fbe289b3618f4b0",
+      "visits": 91
+    }
+  },
+  "primary_priority_purchase_count": {
+    "naive": {
+      "1": 62,
+      "2": 52,
+      "3": 432
+    },
+    "provenance": {
+      "1": 546
+    },
+    "raw_joint": {
+      "1": 546
+    },
+    "truth_only": {
+      "1": 546
+    }
+  },
+  "source": {
+    "calibration": {
+      "eligible_frame_count_per_visit_min_median_max": [
+        247,
+        673,
+        3002
+      ],
+      "per_class": {
+        "chair": {
+          "frame_gold": {
+            "indeterminate": 5,
+            "negative": 225,
+            "positive": 43
+          },
+          "visits_with_any_positive": 32
+        },
+        "sofa": {
+          "frame_gold": {
+            "indeterminate": 5,
+            "negative": 246,
+            "positive": 22
+          },
+          "visits_with_any_positive": 19
+        },
+        "toilet": {
+          "frame_gold": {
+            "indeterminate": 4,
+            "negative": 254,
+            "positive": 15
+          },
+          "visits_with_any_positive": 11
+        }
+      },
+      "registered_time_span_seconds_min_median_max": [
+        14.811000000000604,
+        40.29999999998836,
+        180.09299999999348
+      ],
+      "selected_frames": 273,
+      "sky_direction_counts": {
+        "Down": 22,
+        "Left": 40,
+        "Up": 29
+      },
+      "source_members": 1001,
+      "visits": 91
+    },
+    "test": {
+      "eligible_frame_count_per_visit_min_median_max": [
+        172,
+        691,
+        3715
+      ],
+      "per_class": {
+        "chair": {
+          "frame_gold": {
+            "indeterminate": 2,
+            "negative": 230,
+            "positive": 41
+          },
+          "visits_with_any_positive": 31
+        },
+        "sofa": {
+          "frame_gold": {
+            "indeterminate": 6,
+            "negative": 225,
+            "positive": 42
+          },
+          "visits_with_any_positive": 30
+        },
+        "toilet": {
+          "frame_gold": {
+            "indeterminate": 1,
+            "negative": 259,
+            "positive": 13
+          },
+          "visits_with_any_positive": 12
+        }
+      },
+      "registered_time_span_seconds_min_median_max": [
+        10.295999999998457,
+        41.40099999999802,
+        222.79099999996834
+      ],
+      "selected_frames": 273,
+      "sky_direction_counts": {
+        "Down": 20,
+        "Left": 39,
+        "Up": 32
+      },
+      "source_members": 1001,
+      "visits": 91
+    }
+  },
+  "status_pairs": [
+    [
+      "abstain",
+      "abstain",
+      524
+    ],
+    [
+      "supported",
+      "abstain",
+      1
+    ],
+    [
+      "supported",
+      "supported",
+      14
+    ],
+    [
+      "true_unsupported",
+      "true_unsupported",
+      4
+    ],
+    [
+      "wrong",
+      "abstain",
+      1
+    ],
+    [
+      "wrong",
+      "wrong",
+      2
+    ]
+  ]
+}

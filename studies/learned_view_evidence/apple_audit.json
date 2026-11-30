@@ -1,0 +1,23 @@
+{
+  "counts": {
+    "finite_depth_pixels": 56475648,
+    "nonempty_target_point_rectangles": 535,
+    "official_target_boxes": 958,
+    "point_inside_obb_disagreements": 0,
+    "point_obb_pair_tests": 141262848,
+    "primary_frame_categories_verified": 3447,
+    "primary_indeterminate": 71,
+    "primary_negative": 3031,
+    "primary_positive": 345,
+    "rgb_depth_frames": 1149
+  },
+  "failed": [],
+  "max_error": {
+    "time_skew_seconds": 0.0005494600045494735,
+    "world_box_corner_m": 0,
+    "world_depth_xyz_m": 1.4210854715202004e-14
+  },
+  "registered_visits": 383,
+  "source_members": 4213,
+  "verified": 383
+}

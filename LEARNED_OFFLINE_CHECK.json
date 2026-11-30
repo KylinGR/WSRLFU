@@ -1,0 +1,20 @@
+{
+  "abstain": 1304,
+  "independent_cutoffs": 45,
+  "independent_family_counts": 135,
+  "independent_paid_trajectories": 34470,
+  "indeterminate": 24,
+  "questions": 2298,
+  "supported": 951,
+  "supported_after_two_or_more": 923,
+  "task_family_failure_visits": 22,
+  "test_visits": 383,
+  "verified_files": [
+    "cutoffs.json",
+    "calibration.sha256",
+    "results.json",
+    "traces.jsonl.gz",
+    "stream_audit.json"
+  ],
+  "wrong": 19
+}

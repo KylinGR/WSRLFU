@@ -1,0 +1,1800 @@
+{
+  "priority_queries_needing_two_or_more": 70,
+  "questions": 96,
+  "registered_bank_disagreements": [],
+  "rgb_forwards": 213,
+  "traces": [
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        978,
+        994,
+        988
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E001"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        988,
+        994,
+        978
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E001"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        976,
+        989,
+        980
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E001"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        980,
+        989,
+        976
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E001"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        994,
+        910
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E001"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        994,
+        910
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E001"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        985,
+        986,
+        988
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E002"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        988,
+        986,
+        985
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E002"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        928
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E002"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        987,
+        992,
+        928
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        -1
+      ],
+      "visit": "E002"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        472
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E002"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        970,
+        847
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E002"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        985,
+        885
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E003"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        910
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E003"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        973,
+        854
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E003"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        789
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E003"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        997,
+        992,
+        983
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E003"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        983,
+        992,
+        997
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E003"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        974,
+        972,
+        984
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E004"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        984,
+        972,
+        974
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E004"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        986,
+        969,
+        983
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E004"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        983,
+        969,
+        986
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E004"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        991,
+        995,
+        994
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E004"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        994,
+        995,
+        991
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E004"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        953,
+        839
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E005"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        988,
+        839
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E005"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        952,
+        868
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E005"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        974,
+        868
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E005"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        997,
+        997,
+        997
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E005"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        997,
+        997,
+        997
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E005"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        729
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E006"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        986,
+        940,
+        729
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        -1
+      ],
+      "visit": "E006"
+    },
+    {
+      "answer": 0,
+      "category": "sofa",
+      "grades": [
+        983
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        1
+      ],
+      "visit": "E006"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        973,
+        517
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E006"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        997,
+        934
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E006"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        995,
+        934
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E006"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        992,
+        762
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E007"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        988,
+        762
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E007"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        989,
+        880
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E007"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        983,
+        880
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E007"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        788
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E007"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        984,
+        996,
+        788
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        -1
+      ],
+      "visit": "E007"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        804
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E008"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        400
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E008"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        987,
+        949,
+        903
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        -1
+      ],
+      "visit": "E008"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        903
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E008"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        994,
+        995,
+        994
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E008"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        994,
+        995,
+        994
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E008"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        944,
+        654
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E009"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        905
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E009"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        953,
+        928
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E009"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        951,
+        928
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E009"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        993,
+        958,
+        868
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        -1
+      ],
+      "visit": "E009"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        868
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E009"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        993,
+        514
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E010"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        948,
+        514
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E010"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        989,
+        887
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E010"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        973,
+        887
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1
+      ],
+      "sign": [
+        0,
+        -1
+      ],
+      "visit": "E010"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        952,
+        996,
+        996
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E010"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        996,
+        996,
+        952
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E010"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        993,
+        964,
+        990
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E011"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        990,
+        964,
+        993
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E011"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        991,
+        987,
+        943
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E011"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        943,
+        987,
+        991
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E011"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        904
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E011"
+    },
+    {
+      "answer": 2,
+      "category": "toilet",
+      "grades": [
+        969
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        1
+      ],
+      "visit": "E011"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        961,
+        970,
+        935
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E012"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        935,
+        970,
+        961
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E012"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        972,
+        961,
+        827
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        -1
+      ],
+      "visit": "E012"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        827
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E012"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        991,
+        990,
+        997
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E012"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        997,
+        990,
+        991
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E012"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        914
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E013"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        470
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E013"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        482
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E013"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        466
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E013"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        995,
+        994,
+        997
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E013"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        997,
+        994,
+        995
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E013"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        986,
+        953,
+        990
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E014"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        990,
+        953,
+        986
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E014"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        995,
+        981,
+        992
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E014"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        992,
+        981,
+        995
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E014"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        772
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E014"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        696
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E014"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        790
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E015"
+    },
+    {
+      "answer": null,
+      "category": "chair",
+      "grades": [
+        941,
+        946,
+        790
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        -1
+      ],
+      "visit": "E015"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        226
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E015"
+    },
+    {
+      "answer": null,
+      "category": "sofa",
+      "grades": [
+        788
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E015"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        998,
+        995,
+        999
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E015"
+    },
+    {
+      "answer": 3,
+      "category": "toilet",
+      "grades": [
+        999,
+        995,
+        998
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E015"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        994,
+        993,
+        990
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E016"
+    },
+    {
+      "answer": 3,
+      "category": "chair",
+      "grades": [
+        990,
+        993,
+        994
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E016"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        988,
+        986,
+        988
+      ],
+      "order": "earliest",
+      "path": [
+        0,
+        1,
+        2
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E016"
+    },
+    {
+      "answer": 3,
+      "category": "sofa",
+      "grades": [
+        988,
+        986,
+        988
+      ],
+      "order": "latest",
+      "path": [
+        2,
+        1,
+        0
+      ],
+      "sign": [
+        0,
+        0,
+        0
+      ],
+      "visit": "E016"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        904
+      ],
+      "order": "earliest",
+      "path": [
+        0
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E016"
+    },
+    {
+      "answer": null,
+      "category": "toilet",
+      "grades": [
+        777
+      ],
+      "order": "latest",
+      "path": [
+        2
+      ],
+      "sign": [
+        -1
+      ],
+      "visit": "E016"
+    }
+  ],
+  "visits": 16
+}

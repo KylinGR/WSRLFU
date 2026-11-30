@@ -1,0 +1,549 @@
+{
+  "layouts": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21
+  ],
+  "missions": 32,
+  "identical_dispatches": 32,
+  "serviced": 32,
+  "paid_channel_pairs": 54,
+  "changed": 35,
+  "mismatch_expected": 0,
+  "records": {
+    "0": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 239,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": false,
+            "changed": false
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 239,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": false,
+            "changed": false
+          }
+        ],
+        "service": true
+      }
+    },
+    "1": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 241,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": false,
+            "changed": false
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 241,
+        "paid": [],
+        "service": true
+      }
+    },
+    "2": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 238,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 238,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      }
+    },
+    "4": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 234,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 234,
+        "paid": [],
+        "service": true
+      }
+    },
+    "7": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 239,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": false,
+            "changed": false
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 239,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": false,
+            "changed": false
+          }
+        ],
+        "service": true
+      }
+    },
+    "9": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 236,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 236,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      }
+    },
+    "10": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 240,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 240,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      }
+    },
+    "11": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 240,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 240,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      }
+    },
+    "12": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 235,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 235,
+        "paid": [],
+        "service": true
+      }
+    },
+    "14": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 235,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": false,
+            "changed": false
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 235,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": false,
+            "changed": false
+          }
+        ],
+        "service": true
+      }
+    },
+    "15": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 237,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 237,
+        "paid": [],
+        "service": true
+      }
+    },
+    "16": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 234,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 234,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      }
+    },
+    "18": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 244,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 244,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      }
+    },
+    "19": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 233,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": false,
+            "changed": false
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 233,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": true,
+            "changed": true
+          },
+          {
+            "channel": 1,
+            "expected_flip": false,
+            "changed": false
+          }
+        ],
+        "service": true
+      }
+    },
+    "20": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 232,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 232,
+        "paid": [],
+        "service": true
+      }
+    },
+    "21": {
+      "return": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 243,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      },
+      "selective": {
+        "same_visible_history_action_and_pose": true,
+        "prefix_samples": 243,
+        "paid": [
+          {
+            "channel": 0,
+            "expected_flip": false,
+            "changed": false
+          },
+          {
+            "channel": 1,
+            "expected_flip": true,
+            "changed": true
+          }
+        ],
+        "service": true
+      }
+    }
+  }
+}

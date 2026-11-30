@@ -1,0 +1,87 @@
+{
+  "blind": {
+    "0.05": {
+      "atomic": 934,
+      "provenance": 934,
+      "truth": 934
+    },
+    "0.1": {
+      "atomic": 934,
+      "provenance": 934,
+      "truth": 934
+    },
+    "0.2": {
+      "atomic": 842,
+      "provenance": 842,
+      "truth": 842
+    }
+  },
+  "context": {
+    "0.05": {
+      "atomic": 983,
+      "provenance": 935,
+      "truth": 933
+    },
+    "0.1": {
+      "atomic": 964,
+      "provenance": 895,
+      "truth": 889
+    },
+    "0.2": {
+      "atomic": 911,
+      "provenance": 796,
+      "truth": 775
+    }
+  },
+  "phase": {
+    "0.05": {
+      "atomic": 936,
+      "provenance": 929,
+      "truth": 929
+    },
+    "0.1": {
+      "atomic": 934,
+      "provenance": 929,
+      "truth": 929
+    },
+    "0.2": {
+      "atomic": 851,
+      "provenance": 822,
+      "truth": 822
+    }
+  },
+  "raw": {
+    "0.05": {
+      "atomic": 985,
+      "provenance": 958,
+      "truth": 898
+    },
+    "0.1": {
+      "atomic": 938,
+      "provenance": 838,
+      "truth": 749
+    },
+    "0.2": {
+      "atomic": 789,
+      "provenance": 670,
+      "truth": 541
+    }
+  },
+  "target": {
+    "0.05": {
+      "atomic": 964,
+      "provenance": 939,
+      "truth": 939
+    },
+    "0.1": {
+      "atomic": 964,
+      "provenance": 939,
+      "truth": 939
+    },
+    "0.2": {
+      "atomic": 939,
+      "provenance": 840,
+      "truth": 829
+    }
+  }
+}

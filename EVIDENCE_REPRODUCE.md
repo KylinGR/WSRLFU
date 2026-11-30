@@ -1,0 +1,28 @@
+# Reproducing the evidence experiments
+
+Run `python reproduce_evidence.py` from this directory. Python 3.10 and NumPy 1.26.4 suffice for the three default studies. The program checks every listed input, rebuilds in a temporary working directory and compares the new outputs with the release. It runs offline and uses no GPU. The earlier `reproduce.py` entry and its data packages retain their existing behavior.
+
+| Argument | Recomputed from the distributed inputs |
+|---|---|
+| `theory` | Synthetic rank and witness-switch tests, and exhaustive enumeration of 80,000 subset/level/prefix combinations |
+| `arkit` | Frozen-detector ARKitScenes study on 91 calibration and 91 evaluation visits. Recomputes all three risk targets, six questions per visit, three reading schedules, the independent prefix audit and exact random-partition calculation |
+| `robothome` | Robot@Home with 317 training packets and 415 evaluation packets from three held-out homes. Refits both sets of policies and recomputes all household and pooled scores for 14 policy/condition pairs |
+| `learned` | Optional extension. ARKitScenes learned visual observer, trained on 700 visits and calibrated/evaluated on 383+383 different visits. Recomputes the cutoffs from the calibration grades, 2,298 evaluation work orders, every reading schedule and the independent subset and streaming audits |
+| `verify` | SHA-256 check of every evidence release member listed in `SHA256SUMS-EVIDENCE` |
+| `freshness` | Optional native Go2 extension, supplied separately. With the extension installed, `python reproduce_evidence.py freshness --from-directory /path/to/assets` runs its offline entry. Its own README describes recreating the physical paths |
+
+To keep the regenerated files, choose a directory that does not yet exist, e.g. `python reproduce_evidence.py arkit --output ./new-arkit-results`. To run the default three from a clean virtual environment, install `numpy==1.26.4` first. See the source-attribution and upstream acquisition instructions in [EVIDENCE_SOURCES.md](EVIDENCE_SOURCES.md).
+
+## What each offline replay establishes
+
+The default checks compare model thresholds, policy tables, traces and aggregate results. The vision replays begin with the observations produced by the published perception procedures. Reproducing raw image inference requires obtaining the source images and upstream visual weights. The Robot@Home summaries retain each packet's six-level detector score per camera, the three-way packet reference, camera-level match flags at the two registered overlaps and coded session/house groups. They contain no residential images, depth, masks, human-assigned room identifiers, coordinates, source timestamps or source filenames. The runtime uses those real match flags directly. Every score boundary used by the released planners is a boundary of the six-level representation. This permits refitting all action tables. Per-household and pooled statistics for every policy are compared to the original full-geometry evaluations.
+
+The earlier ARKitScenes study retains public visit/frame keys, detector probabilities and detector-proposed coordinates, the operational reference signs and numerical overlap with the source reference. It contains no geometry labels from Apple's annotation files. The learned observer releases grades and signs, overlap measurements, references and our fitted calibration-independent observer. Recomputing the offline evaluation does not deserialize the fitted observer or download third-party networks. The source references concern the three recorded handheld exposures. Query-time purchases in both image studies count image reads. The agents did not actuate the recording hardware.
+
+At the primary learned operating point, 951/2,298 reports were supported, including 923 requiring multiple reads. Of these 923, 916 were full three-view negatives. There were 19 wrong reports, 24 reports whose truth the reference could not determine, and 1,304 abstentions. A total of 22/383 evaluation visits contained a failure, exceeding the prespecified empirical 5% success threshold. The independent-family theorem concerns a random test unit. It does not promise that every realized finite evaluation split will meet the nominal level.
+
+## File layout
+
+`studies/provenance_risk/` contains the proof, counterexamples and independent algorithms. `studies/mobile_view_risk/` contains the earlier detector, geometry reference and scoring protocol. `studies/robot_home_rgb/` contains original source processing, the planners, and the categorical export/replay. `studies/learned_view_evidence/` contains the new visual model, trained output, prospective lock, study results, and streaming audit. The exact aggregate numerical outputs are checked with a separate run in a fresh temporary directory. Core checksums include the expected outputs and model/source locks for the three default studies. The learned and dynamic extensions retain their independent locks. Original input locks in the Robot@Home folder refer to privately regenerated full-precision input receipts and the original fitted tables. The privacy-preserving replay compares the complete fitted policy specifications and evaluation tables directly against `expected_statistics.json`.
+
+The optional dynamic Go2 release uses its own entry, input manifest and data package. Its licensing and installation notes accompany the native extension. Developers adding further experiments should retain each prospective protocol and fit lock, compare results to external saved numerical references, and expose a separately selectable stage. Changes to this overlay require updating `SHA256SUMS-EVIDENCE`.

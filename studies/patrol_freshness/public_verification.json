@@ -1,0 +1,36 @@
+{
+  "result": "passed",
+  "verified_base": {
+    "tag": "patrol-v1.0.0",
+    "commit": "fa202172e3eb34b54903302019919f0b46bd6de7",
+    "source": "fresh anonymous HTTPS GitHub clone"
+  },
+  "source_of_attachment": "Local release candidate, checked against SHA-256; native dataset was not yet hosted during this test.",
+  "attachment": {
+    "name": "patrol-freshness-native-v2.tar.gz",
+    "bytes": 18421601,
+    "sha256": "e02a82d0cde4199791cd8bcbc8166b2b601441314f6da0a3d5e7f907274ac5d3",
+    "verified_members": 284,
+    "simulation_json_files": 150,
+    "trajectory_npz_files": 134,
+    "two_dimensional_float32_arrays": 536
+  },
+  "software": {
+    "python": "3.10.19",
+    "numpy": "1.26.4",
+    "mujoco": "3.4.0",
+    "onnxruntime": "1.20.1"
+  },
+  "upstream_controller_archive": {
+    "source": "https://codeload.github.com/FERBIN12/go2-quadruped-locomotion-mujoco/tar.gz/211d5bff1f5ca371b1876a30d2357873fce7a65b",
+    "sha256": "4da2b469527738dcde0e896cfa8f487c1f54b63600f21ff72639398381ab41ad"
+  },
+  "numerical": "Fresh v1 source copy with no Go2 ONNX or mesh files. All three numerical output hashes match.",
+  "native": "Separate fresh v1 clone, original controller retrieved from the authors and a clean PyPI environment. Eight main mission reintegrations agree trajectory-by-trajectory. All 32 counterfactuals reproduce peer states and the registered JSON including all regenerated native counterfactual receipts.",
+  "matched_outputs": {
+    "results.json": "4c7fb1696f114d7b7e532b77a1bc126487d6a2f807b1b7f398a625028749c00f",
+    "audit.json": "7dd84ab48efa72eb3eea39ad276ed3d71fe86fe66a0992081a462b28ce8e4413",
+    "physical_hashes.json": "c2887e1fa09b1f8116c572d9444b59d9662afb8037e34fa4d383215083c5cf3d",
+    "counterfactual.json": "f0ed081da54627e5aadff872ff87c913e2250cf124c07116ae156ea504ee87d8"
+  }
+}

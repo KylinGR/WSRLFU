@@ -8,3 +8,7 @@
 | REVERIE | Yuankai Qi et al., *REVERIE: Remote Embodied Visual Referring Expression in Real Indoor Environments*, CVPR 2020. [Pinned authors' release](https://github.com/YuankaiQi/REVERIE/tree/d136a307a72b48f66c20382e7b2755c7d012f6c6) | The distributed numerical inputs contain anonymous cost/receipt sufficient statistics for the study tasks. The REVERIE source archives, original annotations, object bounding boxes, camera images, original per-view inventories and connectivity files are omitted. Each study supplies the original public URL and an independent source-level verification procedure. |
 
 The three GitHub Release simulation archives contain author-generated simulated robot actions, times, forces, sensor rays and state arrays. The source repository does not include any previous local research archive, solver package with noncommercial terms, GrandTour/Pi3DET/M3ED sensor stream, notification address, review history or local machine environment.
+
+## Visual evidence and time-dependent inspections
+
+The additional observational studies use Apple ARKitScenes, Robot@Home and publicly obtainable torchvision models. Numerical releases, sources, authors’ notices and the optional official-source image recovery are described in [source acknowledgements](EVIDENCE_SOURCES.md) and [the learned observer instructions](studies/learned_view_evidence/REPRODUCE.md). The dynamic Go2 asset archive contains our simulated records. It reuses the same upstream model and dependencies as the first patrol.

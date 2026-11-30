@@ -1,0 +1,5 @@
+{
+  "scope": "static priority order, fixed per-view/polarity witness and nested withdrawals",
+  "all_subset_values_and_witnesses": 80000,
+  "all_subset_joint_error_comparisons": 80000
+}

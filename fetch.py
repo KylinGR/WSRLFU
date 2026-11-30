@@ -86,7 +86,7 @@ def main():
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument('content',choices=['primary','simulation','go2','planner'])
     p.add_argument('--from-directory',type=Path,help='Use pre-downloaded GitHub Release files')
-    p.add_argument('--release-tag',help='Release tag; otherwise use GitHub latest')
+    p.add_argument('--release-tag',default='patrol-v1.0.0',help='Release containing the original patrol data (default patrol-v1.0.0)')
     args=p.parse_args();cache=ROOT/'.inputs';cache.mkdir(exist_ok=True)
     if args.content=='go2':go2(cache);return
     if args.content=='planner':

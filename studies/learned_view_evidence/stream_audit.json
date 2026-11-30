@@ -1,0 +1,77 @@
+{
+  "calibration_visits": 383,
+  "cutoffs_verified": 45,
+  "live_trace_decisions_verified": 34470,
+  "primary_paid_paths": {
+    "0": 379,
+    "0,1": 192,
+    "0,1,2": 578,
+    "2": 371,
+    "2,1": 187,
+    "2,1,0": 591
+  },
+  "primary_purchase_enumeration": [
+    {
+      "answer_type": "abstain",
+      "cases": 722,
+      "outcome": "abstain",
+      "reads": 1
+    },
+    {
+      "answer_type": "abstain",
+      "cases": 374,
+      "outcome": "abstain",
+      "reads": 2
+    },
+    {
+      "answer_type": "abstain",
+      "cases": 208,
+      "outcome": "abstain",
+      "reads": 3
+    },
+    {
+      "answer_type": "none",
+      "cases": 24,
+      "outcome": "indeterminate_truth",
+      "reads": 3
+    },
+    {
+      "answer_type": "named",
+      "cases": 28,
+      "outcome": "supported",
+      "reads": 1
+    },
+    {
+      "answer_type": "named",
+      "cases": 4,
+      "outcome": "supported",
+      "reads": 2
+    },
+    {
+      "answer_type": "named",
+      "cases": 3,
+      "outcome": "supported",
+      "reads": 3
+    },
+    {
+      "answer_type": "none",
+      "cases": 916,
+      "outcome": "supported",
+      "reads": 3
+    },
+    {
+      "answer_type": "named",
+      "cases": 1,
+      "outcome": "wrong",
+      "reads": 2
+    },
+    {
+      "answer_type": "none",
+      "cases": 18,
+      "outcome": "wrong",
+      "reads": 3
+    }
+  ],
+  "test_family_counts_verified": 135,
+  "test_visits": 383
+}

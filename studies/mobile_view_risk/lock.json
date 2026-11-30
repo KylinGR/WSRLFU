@@ -1,0 +1,16 @@
+{
+  "time_utc": "2026-11-30T07:00:33.847897+00:00",
+  "sha256": {
+    "registry.json": "1997b2aabe5fd273e0103be5352f6e21b0c3c0a49f00ae2f5eb9130a01dcb83a",
+    "source.py": "fb82e45f50b03b604896401ae4f3b34799ad97abe1007e4cd9c66eb996fc7e24",
+    "reference.py": "834da952655fb95a1feb3637a5ed762a8693aaa56666bdc92829e155c86057f3",
+    "vision.py": "cc4e5fd879d5c8cfcfc4d29f7d9907607e2ef3edbad1ea911c01211ae27b746a",
+    "evaluate.py": "43e66a9d28e76798884d4ce96e800f796f0b684678a46c5d2ab91ec3c0a4d91b",
+    "ACQUISITION_PROTOCOL.md": "285f96efa14eec9e84c679a19c029b5bfc41d942350ce8ba62f9422ec8e4f06d",
+    "EVALUATION_PROTOCOL.md": "c34e41d3b88226eb138114d1612b46dfefbf58a99595c9e38ce2ef167c095d6c",
+    "reference_audit.py": "506fc475eb228509e992cb68c2ba6060c6dbd685eb76947271bba720b2aa25ef",
+    "../provenance_risk/risk.py": "dba0cedd8f7ea2b99fb0861ea97bf7d38875c30501ef8f0fc3d8822d1ef979ab",
+    "freeze.py": "71fec33e0488b0cccd08080020c0d855ce8d0e0679b9d5c04b7999b050d31662"
+  },
+  "formal_visits_available_locally_at_registration": 0
+}

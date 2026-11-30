@@ -6,6 +6,20 @@ Research code for *Which Floor Can a Patrol Robot Leave Unknown? Agentic semanti
 
 ![Three landings, the simulated Go2 at dispatch, and the two possible return trajectories](studies/priority_patrol/figures/priority_patrol.png)
 
+## Experiments on changing buildings and real visual evidence
+
+A simulated Go2 keeps its earlier inspection and decides whether the current question needs a return. Across 128 new layouts, selective reinspection answered all 512 pairs of historical and current questions and used 256 return trips. A controller that rechecked every uncertain channel relevant to the requested predicate also answered all 512 and used 320 returns. The cameras in the independent Robot@Home study were mounted on a real mobile robot. ARKitScenes supplies prerecorded handheld observations. The visual experiments measure which acquired frames actually support a reported answer.
+
+| Study | Reproduction |
+|---|---|
+| [Time-valid Go2 patrol](studies/patrol_freshness/PUBLIC_REPRODUCTION.md) | Run `python reproduce_freshness.py` to fetch the [v2 native traces](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v2.0.0) and replay the independent physical audit. |
+| [Report calibration, Robot@Home and initial ARKitScenes](EVIDENCE_REPRODUCE.md) | Run `python reproduce_evidence.py` for the proof tests and both initial real-data evaluations. |
+| [Learning to recognize positive and negative evidence](studies/learned_view_evidence/REPORT.md) | Run `python reproduce_learned.py` for the 383-visit blind test and its 2,298 jobs. |
+| [Finite-batch risk and service](studies/batch_view_risk/README.md) | Run `python studies/batch_view_risk/evaluate.py` for the retrospective finite-catalog sensitivity. |
+
+The contextual observer supported 951 jobs, including 923 after multiple purchases, and produced unsupported reports on 22/383 visits. The geometric detector-feature observer supported 626 jobs, including 614 after multiple purchases, with 19/383 bad visits. The 5% observed-risk criterion was missed by the first and met by the second. Most supported responses in both experiments were negatives covering all three acquired views. [Visual data sources and numerical release](EVIDENCE_SOURCES.md)
+
+
 ## Run the principal numerical experiments
 
 Use Linux and Python 3.10. For the statistical analyses, NumPy, SciPy and Matplotlib are sufficient. The releases hold separate, checksummed data archives so that cloning the source stays small.
@@ -19,7 +33,7 @@ python reproduce.py primary
 python reproduce.py anonymous
 ```
 
-`fetch.py primary` downloads the first and confirmation cohorts from this repository's latest GitHub Release, verifies their archive hashes and every contained JSON and trajectory array, and installs them under the original scientific paths. To use a specific release, append `--release-tag TAG`. For already acquired archives, append `--from-directory DIRECTORY`. The anonymous REVERIE comparison runs directly from the small checked-in inputs.
+`fetch.py primary` downloads the first and confirmation cohorts from the original patrol-v1.0.0 GitHub Release, verifies their archive hashes and every contained JSON and trajectory array, and installs them under the original scientific paths. To use a specific release, append `--release-tag TAG`. For already acquired archives, append `--from-directory DIRECTORY`. The anonymous REVERIE comparison runs directly from the small checked-in inputs.
 
 | Question | Source and records | Reproduction |
 |---|---|---|
