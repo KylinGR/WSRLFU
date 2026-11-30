@@ -1,0 +1,6 @@
+{
+  "solver": "<class 'pomdp_py.algorithms.po_uct.POUCT'>",
+  "public_histories": 440,
+  "mismatches": [],
+  "hash_seed": 91141
+}

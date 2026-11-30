@@ -1,0 +1,246 @@
+{
+  "seed": 1540300001,
+  "layout": 0,
+  "items": [
+    {
+      "shutter": 0,
+      "cargo": 0,
+      "kind": "initial",
+      "selected_route": "s_wait",
+      "path": "test_fixed_optics/000_0_0/s_wait/initial.png",
+      "raw_sha": "21a745fe0e920ed1be030dfe0faa59f530f20e691fe73f26efaab8904fa8b064",
+      "file_sha": "54071e5587638480fe932e027627bf295a96585030a84483f6d64f762dac0a0b",
+      "original_png": "originals/wing_0_cargo_0_initial.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": null,
+      "source_pixels": [
+        0,
+        0,
+        494
+      ],
+      "time": 0.7200000000000005
+    },
+    {
+      "shutter": 0,
+      "cargo": 0,
+      "kind": "front",
+      "selected_route": "s_wait",
+      "path": "test_fixed_optics/000_0_0/s_wait/front.png",
+      "raw_sha": "ec2cb2a08c8768987ef6952711883bda5b870a08655c53c42324f1fb92d5edb9",
+      "file_sha": "08457030405b861a9c10b7fecfedabea3096bdd8546270cc5838cea4f5d8718f",
+      "original_png": "originals/wing_0_cargo_0_front.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": null,
+      "source_pixels": [
+        0,
+        0,
+        0
+      ],
+      "time": 23.479999999997865
+    },
+    {
+      "shutter": 0,
+      "cargo": 0,
+      "kind": "side",
+      "selected_route": "s_wait",
+      "path": "test_fixed_optics/000_0_0/s_wait/side.png",
+      "raw_sha": "191f9de26a5d240558f460b8523624de3b989737f512c09aad7797d357b8552a",
+      "file_sha": "566eb6f0651bfb2f96cf59335fa147c6a7ca18b71f59cecbade2e3775967bab6",
+      "original_png": "originals/wing_0_cargo_0_side.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": [
+        86,
+        53,
+        150,
+        79
+      ],
+      "source_pixels": [
+        0,
+        0,
+        68
+      ],
+      "time": 27.61999999999557
+    },
+    {
+      "shutter": 0,
+      "cargo": 0,
+      "kind": "cargo",
+      "selected_route": "s_wait",
+      "path": "test_fixed_optics/000_0_0/s_wait/cargo.png",
+      "raw_sha": "216e5f82753937e6d8c56db55a201ad1589d143c9181cf2f08261e4bed657acc",
+      "file_sha": "8c182780793d2d5587393341bdd935eac515089455972b4c87e871752f3db143",
+      "original_png": "originals/wing_0_cargo_0_cargo.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": [
+        86,
+        53,
+        150,
+        79
+      ],
+      "source_pixels": [
+        47,
+        0,
+        44
+      ],
+      "time": 57.72000000002458
+    },
+    {
+      "shutter": 0,
+      "cargo": 1,
+      "kind": "cargo",
+      "selected_route": "s_wait",
+      "path": "test_fixed_optics/000_0_1/s_wait/cargo.png",
+      "raw_sha": "c21a66cf7a4c4c67cd3b6fb610b093125dd5b118d101ac69c5b4a63428935fcd",
+      "file_sha": "7e08499fcb1ff0bfa805ed5ad69faf06b96a5fc7f69a9ce29795fc608bb0eb49",
+      "original_png": "originals/wing_0_cargo_1_cargo.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": [
+        86,
+        53,
+        150,
+        79
+      ],
+      "source_pixels": [
+        0,
+        23,
+        44
+      ],
+      "time": 57.72000000002458
+    },
+    {
+      "shutter": 1,
+      "cargo": 0,
+      "kind": "initial",
+      "selected_route": "s_descend",
+      "path": "test_fixed_optics/000_1_0/s_descend/initial.png",
+      "raw_sha": "21a745fe0e920ed1be030dfe0faa59f530f20e691fe73f26efaab8904fa8b064",
+      "file_sha": "54071e5587638480fe932e027627bf295a96585030a84483f6d64f762dac0a0b",
+      "original_png": "originals/wing_1_cargo_0_initial.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": null,
+      "source_pixels": [
+        0,
+        0,
+        494
+      ],
+      "time": 0.7200000000000005
+    },
+    {
+      "shutter": 1,
+      "cargo": 0,
+      "kind": "front",
+      "selected_route": "s_descend",
+      "path": "test_fixed_optics/000_1_0/s_descend/front.png",
+      "raw_sha": "ec2cb2a08c8768987ef6952711883bda5b870a08655c53c42324f1fb92d5edb9",
+      "file_sha": "08457030405b861a9c10b7fecfedabea3096bdd8546270cc5838cea4f5d8718f",
+      "original_png": "originals/wing_1_cargo_0_front.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": null,
+      "source_pixels": [
+        0,
+        0,
+        0
+      ],
+      "time": 23.479999999997865
+    },
+    {
+      "shutter": 1,
+      "cargo": 0,
+      "kind": "side",
+      "selected_route": "s_descend",
+      "path": "test_fixed_optics/000_1_0/s_descend/side.png",
+      "raw_sha": "e5a07be8ad1a13f570187603806776a8689378911a09291067f3db2a2558fb7b",
+      "file_sha": "2eb65bfaea0dd38347d9ed4be304112e64fa5fd21b1e2acafa30999419e490ea",
+      "original_png": "originals/wing_1_cargo_0_side.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": [
+        86,
+        53,
+        150,
+        79
+      ],
+      "source_pixels": [
+        0,
+        0,
+        0
+      ],
+      "time": 27.61999999999557
+    },
+    {
+      "shutter": 1,
+      "cargo": 0,
+      "kind": "cargo",
+      "selected_route": "s_descend",
+      "path": "test_fixed_optics/000_1_0/s_descend/cargo.png",
+      "raw_sha": "c7cc359d941bdeb54872851cbb35d27152e31dd3308505f40eb57498fa431a2d",
+      "file_sha": "58815058824d8e612d869b966faaa5120068d51bddc54ae0415dc0f551bb0543",
+      "original_png": "originals/wing_1_cargo_0_cargo.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": [
+        79,
+        84,
+        165,
+        118
+      ],
+      "source_pixels": [
+        777,
+        0,
+        304
+      ],
+      "time": 57.580000000024405
+    },
+    {
+      "shutter": 1,
+      "cargo": 1,
+      "kind": "cargo",
+      "selected_route": "s_descend",
+      "path": "test_fixed_optics/000_1_1/s_descend/cargo.png",
+      "raw_sha": "db3029fe58d053e0932041796c897aceb5bc50766ddde74ce3f9e5fb9a69d844",
+      "file_sha": "eeaa7dcbc6182d47af47222b9c511652ea11e55d03806eb0eb7bf50b46b39161",
+      "original_png": "originals/wing_1_cargo_1_cargo.png",
+      "full_size": [
+        256,
+        192
+      ],
+      "raw_crop_xyxy_exclusive": [
+        79,
+        84,
+        165,
+        118
+      ],
+      "source_pixels": [
+        0,
+        597,
+        304
+      ],
+      "time": 57.580000000024405
+    }
+  ]
+}

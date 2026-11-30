@@ -1,0 +1,33 @@
+{
+  "first_discrepancies": [],
+  "numbers": {
+    "before_cargo_mesh_examined": 4320,
+    "before_cargo_mesh_pass": 4320,
+    "before_release_examined": 4320,
+    "before_release_pass": 4320,
+    "cold_rgb_features_examined": 5472,
+    "cold_rgb_features_pass": 5472,
+    "correct_source_symbol": 574,
+    "final_emitted_symbol": 574,
+    "final_read": 1152,
+    "native_online_exact_path_examined": 288,
+    "native_online_exact_path_pass": 288,
+    "native_online_policy_examined": 288,
+    "native_online_policy_pass": 288,
+    "native_rgb_digest_examined": 5472,
+    "native_rgb_digest_pass": 5472,
+    "paired_type_front_examined": 864,
+    "paired_type_front_pass": 864,
+    "paired_type_initial_examined": 864,
+    "paired_type_initial_pass": 864,
+    "paired_type_native_motion_examined": 864,
+    "paired_type_native_motion_pass": 864,
+    "paired_type_side_examined": 432,
+    "paired_type_side_pass": 432,
+    "same_world_all_root_images_examined": 288,
+    "same_world_all_root_images_pass": 288,
+    "same_world_all_side_images_examined": 288,
+    "same_world_all_side_images_pass": 288
+  },
+  "unique_arrays": 1080
+}

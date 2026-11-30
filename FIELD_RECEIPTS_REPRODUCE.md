@@ -1,0 +1,3 @@
+# Public GrandTour quadruped measurement study
+
+Run python reproduce_field_receipts.py from the repository root. It refits the survey-availability policy on five separate ETH GrandTour ANYmal D deployments and scores all 37 held-out deployments where both preregistered source topics were published. Seven named deployments did not supply a complete required topic pair. See studies/field_receipt_opportunity/README.md for optional full-data fetching, source and license, acquired measurement checks, and all negative results. No raw world coordinates are in this code package. Query policies act on a previously executed body trajectory.

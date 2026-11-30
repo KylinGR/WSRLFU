@@ -1,0 +1,203 @@
+{
+  "checks": {
+    "asymmetric_purchase_front": 0,
+    "asymmetric_purchase_initial": 0,
+    "asymmetric_purchase_side": 0,
+    "both_absent_front": 24,
+    "both_absent_initial": 0,
+    "both_absent_side": 12,
+    "class_digest_mismatch_both_present_front": 0,
+    "class_digest_mismatch_both_present_initial": 0,
+    "class_digest_mismatch_both_present_side": 0,
+    "emitted_symbol_source_n": 3796,
+    "emitted_symbol_source_ok": 3796,
+    "image_readout_n": 36376,
+    "image_readout_ok": 36376,
+    "loaded_elevator_n": 11520,
+    "loaded_elevator_ok": 11520,
+    "mission_finished_n": 11520,
+    "mission_finished_ok": 11470,
+    "native_rgb_n": 36376,
+    "native_rgb_ok": 36376,
+    "paired_front_n": 5760,
+    "paired_front_ok": 5736,
+    "paired_initial_n": 5760,
+    "paired_initial_ok": 5760,
+    "paired_motion_n": 5760,
+    "paired_motion_ok": 5760,
+    "paired_side_n": 2880,
+    "paired_side_ok": 2868,
+    "parked_hidden_early_n": 28728,
+    "parked_hidden_early_ok": 28728,
+    "sealed_registry_n": 11520,
+    "sealed_registry_ok": 11520,
+    "six_path_prefix_n": 1920,
+    "six_path_prefix_ok": 1916,
+    "three_side_prefix_n": 1920,
+    "three_side_prefix_ok": 1912
+  },
+  "distinct_photographs": 7168,
+  "failed_turns": 24,
+  "first_discrepancies": [
+    [
+      "mission_finished",
+      "raw/168/8_0/pass"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_0/wait"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_0/descend"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_0/s_pass"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_0/s_wait"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_0/s_descend"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_1/pass"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_1/wait"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_1/descend"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_1/s_pass"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_1/s_wait"
+    ],
+    [
+      "mission_finished",
+      "raw/168/8_1/s_descend"
+    ],
+    [
+      "paired_front",
+      "(168, 8, 'pass')"
+    ],
+    [
+      "paired_front",
+      "(168, 8, 'wait')"
+    ],
+    [
+      "paired_front",
+      "(168, 8, 'descend')"
+    ],
+    [
+      "paired_front",
+      "(168, 8, 's_pass')"
+    ],
+    [
+      "paired_side",
+      "(168, 8, 's_pass')"
+    ],
+    [
+      "paired_front",
+      "(168, 8, 's_wait')"
+    ],
+    [
+      "paired_side",
+      "(168, 8, 's_wait')"
+    ],
+    [
+      "paired_front",
+      "(168, 8, 's_descend')"
+    ],
+    [
+      "paired_side",
+      "(168, 8, 's_descend')"
+    ],
+    [
+      "three_side_prefix",
+      "(168, 8, 0)"
+    ],
+    [
+      "three_side_prefix",
+      "(168, 8, 1)"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_0/pass"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_0/wait"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_0/descend"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_0/s_pass"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_0/s_wait"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_0/s_descend"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_1/pass"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_1/wait"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_1/descend"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_1/s_pass"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_1/s_wait"
+    ],
+    [
+      "mission_finished",
+      "raw/168/31_1/s_descend"
+    ],
+    [
+      "paired_front",
+      "(168, 31, 'pass')"
+    ],
+    [
+      "paired_front",
+      "(168, 31, 'wait')"
+    ],
+    [
+      "paired_front",
+      "(168, 31, 'descend')"
+    ],
+    [
+      "paired_front",
+      "(168, 31, 's_pass')"
+    ],
+    [
+      "paired_side",
+      "(168, 31, 's_pass')"
+    ]
+  ]
+}

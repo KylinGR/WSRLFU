@@ -1,0 +1,75 @@
+{
+  "counts": {
+    "before_continuation_motor_equal_12": 60,
+    "before_side_motion_motor_equal_12": 60,
+    "completed": 720,
+    "core_failed": 0,
+    "front_both_cargo_pairs_equal": 60,
+    "front_both_shutter_pairs_differ": 0,
+    "front_bought": 720,
+    "front_four_equal": 60,
+    "front_pose_time_equal_12": 60,
+    "front_twelve_acquisitions": 60,
+    "front_with_cargo_mesh": 0,
+    "front_within_world_three_paths_equal": 240,
+    "initial_both_cargo_pairs_equal": 60,
+    "initial_both_shutter_pairs_differ": 0,
+    "initial_bought": 720,
+    "initial_four_equal": 60,
+    "initial_pose_time_equal_12": 60,
+    "initial_twelve_acquisitions": 60,
+    "initial_with_cargo_mesh": 0,
+    "initial_within_world_three_paths_equal": 240,
+    "png_verified": 2640,
+    "runs": 720,
+    "side_both_cargo_pairs_equal": 60,
+    "side_both_shutter_pairs_differ": 60,
+    "side_bought": 720,
+    "side_four_equal": 0,
+    "side_pose_time_equal_12": 60,
+    "side_twelve_acquisitions": 60,
+    "side_with_cargo_mesh": 0,
+    "side_within_world_three_paths_equal": 240
+  },
+  "n": 60,
+  "pixel_diffs": {
+    "front": {
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 120
+    },
+    "initial": {
+      "maximum": 0,
+      "median": 0.0,
+      "minimum": 0,
+      "n": 120
+    },
+    "side": {
+      "maximum": 18208,
+      "median": 16579.5,
+      "minimum": 14832,
+      "n": 120
+    }
+  },
+  "settings": [
+    [
+      14.0,
+      {
+        "fogend": 10.0,
+        "fogstart": 3.0,
+        "zfar": 50.0,
+        "znear": 0.009999999776482582
+      },
+      [
+        0.0,
+        1.0,
+        1.0
+      ]
+    ]
+  ],
+  "side_bit_counts": {
+    "shutter0_bit1": 120,
+    "shutter1_bit0": 120
+  }
+}

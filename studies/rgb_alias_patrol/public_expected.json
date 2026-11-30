@@ -1,0 +1,107 @@
+{
+  "contrasts": {
+    "blind_minus_sighted": {
+      "interval95": [
+        7.791499999982856,
+        7.877166666649483
+      ],
+      "mean": 7.8339999999828525,
+      "signed_layouts": [
+        60,
+        0,
+        0
+      ]
+    },
+    "optimal_blind_oracle_minus_sighted": {
+      "interval95": [
+        7.791499999982856,
+        7.877166666649483
+      ],
+      "mean": 7.8339999999828525,
+      "signed_layouts": [
+        60,
+        0,
+        0
+      ]
+    }
+  },
+  "counts": {
+    "blind": {
+      "assignments": 240,
+      "s_descend": 240,
+      "supported": 240
+    },
+    "sighted": {
+      "assignments": 240,
+      "s_descend": 120,
+      "s_wait": 120,
+      "supported": 240
+    }
+  },
+  "means": {
+    "blind": 54.18400000000003,
+    "optimal_blind_oracle": 54.18400000000003,
+    "sighted": 46.35000000001718
+  },
+  "optical_hashes": {
+    "front_all_acquired": 60,
+    "front_cargo_pairs_equal": 60,
+    "front_four_equal": 60,
+    "front_shutter_pairs_differ": 0,
+    "initial_all_acquired": 60,
+    "initial_cargo_pairs_equal": 60,
+    "initial_four_equal": 60,
+    "initial_shutter_pairs_differ": 0,
+    "side_all_acquired": 60,
+    "side_cargo_pairs_equal": 60,
+    "side_four_equal": 0,
+    "side_shutter_pairs_differ": 60
+  },
+  "policies": {
+    "blind": {
+      "answers": {
+        "0/s_descend/-1": -1,
+        "0/s_descend/0": 0,
+        "0/s_descend/1": 1,
+        "0/s_pass/-1": -1,
+        "0/s_pass/0": -1,
+        "0/s_pass/1": -1,
+        "0/s_wait/-1": -1,
+        "0/s_wait/0": 0,
+        "0/s_wait/1": 1
+      },
+      "paths": {
+        "0": "s_descend"
+      },
+      "sighted": false
+    },
+    "sighted": {
+      "answers": {
+        "0/s_descend/-1": -1,
+        "0/s_descend/0": 0,
+        "0/s_descend/1": 1,
+        "0/s_pass/-1": -1,
+        "0/s_pass/0": -1,
+        "0/s_pass/1": -1,
+        "0/s_wait/-1": -1,
+        "0/s_wait/0": -1,
+        "0/s_wait/1": -1,
+        "1/s_descend/-1": -1,
+        "1/s_descend/0": 0,
+        "1/s_descend/1": 1,
+        "1/s_pass/-1": -1,
+        "1/s_pass/0": -1,
+        "1/s_pass/1": -1,
+        "1/s_wait/-1": -1,
+        "1/s_wait/0": 0,
+        "1/s_wait/1": 1
+      },
+      "paths": {
+        "-1": "s_pass",
+        "0": "s_descend",
+        "1": "s_wait"
+      },
+      "sighted": true
+    }
+  }
+}

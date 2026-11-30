@@ -1,0 +1,152 @@
+[
+  {
+    "center": [
+      0.3794704471350214,
+      1.2025356928721675,
+      0.8866673437734822
+    ],
+    "design": "original",
+    "extent": 13.148915768483285,
+    "flags": {
+      "FOG": false,
+      "REFLECTION": false,
+      "SHADOW": false
+    },
+    "fovy_deg": [
+      48.0,
+      48.0
+    ],
+    "map_metres": {
+      "fogend": 131.48915768483283,
+      "fogstart": 39.446747305449854,
+      "zfar": 657.4457884241642,
+      "znear": 0.13148915474582115
+    },
+    "shutter": 0
+  },
+  {
+    "center": [
+      -0.16579696335435035,
+      1.2025356928721675,
+      0.8866673437734822
+    ],
+    "design": "original",
+    "extent": 12.05838094750454,
+    "flags": {
+      "FOG": false,
+      "REFLECTION": false,
+      "SHADOW": false
+    },
+    "fovy_deg": [
+      48.0,
+      48.0
+    ],
+    "map_metres": {
+      "fogend": 120.5838094750454,
+      "fogstart": 36.17514284251362,
+      "zfar": 602.919047375227,
+      "znear": 0.12058380677978722
+    },
+    "shutter": 1
+  },
+  {
+    "center": [
+      0.3794704471350214,
+      1.2025356928721675,
+      0.8866673437734822
+    ],
+    "design": "balcony",
+    "extent": 13.148915768483285,
+    "flags": {
+      "FOG": false,
+      "REFLECTION": false,
+      "SHADOW": false
+    },
+    "fovy_deg": [
+      48.0,
+      48.0
+    ],
+    "map_metres": {
+      "fogend": 131.48915768483283,
+      "fogstart": 39.446747305449854,
+      "zfar": 657.4457884241642,
+      "znear": 0.13148915474582115
+    },
+    "shutter": 0
+  },
+  {
+    "center": [
+      -0.16579696335435035,
+      1.2025356928721675,
+      0.8866673437734822
+    ],
+    "design": "balcony",
+    "extent": 12.05838094750454,
+    "flags": {
+      "FOG": false,
+      "REFLECTION": false,
+      "SHADOW": false
+    },
+    "fovy_deg": [
+      48.0,
+      48.0
+    ],
+    "map_metres": {
+      "fogend": 120.5838094750454,
+      "fogstart": 36.17514284251362,
+      "zfar": 602.919047375227,
+      "znear": 0.12058380677978722
+    },
+    "shutter": 1
+  },
+  {
+    "center": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "design": "fixed_optics",
+    "extent": 14.0,
+    "flags": {
+      "FOG": false,
+      "REFLECTION": false,
+      "SHADOW": false
+    },
+    "fovy_deg": [
+      48.0,
+      48.0
+    ],
+    "map_metres": {
+      "fogend": 140.0,
+      "fogstart": 42.0,
+      "zfar": 700.0,
+      "znear": 0.13999999687075615
+    },
+    "shutter": 0
+  },
+  {
+    "center": [
+      0.0,
+      1.0,
+      1.0
+    ],
+    "design": "fixed_optics",
+    "extent": 14.0,
+    "flags": {
+      "FOG": false,
+      "REFLECTION": false,
+      "SHADOW": false
+    },
+    "fovy_deg": [
+      48.0,
+      48.0
+    ],
+    "map_metres": {
+      "fogend": 140.0,
+      "fogstart": 42.0,
+      "zfar": 700.0,
+      "znear": 0.13999999687075615
+    },
+    "shutter": 1
+  }
+]

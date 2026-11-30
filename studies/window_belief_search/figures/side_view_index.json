@@ -1,0 +1,22 @@
+{
+  "wait": {
+    "i": 1,
+    "source": "online_raw/001/31_1/exact_signed",
+    "receipt_digests": {
+      "initial": "e1903cbe3d043b83fb67e9feb98cb73a811ca54ffc01a1d123bc1a47be76bf77",
+      "front": "eb356685d6e837ed2bcc3167b38e08e3eb0788276b8127c70c7e0c8ba67374d3",
+      "side": "c53692d243444ddb1a98ccd9770a55d70f529c645e1a8cfab7a4b1c8a70e8207",
+      "cargo": "39275c940888ea2b3546da1da6eae80137d7bbbc4a8a484f7b3b3784e78ce85a"
+    }
+  },
+  "descend": {
+    "i": 2,
+    "source": "online_raw/002/31_1/exact_signed",
+    "receipt_digests": {
+      "initial": "d287c471244aad25b82047b31ca9b3c26ad05de6c960a5e03a7a2375c566313f",
+      "front": "d8895558d8ff30152aa7fa6b0186916551e8a2e4e6dd5398d4e3716747f89622",
+      "side": "44fec9ff48ce3c58b0c47e16635de45ac313d9275d88f665514e2ae24e80f5aa",
+      "cargo": "cab38d0bd54f5f11f1a7846ce7cfea1fc36d516272f1b039f41ac3e7a00dbcd3"
+    }
+  }
+}

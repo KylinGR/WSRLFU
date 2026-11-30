@@ -1,0 +1,414 @@
+{
+  "optics": {
+    "counts": {
+      "complete_prefix_sets": 18,
+      "complete_worlds": 216,
+      "early_acquired": 648,
+      "early_sources_with_item": 0,
+      "front_prefix_four_equal": 18,
+      "inconsistent_path_prefix": 0,
+      "initial_front_pose_four_equal": 18,
+      "prefix_times_four_equal": 18,
+      "side_cargo_equal_both_shutters": 18,
+      "side_pose_four_equal": 18,
+      "side_shutter_diff_both_cargos": 18
+    },
+    "layouts": [
+      {
+        "complete": true,
+        "i": 0,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 15741
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 1,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 15650
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 2,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 15275
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 3,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 15204
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 4,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 16935
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 5,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 15250
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 6,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 16675
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 7,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 16621
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 8,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 16216
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 9,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 15983
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 10,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 17582
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 11,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 16494
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 12,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 15433
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 13,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 14876
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 14,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 17601
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 15,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 18022
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 16,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 16820
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      },
+      {
+        "complete": true,
+        "i": 17,
+        "shutter_pixel_differences_cargo0": {
+          "front": 0,
+          "initial": 0,
+          "side": 17594
+        },
+        "side_bits": [
+          1,
+          0
+        ]
+      }
+    ],
+    "n": 18,
+    "paths": [
+      "s_pass",
+      "s_wait",
+      "s_descend"
+    ]
+  },
+  "policies": {
+    "blind": {
+      "answers": {
+        "0/s_descend/-1": -1,
+        "0/s_descend/0": 0,
+        "0/s_descend/1": 1,
+        "0/s_pass/-1": -1,
+        "0/s_pass/0": -1,
+        "0/s_pass/1": -1,
+        "0/s_wait/-1": -1,
+        "0/s_wait/0": 0,
+        "0/s_wait/1": 1
+      },
+      "paths": {
+        "0": "s_descend"
+      },
+      "sighted": false
+    },
+    "sighted": {
+      "answers": {
+        "0/s_descend/-1": -1,
+        "0/s_descend/0": 0,
+        "0/s_descend/1": 1,
+        "0/s_pass/-1": -1,
+        "0/s_pass/0": -1,
+        "0/s_pass/1": -1,
+        "0/s_wait/-1": -1,
+        "0/s_wait/0": -1,
+        "0/s_wait/1": -1,
+        "1/s_descend/-1": -1,
+        "1/s_descend/0": 0,
+        "1/s_descend/1": 1,
+        "1/s_pass/-1": -1,
+        "1/s_pass/0": -1,
+        "1/s_pass/1": -1,
+        "1/s_wait/-1": -1,
+        "1/s_wait/0": 0,
+        "1/s_wait/1": 1
+      },
+      "paths": {
+        "-1": "s_pass",
+        "0": "s_descend",
+        "1": "s_wait"
+      },
+      "sighted": true
+    }
+  },
+  "summary": {
+    "contrasts": {
+      "blind_minus_sighted": {
+        "interval95": [
+          7.835555555538301,
+          7.963333333316034
+        ],
+        "mean": 7.900555555538277,
+        "signed_layouts": [
+          18,
+          0,
+          0
+        ]
+      },
+      "optimal_blind_oracle_minus_sighted": {
+        "interval95": [
+          7.835555555538301,
+          7.963333333316034
+        ],
+        "mean": 7.900555555538277,
+        "signed_layouts": [
+          18,
+          0,
+          0
+        ]
+      }
+    },
+    "counts": {
+      "blind": {
+        "assignments": 72,
+        "s_descend": 72,
+        "supported": 72
+      },
+      "sighted": {
+        "assignments": 72,
+        "s_descend": 36,
+        "s_wait": 36,
+        "supported": 72
+      }
+    },
+    "means": {
+      "blind": 54.252222222222024,
+      "optimal_blind_oracle": 54.252222222222024,
+      "sighted": 46.35166666668375
+    },
+    "per_layout": {
+      "blind": [
+        53.880000000001466,
+        54.439999999999415,
+        54.65999999999794,
+        53.620000000001966,
+        54.01999999999933,
+        54.4599999999983,
+        54.20000000000111,
+        53.9400000000009,
+        54.7399999999985,
+        53.74000000000222,
+        54.22000000000007,
+        54.419999999998396,
+        53.840000000001346,
+        54.099999999999106,
+        54.99999999999758,
+        54.240000000000414,
+        54.219999999999715,
+        54.79999999999868
+      ],
+      "optimal_blind_oracle": [
+        53.880000000001466,
+        54.439999999999415,
+        54.65999999999794,
+        53.620000000001966,
+        54.01999999999933,
+        54.4599999999983,
+        54.20000000000111,
+        53.9400000000009,
+        54.7399999999985,
+        53.74000000000222,
+        54.22000000000007,
+        54.419999999998396,
+        53.840000000001346,
+        54.099999999999106,
+        54.99999999999758,
+        54.240000000000414,
+        54.219999999999715,
+        54.79999999999868
+      ],
+      "sighted": [
+        46.0400000000174,
+        46.50000000001697,
+        46.38000000001643,
+        46.08000000001791,
+        46.20000000001735,
+        46.530000000016784,
+        46.16000000001698,
+        46.34000000001766,
+        46.58000000001653,
+        46.15000000001778,
+        46.350000000017175,
+        46.410000000016886,
+        46.090000000017525,
+        46.420000000017005,
+        46.75000000001628,
+        46.410000000017206,
+        46.430000000017266,
+        46.51000000001633
+      ]
+    }
+  }
+}

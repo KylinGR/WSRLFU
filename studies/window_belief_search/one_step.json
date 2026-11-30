@@ -1,0 +1,354 @@
+{
+  "fit/0.5/31/0": {
+    "descend": {
+      "class_bits": 1.0,
+      "class_layout_bits": 1.0000000000000007,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.9182958340544897,
+      "later_side_wait_grounding_bits": 0.5308433214358728
+    },
+    "wait": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "fit/0.5/31/1": {
+    "descend": {
+      "class_bits": 1.0,
+      "class_layout_bits": 0.9999999999999996,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "wait": {
+      "class_bits": 1.0,
+      "class_layout_bits": 0.9999999999999996,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "fit/0.5/8/0": {
+    "descend": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.9182958340544897,
+      "later_side_wait_grounding_bits": 0.4591479170272448
+    },
+    "wait": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "fit/0.5/8/1": {
+    "descend": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "wait": {
+      "class_bits": 1.0,
+      "class_layout_bits": 0.9999999999999996,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "fit/0.875/31/0": {
+    "descend": {
+      "class_bits": 0.5435644431995963,
+      "class_layout_bits": 0.5435644431995961,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.9182958340544896,
+      "later_side_wait_grounding_bits": 0.5308433214358728
+    },
+    "wait": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "fit/0.875/31/1": {
+    "descend": {
+      "class_bits": 0.5435644431995963,
+      "class_layout_bits": 0.5435644431995962,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "wait": {
+      "class_bits": 0.5435644431995963,
+      "class_layout_bits": 0.5435644431995962,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "fit/0.875/8/0": {
+    "descend": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.9182958340544896,
+      "later_side_wait_grounding_bits": 0.4591479170272448
+    },
+    "wait": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "fit/0.875/8/1": {
+    "descend": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "wait": {
+      "class_bits": 0.5435644431995963,
+      "class_layout_bits": 0.5435644431995962,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "test/0.5/31/0": {
+    "descend": {
+      "class_bits": 1.0,
+      "class_layout_bits": 0.9999999999999986,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.9377342939868056,
+      "later_side_wait_grounding_bits": 0.3867396010291283
+    },
+    "wait": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "test/0.5/31/1": {
+    "descend": {
+      "class_bits": 1.0,
+      "class_layout_bits": 1.0000000000000007,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "wait": {
+      "class_bits": 1.0,
+      "class_layout_bits": 1.0000000000000007,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "test/0.5/8/0": {
+    "descend": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.9377342939868056,
+      "later_side_wait_grounding_bits": 0.5023020593691216
+    },
+    "wait": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "test/0.5/8/1": {
+    "descend": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "wait": {
+      "class_bits": 1.0,
+      "class_layout_bits": 1.0000000000000007,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "test/0.875/31/0": {
+    "descend": {
+      "class_bits": 0.5435644431995963,
+      "class_layout_bits": 0.5435644431995961,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.937734293986804,
+      "later_side_wait_grounding_bits": 0.3867396010291283
+    },
+    "wait": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "test/0.875/31/1": {
+    "descend": {
+      "class_bits": 0.5435644431995963,
+      "class_layout_bits": 0.5435644431995961,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "wait": {
+      "class_bits": 0.5435644431995963,
+      "class_layout_bits": 0.5435644431995961,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "test/0.875/8/0": {
+    "descend": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.937734293986804,
+      "later_side_wait_grounding_bits": 0.5023020593691216
+    },
+    "wait": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  },
+  "test/0.875/8/1": {
+    "descend": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "pass": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "side": {
+      "class_bits": 0.0,
+      "class_layout_bits": 0.0,
+      "later_side_wait_grounding_bits": 0.0
+    },
+    "wait": {
+      "class_bits": 0.5435644431995963,
+      "class_layout_bits": 0.5435644431995961,
+      "later_side_wait_grounding_bits": 0.0
+    }
+  }
+}

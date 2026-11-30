@@ -1,0 +1,762 @@
+[
+  {
+    "bytes": 3870720,
+    "mission": "2024-10-01-11-29-55",
+    "sha256": "215cf5257c607761046a30748b372da53b578618d3ae0fd7b0821b7402b005b8",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-10-01-11-29-55",
+    "sha256": "ee404e9272e179d4158c63da7bf268bb3ed3ceac5fdb573bdb353f1c099c913b",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-10-01-11-47-44",
+    "sha256": "4317c5f1efc85c5e109a9e84d0f783e748a2935d05e245b7e8e3dc6026072749",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3072000,
+    "mission": "2024-10-01-11-47-44",
+    "sha256": "d7953c79c66ecd937688f0927e7b7ad7677b7117af7e753c575506215d5cfb51",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-10-01-12-00-49",
+    "sha256": "ea8e8f2c14768a11661030f5bb38b5005f1e41f45e6070d0b9885c73884e55f5",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3010560,
+    "mission": "2024-10-01-12-00-49",
+    "sha256": "d3dfa807bba2d55643ebaa3489297c91f703f364bfc415511f827019250fb751",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3860480,
+    "mission": "2024-11-02-17-10-25",
+    "sha256": "b59b3d183e819b50c6f724dcbc4f38399d9496d15dd4c002681cc0bdcef7bed7",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-11-02-17-10-25",
+    "sha256": "d9ef7ab934d6062a458556a3562cfcc3f2f63fdc6ba9ffa20fc3fae4dbb4d370",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3860480,
+    "mission": "2024-11-02-17-18-32",
+    "sha256": "0e66ec42ce81fd5bacb511c1677fb863715725dfad84d9564572ddfb3176bd60",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "mission": "2024-11-02-17-18-32",
+    "status": "not released",
+    "topic": "prism_position"
+  },
+  {
+    "bytes": 3840000,
+    "mission": "2024-11-02-17-43-10",
+    "sha256": "df53a7d7822d8f83ba52813daf9103ab6487171e941dba1ffb3f31a6210cb199",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3031040,
+    "mission": "2024-11-02-17-43-10",
+    "sha256": "d89b8b4d1306463c042dc5cba402fb4371a3822a97a8e7f83839c3fc54779931",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3829760,
+    "mission": "2024-11-02-21-12-51",
+    "sha256": "eec12c5cdb6b62c4cf929dc415d6f4010b0190be59b8f03b032525617c038c2b",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-11-02-21-12-51",
+    "sha256": "3511293c53bdc4af8a27437505086de5d63dedcab7df205466657e6da04733cc",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3829760,
+    "mission": "2024-11-03-07-52-45",
+    "sha256": "e694e75b7e9ea826ec959d7f91ab0ad436a3acd8c3a4166cf050240ada090b0e",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3020800,
+    "mission": "2024-11-03-07-52-45",
+    "sha256": "4c2b400067986ac1fd5d96083c4a7475af9b3706a4783f0f5b2196b5576dfe44",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3850240,
+    "mission": "2024-11-03-07-57-34",
+    "sha256": "26547d246b9b255c80f8ec91376cad8a7eeca33077d3d457d1ddcdad1b2b7486",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "mission": "2024-11-03-07-57-34",
+    "status": "not released",
+    "topic": "prism_position"
+  },
+  {
+    "bytes": 3850240,
+    "mission": "2024-11-03-08-17-23",
+    "sha256": "370c27200422638e7de47362f4cd50e6f1dbd1a8204d078ff23079f5867dc7d0",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3072000,
+    "mission": "2024-11-03-08-17-23",
+    "sha256": "e557932b8c7691615314098e98c8c028aee830d4a63434101a166849e387872a",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-11-03-13-51-43",
+    "sha256": "d14249114bad9d9858ea23a939359f8743468a0804a8c10872b685a8359ca0ac",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "mission": "2024-11-03-13-51-43",
+    "status": "not released",
+    "topic": "prism_position"
+  },
+  {
+    "bytes": 3870720,
+    "mission": "2024-11-03-13-59-54",
+    "sha256": "1d60c7713d6fdeffc01d8db23025203ac8a52ee95a0ff3606df2aca6131b7755",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-11-03-13-59-54",
+    "sha256": "4f13457e4172141c12fb50a5a9cb3cc90fa8ebc190db70ff7eeb5dae24112491",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-11-04-10-57-34",
+    "sha256": "64c605e2454dd45f4e1238cd8b4b4ffd519ca15fe8fc70f8b783798eb469f78f",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-11-04-10-57-34",
+    "sha256": "3941cc0a32e4a358807eb21a47f8c971280d4b886e11dba86b19fcb81d219428",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-11-04-12-55-59",
+    "sha256": "53544752605bbcb013b2eca462e9bf394cf16ad55b53afb51accc83dfc2c2e82",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3031040,
+    "mission": "2024-11-04-12-55-59",
+    "sha256": "2ee29926b376d0ebd0b2703ee8cc1da1ee3bedd44c5c181c6ede1e9639ca9b9e",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3860480,
+    "mission": "2024-11-04-13-07-13",
+    "sha256": "a706cb905ccdb221c856d666b6c5198003fc936c498a1e0ba7eee53d9c2364a0",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3041280,
+    "mission": "2024-11-04-13-07-13",
+    "sha256": "72d1a7936870293cd0c71858cfe2d41749eefbbbf0c74b2390798c124ac582fe",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-11-04-16-05-00",
+    "sha256": "3107854c602556698d5945bbf519b0fa2c1cb37ce386f5669838b9681a8236ea",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3082240,
+    "mission": "2024-11-04-16-05-00",
+    "sha256": "a907948e2dee904ecb910e7fd767b87c624c015e32486a76913f7ff99592e410",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "mission": "2024-11-04-16-52-38",
+    "status": "not released",
+    "topic": "anymal_command_twist"
+  },
+  {
+    "mission": "2024-11-04-16-52-38",
+    "status": "not released",
+    "topic": "prism_position"
+  },
+  {
+    "bytes": 3932160,
+    "mission": "2024-11-11-12-07-40",
+    "sha256": "d327aba2af8a11ab6a62d7fd5e8acd8733926c93063a73b3c8a83455cc70afa2",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3051520,
+    "mission": "2024-11-11-12-07-40",
+    "sha256": "6e4e3f5a429db2ac21985289e9ec04363f0789a16604a1300048d7ac9d6adf75",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-11-11-12-42-47",
+    "sha256": "320446807bfad59ed9580ac5f67b003edbbc7a4ea6519b5846fbf961a0fcd1ed",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3102720,
+    "mission": "2024-11-11-12-42-47",
+    "sha256": "2916ba35f24c40f6e81dce56a45457f2f37e3e9e3236fe7f4db507fc178e6dfc",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3870720,
+    "mission": "2024-11-11-14-29-44",
+    "sha256": "932436645b6eccf792a71d469aa74d1a7de78e901c3c11f872f704acdfd0ceaa",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-11-11-14-29-44",
+    "sha256": "89d242c02c2619bcb9bcf777b5aee8417ab9502d20aa6d0304d98b5162bae2d1",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3870720,
+    "mission": "2024-11-11-16-14-23",
+    "sha256": "021eac9861cc101923f72e5bbd3ef211bb78e06bfc28d26922f90c2ca76fe981",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-11-11-16-14-23",
+    "sha256": "9a21168ca6e3b87e2b2899ef53fed405bec905fb19ab622403eab1620a173268",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-11-14-11-17-02",
+    "sha256": "8e6031a92c642e7d934b67f0a9e1fc7fab1bfc6328b1f922ac53ff247df825ad",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3051520,
+    "mission": "2024-11-14-11-17-02",
+    "sha256": "dabe046637ad820e1b20a673f4fb5a53741a5c6a81b4cd0176fcdd96dcfb31f5",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3870720,
+    "mission": "2024-11-14-12-01-26",
+    "sha256": "d4cd145adaa89731b8480029d5f5aba0ab2694302285e1fa2a61be894e2cb783",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3031040,
+    "mission": "2024-11-14-12-01-26",
+    "sha256": "d24f92317eb2580f35c00fc07b901f4a0cb07ef0c85b15b109cc05e7227de6d7",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3860480,
+    "mission": "2024-11-14-13-45-37",
+    "sha256": "71c0b1de1b2876151370b427d2ae0cafd5de7b310ec9122826a80c8de340fb4d",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3072000,
+    "mission": "2024-11-14-13-45-37",
+    "sha256": "17c469bca702f4fa07245db9dfaaedb2fc992d3faadaa14978acb781b539f0a8",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-11-14-14-36-02",
+    "sha256": "e0da8ae9d84c957734541637677cb1ba458d8bc4e86ab221000576a9150ff7dc",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3082240,
+    "mission": "2024-11-14-14-36-02",
+    "sha256": "e30589c3bcdab36fc697e37a6bbf0300c3621f844d7a3222a13bc49cbd6cb4b0",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3870720,
+    "mission": "2024-11-14-15-22-43",
+    "sha256": "fee147e8178b9efd7c86eb77077bf7590e6f4331d6831c8ae392656ffce4b461",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3041280,
+    "mission": "2024-11-14-15-22-43",
+    "sha256": "c8d9d9048c8cbdab4ead25a2ba53a588ba959cd3a7e684df3a54687ade1c21b8",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-11-14-16-04-09",
+    "sha256": "db61e4aec4048485b89d963df88517e8d241087e44888c7d095ea78285e8e401",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-11-14-16-04-09",
+    "sha256": "e87733aaab0657be9e831d5a76e5d5e9e775985dfccbcdc6b81b656cccdc7a89",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-11-15-10-16-35",
+    "sha256": "b03215913ae173b9cb0e6cedc3c2b9ad37222f304f0db02655929918c2854ccd",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3082240,
+    "mission": "2024-11-15-10-16-35",
+    "sha256": "6815e468b41a5e56d81f48f5a34b1f9b2d9b9659bec6057dbf0b4c3752e5476f",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3860480,
+    "mission": "2024-11-15-11-18-14",
+    "sha256": "0762642d1348949523de7301eabec6d3ad9f6936af7d2f6de11a590e67b3bdca",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3031040,
+    "mission": "2024-11-15-11-18-14",
+    "sha256": "03f1c2c712b876b2ed26ee5e8dc473ae0636ecdc3f08f08ffcfec2bf6a3c5e3f",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-11-15-11-37-15",
+    "sha256": "ba6fe9ec7486fdb9dc38f54bb83671d82925e47a00e2f9858fd143a637a7d90b",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3082240,
+    "mission": "2024-11-15-11-37-15",
+    "sha256": "29c833786d26a60c0e78121c1074ad1a1e2a1110b88185b45c07ed3df86c8af5",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3850240,
+    "mission": "2024-11-15-12-06-03",
+    "sha256": "bbfdbe3cd9cabeb6d140c071ebcf6fe6a27f0670eeaa8b6414f0f896c5805a28",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3051520,
+    "mission": "2024-11-15-12-06-03",
+    "sha256": "52f9f5467b47a2288569822c3f02b8007029295d254b3b9ffe059dba3d03290c",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-11-15-14-14-12",
+    "sha256": "7ff63ee50ad6f4371f960564623558dfc32d7c03b34a109da8e098feaeb9df11",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-11-15-14-14-12",
+    "sha256": "9fd8f3beefa1ab38381e4be8718c7cf5a5baef032e0ddf1b95925aaf62673400",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3860480,
+    "mission": "2024-11-15-14-43-52",
+    "sha256": "61418a5de5c7ec1f663d0a9567176da8235307ef6e37bd46e47354ec92021bad",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3020800,
+    "mission": "2024-11-15-14-43-52",
+    "sha256": "35b6c56e9121b56d6d2ebc85c55e92028bbb8cbd11d4f05ff1431b1d14acab2e",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-11-15-16-41-14",
+    "sha256": "bafde4c52536a75cf04d969f03102a5e45c409a4c71932701259e10f915ccdbc",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3082240,
+    "mission": "2024-11-15-16-41-14",
+    "sha256": "bc5ee65877ed5bbefeaa4cf897590336fc00dbe284e31a8015605390855eb935",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-11-18-12-05-01",
+    "sha256": "62b848aed9d58ce7f13fce4d7fd3328b4a2d4840fd7a03d529a98189ed3438d9",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3082240,
+    "mission": "2024-11-18-12-05-01",
+    "sha256": "edac9ab517c79c4d51d879460413a82644a8282655fb487f2bd7518111ec4c43",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-11-18-13-22-14",
+    "sha256": "104614879f50020e233cf703f67fb1d4b2670e7feb3ad0b9c226935735832ff2",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "mission": "2024-11-18-13-22-14",
+    "status": "not released",
+    "topic": "prism_position"
+  },
+  {
+    "bytes": 3921920,
+    "mission": "2024-11-18-13-48-19",
+    "sha256": "508e22bcd4f590b0b3c2b36085d7955c57db2bab5b39e7d71cc8ca24ddb1388e",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3051520,
+    "mission": "2024-11-18-13-48-19",
+    "sha256": "73be6ea28d6ac41072de0ca80efc8e906dc1faee5124f591fd649819e8a397dc",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3870720,
+    "mission": "2024-11-18-15-46-05",
+    "sha256": "baeb8d968c0fa383c5c8569111fa4002284f7edad078a821dea904cf6f6d048a",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3031040,
+    "mission": "2024-11-18-15-46-05",
+    "sha256": "d9f4eede82c6018dad3d92cd57dab28ad1030ff36ab62ea828f74051f57f2510",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3860480,
+    "mission": "2024-11-18-16-59-23",
+    "sha256": "178f76f71e60595db96ff6ad566ed00d152fc84ec65289abdb15da342927f70c",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3041280,
+    "mission": "2024-11-18-16-59-23",
+    "sha256": "dd428c1a4c908366425fcb3dad391704f0b417b79a2ff13712fa26a8df7cb763",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3850240,
+    "mission": "2024-11-18-17-13-09",
+    "sha256": "4f8084a0021130826f8e4fdcbb95842f5cd20b124761c6aa3ce65e679c50fc4c",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3041280,
+    "mission": "2024-11-18-17-13-09",
+    "sha256": "7ec7d6d845308b3998754f4defabadedcf7a5f41ce18f9423b2b807b3872c3b2",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3860480,
+    "mission": "2024-11-18-17-31-36",
+    "sha256": "cc8b6112a5e1c83bb9bd12332c29f9480f7988aa2d3b8653b2d2dd2fc5292617",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "mission": "2024-11-18-17-31-36",
+    "status": "not released",
+    "topic": "prism_position"
+  },
+  {
+    "bytes": 3850240,
+    "mission": "2024-11-25-14-57-08",
+    "sha256": "60a1e21f0b3b03f347bc351979290e323b81d10e74c6173b95e2f2dfca6c0641",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3051520,
+    "mission": "2024-11-25-14-57-08",
+    "sha256": "fdeec6cacdc850914a746e1ad05dabf23063604f7e432ce62645a8d6fa162c16",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-11-25-16-36-19",
+    "sha256": "4574ab4bf77cc131904de4235bed215d02f6c8fdaea055da79d675a612e9ccc3",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3051520,
+    "mission": "2024-11-25-16-36-19",
+    "sha256": "69bbb44d24be249bddbecf6053b8e4bbe5a83189b62ef72527110cbceb57c622",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-12-03-13-15-38",
+    "sha256": "6c6134905ae9fedfdc168400d11c946fff0e40db454d038d973ac9445f1f1a73",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3112960,
+    "mission": "2024-12-03-13-15-38",
+    "sha256": "5833050fc0a2bd7424d40b2acd882159a9b370e59a5c2f8d493ed995f709a41a",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3860480,
+    "mission": "2024-12-03-13-26-40",
+    "sha256": "83b534ac47cf0df6a81bb2cb2d980fcf557c1fc9e6b9b97ce3fc137340f7f529",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3051520,
+    "mission": "2024-12-03-13-26-40",
+    "sha256": "d4551f2be302635a3ff1d0fada71fd145ca65077fcb1544b1e6065e03c2505d9",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3870720,
+    "mission": "2024-12-09-09-34-43",
+    "sha256": "9bc46fe68357a515dc6253c51d0f90f2aea345aa5693d9a20e367a81aa2dd840",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3082240,
+    "mission": "2024-12-09-09-34-43",
+    "sha256": "a11b2c7f720927828f3757d0897f15344456b46ba8838226e47354da2dae7a82",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3880960,
+    "mission": "2024-12-09-09-41-46",
+    "sha256": "72d1242d6d4f02e5f874df3c6c3151820a534fc57e142a23776629dfbaefa758",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3061760,
+    "mission": "2024-12-09-09-41-46",
+    "sha256": "5910d85b95a403cb7c31d86e2f26414396b0a8068a482c12c1d025251481d9ca",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3891200,
+    "mission": "2024-12-09-11-28-28",
+    "sha256": "bf1ff4316d23f8b030d544a919544efa49922f8e856983736638da54a94c98ea",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3041280,
+    "mission": "2024-12-09-11-28-28",
+    "sha256": "98fc0f1d9cb1dff5492352d7644b1435690090f7a325cc5a69d277387843b0de",
+    "status": "downloaded",
+    "topic": "prism_position",
+    "verified_publisher_lfs": true
+  },
+  {
+    "bytes": 3921920,
+    "mission": "2024-12-09-11-53-11",
+    "sha256": "a8298d9a538736755d76480352c3cdc982bee5d270267d9f0514e16d5c3e6ef9",
+    "status": "downloaded",
+    "topic": "anymal_command_twist",
+    "verified_publisher_lfs": true
+  },
+  {
+    "mission": "2024-12-09-11-53-11",
+    "status": "not released",
+    "topic": "prism_position"
+  }
+]

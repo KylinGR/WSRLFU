@@ -1,0 +1,44 @@
+# A view of the empty berth can change the signed receipt
+
+In 72 independent simulated layouts, the robot often benefited from visiting a second viewpoint before the cargo appeared. Relative to the best fitted policy confined to the front balcony and downstairs station, the richer policy saved 12.18 seconds of priced loss per signed job [10.73, 13.13]. Giving both policies the same side movement and allowing only one to use the side photograph reduced the difference to 1.23 s [−0.22, 2.18]. The preregistered joint criterion therefore failed. A two-step planner that valued information about cargo identity matched the exact signed planner. Full-state information and low-budget search were weaker here.
+
+## What was measured
+
+Two job contracts and priors crossed the same six physically executed route branches in each layout. Both classes and both release notices (8 or 31 s ahead) were measured on every route. Pricing weighted the complete pairs to 7/8 drum and 1/8 carton. All models were fitted on 36 separate layouts (864 integrations) before running the 72 test layouts (1,728 integrations). Four additional controllers each completed 72 prospective online runs on the first 18 test layouts (288 integrations total). These online runs used the actual on-board rendered RGB to select the subsequent action. Action trees used +1.02 m sideways walking, a physical pan and a separate paid exposure, followed by the option to pass, wait or ride the contact-bearing elevator. Cargo is visible or occluded depending on where opaque racks stand relative to the viewing ray. Both candidate cargo meshes use the same carriage dynamics. The 256×192 camera reports a fixed berth-marker symbol and a three-valued class symbol. Methods share this symbol interface. Full-resolution frontal photographs can differ between rack layouts sharing the same binary symbol. Only the class twins within a fixed layout are established as byte-identical. A richer full-frame rack recognizer could anticipate the side view; the value comparison applies to the registered common sensor interface.
+
+Native paired comparisons across the two cargo types found identical initial/front images in 864/864 route pairs, identical side images in 432/432 eligible pairs, identical motions and event times in all 864 route pairs, and zero cargo-mesh pixels in 4,320 purchased pre-release exposures. The camera origin and retracted carriage fell within the analytically occluded shed envelope in all 4,320. Independent remeasurement reproduced all 5,472 test image digests and extracted feature vectors. Of 1,152 final paid item views, 574 yielded a class symbol and all 574 matched an independently visible source at the berth. All 1,728 routes met the locomotor end condition with actual loaded-elevator travel. Native online policies, purchased exposures, timings and trajectories matched their precomputed path in 288/288 comparisons. Reused viewpoints in a layout remain one experimental unit.
+
+## Signed receipts and forecasts on exactly the same physics
+
+Lower scores are better. Reported losses use native seconds plus the preregistered cost of abstention (90) or error (180). A signed receipt also charges 180 for a true item declaration lacking matching purchased RGB and geometric provenance. Forecasting scores a correct item from any source as zero terminal loss. The clear-berth check and upstairs return remain common to both. Outcomes below are unweighted out of 288 complete class/schedule worlds; the cost columns weight each complete class pair after measurement.
+
+| Policy | Signed loss | Forecast loss | Signed supported / unknown |
+|---|---:|---:|---:|
+| Exact fitted belief DP | 70.58 | 48.75 | 238 / 50 |
+| No side action, optimal later reporting | 82.76 | 48.90 | 192 / 96 |
+| Side available, blind continuation | 71.81 | 48.90 | 240 / 48 |
+| Side available, its image masked throughout | 71.81 | 48.90 | 240 / 48 |
+| Force same side motion, mask side image | 72.13 | 51.86 | 240 / 48 |
+| Force same side motion, use image | 70.90 | 51.41 | 238 / 50 |
+| Official POUCT, 512 simulations per decision | 82.76 | 48.90 | 192 / 96 |
+| Official POUCT, 4,096 simulations per decision | 71.81 | 48.90 | 240 / 48 |
+| Lookahead cargo-type entropy | 70.58 | 59.33 | 238 / 50 |
+| Lookahead cargo plus layout entropy | 82.22 | 59.72 | 190 / 98 |
+| Fixed visibility/schedule rule | 73.41 | 58.88 | 224 / 64 |
+| Clairvoyant, true type and future costs known | 67.26 | 28.29 | n/a |
+
+The exact signed planner issued zero wrong or unsupported reports. Its mean actual motion/service time was 54.96 s and its supported fraction was 82.64%. The blind-continuation optimizer took 56.81 s and supported 83.33%. The additional visual feedback traded two missed reports for fewer elevator journeys; the mean net advantage has appreciable statistical uncertainty. Forecast DP averaged 32.66 s, issuing 82 correct supported, 103 correct unsupported and 103 wrong declarations on the balanced raw crossings. The weighted probabilities were 28.47%, 62.59% and 8.94% respectively. Forecast and signed first movements differed on 50% of matched missions at 7/8. They agreed on every mission with a 1/2 class prior; losses for both exact policies were 70.58. Search was run using the original MIT-licensed pomdp_py 1.3.5.1 POUCT solver and a finite empirical world model of the 36 calibration layouts. It has no test layout as a search particle.
+
+## Why the side image sometimes matters
+
+Conditional on an unreadable frontal berth, side RGB had exactly zero observed bits of cargo-type information at both schedules. It contained 0.938 bits about the complete layout plus item, and 0.502/0.387 bits about whether waiting at the side would actually yield a supported item receipt under the 8/31-second schedule. Information about observation availability is measured against future actual receipts; it was never supplied to the policy. Although the cargo is hidden, the front/side camera can see fixed bollards and the painted berth through some openings in the racks.
+
+At the 31-second notice and unreadable front (96 rows), 34 paid side cues were classified clear. The exact signed policy stayed to wait on those 34, and acquired 32 supported item reports. It descended on the 62 rows with an unreadable side cue and acquired 62 supported reports. The clairvoyant-in-the-model Jensen gap using test-cell frequencies was 3.70 s at this public history (5.24 s in calibration). At the 8-second notice and unreadable front the same signed controller waited after either side cue; the empirical Jensen gap was zero. Direct-vs-side viewpoint advantage alone cannot identify the value of reading the side image. The mean losses and intervals above use prospectively fitted policies. The conditional Jensen computation reestimates a small finite model on test traces for explanation and is labeled descriptive.
+
+Only the first, third and fourth of the four registered criteria passed: side viewpoint access gained >0 s, early class twins were pixel-identical, and the two contracts separated more than 20% of decisions. The second criterion required a positive simultaneous lower bound for the incremental use of the paid side image. The evidence supports a conditional route change and a positive point estimate; this cohort cannot establish a positive average improvement against the optimal blind-side continuation. The registered independent unit is a layout; all stated paired intervals are generated by stratified layout bootstrap. The apparatus uses designed freight colors, berth markings and rack occlusion. Lighting/stance vary within the registered simulator range.
+
+The two rows in figures/side_view.pdf show the first qualifying fixed 31-second drum layouts among 18 native online layouts. Layouts 001 and 002 share the same registered front visibility symbol. The actual pictures are separately rendered in each layout. Times and height curves come from those two exact signed-controller integrations.
+
+## Calling the original online solver after the camera returns
+
+The registered 288 online integrations used search actions precomputed separately for every public history. As an implementation check on the first six original test layouts, both contracts, notices and types were subsequently integrated again (48 runs). On receipt of actual purchased RGB, the controller invoked the original POUCT solver live on the matching calibration belief. The 104 calls used 4,096 simulations each (425,984 total). All 104 choices and all 48 complete RGB sequences, native trajectories, physical times and final reports matched the corresponding registered integrations. This adds no new statistical sampling units. A separate cold invocation also recovered all 440 precomputed search actions, across both simulation budgets and both priors.

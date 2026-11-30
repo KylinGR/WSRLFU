@@ -1,0 +1,80 @@
+[
+  {
+    "blobs": 2079,
+    "bytes": 51226846,
+    "episodes": 1920,
+    "id": 0,
+    "input_files": 9920,
+    "layouts": [
+      0,
+      79
+    ],
+    "name": "belief-precision-native-01-of-06.tar.gz",
+    "sha256": "20c1240e7f7d649036a8835fcc0fe815824f9a0b1333e188ffaf4a312b901d9a"
+  },
+  {
+    "blobs": 2080,
+    "bytes": 51190209,
+    "episodes": 1920,
+    "id": 1,
+    "input_files": 9920,
+    "layouts": [
+      80,
+      159
+    ],
+    "name": "belief-precision-native-02-of-06.tar.gz",
+    "sha256": "4e5a1835102170a9ab3b1e3dcdf86b4c4b7d5740cd385b5f8fe62e749deb9b2d"
+  },
+  {
+    "blobs": 2045,
+    "bytes": 50356055,
+    "episodes": 1920,
+    "id": 2,
+    "input_files": 9868,
+    "layouts": [
+      160,
+      239
+    ],
+    "name": "belief-precision-native-03-of-06.tar.gz",
+    "sha256": "b14d04cc825a38378d18b14e14017d03532764cb6fc700766c836486616cd12b"
+  },
+  {
+    "blobs": 2053,
+    "bytes": 50629959,
+    "episodes": 1920,
+    "id": 3,
+    "input_files": 9868,
+    "layouts": [
+      240,
+      319
+    ],
+    "name": "belief-precision-native-04-of-06.tar.gz",
+    "sha256": "12b04607cc89cdd26cdc3eb49f8c86814bdc592e0a610661864c52d533a683b2"
+  },
+  {
+    "blobs": 2073,
+    "bytes": 51150190,
+    "episodes": 1920,
+    "id": 4,
+    "input_files": 9920,
+    "layouts": [
+      320,
+      399
+    ],
+    "name": "belief-precision-native-05-of-06.tar.gz",
+    "sha256": "fc0e0c63a5350739861f62aaa19890c6b27b3a175c61a1c0289367cbeaabfcb2"
+  },
+  {
+    "blobs": 2071,
+    "bytes": 51085447,
+    "episodes": 1920,
+    "id": 5,
+    "input_files": 9920,
+    "layouts": [
+      400,
+      479
+    ],
+    "name": "belief-precision-native-06-of-06.tar.gz",
+    "sha256": "c77680a9b65d1fa43a9df51784830f9d1eaba80f9565b15931d5fc1e47ab8b0a"
+  }
+]

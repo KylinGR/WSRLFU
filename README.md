@@ -1,4 +1,19 @@
-# Which unknowns should make a patrol robot move?
+# Looking before the cargo arrives
+
+[中文说明](README.zh-CN.md) · [Versioned v5 code and native simulation archives](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v5.0.0)
+
+A two-storey Go2 can keep cargo identity open while using a view of the empty berth to decide where a later receipt will be possible. The original comparison, its independent confirmation, and the matched optical intervention test different questions.
+
+| Question | Reproduction from repository root | Held-out measurement |
+|---|---|---|
+| Could the earlier views distinguish the two possible sightlines? | `python reproduce_rgb_alias.py` | Across 60 matched layout pairs, ground and frontal photographs were identical across both shutter states and cargo identities. The paid side view revealed the shutter while cargo remained hidden. Both policies obtained 240/240 valid receipts. Using the image halved descents (240 to 120) and saved 7.83 actual simulation seconds per job, 95% interval 7.79–7.88. |
+| What is the option worth in the original three-rack apparatus? | [Original study](BELIEF_REPRODUCE.md) · [Fixed replication](BELIEF_PRECISION_REPRODUCE.md) | The 72-layout initial image-feedback effect was 1.23 equivalent seconds, interval −0.22–2.18. The independent 480-layout estimate was 1.76, 99% interval 1.14–2.23. The latter policy saved travel time and issued ten fewer supported reports. |
+| Could a richer front camera already infer the preview? | [Vision and sensor diagnostics](OPTION_REPRODUCE.md) | With a frozen whole-image encoder on the 480 layouts, the optional preview's incremental benefit was 0.063 equivalent seconds. An original PO-UCT implementation and an exact belief planner are included. |
+| How much did the preview buy in physical quadruped records? | [Real ANYmal survey signals](FIELD_RECEIPTS_REPRODUCE.md) | Across 37 physical deployments with 2,904 held-out jobs, 114 paid status queries yielded one additional signed survey measurement. Group-average net utility was slightly lower. The original motor routes are recorded and fixed. |
+
+[Older work-order semantics and temporal evidence releases](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v4.0.0) supply the protocols, fixed data and numerical entry points below.
+
+## Which unknowns should make a patrol robot move?
 
 [中文说明](README.zh-CN.md) · [Immutable v4 release](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v4.0.0)
 
