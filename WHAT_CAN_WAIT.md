@@ -8,6 +8,8 @@ A source-specific robust policy can execute the entire trip with the two histori
 
 An independent optimization builds the complete observation-and-action tree from the original paths. It compares the best deterministic history-dependent strategy to a strategy allowed a private random draw over whole trips. In the primary setting, the globally optimized fitted excess loss is 10.168 deterministic and 6.765 randomized. On the twelve held-out layouts the corresponding maximum excess over the seven declared shifts is 10.297 and 6.909. These figures compare against a controller that knows the two shutter rates. The comparison requires the declared sensor interface and an expectation over the private draw. [Complete-policy comparison and independent dispatch audit](studies/sequence_policy_audit/REPORT.md)
 
+Removing permissions one at a time asks which archived fact can be left inaccessible. With both camera mismatch rates fixed at 0.15, removing all access to the upper camera's history costs zero on both training and held-out layouts. When the two rates are undisclosed, the same restriction adds 0.220 to the optimal training-model worst-case excess loss and 0.227 to the maximum across the seven held-out shifts. Removing the lower camera history instead adds 4.359 and 4.396, respectively. Only allowing both records before the side view has zero cost in the primary service. When a post-view lookup is also instantaneous the same restriction costs 2.005 and 1.967. The numerical runner checks all 32 permission-restricted games, eight nominal controls and 651 positive action realizations. The protocol fixes information rights and costs for each comparison. [When can the robot give up access to a dated fact?](studies/archive_permission_value/REPORT.md)
+
 ## Replay the simulated measurements
 
 Run from a new checkout at the v7 tag. The numerical runner uses Python 3.10+, NumPy, SciPy and Pillow with system curl. Development used NumPy 1.26.4, SciPy 1.15.3 and a Linux host. The runner downloads the release's simulation archive, checks every SHA-256 digest, and copies the analysis to a separate directory. The frozen scores in the checkout remain available for comparison. Pass an empty directory to keep the reconstructed outputs.
@@ -56,5 +58,7 @@ Fetch the original publisher's ObChange.zip and the two unmodified Kitchen ROS1 
 python3 -m pip install -r requirements.txt 'rosbags==0.11.11'
 python3 reproduce_what_can_wait.py obchange --obchange-zip /path/to/ObChange.zip --kitchen-bags /path/to/kitchen-bags --work ./v7-hsr
 ```
+
+The [three-visit HSR figure generator](studies/obchange_reopened_positions/make_hsr_bigroom.py) produces projections from the original point clouds. It can also verify the clock times against native ROS message prefixes. See the HSR reproduction guide for the command and credit.
 
 The root SHA-256 list covers the v7 study files, simulation-archive manifest, entrypoint and this guide. Run `sha256sum -c WHAT_CAN_WAIT_FILES.sha256` from the repository root.

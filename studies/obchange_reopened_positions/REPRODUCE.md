@@ -29,3 +29,11 @@ python3 public_numbers.py --check
 ```
 
 PUBLIC_FILES.txt is a relative-path list of code, frozen protocols, checksums and small aggregate exhibits. Household point clouds, fine person-entered coordinates, frame-level votes, byte-range caches and original recordings are obtained only from the authors' archive or regenerated locally. SOURCE_NOTES.md documents two publisher-format reader corrections.
+
+The optional chips-can example draws three registered HSR point cloud projections from the original ObChange.zip and verifies the first ROS message timestamp of each BigRoom revisit. The clock check downloads three 128 KiB byte ranges. It reconstructs the clouds and produces a labeled PDF and PNG locally.
+
+```sh
+python3 make_hsr_bigroom.py /path/to/ObChange.zip --check-clocks --outdir /path/to/example-figure
+```
+
+The underlay derives from Edith Langer's *ObChange Dataset*, TU Wien 2022, CC BY 4.0. The annotations, projection, centroids and displacement intervals are computed for the illustrated work orders. [Dataset and original data](https://doi.org/10.48436/y3ggy-hxp10) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)

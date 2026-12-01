@@ -27,3 +27,4 @@ public_numbers.py
 native_sources.json
 source_verification.json
 public_summary.json
+make_hsr_bigroom.py

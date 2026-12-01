@@ -1,6 +1,6 @@
 # What can a robot leave unknown until later?
 
-A two-floor robot can defer naming a delivery and still move. Whether it can defer reading its camera history depends on when the observation window closes. In 12 held-out layouts a time-aware controller obtained valid signatures on 55.0% of cases versus 42.5% under free-recourse planning. A cost-aware one-step baseline tied the full planner on this primary condition. The release provides the raw simulated trajectories, the closed-loop deployment of sealed policies, and code to audit real building revisits. [v7 reproduction guide](WHAT_CAN_WAIT.md) · [Version and native observations](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v7.0.0)
+A two-floor robot can defer naming a delivery and still move. Whether it can defer reading its camera history depends on when the observation window closes. In 12 held-out layouts a time-aware controller obtained valid signatures on 55.0% of cases versus 42.5% under free-recourse planning. A cost-aware one-step baseline tied the full planner on this primary condition. The release provides the raw simulated trajectories, the closed-loop deployment of sealed policies, and code to audit real building revisits. [v7 reproduction guide](WHAT_CAN_WAIT.md) · [Version and native observations](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v7.0.1)
 
 ## Which world facts must a robot resolve before it moves?
 

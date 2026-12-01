@@ -1,0 +1,15 @@
+{
+  "cross_checks": [
+    "per-action permission checked with separately specified literal rule",
+    "training-informed test reference compared with earlier independent two-rate solver at 28 shifts",
+    "earlier unrestricted mixed-control panel maxima compared in four services",
+    "dynamic programming lower bounds compared with all 32 attained LP objectives",
+    "seven-shift maxima recomputed from twelve complete layouts"
+  ],
+  "frozen_sha256": "ff1fb47690394aae7f66b1e896671db470270cd3b0a852f60f9206a4acdd75ed",
+  "max_numeric_check_discrepancy": 2.842170943040401e-14,
+  "nominal_permission_games": 8,
+  "permission_games": 32,
+  "positive_action_realizations_checked": 651,
+  "test_layouts": 12
+}

@@ -29,6 +29,9 @@ STEPS = {
         ('nested.py', 'nested.json'), ('online.py verify', 'native_live_audit.json'),
     ],
     'branch_price_frontier': [('solve.py', 'results.json')],
+    'archive_permission_value': [
+        ('run.py fit', 'fit.json'), ('run.py test', 'results.json'), ('verify.py', 'verification.json'),
+    ],
     'sequence_policy_audit': [
         ('evaluate.py fit', 'fit.json'), ('evaluate.py score', 'results.json'),
         ('verify.py', 'verification.json'),
@@ -138,15 +141,19 @@ def numerical(workspace, mode, cache, override, timing):
                 command(workspace,study,raw.split())
                 if raw == 'evaluate.py seal':
                     verify_output(study, workspace, 'evaluation_lock.json')
+                if study == 'archive_permission_value' and raw == 'run.py fit':
+                    verify_output(study, workspace, 'frozen_policies.json')
                 if study == 'sequence_policy_audit' and raw.endswith(' fit'):
                     verify_output(study, workspace, 'frozen_realizations.json')
                 verify_output(study,workspace,name)
                 files.append(name)
             return study,files
+        dependent_studies = ('sequence_policy_audit', 'archive_permission_value')
         with ThreadPoolExecutor(3) as pool:
-            results=dict(pool.map(evaluate,(d for d in STEPS if d != 'sequence_policy_audit')))
-        study,files=evaluate('sequence_policy_audit')
-        results[study]=files
+            results = dict(pool.map(evaluate, (d for d in STEPS if d not in dependent_studies)))
+        for study in dependent_studies:
+            _, files = evaluate(study)
+            results[study] = files
         more=scaling(workspace,timing)
         return {'simulation_archive_members':n,'regenerated_verified':results,**more}
     copies(workspace,special)
