@@ -1,0 +1,1810 @@
+{
+  "all_conditions": {
+    "0.05/0": {
+      "census": {
+        "distinct_quadratics": 1764,
+        "largest_pair_reversal": 0.010294117647056962,
+        "largest_regret_understatement": 0.021452348381213404,
+        "pair_witness": {
+          "difference_coeff": [
+            -0.0019607843137264824,
+            0.09803921568627016,
+            -0.19607843137254555
+          ],
+          "end_differences": [
+            -0.0019607843137264824,
+            -0.001960784313727787
+          ],
+          "interior_difference": 0.010294117647056962,
+          "opponent_id": 2258,
+          "p": 0.24999999999999334,
+          "policy_id": 0
+        },
+        "pure_policies": 16905,
+        "pure_with_understated_regret": 3632,
+        "regret_witness": {
+          "continuous_regret": 0.17194254445964371,
+          "endpoint_regret": 0.1504901960784303,
+          "opponent_id": 1180,
+          "p": 0.27441860465116064,
+          "policy_id": 5761
+        }
+      },
+      "certificates": {
+        "continuous": {
+          "adversary": [
+            [
+              0.0,
+              0.693110980872718
+            ],
+            [
+              0.3805555555555493,
+              0.306889019127282
+            ]
+          ],
+          "continuous_upper": 0.005436164555864247,
+          "exchange_points": [
+            0.0,
+            0.5,
+            0.3805555555555493
+          ],
+          "finite_lower": 0.005436164555864154,
+          "gap": 9.367506770274758e-17,
+          "iterations": 2,
+          "worst_opponent_id": 1180,
+          "worst_rate": 0.3805555555555493
+        },
+        "endpoints": {
+          "adversary": [
+            [
+              0.0,
+              0.6595744680851046
+            ],
+            [
+              0.5,
+              0.34042553191489544
+            ]
+          ],
+          "continuous_upper": 0.006030222963889803,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.005173133083020143,
+          "gap": 0.0008570898808696603,
+          "iterations": 1,
+          "worst_opponent_id": 1180,
+          "worst_rate": 0.3805555555555493
+        },
+        "one_station": {
+          "adversary": [
+            [
+              0.3805555555555491,
+              1.0
+            ]
+          ],
+          "continuous_upper": 0.017713779956426354,
+          "exchange_points": [
+            0.0,
+            0.5,
+            0.3805555555555491
+          ],
+          "finite_lower": 0.017713779956426312,
+          "gap": 4.163336342344337e-17,
+          "iterations": 2,
+          "worst_opponent_id": 1180,
+          "worst_rate": 0.3805555555555491
+        }
+      },
+      "fitted_scores": {
+        "both": {
+          "coeff": [
+            0.7274509803921564,
+            0.19607843137254938,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.02058823529411724,
+          "worst": 0.02058823529411724,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "continuous": {
+          "coeff": [
+            0.7122989096539032,
+            0.2500429368827831,
+            0.12231370250694895
+          ],
+          "endpoint_understatement": 2.0469737016526324e-16,
+          "endpoint_value": 0.005436164555864043,
+          "worst": 0.005436164555864247,
+          "worst_opponent": 1180,
+          "worst_p": 0.3805555555555493
+        },
+        "early": {
+          "coeff": [
+            0.844117647058823,
+            0.20588235294117518,
+            3.3306690738754696e-16
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.13725490196078383,
+          "worst": 0.13725490196078383,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "early_late": {
+          "coeff": [
+            0.7147058823529409,
+            0.20882352941176507,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.007843137254901711,
+          "worst": 0.007843137254901711,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "endpoints": {
+          "coeff": [
+            0.7120358781810592,
+            0.2545473508552364,
+            0.11639549436795915
+          ],
+          "endpoint_understatement": 0.0008570898808696603,
+          "endpoint_value": 0.005173133083020143,
+          "worst": 0.006030222963889803,
+          "worst_opponent": 1180,
+          "worst_p": 0.3805555555555493
+        },
+        "informed_0": {
+          "coeff": [
+            0.706862745098039,
+            0.34313725490195923,
+            1.1102230246251565e-16
+          ],
+          "endpoint_understatement": 0.002517701525054747,
+          "endpoint_value": 0.015196078431371607,
+          "worst": 0.017713779956426354,
+          "worst_opponent": 1180,
+          "worst_p": 0.3805555555555491
+        },
+        "informed_0.1": {
+          "coeff": [
+            0.7147058823529409,
+            0.20882352941176507,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.007843137254901711,
+          "worst": 0.007843137254901711,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.25": {
+          "coeff": [
+            0.7147058823529409,
+            0.20882352941176507,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.007843137254901711,
+          "worst": 0.007843137254901711,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.4": {
+          "coeff": [
+            0.7147058823529409,
+            0.20882352941176507,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.007843137254901711,
+          "worst": 0.007843137254901711,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.5": {
+          "coeff": [
+            0.7147058823529409,
+            0.20882352941176507,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.007843137254901711,
+          "worst": 0.007843137254901711,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.6": {
+          "coeff": [
+            0.7147058823529409,
+            0.20882352941176507,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.007843137254901711,
+          "worst": 0.007843137254901711,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.75": {
+          "coeff": [
+            0.706862745098039,
+            0.34313725490195923,
+            1.1102230246251565e-16
+          ],
+          "endpoint_understatement": 0.002517701525054747,
+          "endpoint_value": 0.015196078431371607,
+          "worst": 0.017713779956426354,
+          "worst_opponent": 1180,
+          "worst_p": 0.3805555555555491
+        },
+        "informed_1": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.2931372549019594,
+          "worst": 0.2931372549019594,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "late": {
+          "coeff": [
+            0.706862745098039,
+            0.34313725490195923,
+            1.1102230246251565e-16
+          ],
+          "endpoint_understatement": 0.002517701525054747,
+          "endpoint_value": 0.015196078431371607,
+          "worst": 0.017713779956426354,
+          "worst_opponent": 1180,
+          "worst_p": 0.3805555555555491
+        },
+        "midpoint": {
+          "coeff": [
+            0.7147058823529409,
+            0.20882352941176507,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.007843137254901711,
+          "worst": 0.007843137254901711,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "none": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.2931372549019594,
+          "worst": 0.2931372549019594,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "one_station": {
+          "coeff": [
+            0.706862745098039,
+            0.34313725490195923,
+            1.1102230246251565e-16
+          ],
+          "endpoint_understatement": 0.002517701525054747,
+          "endpoint_value": 0.015196078431371607,
+          "worst": 0.017713779956426354,
+          "worst_opponent": 1180,
+          "worst_p": 0.3805555555555491
+        }
+      }
+    },
+    "0.05/0.01": {
+      "census": {
+        "distinct_quadratics": 1765,
+        "largest_pair_reversal": 0.016164921288394796,
+        "largest_regret_understatement": 0.027060513662840208,
+        "pair_witness": {
+          "difference_coeff": [
+            -0.00597049537827099,
+            0.16666666666666244,
+            -0.313725490196075
+          ],
+          "end_differences": [
+            -0.00597049537827099,
+            -0.0010685345939585172
+          ],
+          "interior_difference": 0.016164921288394796,
+          "opponent_id": 6259,
+          "p": 0.26562499999999617,
+          "policy_id": 0
+        },
+        "pure_policies": 16905,
+        "pure_with_understated_regret": 5144,
+        "regret_witness": {
+          "continuous_regret": 0.1540703181220194,
+          "endpoint_regret": 0.1270098044591792,
+          "opponent_id": 1180,
+          "p": 0.24495662409326127,
+          "policy_id": 13401
+        }
+      },
+      "certificates": {
+        "continuous": {
+          "adversary": [
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "continuous_upper": 0.0,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.0,
+          "gap": 0.0,
+          "iterations": 1,
+          "worst_opponent_id": 1180,
+          "worst_rate": 0.0
+        },
+        "endpoints": {
+          "adversary": [
+            [
+              0.0,
+              1.0
+            ]
+          ],
+          "continuous_upper": 0.0,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.0,
+          "gap": 0.0,
+          "iterations": 1,
+          "worst_opponent_id": 1180,
+          "worst_rate": 0.0
+        },
+        "one_station": {
+          "adversary": [
+            [
+              0.33458333181009725,
+              1.0
+            ]
+          ],
+          "continuous_upper": 0.028137530994989536,
+          "exchange_points": [
+            0.0,
+            0.5,
+            0.33458333181009725
+          ],
+          "finite_lower": 0.028137530994989612,
+          "gap": -7.632783294297951e-17,
+          "iterations": 2,
+          "worst_opponent_id": 1180,
+          "worst_rate": 0.33458333181009725
+        }
+      },
+      "fitted_scores": {
+        "both": {
+          "coeff": [
+            0.7804802992998381,
+            0.19607843137254932,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.028970588772904593,
+          "worst": 0.028970588772904593,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "continuous": {
+          "coeff": [
+            0.7515097105269335,
+            0.22504902014545392,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "early": {
+          "coeff": [
+            0.844117647058823,
+            0.20588235294117518,
+            3.3306690738754696e-16
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.09260793653188948,
+          "worst": 0.09260793653188948,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "early_late": {
+          "coeff": [
+            0.7515097105269335,
+            0.22504902014545392,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "endpoints": {
+          "coeff": [
+            0.7515097105269335,
+            0.22504902014545392,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "informed_0": {
+          "coeff": [
+            0.7515097105269335,
+            0.46515695613973174,
+            -0.16666666666666685
+          ],
+          "endpoint_understatement": 0.0077338152611949665,
+          "endpoint_value": 0.03426965427164841,
+          "worst": 0.042003469532843375,
+          "worst_opponent": 1180,
+          "worst_p": 0.34987156387737545
+        },
+        "informed_0.1": {
+          "coeff": [
+            0.7515097105269335,
+            0.22504902014545392,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "informed_0.25": {
+          "coeff": [
+            0.7515097105269335,
+            0.22504902014545392,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "informed_0.4": {
+          "coeff": [
+            0.7515097105269335,
+            0.22504902014545392,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "informed_0.5": {
+          "coeff": [
+            0.7515097105269335,
+            0.22504902014545392,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "informed_0.6": {
+          "coeff": [
+            0.844117647058823,
+            -0.034225583053102644,
+            0.3431372549019619
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.09260793653188948,
+          "worst": 0.09260793653188948,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "informed_0.75": {
+          "coeff": [
+            0.844117647058823,
+            0.20588235294117518,
+            3.3306690738754696e-16
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.09260793653188948,
+          "worst": 0.09260793653188948,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "informed_1": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.24849028947306506,
+          "worst": 0.24849028947306506,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "late": {
+          "coeff": [
+            0.7598920640057208,
+            0.3431372549019589,
+            4.996003610813204e-16
+          ],
+          "endpoint_understatement": 0.004828707196773342,
+          "endpoint_value": 0.023308823798216194,
+          "worst": 0.028137530994989536,
+          "worst_opponent": 1180,
+          "worst_p": 0.33458333181009725
+        },
+        "midpoint": {
+          "coeff": [
+            0.7515097105269335,
+            0.22504902014545392,
+            0.1764705882352947
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "none": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.24849028947306506,
+          "worst": 0.24849028947306506,
+          "worst_opponent": 1180,
+          "worst_p": 0.0
+        },
+        "one_station": {
+          "coeff": [
+            0.7598920640057208,
+            0.3431372549019589,
+            4.996003610813204e-16
+          ],
+          "endpoint_understatement": 0.004828707196773342,
+          "endpoint_value": 0.023308823798216194,
+          "worst": 0.028137530994989536,
+          "worst_opponent": 1180,
+          "worst_p": 0.33458333181009725
+        }
+      }
+    },
+    "0.25/0": {
+      "census": {
+        "distinct_quadratics": 1682,
+        "largest_pair_reversal": 0.031249999999999757,
+        "largest_regret_understatement": 0.0,
+        "pair_witness": {
+          "difference_coeff": [
+            0.0,
+            0.24999999999999936,
+            -0.5000000000000013
+          ],
+          "end_differences": [
+            0.0,
+            -6.522560269672795e-16
+          ],
+          "interior_difference": 0.031249999999999757,
+          "opponent_id": 669,
+          "p": 0.2499999999999987,
+          "policy_id": 1081
+        },
+        "pure_policies": 16905,
+        "pure_with_understated_regret": 0,
+        "regret_witness": null
+      },
+      "certificates": {
+        "continuous": {
+          "adversary": [
+            [
+              0.0,
+              0.45714285714285996
+            ],
+            [
+              0.5,
+              0.54285714285714
+            ]
+          ],
+          "continuous_upper": 0.042577030812325334,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.04257703081232467,
+          "gap": 6.661338147750939e-16,
+          "iterations": 1,
+          "worst_opponent_id": 16904,
+          "worst_rate": 0.0
+        },
+        "endpoints": {
+          "adversary": [
+            [
+              0.0,
+              0.45714285714285996
+            ],
+            [
+              0.5,
+              0.54285714285714
+            ]
+          ],
+          "continuous_upper": 0.042577030812325334,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.04257703081232467,
+          "gap": 6.661338147750939e-16,
+          "iterations": 1,
+          "worst_opponent_id": 16904,
+          "worst_rate": 0.0
+        },
+        "one_station": {
+          "adversary": [
+            [
+              0.0,
+              0.45714285714285996
+            ],
+            [
+              0.5,
+              0.54285714285714
+            ]
+          ],
+          "continuous_upper": 0.042577030812325334,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.04257703081232467,
+          "gap": 6.661338147750939e-16,
+          "iterations": 1,
+          "worst_opponent_id": 16904,
+          "worst_rate": 0.0
+        }
+      },
+      "fitted_scores": {
+        "both": {
+          "coeff": [
+            1.127450980392156,
+            0.19607843137254777,
+            0.17647058823529593
+          ],
+          "endpoint_understatement": -1.1102230246251565e-16,
+          "endpoint_value": 0.2696078431372564,
+          "worst": 0.2696078431372563,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "continuous": {
+          "coeff": [
+            0.9494397759103642,
+            0.1862745098039152,
+            2.369533141128576e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.042577030812325334,
+          "worst": 0.042577030812325334,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "early": {
+          "coeff": [
+            1.0441176470588225,
+            0.20588235294117396,
+            1.5543122344752192e-15
+          ],
+          "endpoint_understatement": -5.551115123125783e-17,
+          "endpoint_value": 0.14705882352941235,
+          "worst": 0.1470588235294123,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "early_late": {
+          "coeff": [
+            1.0637254901960773,
+            0.2598039215686263,
+            0.17647058823529593
+          ],
+          "endpoint_understatement": -1.6653345369377348e-16,
+          "endpoint_value": 0.23774509803921706,
+          "worst": 0.2377450980392169,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "endpoints": {
+          "coeff": [
+            0.9494397759103642,
+            0.1862745098039152,
+            2.369533141128576e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.042577030812325334,
+          "worst": 0.042577030812325334,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0": {
+          "coeff": [
+            0.9068627450980389,
+            0.34313725490195834,
+            9.992007221626409e-16
+          ],
+          "endpoint_understatement": 8.326672684688674e-17,
+          "endpoint_value": 0.07843137254902066,
+          "worst": 0.07843137254902074,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "informed_0.1": {
+          "coeff": [
+            0.9068627450980389,
+            0.34313725490195834,
+            9.992007221626409e-16
+          ],
+          "endpoint_understatement": 8.326672684688674e-17,
+          "endpoint_value": 0.07843137254902066,
+          "worst": 0.07843137254902074,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "informed_0.25": {
+          "coeff": [
+            0.9068627450980389,
+            0.34313725490195834,
+            9.992007221626409e-16
+          ],
+          "endpoint_understatement": 8.326672684688674e-17,
+          "endpoint_value": 0.07843137254902066,
+          "worst": 0.07843137254902074,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "informed_0.4": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.09313725490195968,
+          "worst": 0.09313725490195968,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.5": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.09313725490195968,
+          "worst": 0.09313725490195968,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.6": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.09313725490195968,
+          "worst": 0.09313725490195968,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.75": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.09313725490195968,
+          "worst": 0.09313725490195968,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_1": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.09313725490195968,
+          "worst": 0.09313725490195968,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "late": {
+          "coeff": [
+            0.9068627450980389,
+            0.34313725490195834,
+            9.992007221626409e-16
+          ],
+          "endpoint_understatement": 8.326672684688674e-17,
+          "endpoint_value": 0.07843137254902066,
+          "worst": 0.07843137254902074,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "midpoint": {
+          "coeff": [
+            0.9068627450980389,
+            0.34313725490195834,
+            9.992007221626409e-16
+          ],
+          "endpoint_understatement": 8.326672684688674e-17,
+          "endpoint_value": 0.07843137254902066,
+          "worst": 0.07843137254902074,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "none": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.09313725490195968,
+          "worst": 0.09313725490195968,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "one_station": {
+          "coeff": [
+            0.9494397759103642,
+            0.1862745098039152,
+            2.369533141128576e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.042577030812325334,
+          "worst": 0.042577030812325334,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        }
+      }
+    },
+    "0.25/0.01": {
+      "census": {
+        "distinct_quadratics": 1765,
+        "largest_pair_reversal": 0.03528822903848298,
+        "largest_regret_understatement": 0.0018255746131302097,
+        "pair_witness": {
+          "difference_coeff": [
+            -0.003912700204288244,
+            0.3087265185515071,
+            -0.6078431372549027
+          ],
+          "end_differences": [
+            -0.003912700204288244,
+            -0.0015102252422603546
+          ],
+          "interior_difference": 0.03528822903848298,
+          "opponent_id": 670,
+          "p": 0.2539524588084975,
+          "policy_id": 13041
+        },
+        "pure_policies": 16905,
+        "pure_with_understated_regret": 81,
+        "regret_witness": {
+          "continuous_regret": 0.34006086873077673,
+          "endpoint_regret": 0.3382352941176465,
+          "opponent_id": 0,
+          "p": 0.4055963359887773,
+          "policy_id": 9501
+        }
+      },
+      "certificates": {
+        "continuous": {
+          "adversary": [
+            [
+              0.0,
+              0.7662280302047804
+            ],
+            [
+              0.5,
+              0.2337719697952197
+            ]
+          ],
+          "continuous_upper": 0.03073182479247505,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.030731824792474716,
+          "gap": 3.3306690738754696e-16,
+          "iterations": 1,
+          "worst_opponent_id": 16904,
+          "worst_rate": 0.0
+        },
+        "endpoints": {
+          "adversary": [
+            [
+              0.0,
+              0.7662280302047804
+            ],
+            [
+              0.5,
+              0.2337719697952197
+            ]
+          ],
+          "continuous_upper": 0.03073182479247505,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.030731824792474716,
+          "gap": 3.3306690738754696e-16,
+          "iterations": 1,
+          "worst_opponent_id": 16904,
+          "worst_rate": 0.0
+        },
+        "one_station": {
+          "adversary": [
+            [
+              0.0,
+              0.7662280302047804
+            ],
+            [
+              0.5,
+              0.2337719697952197
+            ]
+          ],
+          "continuous_upper": 0.03073182479247505,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.030731824792474716,
+          "gap": 3.3306690738754696e-16,
+          "iterations": 1,
+          "worst_opponent_id": 16904,
+          "worst_rate": 0.0
+        }
+      },
+      "fitted_scores": {
+        "both": {
+          "coeff": [
+            1.1804802992998378,
+            0.1960784313725481,
+            0.17647058823529593
+          ],
+          "endpoint_understatement": 5.551115123125783e-17,
+          "endpoint_value": 0.3226371620449382,
+          "worst": 0.32263716204493825,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "continuous": {
+          "coeff": [
+            0.990623888798196,
+            0.08021587198855015,
+            3.270093623190419e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.03073182479247505,
+          "worst": 0.03073182479247505,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "early": {
+          "coeff": [
+            1.0441176470588225,
+            0.20588235294117396,
+            1.5543122344752192e-15
+          ],
+          "endpoint_understatement": -5.551115123125783e-17,
+          "endpoint_value": 0.14705882352941235,
+          "worst": 0.1470588235294123,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "early_late": {
+          "coeff": [
+            1.1005293183700704,
+            0.2760294123023155,
+            0.17647058823529593
+          ],
+          "endpoint_understatement": -1.6653345369377348e-16,
+          "endpoint_value": 0.28266167158005473,
+          "worst": 0.28266167158005456,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "endpoints": {
+          "coeff": [
+            0.990623888798196,
+            0.08021587198855015,
+            3.270093623190419e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.03073182479247505,
+          "worst": 0.03073182479247505,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0": {
+          "coeff": [
+            0.9598920640057209,
+            0.34313725490195846,
+            8.881784197001252e-16
+          ],
+          "endpoint_understatement": 1.1102230246251565e-16,
+          "endpoint_value": 0.1314606914567027,
+          "worst": 0.1314606914567028,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "informed_0.1": {
+          "coeff": [
+            0.9598920640057209,
+            0.34313725490195846,
+            8.881784197001252e-16
+          ],
+          "endpoint_understatement": 1.1102230246251565e-16,
+          "endpoint_value": 0.1314606914567027,
+          "worst": 0.1314606914567028,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "informed_0.25": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.040107935994277644,
+          "worst": 0.040107935994277644,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.4": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.040107935994277644,
+          "worst": 0.040107935994277644,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.5": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.040107935994277644,
+          "worst": 0.040107935994277644,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.6": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.040107935994277644,
+          "worst": 0.040107935994277644,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_0.75": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.040107935994277644,
+          "worst": 0.040107935994277644,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "informed_1": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.040107935994277644,
+          "worst": 0.040107935994277644,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "late": {
+          "coeff": [
+            0.9598920640057209,
+            0.34313725490195846,
+            8.881784197001252e-16
+          ],
+          "endpoint_understatement": 1.1102230246251565e-16,
+          "endpoint_value": 0.1314606914567027,
+          "worst": 0.1314606914567028,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "midpoint": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.040107935994277644,
+          "worst": 0.040107935994277644,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "none": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.040107935994277644,
+          "worst": 0.040107935994277644,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        },
+        "one_station": {
+          "coeff": [
+            0.990623888798196,
+            0.08021587198855015,
+            3.270093623190419e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.03073182479247505,
+          "worst": 0.03073182479247505,
+          "worst_opponent": 16904,
+          "worst_p": 0.0
+        }
+      }
+    },
+    "0.5/0": {
+      "census": {
+        "distinct_quadratics": 1563,
+        "largest_pair_reversal": 0.04821130579891507,
+        "largest_regret_understatement": 0.02083333333333337,
+        "pair_witness": {
+          "difference_coeff": [
+            -2.220446049250313e-16,
+            0.42156862745098056,
+            -0.9215686274509816
+          ],
+          "end_differences": [
+            -2.220446049250313e-16,
+            -0.019607843137255332
+          ],
+          "interior_difference": 0.04821130579891507,
+          "opponent_id": 1970,
+          "p": 0.22872340425531895,
+          "policy_id": 13561
+        },
+        "pure_policies": 16905,
+        "pure_with_understated_regret": 427,
+        "regret_witness": {
+          "continuous_regret": 0.6875,
+          "endpoint_regret": 0.6666666666666666,
+          "opponent_id": 0,
+          "p": 0.24999999999999992,
+          "policy_id": 13431
+        }
+      },
+      "certificates": {
+        "continuous": {
+          "adversary": [
+            [
+              0.0,
+              0.7288135593220345
+            ],
+            [
+              0.5,
+              0.2711864406779655
+            ]
+          ],
+          "continuous_upper": 0.0,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": -1.1102230246251565e-16,
+          "gap": 1.1102230246251565e-16,
+          "iterations": 1,
+          "worst_opponent_id": 0,
+          "worst_rate": 0.0
+        },
+        "endpoints": {
+          "adversary": [
+            [
+              0.0,
+              0.7288135593220345
+            ],
+            [
+              0.5,
+              0.2711864406779655
+            ]
+          ],
+          "continuous_upper": 0.0,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": -1.1102230246251565e-16,
+          "gap": 1.1102230246251565e-16,
+          "iterations": 1,
+          "worst_opponent_id": 0,
+          "worst_rate": 0.0
+        },
+        "one_station": {
+          "adversary": [
+            [
+              0.5,
+              1.0
+            ]
+          ],
+          "continuous_upper": 0.0,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.0,
+          "gap": 0.0,
+          "iterations": 1,
+          "worst_opponent_id": 0,
+          "worst_rate": 0.0
+        }
+      },
+      "fitted_scores": {
+        "both": {
+          "coeff": [
+            1.6274509803921553,
+            0.19607843137254605,
+            0.1764705882352975
+          ],
+          "endpoint_understatement": 1.1102230246251565e-16,
+          "endpoint_value": 0.769607843137255,
+          "worst": 0.7696078431372552,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "continuous": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "early": {
+          "coeff": [
+            1.294117647058822,
+            0.2058823529411724,
+            3.1086244689504383e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.39705882352941146,
+          "worst": 0.39705882352941146,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "early_late": {
+          "coeff": [
+            1.4999999999999987,
+            0.323529411764703,
+            0.1764705882352975
+          ],
+          "endpoint_understatement": 1.1102230246251565e-16,
+          "endpoint_value": 0.7058823529411768,
+          "worst": 0.705882352941177,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "endpoints": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.1": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.25": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.4": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.5": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.6": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.75": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_1": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "late": {
+          "coeff": [
+            1.1568627450980384,
+            0.34313725490195734,
+            1.9984014443252818e-15
+          ],
+          "endpoint_understatement": 5.551115123125783e-17,
+          "endpoint_value": 0.32843137254902,
+          "worst": 0.32843137254902005,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "midpoint": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "none": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "one_station": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        }
+      }
+    },
+    "0.5/0.01": {
+      "census": {
+        "distinct_quadratics": 1765,
+        "largest_pair_reversal": 0.02137776671532672,
+        "largest_regret_understatement": 0.02185829026583319,
+        "pair_witness": {
+          "difference_coeff": [
+            -0.007844166685553322,
+            0.31755994581708646,
+            -0.862745098039217
+          ],
+          "end_differences": [
+            -0.007844166685553322,
+            -0.06475046828681433
+          ],
+          "interior_difference": 0.02137776671532672,
+          "opponent_id": 1970,
+          "p": 0.18404042314399302,
+          "policy_id": 13526
+        },
+        "pure_policies": 16905,
+        "pure_with_understated_regret": 327,
+        "regret_witness": {
+          "continuous_regret": 0.7052356948177131,
+          "endpoint_regret": 0.6833774045518799,
+          "opponent_id": 0,
+          "p": 0.2577764404133745,
+          "policy_id": 13561
+        }
+      },
+      "certificates": {
+        "continuous": {
+          "adversary": [
+            [
+              0.0,
+              0.8204913648912485
+            ],
+            [
+              0.5,
+              0.1795086351087515
+            ]
+          ],
+          "continuous_upper": 0.0,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 1.1102230246251565e-16,
+          "gap": -1.1102230246251565e-16,
+          "iterations": 1,
+          "worst_opponent_id": 0,
+          "worst_rate": 0.0
+        },
+        "endpoints": {
+          "adversary": [
+            [
+              0.0,
+              0.8204913648912485
+            ],
+            [
+              0.5,
+              0.1795086351087515
+            ]
+          ],
+          "continuous_upper": 0.0,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 1.1102230246251565e-16,
+          "gap": -1.1102230246251565e-16,
+          "iterations": 1,
+          "worst_opponent_id": 0,
+          "worst_rate": 0.0
+        },
+        "one_station": {
+          "adversary": [
+            [
+              0.5,
+              1.0
+            ]
+          ],
+          "continuous_upper": 0.0,
+          "exchange_points": [
+            0.0,
+            0.5
+          ],
+          "finite_lower": 0.0,
+          "gap": 0.0,
+          "iterations": 1,
+          "worst_opponent_id": 0,
+          "worst_rate": 0.0
+        }
+      },
+      "fitted_scores": {
+        "both": {
+          "coeff": [
+            1.680480299299837,
+            0.19607843137254688,
+            0.1764705882352975
+          ],
+          "endpoint_understatement": -2.220446049250313e-16,
+          "endpoint_value": 0.8226371620449375,
+          "worst": 0.8226371620449373,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "continuous": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "early": {
+          "coeff": [
+            1.294117647058822,
+            0.2058823529411724,
+            3.1086244689504383e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.39705882352941146,
+          "worst": 0.39705882352941146,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "early_late": {
+          "coeff": [
+            1.536803828173991,
+            0.3397549024983928,
+            0.1764705882352975
+          ],
+          "endpoint_understatement": 2.220446049250313e-16,
+          "endpoint_value": 0.7507989264820141,
+          "worst": 0.7507989264820143,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "endpoints": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.1": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.25": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.4": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.5": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.6": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_0.75": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "informed_1": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "late": {
+          "coeff": [
+            1.2098920640057207,
+            0.343137254901958,
+            1.3322676295501878e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.38146069145670247,
+          "worst": 0.38146069145670247,
+          "worst_opponent": 0,
+          "worst_p": 0.5
+        },
+        "midpoint": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "none": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        },
+        "one_station": {
+          "coeff": [
+            0.9999999999999986,
+            -3.9968028886505635e-15,
+            3.9968028886505635e-15
+          ],
+          "endpoint_understatement": 0.0,
+          "endpoint_value": 0.0,
+          "worst": 0.0,
+          "worst_opponent": 0,
+          "worst_p": 0.0
+        }
+      }
+    }
+  },
+  "fitted_tickets": 102,
+  "frozen_sha256": "fa65357e550ba52b5e1b1f9dd481adee1fbf423265ce65e0f55e51fa2edf898d",
+  "protocol_sha256": "f134ad97c2c887a018155957cc7f9f610a048abe5b82e20b2d9ae6c4c1810dce"
+}

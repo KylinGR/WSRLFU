@@ -1,0 +1,20 @@
+{
+  "analysis_conditions": 78,
+  "dated_policy_records_crosschecked": 17160,
+  "decoded_native_pcd": 187,
+  "origin_work_orders_across_arms_checked": 5148,
+  "per_visit_cache_and_bytes_checks": 2223,
+  "public_summary_agrees_with_local_results": true,
+  "shared_primary_signing_cross_tab": {
+    "2": {
+      "(False, False)": 40,
+      "(True, True)": 30
+    },
+    "3": {
+      "(False, False)": 30,
+      "(True, True)": 24
+    }
+  },
+  "source_md5": "76b5f6e899fe30d2d7830507e6d05410",
+  "source_receipts_crosschecked": 8422
+}

@@ -1,0 +1,10 @@
+{
+  "all_pure": 16905,
+  "one_station_pure": 9,
+  "tests": 573,
+  "largest_error": 1.9095836023552692e-14,
+  "freeze_sha256": "fa65357e550ba52b5e1b1f9dd481adee1fbf423265ce65e0f55e51fa2edf898d",
+  "direct_mask_metric_agreement": 1.5987211554602254e-14,
+  "analytic_fixture_endpoint_excess": 0.0,
+  "analytic_fixture_interior_excess": 0.125
+}

@@ -1,0 +1,10 @@
+{
+  "verified_from_original_points_and_annotations": true,
+  "native_jobs": 169,
+  "counts": {
+    "support_only": 117,
+    "neither": 44,
+    "floor_only": 8
+  },
+  "results_sha256": "346abee1899f98cad0f4748d9f36aada014e3aa6e87b6abe4d9e37b63a6b2974"
+}

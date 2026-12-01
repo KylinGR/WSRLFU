@@ -1,0 +1,40 @@
+{
+  "annotation_counts": {
+    "False": 219,
+    "True": 52
+  },
+  "archive_md5": "76b5f6e899fe30d2d7830507e6d05410",
+  "by_room": {
+    "BigRoom": {
+      "floor_only": 7,
+      "floor_only_multiple_positions": 1,
+      "neither": 15,
+      "support_only": 49
+    },
+    "Kitchen": {
+      "neither": 6,
+      "support_only": 15
+    },
+    "LivingArea": {
+      "floor_only": 1,
+      "floor_only_multiple_positions": 1,
+      "neither": 8,
+      "support_only": 14
+    },
+    "Office": {
+      "neither": 8,
+      "support_only": 8
+    },
+    "SmallRoom": {
+      "neither": 7,
+      "support_only": 31
+    }
+  },
+  "counts": {
+    "floor_only": 8,
+    "floor_only_multiple_positions": 2,
+    "neither": 44,
+    "support_only": 117
+  },
+  "jobs": 169
+}

@@ -1,0 +1,11 @@
+PUBLIC_FILES.txt
+PROTOCOL.md
+COST_AMENDMENT.md
+protocol.sha256
+amendment.sha256
+implementation.sha256
+run.py
+verify.py
+REPORT.md
+public_summary.json
+verification.json
