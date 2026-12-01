@@ -1,0 +1,21 @@
+# A scheduled robot can postpone a fact without losing an active work order
+
+A simulated Go2 checks a downstairs instrument, ascends by lift, and receives a conditional task. A lateral navigation marker activates the order on half of the dispatches. An active report requires a current photograph of the correctly identified freight and the dated maintenance entry; on the other wing the robot just completes the patrol. Checking the dated archive at dispatch adds a fee of eight with zero early latency. After observing the marker the radio has a posted delay. All policies share the physical clock, RGB decoder, source criteria, archive charge and omission/wrong-signature prices of 90/180. This is a deliberately specified work order. The capacity of a real robot or the preferences of a real operator were not measured.
+
+A lookup before the marker pays for every dispatch. A lookup after the marker saves the fee on inactive orders; on active orders it may cost a fleeting view. If the activation probability is p, the expected non-fee loss saved by reading early is compared to (1−p) times the fee. In the first experiment six fit layouts determined choices at twelve posted combinations of release time and service delay. Twelve additional layouts gave 576 native fit/test integrations in all. Among 288 weighted test dispatches, there were 144 active orders. Always prefetching completed 144, always deferring 90. A schedule-aware rule obtained all 144 with 0.75 reads per dispatch instead of 1.00 for unconditional prefetch. With the same expected read budget, schedule-independent random timing obtained an expected 117/144. Mean loss was 39.41 for scheduled timing versus 41.36 always early, 57.63 always late, or 49.49 matched random. Its 10.09 saving over matched random has a paired layout-bootstrap interval of 8.90–11.31.
+
+The first 12 combinations and their test outcomes were known when we registered the second experiment. A single threshold was fitted on the original six training layouts only, then frozen before acquiring another 360 trajectories from 9 independent layouts at 16 previously untested schedule pairs. Prefetch if forecast release lead minus late service time is at most 26.5 seconds. This selected the cheaper timing in 15/16 cases; the nearest original schedule in the 2-D timing grid selected 13/16. On the 36/10 s condition the rule read early where waiting delivered the same work orders and cost 3.19 less. The rule again reported all 144 active orders at 0.75 reads per dispatch. Waiting for all activations delivered 95, nearest-schedule transfer delivered 134, and matched random timing delivered 119.5 in expectation. Mean losses were 39.17, 55.65, 42.60 and 48.39 respectively; unconditional early yielded 41.13, a per-condition hindsight choice 38.97. Layouts are the independent units; treatments and paired cargo renders share physics. The two stages use distinct test layouts and should not be pooled as independent support for hardware performance.
+
+An independent native scorer checked all 936 records, reproduced the prospective freeze and layout-level paired loss intervals, and independently re-integrated 75 cases. The robot/carriage tracks, 225 navigation RGB hashes, 168 terminal RGB hashes and 84 segmentation masks agreed. Invalid named frames and missed mission completion count as errors. The guards prevent a guessed correct name on an unsupported frame from earning a verified delivery.
+
+The public v9 package contains the raw simulation branch JSONs and both a portable scoring path and native acquisition code. After restoring the published simulation assets and Python physics dependencies, the chronological steps are equivalent to the following.
+
+    python run.py fit NATIVE
+    python score.py freeze NATIVE frozen.json
+    python run.py test NATIVE --frozen frozen.json
+    python score.py score NATIVE frozen.json results.json
+    python generalize.py register NATIVE offgrid_frozen.json
+    python generalize.py acquire NATIVE offgrid_frozen.json
+    python generalize.py evaluate NATIVE offgrid_frozen.json --out offgrid_results.json
+
+Clinical or workplace use would require a task-specific value of time, a measured delivery forecast, and an independently tested camera and locomotion system.

@@ -1,0 +1,19 @@
+{
+  "analytic_value": 0.022222222222222223,
+  "continuous_mixture": [
+    0.5555555555555556,
+    0.4444444444444444
+  ],
+  "endpoint_solution": [
+    1.0,
+    0.0,
+    -0.0
+  ],
+  "independent_1001_point_lp": [
+    0.5555555555555558,
+    0.44444444444444436,
+    0.022222222222222237
+  ],
+  "interior_witness": 0.2,
+  "true_regret_of_endpoint_solution": 0.04
+}

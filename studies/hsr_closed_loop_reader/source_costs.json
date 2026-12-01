@@ -1,0 +1,669 @@
+{
+  "input_compressed_archive_bytes": 1054606853,
+  "offline_all_folds_union": {
+    "compressed_bytes": 680384547,
+    "label_members": 104,
+    "members": 234,
+    "pcd": 104,
+    "tables": 26
+  },
+  "outer_rooms": {
+    "BigRoom": {
+      "fold_warm_union_including_history": {
+        "0.8/all": {
+          "compressed_bytes": 786876953,
+          "label_members": 79,
+          "members": 225,
+          "pcd": 120,
+          "tables": 26
+        },
+        "0.8/appearance_only": {
+          "compressed_bytes": 764795585,
+          "label_members": 79,
+          "members": 222,
+          "pcd": 117,
+          "tables": 26
+        },
+        "0.8/dormant": {
+          "compressed_bytes": 713102251,
+          "label_members": 79,
+          "members": 215,
+          "pcd": 110,
+          "tables": 26
+        },
+        "0.8/fresh": {
+          "compressed_bytes": 764795585,
+          "label_members": 79,
+          "members": 222,
+          "pcd": 117,
+          "tables": 26
+        },
+        "0.8/gone": {
+          "compressed_bytes": 709953376,
+          "label_members": 79,
+          "members": 214,
+          "pcd": 109,
+          "tables": 26
+        },
+        "0.8/one": {
+          "compressed_bytes": 658340450,
+          "label_members": 79,
+          "members": 205,
+          "pcd": 100,
+          "tables": 26
+        },
+        "0.8/position_only": {
+          "compressed_bytes": 750779503,
+          "label_members": 79,
+          "members": 220,
+          "pcd": 115,
+          "tables": 26
+        },
+        "0.8/scope": {
+          "compressed_bytes": 758086992,
+          "label_members": 79,
+          "members": 221,
+          "pcd": 116,
+          "tables": 26
+        },
+        "0.9/all": {
+          "compressed_bytes": 786876953,
+          "label_members": 79,
+          "members": 225,
+          "pcd": 120,
+          "tables": 26
+        },
+        "0.9/appearance_only": {
+          "compressed_bytes": 771869502,
+          "label_members": 79,
+          "members": 223,
+          "pcd": 118,
+          "tables": 26
+        },
+        "0.9/dormant": {
+          "compressed_bytes": 707726778,
+          "label_members": 79,
+          "members": 214,
+          "pcd": 109,
+          "tables": 26
+        },
+        "0.9/fresh": {
+          "compressed_bytes": 771869502,
+          "label_members": 79,
+          "members": 223,
+          "pcd": 118,
+          "tables": 26
+        },
+        "0.9/gone": {
+          "compressed_bytes": 704577903,
+          "label_members": 79,
+          "members": 213,
+          "pcd": 108,
+          "tables": 26
+        },
+        "0.9/one": {
+          "compressed_bytes": 658340450,
+          "label_members": 79,
+          "members": 205,
+          "pcd": 100,
+          "tables": 26
+        },
+        "0.9/position_only": {
+          "compressed_bytes": 758906830,
+          "label_members": 79,
+          "members": 221,
+          "pcd": 116,
+          "tables": 26
+        },
+        "0.9/scope": {
+          "compressed_bytes": 758906830,
+          "label_members": 79,
+          "members": 221,
+          "pcd": 116,
+          "tables": 26
+        }
+      },
+      "heldout_old_cards": {
+        "compressed_bytes": 161701896,
+        "label_members": 20,
+        "members": 43,
+        "pcd": 20,
+        "tables": 3
+      },
+      "other_room_library": {
+        "compressed_bytes": 335003994,
+        "label_members": 59,
+        "members": 138,
+        "pcd": 59,
+        "tables": 20
+      }
+    },
+    "Kitchen": {
+      "fold_warm_union_including_history": {
+        "0.8/all": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.8/appearance_only": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.8/dormant": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.8/fresh": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.8/gone": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.8/one": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.8/position_only": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.8/scope": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.9/all": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.9/appearance_only": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.9/dormant": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.9/fresh": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.9/gone": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.9/one": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.9/position_only": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.9/scope": {
+          "compressed_bytes": 687806175,
+          "label_members": 100,
+          "members": 232,
+          "pcd": 106,
+          "tables": 26
+        }
+      },
+      "heldout_old_cards": {
+        "compressed_bytes": 19544120,
+        "label_members": 3,
+        "members": 8,
+        "pcd": 3,
+        "tables": 2
+      },
+      "other_room_library": {
+        "compressed_bytes": 631875687,
+        "label_members": 97,
+        "members": 215,
+        "pcd": 97,
+        "tables": 21
+      }
+    },
+    "LivingArea": {
+      "fold_warm_union_including_history": {
+        "0.8/all": {
+          "compressed_bytes": 735858860,
+          "label_members": 90,
+          "members": 243,
+          "pcd": 127,
+          "tables": 26
+        },
+        "0.8/appearance_only": {
+          "compressed_bytes": 690063352,
+          "label_members": 90,
+          "members": 226,
+          "pcd": 110,
+          "tables": 26
+        },
+        "0.8/dormant": {
+          "compressed_bytes": 668988314,
+          "label_members": 90,
+          "members": 218,
+          "pcd": 102,
+          "tables": 26
+        },
+        "0.8/fresh": {
+          "compressed_bytes": 690063352,
+          "label_members": 90,
+          "members": 226,
+          "pcd": 110,
+          "tables": 26
+        },
+        "0.8/gone": {
+          "compressed_bytes": 668988314,
+          "label_members": 90,
+          "members": 218,
+          "pcd": 102,
+          "tables": 26
+        },
+        "0.8/one": {
+          "compressed_bytes": 664493572,
+          "label_members": 90,
+          "members": 218,
+          "pcd": 102,
+          "tables": 26
+        },
+        "0.8/position_only": {
+          "compressed_bytes": 685929732,
+          "label_members": 90,
+          "members": 223,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.8/scope": {
+          "compressed_bytes": 681811683,
+          "label_members": 90,
+          "members": 221,
+          "pcd": 105,
+          "tables": 26
+        },
+        "0.9/all": {
+          "compressed_bytes": 735858860,
+          "label_members": 90,
+          "members": 243,
+          "pcd": 127,
+          "tables": 26
+        },
+        "0.9/appearance_only": {
+          "compressed_bytes": 695005558,
+          "label_members": 90,
+          "members": 228,
+          "pcd": 112,
+          "tables": 26
+        },
+        "0.9/dormant": {
+          "compressed_bytes": 636691945,
+          "label_members": 90,
+          "members": 208,
+          "pcd": 94,
+          "tables": 24
+        },
+        "0.9/fresh": {
+          "compressed_bytes": 695005558,
+          "label_members": 90,
+          "members": 228,
+          "pcd": 112,
+          "tables": 26
+        },
+        "0.9/gone": {
+          "compressed_bytes": 636691945,
+          "label_members": 90,
+          "members": 208,
+          "pcd": 94,
+          "tables": 24
+        },
+        "0.9/one": {
+          "compressed_bytes": 664493572,
+          "label_members": 90,
+          "members": 218,
+          "pcd": 102,
+          "tables": 26
+        },
+        "0.9/position_only": {
+          "compressed_bytes": 695005558,
+          "label_members": 90,
+          "members": 228,
+          "pcd": 112,
+          "tables": 26
+        },
+        "0.9/scope": {
+          "compressed_bytes": 695005558,
+          "label_members": 90,
+          "members": 228,
+          "pcd": 112,
+          "tables": 26
+        }
+      },
+      "heldout_old_cards": {
+        "compressed_bytes": 36902030,
+        "label_members": 10,
+        "members": 22,
+        "pcd": 10,
+        "tables": 2
+      },
+      "other_room_library": {
+        "compressed_bytes": 585792067,
+        "label_members": 80,
+        "members": 181,
+        "pcd": 80,
+        "tables": 21
+      }
+    },
+    "Office": {
+      "fold_warm_union_including_history": {
+        "0.8/all": {
+          "compressed_bytes": 716184369,
+          "label_members": 99,
+          "members": 237,
+          "pcd": 112,
+          "tables": 26
+        },
+        "0.8/appearance_only": {
+          "compressed_bytes": 706809976,
+          "label_members": 99,
+          "members": 233,
+          "pcd": 108,
+          "tables": 26
+        },
+        "0.8/dormant": {
+          "compressed_bytes": 696398337,
+          "label_members": 99,
+          "members": 231,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.8/fresh": {
+          "compressed_bytes": 706809976,
+          "label_members": 99,
+          "members": 233,
+          "pcd": 108,
+          "tables": 26
+        },
+        "0.8/gone": {
+          "compressed_bytes": 696398337,
+          "label_members": 99,
+          "members": 231,
+          "pcd": 106,
+          "tables": 26
+        },
+        "0.8/one": {
+          "compressed_bytes": 685855287,
+          "label_members": 99,
+          "members": 230,
+          "pcd": 105,
+          "tables": 26
+        },
+        "0.8/position_only": {
+          "compressed_bytes": 706809976,
+          "label_members": 99,
+          "members": 233,
+          "pcd": 108,
+          "tables": 26
+        },
+        "0.8/scope": {
+          "compressed_bytes": 706809976,
+          "label_members": 99,
+          "members": 233,
+          "pcd": 108,
+          "tables": 26
+        },
+        "0.9/all": {
+          "compressed_bytes": 716184369,
+          "label_members": 99,
+          "members": 237,
+          "pcd": 112,
+          "tables": 26
+        },
+        "0.9/appearance_only": {
+          "compressed_bytes": 706809976,
+          "label_members": 99,
+          "members": 233,
+          "pcd": 108,
+          "tables": 26
+        },
+        "0.9/dormant": {
+          "compressed_bytes": 678873856,
+          "label_members": 99,
+          "members": 228,
+          "pcd": 104,
+          "tables": 25
+        },
+        "0.9/fresh": {
+          "compressed_bytes": 706809976,
+          "label_members": 99,
+          "members": 233,
+          "pcd": 108,
+          "tables": 26
+        },
+        "0.9/gone": {
+          "compressed_bytes": 678873856,
+          "label_members": 99,
+          "members": 228,
+          "pcd": 104,
+          "tables": 25
+        },
+        "0.9/one": {
+          "compressed_bytes": 685855287,
+          "label_members": 99,
+          "members": 230,
+          "pcd": 105,
+          "tables": 26
+        },
+        "0.9/position_only": {
+          "compressed_bytes": 706809976,
+          "label_members": 99,
+          "members": 233,
+          "pcd": 108,
+          "tables": 26
+        },
+        "0.9/scope": {
+          "compressed_bytes": 706809976,
+          "label_members": 99,
+          "members": 233,
+          "pcd": 108,
+          "tables": 26
+        }
+      },
+      "heldout_old_cards": {
+        "compressed_bytes": 25369240,
+        "label_members": 3,
+        "members": 8,
+        "pcd": 3,
+        "tables": 2
+      },
+      "other_room_library": {
+        "compressed_bytes": 615127438,
+        "label_members": 96,
+        "members": 213,
+        "pcd": 96,
+        "tables": 21
+      }
+    },
+    "SmallRoom": {
+      "fold_warm_union_including_history": {
+        "0.8/all": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.8/appearance_only": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.8/dormant": {
+          "compressed_bytes": 681059042,
+          "label_members": 92,
+          "members": 222,
+          "pcd": 104,
+          "tables": 26
+        },
+        "0.8/fresh": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.8/gone": {
+          "compressed_bytes": 681059042,
+          "label_members": 92,
+          "members": 222,
+          "pcd": 104,
+          "tables": 26
+        },
+        "0.8/one": {
+          "compressed_bytes": 680224080,
+          "label_members": 92,
+          "members": 222,
+          "pcd": 104,
+          "tables": 26
+        },
+        "0.8/position_only": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.8/scope": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.9/all": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.9/appearance_only": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.9/dormant": {
+          "compressed_bytes": 656218203,
+          "label_members": 92,
+          "members": 219,
+          "pcd": 101,
+          "tables": 26
+        },
+        "0.9/fresh": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.9/gone": {
+          "compressed_bytes": 656218203,
+          "label_members": 92,
+          "members": 219,
+          "pcd": 101,
+          "tables": 26
+        },
+        "0.9/one": {
+          "compressed_bytes": 680224080,
+          "label_members": 92,
+          "members": 222,
+          "pcd": 104,
+          "tables": 26
+        },
+        "0.9/position_only": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        },
+        "0.9/scope": {
+          "compressed_bytes": 702872906,
+          "label_members": 92,
+          "members": 225,
+          "pcd": 107,
+          "tables": 26
+        }
+      },
+      "heldout_old_cards": {
+        "compressed_bytes": 50245181,
+        "label_members": 8,
+        "members": 18,
+        "pcd": 8,
+        "tables": 2
+      },
+      "other_room_library": {
+        "compressed_bytes": 553739002,
+        "label_members": 84,
+        "members": 189,
+        "pcd": 84,
+        "tables": 21
+      }
+    }
+  },
+  "receipt_card_sources_for_all_11_historical_scenes": {
+    "compressed_bytes": 293762467,
+    "label_members": 44,
+    "members": 99,
+    "pcd": 44,
+    "tables": 11
+  }
+}

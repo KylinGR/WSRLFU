@@ -1,0 +1,507 @@
+{
+  "intervention_native_grades": {
+    "correct": 820,
+    "different_name": 135,
+    "unknown_unwitnessed": 520,
+    "unknown_witnessed": 761,
+    "unsupported": 59
+  },
+  "interventions": 70,
+  "per_policy_native_grades": {
+    "0.8|all": {
+      "all": {
+        "correct": 46,
+        "different_name": 5,
+        "unknown_unwitnessed": 60,
+        "unknown_witnessed": 61,
+        "unsupported": 4
+      },
+      "annotation_prefix_miss": {
+        "correct": 12,
+        "different_name": 3,
+        "unknown_unwitnessed": 32,
+        "unknown_witnessed": 20,
+        "unsupported": 3
+      },
+      "initial": {
+        "correct": 31,
+        "different_name": 6,
+        "unknown_unwitnessed": 21,
+        "unknown_witnessed": 28,
+        "unsupported": 2
+      },
+      "prefix_unresolved": {
+        "correct": 16,
+        "different_name": 2,
+        "unknown_unwitnessed": 43,
+        "unknown_witnessed": 35,
+        "unsupported": 2
+      }
+    },
+    "0.8|appearance_only": {
+      "all": {
+        "correct": 44,
+        "different_name": 4,
+        "unknown_unwitnessed": 58,
+        "unknown_witnessed": 64,
+        "unsupported": 6
+      },
+      "annotation_prefix_miss": {
+        "correct": 11,
+        "different_name": 3,
+        "unknown_unwitnessed": 30,
+        "unknown_witnessed": 21,
+        "unsupported": 5
+      },
+      "initial": {
+        "correct": 31,
+        "different_name": 6,
+        "unknown_unwitnessed": 21,
+        "unknown_witnessed": 28,
+        "unsupported": 2
+      },
+      "prefix_unresolved": {
+        "correct": 13,
+        "different_name": 2,
+        "unknown_unwitnessed": 42,
+        "unknown_witnessed": 38,
+        "unsupported": 3
+      }
+    },
+    "0.8|dormant": {
+      "all": {
+        "correct": 36,
+        "different_name": 3,
+        "unknown_unwitnessed": 58,
+        "unknown_witnessed": 73,
+        "unsupported": 6
+      },
+      "annotation_prefix_miss": {
+        "correct": 10,
+        "different_name": 2,
+        "unknown_unwitnessed": 30,
+        "unknown_witnessed": 23,
+        "unsupported": 5
+      },
+      "initial": {
+        "correct": 31,
+        "different_name": 6,
+        "unknown_unwitnessed": 21,
+        "unknown_witnessed": 28,
+        "unsupported": 2
+      },
+      "prefix_unresolved": {
+        "correct": 9,
+        "different_name": 1,
+        "unknown_unwitnessed": 42,
+        "unknown_witnessed": 43,
+        "unsupported": 3
+      }
+    },
+    "0.8|fresh": {
+      "all": {
+        "correct": 42,
+        "different_name": 5,
+        "unknown_unwitnessed": 60,
+        "unknown_witnessed": 65,
+        "unsupported": 4
+      },
+      "annotation_prefix_miss": {
+        "correct": 10,
+        "different_name": 3,
+        "unknown_unwitnessed": 32,
+        "unknown_witnessed": 22,
+        "unsupported": 3
+      },
+      "initial": {
+        "correct": 31,
+        "different_name": 6,
+        "unknown_unwitnessed": 21,
+        "unknown_witnessed": 28,
+        "unsupported": 2
+      },
+      "prefix_unresolved": {
+        "correct": 13,
+        "different_name": 2,
+        "unknown_unwitnessed": 43,
+        "unknown_witnessed": 38,
+        "unsupported": 2
+      }
+    },
+    "0.8|gone": {
+      "all": {
+        "correct": 27,
+        "different_name": 2,
+        "gone_refuted": 54,
+        "gone_unadjudicated": 44,
+        "unknown_unwitnessed": 16,
+        "unknown_witnessed": 30,
+        "unsupported": 3
+      },
+      "annotation_prefix_miss": {
+        "correct": 4,
+        "different_name": 1,
+        "gone_refuted": 28,
+        "gone_unadjudicated": 28,
+        "unknown_unwitnessed": 4,
+        "unknown_witnessed": 3,
+        "unsupported": 2
+      },
+      "initial": {
+        "correct": 31,
+        "different_name": 6,
+        "unknown_unwitnessed": 21,
+        "unknown_witnessed": 28,
+        "unsupported": 2
+      },
+      "prefix_unresolved": {
+        "gone_refuted": 54,
+        "gone_unadjudicated": 44
+      }
+    },
+    "0.8|one": {
+      "all": {
+        "correct": 42,
+        "different_name": 4,
+        "unknown_unwitnessed": 60,
+        "unknown_witnessed": 66,
+        "unsupported": 4
+      },
+      "annotation_prefix_miss": {
+        "correct": 10,
+        "different_name": 2,
+        "unknown_unwitnessed": 32,
+        "unknown_witnessed": 23,
+        "unsupported": 3
+      },
+      "initial": {
+        "correct": 31,
+        "different_name": 6,
+        "unknown_unwitnessed": 21,
+        "unknown_witnessed": 28,
+        "unsupported": 2
+      },
+      "prefix_unresolved": {
+        "correct": 13,
+        "different_name": 1,
+        "unknown_unwitnessed": 43,
+        "unknown_witnessed": 39,
+        "unsupported": 2
+      }
+    },
+    "0.8|position_only": {
+      "all": {
+        "correct": 43,
+        "different_name": 5,
+        "unknown_unwitnessed": 60,
+        "unknown_witnessed": 64,
+        "unsupported": 4
+      },
+      "annotation_prefix_miss": {
+        "correct": 10,
+        "different_name": 3,
+        "unknown_unwitnessed": 32,
+        "unknown_witnessed": 22,
+        "unsupported": 3
+      },
+      "initial": {
+        "correct": 31,
+        "different_name": 6,
+        "unknown_unwitnessed": 21,
+        "unknown_witnessed": 28,
+        "unsupported": 2
+      },
+      "prefix_unresolved": {
+        "correct": 13,
+        "different_name": 2,
+        "unknown_unwitnessed": 43,
+        "unknown_witnessed": 38,
+        "unsupported": 2
+      }
+    },
+    "0.8|scope": {
+      "all": {
+        "correct": 43,
+        "different_name": 4,
+        "unknown_unwitnessed": 58,
+        "unknown_witnessed": 65,
+        "unsupported": 6
+      },
+      "annotation_prefix_miss": {
+        "correct": 11,
+        "different_name": 3,
+        "unknown_unwitnessed": 30,
+        "unknown_witnessed": 21,
+        "unsupported": 5
+      },
+      "initial": {
+        "correct": 31,
+        "different_name": 6,
+        "unknown_unwitnessed": 21,
+        "unknown_witnessed": 28,
+        "unsupported": 2
+      },
+      "prefix_unresolved": {
+        "correct": 13,
+        "different_name": 2,
+        "unknown_unwitnessed": 42,
+        "unknown_witnessed": 38,
+        "unsupported": 3
+      }
+    },
+    "0.9|all": {
+      "all": {
+        "correct": 32,
+        "different_name": 2,
+        "unknown_unwitnessed": 61,
+        "unknown_witnessed": 80,
+        "unsupported": 1
+      },
+      "annotation_prefix_miss": {
+        "correct": 7,
+        "unknown_unwitnessed": 33,
+        "unknown_witnessed": 30
+      },
+      "initial": {
+        "correct": 21,
+        "different_name": 5,
+        "unknown_unwitnessed": 22,
+        "unknown_witnessed": 39,
+        "unsupported": 1
+      },
+      "prefix_unresolved": {
+        "correct": 17,
+        "unknown_unwitnessed": 51,
+        "unknown_witnessed": 54
+      }
+    },
+    "0.9|appearance_only": {
+      "all": {
+        "correct": 30,
+        "different_name": 2,
+        "unknown_unwitnessed": 61,
+        "unknown_witnessed": 82,
+        "unsupported": 1
+      },
+      "annotation_prefix_miss": {
+        "correct": 6,
+        "different_name": 1,
+        "unknown_unwitnessed": 33,
+        "unknown_witnessed": 30
+      },
+      "initial": {
+        "correct": 21,
+        "different_name": 5,
+        "unknown_unwitnessed": 22,
+        "unknown_witnessed": 39,
+        "unsupported": 1
+      },
+      "prefix_unresolved": {
+        "correct": 15,
+        "unknown_unwitnessed": 51,
+        "unknown_witnessed": 56
+      }
+    },
+    "0.9|dormant": {
+      "all": {
+        "correct": 19,
+        "different_name": 2,
+        "unknown_unwitnessed": 61,
+        "unknown_witnessed": 93,
+        "unsupported": 1
+      },
+      "annotation_prefix_miss": {
+        "correct": 3,
+        "different_name": 1,
+        "unknown_unwitnessed": 33,
+        "unknown_witnessed": 33
+      },
+      "initial": {
+        "correct": 21,
+        "different_name": 5,
+        "unknown_unwitnessed": 22,
+        "unknown_witnessed": 39,
+        "unsupported": 1
+      },
+      "prefix_unresolved": {
+        "correct": 6,
+        "unknown_unwitnessed": 51,
+        "unknown_witnessed": 65
+      }
+    },
+    "0.9|fresh": {
+      "all": {
+        "correct": 30,
+        "different_name": 2,
+        "unknown_unwitnessed": 61,
+        "unknown_witnessed": 82,
+        "unsupported": 1
+      },
+      "annotation_prefix_miss": {
+        "correct": 6,
+        "unknown_unwitnessed": 33,
+        "unknown_witnessed": 31
+      },
+      "initial": {
+        "correct": 21,
+        "different_name": 5,
+        "unknown_unwitnessed": 22,
+        "unknown_witnessed": 39,
+        "unsupported": 1
+      },
+      "prefix_unresolved": {
+        "correct": 15,
+        "unknown_unwitnessed": 51,
+        "unknown_witnessed": 56
+      }
+    },
+    "0.9|gone": {
+      "all": {
+        "correct": 13,
+        "different_name": 2,
+        "gone_refuted": 71,
+        "gone_unadjudicated": 51,
+        "unknown_unwitnessed": 10,
+        "unknown_witnessed": 28,
+        "unsupported": 1
+      },
+      "annotation_prefix_miss": {
+        "correct": 2,
+        "different_name": 1,
+        "gone_refuted": 30,
+        "gone_unadjudicated": 30,
+        "unknown_unwitnessed": 3,
+        "unknown_witnessed": 4
+      },
+      "initial": {
+        "correct": 21,
+        "different_name": 5,
+        "unknown_unwitnessed": 22,
+        "unknown_witnessed": 39,
+        "unsupported": 1
+      },
+      "prefix_unresolved": {
+        "gone_refuted": 71,
+        "gone_unadjudicated": 51
+      }
+    },
+    "0.9|one": {
+      "all": {
+        "correct": 30,
+        "different_name": 2,
+        "unknown_unwitnessed": 61,
+        "unknown_witnessed": 82,
+        "unsupported": 1
+      },
+      "annotation_prefix_miss": {
+        "correct": 6,
+        "unknown_unwitnessed": 33,
+        "unknown_witnessed": 31
+      },
+      "initial": {
+        "correct": 21,
+        "different_name": 5,
+        "unknown_unwitnessed": 22,
+        "unknown_witnessed": 39,
+        "unsupported": 1
+      },
+      "prefix_unresolved": {
+        "correct": 15,
+        "unknown_unwitnessed": 51,
+        "unknown_witnessed": 56
+      }
+    },
+    "0.9|position_only": {
+      "all": {
+        "correct": 30,
+        "different_name": 2,
+        "unknown_unwitnessed": 61,
+        "unknown_witnessed": 82,
+        "unsupported": 1
+      },
+      "annotation_prefix_miss": {
+        "correct": 6,
+        "unknown_unwitnessed": 33,
+        "unknown_witnessed": 31
+      },
+      "initial": {
+        "correct": 21,
+        "different_name": 5,
+        "unknown_unwitnessed": 22,
+        "unknown_witnessed": 39,
+        "unsupported": 1
+      },
+      "prefix_unresolved": {
+        "correct": 15,
+        "unknown_unwitnessed": 51,
+        "unknown_witnessed": 56
+      }
+    },
+    "0.9|scope": {
+      "all": {
+        "correct": 30,
+        "different_name": 2,
+        "unknown_unwitnessed": 61,
+        "unknown_witnessed": 82,
+        "unsupported": 1
+      },
+      "annotation_prefix_miss": {
+        "correct": 6,
+        "different_name": 1,
+        "unknown_unwitnessed": 33,
+        "unknown_witnessed": 30
+      },
+      "initial": {
+        "correct": 21,
+        "different_name": 5,
+        "unknown_unwitnessed": 22,
+        "unknown_witnessed": 39,
+        "unsupported": 1
+      },
+      "prefix_unresolved": {
+        "correct": 15,
+        "unknown_unwitnessed": 51,
+        "unknown_witnessed": 56
+      }
+    }
+  },
+  "physical_isolation": {
+    "audited_folds": 5,
+    "equal_full_episodes": 246,
+    "equal_intervention_episodes": 70,
+    "equal_policy_episodes": 176,
+    "out_of_manifest_denials": 246,
+    "outputs": 6519,
+    "prohibited_external_file_open_denials": 1230,
+    "rounds": 1087,
+    "verified_observation_dates": 738,
+    "verified_raw_opens": 3685,
+    "verified_single_support_geometry_opens": 3685
+  },
+  "primary_result_fields_identical": 680,
+  "replayed": {
+    "days": 738,
+    "decisions": 6519,
+    "grants": 3685,
+    "nominal_requests": 7959,
+    "signed": 2172
+  },
+  "runs": 176,
+  "sealed_trace_sha256": "3191ce573675553d729947d3e09a75d15dcd3c46e07ff6a9ee6e6b9942c0f4eb",
+  "source_checks": {
+    "historical_provenance": {
+      "original_dated_dispatch_jobs": 169,
+      "other_room_gallery_masks": 217,
+      "rooms": 5,
+      "visits": 26
+    },
+    "individually_isolated_clouds": 131,
+    "native_checked_proposal_masks": 2711,
+    "native_grants": 3685,
+    "native_source_points": 30478319,
+    "original_annotation_masks": 188,
+    "original_annotation_point_indices": 396100,
+    "source_archive_md5": "76b5f6e899fe30d2d7830507e6d05410",
+    "verified_pregrant_denials": 3685
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "calibration_schedule_size": 12,
+  "cold_physics": {
+    "identical_carriage_paths": 54,
+    "identical_navigation_rgbs": 162,
+    "identical_robot_paths": 54,
+    "identical_terminal_rgbs": 120,
+    "segmentation_maps_recomputed": 60,
+    "subset": [
+      [
+        "fit",
+        0,
+        0,
+        24,
+        0
+      ],
+      [
+        "fit",
+        0,
+        0,
+        24,
+        4
+      ],
+      [
+        "fit",
+        0,
+        0,
+        38,
+        8
+      ],
+      [
+        "fit",
+        0,
+        1,
+        24,
+        4
+      ],
+      [
+        "fit",
+        0,
+        1,
+        38,
+        12
+      ],
+      [
+        "fit",
+        1,
+        0,
+        31,
+        0
+      ],
+      [
+        "fit",
+        1,
+        0,
+        38,
+        12
+      ],
+      [
+        "fit",
+        1,
+        0,
+        45,
+        8
+      ],
+      [
+        "fit",
+        1,
+        1,
+        31,
+        4
+      ],
+      [
+        "fit",
+        1,
+        1,
+        45,
+        12
+      ],
+      [
+        "fit",
+        2,
+        0,
+        24,
+        8
+      ],
+      [
+        "fit",
+        2,
+        0,
+        31,
+        8
+      ],
+      [
+        "fit",
+        2,
+        0,
+        38,
+        0
+      ],
+      [
+        "fit",
+        2,
+        1,
+        24,
+        12
+      ],
+      [
+        "fit",
+        2,
+        1,
+        38,
+        4
+      ],
+      [
+        "fit",
+        3,
+        0,
+        31,
+        12
+      ],
+      [
+        "fit",
+        3,
+        0,
+        45,
+        4
+      ],
+      [
+        "fit",
+        3,
+        1,
+        31,
+        0
+      ],
+      [
+        "fit",
+        3,
+        1,
+        45,
+        8
+      ],
+      [
+        "fit",
+        4,
+        0,
+        24,
+        4
+      ],
+      [
+        "fit",
+        4,
+        0,
+        38,
+        12
+      ],
+      [
+        "fit",
+        4,
+        1,
+        24,
+        8
+      ],
+      [
+        "fit",
+        4,
+        1,
+        38,
+        0
+      ],
+      [
+        "fit",
+        5,
+        0,
+        31,
+        4
+      ],
+      [
+        "fit",
+        5,
+        0,
+        45,
+        12
+      ],
+      [
+        "fit",
+        5,
+        1,
+        31,
+        8
+      ],
+      [
+        "fit",
+        5,
+        1,
+        45,
+        0
+      ],
+      [
+        "test",
+        0,
+        0,
+        24,
+        0
+      ],
+      [
+        "test",
+        0,
+        0,
+        24,
+        4
+      ],
+      [
+        "test",
+        0,
+        1,
+        24,
+        4
+      ],
+      [
+        "test",
+        1,
+        0,
+        31,
+        0
+      ],
+      [
+        "test",
+        1,
+        0,
+        31,
+        8
+      ],
+      [
+        "test",
+        1,
+        0,
+        38,
+        12
+      ],
+      [
+        "test",
+        1,
+        1,
+        31,
+        4
+      ],
+      [
+        "test",
+        2,
+        0,
+        38,
+        0
+      ],
+      [
+        "test",
+        2,
+        1,
+        38,
+        4
+      ],
+      [
+        "test",
+        3,
+        0,
+        45,
+        4
+      ],
+      [
+        "test",
+        3,
+        1,
+        45,
+        8
+      ],
+      [
+        "test",
+        4,
+        0,
+        24,
+        4
+      ],
+      [
+        "test",
+        4,
+        1,
+        24,
+        8
+      ],
+      [
+        "test",
+        5,
+        0,
+        31,
+        4
+      ],
+      [
+        "test",
+        5,
+        1,
+        31,
+        8
+      ],
+      [
+        "test",
+        6,
+        0,
+        38,
+        8
+      ],
+      [
+        "test",
+        6,
+        1,
+        38,
+        12
+      ],
+      [
+        "test",
+        7,
+        0,
+        45,
+        8
+      ],
+      [
+        "test",
+        7,
+        1,
+        45,
+        12
+      ],
+      [
+        "test",
+        8,
+        0,
+        24,
+        8
+      ],
+      [
+        "test",
+        8,
+        1,
+        24,
+        12
+      ],
+      [
+        "test",
+        9,
+        0,
+        31,
+        12
+      ],
+      [
+        "test",
+        9,
+        1,
+        31,
+        0
+      ],
+      [
+        "test",
+        10,
+        0,
+        38,
+        12
+      ],
+      [
+        "test",
+        10,
+        1,
+        38,
+        0
+      ],
+      [
+        "test",
+        11,
+        0,
+        45,
+        12
+      ],
+      [
+        "test",
+        11,
+        1,
+        45,
+        0
+      ]
+    ],
+    "trajectories": 54
+  },
+  "heldout_mean_condition_endpoint_checks": 480,
+  "heldout_mean_layout_endpoint_checks": 480,
+  "methods_compared": 5,
+  "paired_stratified_bootstrap_resamples": 10000,
+  "source_trajectory_manifest_sha256": "253d8cff3cd76f214f9a5b8a31010537e5ca424c3676b42ccb23f64988da8308",
+  "split_audits": {
+    "fit": {
+      "candidate_on_invalid_physical_receipt": 2,
+      "candidate_on_unfinished_patrol": 4,
+      "covered_negative_frames": 190,
+      "inactive": 96,
+      "matched_early_late_prefixes": 144,
+      "no_side_symbol": 0,
+      "open_frames": 190,
+      "open_no_reading": 48,
+      "sim_actuator_timeout": 3,
+      "trajectories": 192,
+      "unserved": 3,
+      "unsupported_frames": 6,
+      "verified_frames": 136,
+      "wrong_decoded_name": 0
+    },
+    "test": {
+      "candidate_on_invalid_physical_receipt": 6,
+      "candidate_on_unfinished_patrol": 6,
+      "covered_negative_frames": 384,
+      "inactive": 192,
+      "matched_early_late_prefixes": 288,
+      "no_side_symbol": 0,
+      "open_frames": 384,
+      "open_no_reading": 96,
+      "sim_actuator_timeout": 3,
+      "trajectories": 384,
+      "unserved": 3,
+      "unsupported_frames": 12,
+      "verified_frames": 276,
+      "wrong_decoded_name": 0
+    }
+  },
+  "stratum_capture_transitions": {
+    "24/12": {
+      "gained": 0.0,
+      "lost": 12.0
+    },
+    "24/4": {
+      "gained": 0.0,
+      "lost": 12.0
+    },
+    "24/8": {
+      "gained": 0.0,
+      "lost": 12.0
+    },
+    "31/12": {
+      "gained": 0.0,
+      "lost": 12.0
+    },
+    "31/4": {
+      "gained": 0.0,
+      "lost": 0.0
+    },
+    "31/8": {
+      "gained": 0.0,
+      "lost": 3.0
+    },
+    "38/12": {
+      "gained": 0.0,
+      "lost": 3.0
+    },
+    "38/4": {
+      "gained": 0.0,
+      "lost": 0.0
+    },
+    "38/8": {
+      "gained": 0.0,
+      "lost": 0.0
+    },
+    "45/12": {
+      "gained": 0.0,
+      "lost": 0.0
+    },
+    "45/4": {
+      "gained": 0.0,
+      "lost": 0.0
+    },
+    "45/8": {
+      "gained": 0.0,
+      "lost": 0.0
+    }
+  },
+  "transferred_strict_choices": 12
+}

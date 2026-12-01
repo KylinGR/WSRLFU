@@ -1,0 +1,244 @@
+{
+  "horizons": {
+    "all": {
+      "1": {
+        "complete_case": {
+          "counts": {
+            "complete_horizon": 25,
+            "completed_before_boundary_or_full_horizon": 25,
+            "known_due_present": 8,
+            "not_notified_room_positive": 9,
+            "not_notified_scope_positive": 4,
+            "notified": 8,
+            "sum_waited_patrols": 25,
+            "tickets": 25,
+            "unadjudicated_due_later_notified": 7,
+            "zero_later_visit": 0
+          },
+          "first_acquired_notifications_by_ordinal": {
+            "1": 8
+          },
+          "first_any_above_floor_witness_by_ordinal": {
+            "1": 12
+          }
+        },
+        "counts": {
+          "complete_horizon": 25,
+          "completed_before_boundary_or_full_horizon": 25,
+          "known_due_present": 10,
+          "not_notified_room_positive": 9,
+          "not_notified_scope_positive": 4,
+          "notified": 8,
+          "sum_waited_patrols": 25,
+          "tickets": 31,
+          "unadjudicated_due_later_notified": 7,
+          "zero_later_visit": 6
+        },
+        "first_acquired_notifications_by_ordinal": {
+          "1": 8
+        },
+        "first_any_above_floor_witness_by_ordinal": {
+          "1": 12
+        }
+      },
+      "2": {
+        "complete_case": {
+          "counts": {
+            "complete_horizon": 13,
+            "completed_before_boundary_or_full_horizon": 13,
+            "known_due_present": 7,
+            "not_notified_room_positive": 7,
+            "not_notified_scope_positive": 6,
+            "notified": 5,
+            "sum_waited_patrols": 22,
+            "tickets": 13,
+            "unadjudicated_due_later_notified": 4,
+            "zero_later_visit": 0
+          },
+          "first_acquired_notifications_by_ordinal": {
+            "1": 4,
+            "2": 1
+          },
+          "first_any_above_floor_witness_by_ordinal": {
+            "1": 8,
+            "2": 3
+          }
+        },
+        "counts": {
+          "complete_horizon": 13,
+          "completed_before_boundary_or_full_horizon": 17,
+          "known_due_present": 10,
+          "not_notified_room_positive": 10,
+          "not_notified_scope_positive": 6,
+          "notified": 9,
+          "sum_waited_patrols": 34,
+          "tickets": 31,
+          "unadjudicated_due_later_notified": 8,
+          "zero_later_visit": 6
+        },
+        "first_acquired_notifications_by_ordinal": {
+          "1": 8,
+          "2": 1
+        },
+        "first_any_above_floor_witness_by_ordinal": {
+          "1": 12,
+          "2": 3
+        }
+      },
+      "recording_end": {
+        "counts": {
+          "complete_horizon": 31,
+          "completed_before_boundary_or_full_horizon": 9,
+          "known_due_present": 10,
+          "not_notified_room_positive": 10,
+          "not_notified_scope_positive": 6,
+          "notified": 9,
+          "sum_waited_patrols": 37,
+          "tickets": 31,
+          "unadjudicated_due_later_notified": 8,
+          "zero_later_visit": 6
+        },
+        "first_acquired_notifications_by_ordinal": {
+          "1": 8,
+          "2": 1
+        },
+        "first_any_above_floor_witness_by_ordinal": {
+          "1": 12,
+          "2": 3
+        }
+      }
+    },
+    "earliest_changed_per_room_name": {
+      "1": {
+        "complete_case": {
+          "counts": {
+            "complete_horizon": 19,
+            "completed_before_boundary_or_full_horizon": 19,
+            "known_due_present": 5,
+            "not_notified_room_positive": 5,
+            "not_notified_scope_positive": 2,
+            "notified": 7,
+            "sum_waited_patrols": 19,
+            "tickets": 19,
+            "unadjudicated_due_later_notified": 6,
+            "zero_later_visit": 0
+          },
+          "first_acquired_notifications_by_ordinal": {
+            "1": 7
+          },
+          "first_any_above_floor_witness_by_ordinal": {
+            "1": 9
+          }
+        },
+        "counts": {
+          "complete_horizon": 19,
+          "completed_before_boundary_or_full_horizon": 19,
+          "known_due_present": 5,
+          "not_notified_room_positive": 5,
+          "not_notified_scope_positive": 2,
+          "notified": 7,
+          "sum_waited_patrols": 19,
+          "tickets": 19,
+          "unadjudicated_due_later_notified": 6,
+          "zero_later_visit": 0
+        },
+        "first_acquired_notifications_by_ordinal": {
+          "1": 7
+        },
+        "first_any_above_floor_witness_by_ordinal": {
+          "1": 9
+        }
+      },
+      "2": {
+        "complete_case": {
+          "counts": {
+            "complete_horizon": 10,
+            "completed_before_boundary_or_full_horizon": 10,
+            "known_due_present": 4,
+            "not_notified_room_positive": 4,
+            "not_notified_scope_positive": 3,
+            "notified": 5,
+            "sum_waited_patrols": 16,
+            "tickets": 10,
+            "unadjudicated_due_later_notified": 4,
+            "zero_later_visit": 0
+          },
+          "first_acquired_notifications_by_ordinal": {
+            "1": 4,
+            "2": 1
+          },
+          "first_any_above_floor_witness_by_ordinal": {
+            "1": 6,
+            "2": 2
+          }
+        },
+        "counts": {
+          "complete_horizon": 10,
+          "completed_before_boundary_or_full_horizon": 13,
+          "known_due_present": 5,
+          "not_notified_room_positive": 6,
+          "not_notified_scope_positive": 3,
+          "notified": 8,
+          "sum_waited_patrols": 25,
+          "tickets": 19,
+          "unadjudicated_due_later_notified": 7,
+          "zero_later_visit": 0
+        },
+        "first_acquired_notifications_by_ordinal": {
+          "1": 7,
+          "2": 1
+        },
+        "first_any_above_floor_witness_by_ordinal": {
+          "1": 9,
+          "2": 2
+        }
+      },
+      "recording_end": {
+        "counts": {
+          "complete_horizon": 19,
+          "completed_before_boundary_or_full_horizon": 8,
+          "known_due_present": 5,
+          "not_notified_room_positive": 6,
+          "not_notified_scope_positive": 3,
+          "notified": 8,
+          "sum_waited_patrols": 28,
+          "tickets": 19,
+          "unadjudicated_due_later_notified": 7,
+          "zero_later_visit": 0
+        },
+        "first_acquired_notifications_by_ordinal": {
+          "1": 7,
+          "2": 1
+        },
+        "first_any_above_floor_witness_by_ordinal": {
+          "1": 9,
+          "2": 2
+        }
+      }
+    }
+  },
+  "source": {
+    "frozen_traces_sha256": "0fced2d89eeec24569bd026fc6217e824910b210338f4fd7bb2259727ab9388f",
+    "h2_full_prefix_equal": 11,
+    "h3_full_prefix_equal": 6,
+    "input_observations_sha256": "0ef449fff061fa9d8e10be57041d16e07ef9b778a80a9541013ab9fd0b886882",
+    "paid_bundle_and_byte_ledger": {
+      "continuation_bytes": 210704842,
+      "continuation_surfaces": 30,
+      "original_followup_bytes": 604672801,
+      "original_followup_surfaces": 89,
+      "prefix_bytes": 269438599,
+      "prefix_surfaces": 38
+    },
+    "paid_schedules_sha256": "a69a8119700e644217705c1fa0d021835ddd72f513611e5a727ff7c51a301f9b",
+    "sampled_source_masks": 104,
+    "source_archive_md5": "76b5f6e899fe30d2d7830507e6d05410",
+    "subscriber_controls": {
+      "both_reissued_callback_differences": 0,
+      "both_reissued_callbacks_each": 9,
+      "closed_subscriber_callbacks": 0,
+      "incremental_archive_purchases": 0,
+      "open_subscriber_callbacks": 9
+    }
+  }
+}

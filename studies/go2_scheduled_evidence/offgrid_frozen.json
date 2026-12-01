@@ -1,0 +1,102 @@
+{
+  "cutoff": 26.5,
+  "loss_by_cut": {
+    "11": 58.12319444443503,
+    "14.0": 54.20361111110287,
+    "17.5": 50.449861111103665,
+    "19.5": 46.69194444443778,
+    "21.5": 43.29124999999364,
+    "24.5": 41.56902777777184,
+    "26.5": 39.55722222221593,
+    "28.5": 39.87166666666041,
+    "31.5": 40.19888888888264,
+    "33.5": 40.53541666666042,
+    "35.5": 40.8705555555493,
+    "39.0": 41.20624999999374,
+    "42": 41.53999999999374
+  },
+  "predictions": {
+    "28/10": {
+      "closest_schedule": "31/8",
+      "margin": true,
+      "nearest": true
+    },
+    "28/14": {
+      "closest_schedule": "31/12",
+      "margin": true,
+      "nearest": true
+    },
+    "28/2": {
+      "closest_schedule": "31/4",
+      "margin": true,
+      "nearest": false
+    },
+    "28/6": {
+      "closest_schedule": "31/4",
+      "margin": true,
+      "nearest": false
+    },
+    "33/10": {
+      "closest_schedule": "31/8",
+      "margin": true,
+      "nearest": true
+    },
+    "33/14": {
+      "closest_schedule": "31/12",
+      "margin": true,
+      "nearest": true
+    },
+    "33/2": {
+      "closest_schedule": "31/4",
+      "margin": false,
+      "nearest": false
+    },
+    "33/6": {
+      "closest_schedule": "31/4",
+      "margin": false,
+      "nearest": false
+    },
+    "36/10": {
+      "closest_schedule": "38/8",
+      "margin": true,
+      "nearest": false
+    },
+    "36/14": {
+      "closest_schedule": "38/12",
+      "margin": true,
+      "nearest": true
+    },
+    "36/2": {
+      "closest_schedule": "38/4",
+      "margin": false,
+      "nearest": false
+    },
+    "36/6": {
+      "closest_schedule": "38/4",
+      "margin": false,
+      "nearest": false
+    },
+    "41/10": {
+      "closest_schedule": "38/8",
+      "margin": false,
+      "nearest": false
+    },
+    "41/14": {
+      "closest_schedule": "38/12",
+      "margin": false,
+      "nearest": true
+    },
+    "41/2": {
+      "closest_schedule": "38/4",
+      "margin": false,
+      "nearest": false
+    },
+    "41/6": {
+      "closest_schedule": "38/4",
+      "margin": false,
+      "nearest": false
+    }
+  },
+  "seed": 1863801201,
+  "study_sha256": "668266cb226c4056bb484527a729db14412477288579b268f3bb00c780309a0a"
+}

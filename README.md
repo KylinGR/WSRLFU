@@ -1,3 +1,7 @@
+# Selective semantic commitment in mobile robot patrols
+
+A two-floor simulated Go2 can leave an archive closed until a work order becomes active if the current observation will still be available then. On records from a real mobile HSR, a single change to which visual match is stored can change which surface the next patrol queries. Release v9 contains the Go2 schedule and uncertainty experiments, the permissioned HSR reader, full comparisons and reproduction commands. [Research results and commands](SEMANTIC_COMMITMENT.md) · [Release and native simulation records](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v9.0.0)
+
 # What can a robot leave unknown until later?
 
 A two-floor robot can defer naming a delivery and still move. Whether it can defer reading its camera history depends on when the observation window closes. In 12 held-out layouts a time-aware controller obtained valid signatures on 55.0% of cases versus 42.5% under free-recourse planning. A cost-aware one-step baseline tied the full planner on this primary condition. The release provides the raw simulated trajectories, the closed-loop deployment of sealed policies, and code to audit real building revisits. [v7 reproduction guide](WHAT_CAN_WAIT.md) · [Version and native observations](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v7.0.1)

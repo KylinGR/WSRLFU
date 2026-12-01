@@ -1,0 +1,614 @@
+{
+  "cells": {
+    "28/10": {
+      "actual_early": true,
+      "closest_schedule": "31/8",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 30.01555555555757,
+        "loss": 38.015555555557576,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": 45.61111111110037,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.0,
+        "elapsed": 34.62666666665794,
+        "loss": 83.62666666665794,
+        "open": 0.5,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": true,
+      "nearest": true
+    },
+    "28/14": {
+      "actual_early": true,
+      "closest_schedule": "31/12",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 30.01555555555757,
+        "loss": 38.015555555557576,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": 44.5122222222133,
+      "late": {
+        "active": 0.5,
+        "complete": 0.8888888888888888,
+        "correct": 0.0,
+        "elapsed": 33.52777777777088,
+        "loss": 82.52777777777088,
+        "open": 0.5,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": true,
+      "nearest": true
+    },
+    "28/2": {
+      "actual_early": true,
+      "closest_schedule": "31/4",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 30.01555555555757,
+        "loss": 38.015555555557576,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": 5.783333333333368,
+      "late": {
+        "active": 0.5,
+        "complete": 0.9444444444444444,
+        "correct": 0.4444444444444444,
+        "elapsed": 29.798888888890936,
+        "loss": 43.79888888889094,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.05555555555555555
+      },
+      "margin": true,
+      "nearest": false
+    },
+    "28/6": {
+      "actual_early": true,
+      "closest_schedule": "31/4",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 30.01555555555757,
+        "loss": 38.015555555557576,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": 48.50111111110528,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.0,
+        "elapsed": 32.51666666666285,
+        "loss": 86.51666666666284,
+        "open": 0.4444444444444444,
+        "reads": 0.5,
+        "unsupported": 0.05555555555555555
+      },
+      "margin": true,
+      "nearest": false
+    },
+    "33/10": {
+      "actual_early": true,
+      "closest_schedule": "31/8",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 32.316666666663316,
+        "loss": 40.31666666666332,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": 28.344444444438984,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3333333333333333,
+        "elapsed": 34.661111111102294,
+        "loss": 68.66111111110229,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.16666666666666666
+      },
+      "margin": true,
+      "nearest": true
+    },
+    "33/14": {
+      "actual_early": true,
+      "closest_schedule": "31/12",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 32.316666666663316,
+        "loss": 40.31666666666332,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": 45.28333333332335,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.0,
+        "elapsed": 36.59999999998667,
+        "loss": 85.59999999998666,
+        "open": 0.5,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": true,
+      "nearest": true
+    },
+    "33/2": {
+      "actual_early": false,
+      "closest_schedule": "31/4",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 32.316666666663316,
+        "loss": 40.31666666666332,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": -3.9500000000001165,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 32.3666666666632,
+        "loss": 36.3666666666632,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": false,
+      "nearest": false
+    },
+    "33/6": {
+      "actual_early": false,
+      "closest_schedule": "31/4",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 32.316666666663316,
+        "loss": 40.31666666666332,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": -3.7733333333338615,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 32.54333333332946,
+        "loss": 36.54333333332946,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": false,
+      "nearest": false
+    },
+    "36/10": {
+      "actual_early": false,
+      "closest_schedule": "38/8",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.81222222221539,
+        "loss": 41.81222222221539,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": -3.1877777777796705,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 34.62444444443571,
+        "loss": 38.62444444443572,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": true,
+      "nearest": false
+    },
+    "36/14": {
+      "actual_early": true,
+      "closest_schedule": "38/12",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.81222222221539,
+        "loss": 41.81222222221539,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": 48.84888888888225,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.0,
+        "elapsed": 36.66111111109763,
+        "loss": 90.66111111109764,
+        "open": 0.4444444444444444,
+        "reads": 0.5,
+        "unsupported": 0.05555555555555555
+      },
+      "margin": true,
+      "nearest": true
+    },
+    "36/2": {
+      "actual_early": false,
+      "closest_schedule": "38/4",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.81222222221539,
+        "loss": 41.81222222221539,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": -3.9933333333333487,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.818888888882036,
+        "loss": 37.818888888882036,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": false,
+      "nearest": false
+    },
+    "36/6": {
+      "actual_early": false,
+      "closest_schedule": "38/4",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.81222222221539,
+        "loss": 41.81222222221539,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": -3.9477777777778993,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.86444444443748,
+        "loss": 37.86444444443748,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": false,
+      "nearest": false
+    },
+    "41/10": {
+      "actual_early": false,
+      "closest_schedule": "38/8",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 36.371111111098315,
+        "loss": 44.371111111098315,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": -3.976666666666721,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 36.394444444431585,
+        "loss": 40.394444444431585,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": false,
+      "nearest": false
+    },
+    "41/14": {
+      "actual_early": false,
+      "closest_schedule": "38/12",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 36.371111111098315,
+        "loss": 44.371111111098315,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": -3.7366666666672805,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 36.63444444443102,
+        "loss": 40.63444444443102,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": false,
+      "nearest": true
+    },
+    "41/2": {
+      "actual_early": false,
+      "closest_schedule": "38/4",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 36.371111111098315,
+        "loss": 44.371111111098315,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": -3.982222222222264,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 36.388888888876046,
+        "loss": 40.388888888876046,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": false,
+      "nearest": false
+    },
+    "41/6": {
+      "actual_early": false,
+      "closest_schedule": "38/4",
+      "early": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 36.371111111098315,
+        "loss": 44.371111111098315,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "gain_from_early": -4.008888888888868,
+      "late": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 36.36222222220944,
+        "loss": 40.36222222220944,
+        "open": 0.0,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "margin": false,
+      "nearest": false
+    }
+  },
+  "compared_to_margin": {
+    "early": {
+      "by_layout": [
+        2.019374999999955,
+        1.9600000000000932,
+        1.9025000000002272,
+        1.9668750000000772,
+        1.9681250000000745,
+        1.972500000000064,
+        1.994375000000013,
+        1.9975000000000058,
+        1.8637500000003175
+      ],
+      "ci95": [
+        1.9413888888890254,
+        1.980416666666712
+      ],
+      "mean": 1.9605555555556475
+    },
+    "late": {
+      "by_layout": [
+        16.26999999999675,
+        18.364374999998176,
+        19.33624999999616,
+        13.547499999996539,
+        13.647499999996306,
+        19.24999999999636,
+        21.434999999997558,
+        12.773749999998177,
+        13.704999999996172
+      ],
+      "ci95": [
+        14.676458333330109,
+        18.455416666663993
+      ],
+      "mean": 16.48104166666358
+    },
+    "margin": {
+      "by_layout": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    },
+    "matched_rate": {
+      "by_layout": [
+        9.144687499998351,
+        10.162187499999135,
+        10.619374999998191,
+        7.757187499998308,
+        7.8078124999981915,
+        10.611249999998211,
+        11.714687499998785,
+        7.3856249999990915,
+        7.784374999998245
+      ],
+      "ci95": [
+        8.312638888887342,
+        10.213263888887587
+      ],
+      "mean": 9.220798611109613
+    },
+    "nearest": {
+      "by_layout": [
+        2.5162499999995247,
+        2.528749999999496,
+        2.577499999999383,
+        2.520624999999515,
+        2.549374999999448,
+        2.5531249999994396,
+        10.45687500000042,
+        2.581249999999373,
+        2.559999999999423
+      ],
+      "ci95": [
+        2.5384027777772515,
+        5.189236111110873
+      ],
+      "mean": 3.427083333332891
+    },
+    "oracle": {
+      "by_layout": [
+        -0.221250000000067,
+        -0.1837500000001544,
+        -0.18125000000016023,
+        -0.21500000000008157,
+        -0.18625000000014857,
+        -0.1881250000001442,
+        -0.22937500000004807,
+        -0.20437500000010633,
+        -0.1837500000001544
+      ],
+      "ci95": [
+        -0.2036805555556635,
+        -0.1952777777779053
+      ],
+      "mean": -0.1992361111112294
+    }
+  },
+  "frozen_sha256": "cd225e323321d81b20da9c10f8808cb20c9409d3cd87f262bb5f08cde6fc583a",
+  "independent_layouts": 9,
+  "methods": {
+    "early": {
+      "active": 0.5,
+      "complete": 1.0,
+      "correct": 0.5,
+      "elapsed": 33.128888888883644,
+      "loss": 41.128888888883644,
+      "open": 0.0,
+      "reads": 1.0,
+      "unsupported": 0.0
+    },
+    "late": {
+      "active": 0.5,
+      "complete": 0.9895833333333334,
+      "correct": 0.3298611111111111,
+      "elapsed": 34.46187499999158,
+      "loss": 55.64937499999158,
+      "open": 0.14930555555555555,
+      "reads": 0.5,
+      "unsupported": 0.020833333333333332
+    },
+    "margin": {
+      "active": 0.5,
+      "complete": 1.0,
+      "correct": 0.5,
+      "elapsed": 33.168333333328,
+      "loss": 39.168333333328,
+      "open": 0.0,
+      "reads": 0.75,
+      "unsupported": 0.0
+    },
+    "matched_rate": {
+      "active": 0.5,
+      "complete": 0.9947916666666666,
+      "correct": 0.4149305555555556,
+      "elapsed": 33.79538194443761,
+      "loss": 48.38913194443761,
+      "open": 0.07465277777777778,
+      "reads": 0.75,
+      "unsupported": 0.010416666666666666
+    },
+    "nearest": {
+      "active": 0.5,
+      "complete": 0.9965277777777778,
+      "correct": 0.4652777777777778,
+      "elapsed": 33.34541666666089,
+      "loss": 42.59541666666089,
+      "open": 0.027777777777777776,
+      "reads": 0.6875,
+      "unsupported": 0.006944444444444444
+    },
+    "oracle": {
+      "active": 0.5,
+      "complete": 1.0,
+      "correct": 0.5,
+      "elapsed": 33.21909722221677,
+      "loss": 38.96909722221677,
+      "open": 0.0,
+      "reads": 0.71875,
+      "unsupported": 0.0
+    }
+  },
+  "right": {
+    "margin": 15,
+    "nearest": 13
+  }
+}

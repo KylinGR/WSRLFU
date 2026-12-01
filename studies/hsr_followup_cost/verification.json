@@ -1,0 +1,11 @@
+{
+  "attaining_endpoint_checks": 6,
+  "cohort_schedules": 11,
+  "dated_service_windows": 40,
+  "heterogeneous_linear_programs": 6,
+  "matched_source_due_orders": 31,
+  "maximum_interval_width_error": 0,
+  "paid_schedule_sha256": "a69a8119700e644217705c1fa0d021835ddd72f513611e5a727ff7c51a301f9b",
+  "reconstructed_window_checks": 3,
+  "verified_surface_purchases": 157
+}

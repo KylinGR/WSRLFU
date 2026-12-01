@@ -1,0 +1,1406 @@
+{
+  "by_layout": {
+    "early": {
+      "0": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 32.98249999999443,
+        "loss": 40.982499999994424,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "1": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.40749999999361,
+        "loss": 41.40749999999361,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "2": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.752499999992885,
+        "loss": 41.75249999999289,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "3": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 32.997499999994325,
+        "loss": 40.997499999994325,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "4": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.18499999999353,
+        "loss": 41.18499999999353,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "5": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.41499999999324,
+        "loss": 41.41499999999324,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "6": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.007499999994586,
+        "loss": 41.007499999994586,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "7": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.47749999999413,
+        "loss": 41.47749999999413,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "8": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.89249999999323,
+        "loss": 41.892499999993234,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "9": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.0599999999942,
+        "loss": 41.0599999999942,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "10": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.46999999999375,
+        "loss": 41.46999999999375,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      },
+      "11": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.67749999999307,
+        "loss": 41.67749999999306,
+        "open": 0.0,
+        "reads": 1.0,
+        "unsupported": 0.0
+      }
+    },
+    "late": {
+      "0": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3333333333333333,
+        "elapsed": 34.595833333324,
+        "loss": 53.595833333324,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "1": {
+        "active": 0.5,
+        "complete": 0.9583333333333334,
+        "correct": 0.25,
+        "elapsed": 34.36083333332473,
+        "loss": 68.36083333332472,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.08333333333333333
+      },
+      "2": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3333333333333333,
+        "elapsed": 35.3458333333225,
+        "loss": 54.3458333333225,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "3": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3333333333333333,
+        "elapsed": 34.64833333332381,
+        "loss": 53.64833333332382,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "4": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3333333333333333,
+        "elapsed": 34.8724999999896,
+        "loss": 53.8724999999896,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "5": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.2916666666666667,
+        "elapsed": 35.2774999999889,
+        "loss": 61.7774999999889,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.041666666666666664
+      },
+      "6": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3333333333333333,
+        "elapsed": 34.749166666657196,
+        "loss": 53.749166666657196,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "7": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3333333333333333,
+        "elapsed": 35.29833333332322,
+        "loss": 54.29833333332323,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.0
+      },
+      "8": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.2916666666666667,
+        "elapsed": 35.55416666665602,
+        "loss": 62.05416666665602,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.041666666666666664
+      },
+      "9": {
+        "active": 0.5,
+        "complete": 0.9583333333333334,
+        "correct": 0.2916666666666667,
+        "elapsed": 34.03999999999191,
+        "loss": 60.53999999999191,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.041666666666666664
+      },
+      "10": {
+        "active": 0.5,
+        "complete": 0.9583333333333334,
+        "correct": 0.2916666666666667,
+        "elapsed": 34.44916666665814,
+        "loss": 60.94916666665814,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.041666666666666664
+      },
+      "11": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3333333333333333,
+        "elapsed": 35.344166666655845,
+        "loss": 54.34416666665584,
+        "open": 0.16666666666666666,
+        "reads": 0.5,
+        "unsupported": 0.0
+      }
+    },
+    "matched_early_probability": {
+      "0": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.4166666666666667,
+        "elapsed": 33.78916666665921,
+        "loss": 47.28916666665922,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "1": {
+        "active": 0.5,
+        "complete": 0.9791666666666666,
+        "correct": 0.375,
+        "elapsed": 33.884166666659176,
+        "loss": 54.88416666665916,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.041666666666666664
+      },
+      "2": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.4166666666666667,
+        "elapsed": 34.5491666666577,
+        "loss": 48.0491666666577,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "3": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.4166666666666667,
+        "elapsed": 33.82291666665907,
+        "loss": 47.322916666659076,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "4": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.4166666666666667,
+        "elapsed": 34.02874999999157,
+        "loss": 47.52874999999157,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "5": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3958333333333333,
+        "elapsed": 34.34624999999107,
+        "loss": 51.59624999999107,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.020833333333333332
+      },
+      "6": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.4166666666666667,
+        "elapsed": 33.87833333332589,
+        "loss": 47.378333333325884,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "7": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.4166666666666667,
+        "elapsed": 34.387916666658676,
+        "loss": 47.887916666658676,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "8": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.3958333333333333,
+        "elapsed": 34.72333333332463,
+        "loss": 51.97333333332463,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.020833333333333332
+      },
+      "9": {
+        "active": 0.5,
+        "complete": 0.9791666666666666,
+        "correct": 0.3958333333333333,
+        "elapsed": 33.549999999993055,
+        "loss": 50.799999999993055,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.020833333333333332
+      },
+      "10": {
+        "active": 0.5,
+        "complete": 0.9791666666666666,
+        "correct": 0.3958333333333333,
+        "elapsed": 33.959583333325945,
+        "loss": 51.20958333332595,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.020833333333333332
+      },
+      "11": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.4166666666666667,
+        "elapsed": 34.51083333332445,
+        "loss": 48.01083333332445,
+        "open": 0.08333333333333333,
+        "reads": 0.75,
+        "unsupported": 0.0
+      }
+    },
+    "scheduled": {
+      "0": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.00583333332771,
+        "loss": 39.00583333332771,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "1": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.44083333332687,
+        "loss": 39.44083333332687,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "2": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.72499999999295,
+        "loss": 39.72499999999295,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "3": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.05666666666085,
+        "loss": 39.05666666666085,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "4": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.24416666666006,
+        "loss": 39.24416666666006,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "5": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.52749999999298,
+        "loss": 39.52749999999298,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "6": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.10416666666103,
+        "loss": 39.10416666666103,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "7": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.54249999999398,
+        "loss": 39.54249999999398,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "8": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.9049999999932,
+        "loss": 39.90499999999321,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "9": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.113333333327404,
+        "loss": 39.113333333327404,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "10": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.50249999999368,
+        "loss": 39.50249999999368,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "11": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.702499999993,
+        "loss": 39.702499999993,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      }
+    },
+    "test_oracle": {
+      "0": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.00583333332771,
+        "loss": 39.00583333332771,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "1": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.44083333332687,
+        "loss": 39.44083333332687,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "2": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.72499999999295,
+        "loss": 39.72499999999295,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "3": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.05666666666085,
+        "loss": 39.05666666666085,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "4": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.24416666666006,
+        "loss": 39.24416666666006,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "5": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.52749999999298,
+        "loss": 39.52749999999298,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "6": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.10416666666103,
+        "loss": 39.10416666666103,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "7": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.54249999999398,
+        "loss": 39.54249999999398,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "8": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.9049999999932,
+        "loss": 39.90499999999321,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "9": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.113333333327404,
+        "loss": 39.113333333327404,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "10": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.50249999999368,
+        "loss": 39.50249999999368,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      },
+      "11": {
+        "active": 0.5,
+        "complete": 1.0,
+        "correct": 0.5,
+        "elapsed": 33.702499999993,
+        "loss": 39.702499999993,
+        "open": 0.0,
+        "reads": 0.75,
+        "unsupported": 0.0
+      }
+    }
+  },
+  "calibration_sha256": "63367ce49b1d69b94e12a968782d492c37cab9bcbab2234bad440380cd58ee08",
+  "count_equivalent_jobs": 288,
+  "independent_layouts": 12,
+  "methods": {
+    "early": {
+      "active": 0.5,
+      "complete": 1.0,
+      "correct": 0.5,
+      "elapsed": 33.36041666666041,
+      "loss": 41.36041666666041,
+      "open": 0.0,
+      "reads": 1.0,
+      "unsupported": 0.0
+    },
+    "late": {
+      "active": 0.5,
+      "complete": 0.9895833333333334,
+      "correct": 0.3125,
+      "elapsed": 34.87798611110132,
+      "loss": 57.62798611110132,
+      "open": 0.16666666666666666,
+      "reads": 0.5,
+      "unsupported": 0.020833333333333332
+    },
+    "matched_early_probability": {
+      "active": 0.5,
+      "complete": 0.9947916666666666,
+      "correct": 0.40625,
+      "elapsed": 34.119201388880875,
+      "loss": 49.494201388880875,
+      "open": 0.08333333333333333,
+      "reads": 0.75,
+      "unsupported": 0.010416666666666666
+    },
+    "scheduled": {
+      "active": 0.5,
+      "complete": 1.0,
+      "correct": 0.5,
+      "elapsed": 33.405833333326974,
+      "loss": 39.40583333332698,
+      "open": 0.0,
+      "reads": 0.75,
+      "unsupported": 0.0
+    },
+    "test_oracle": {
+      "active": 0.5,
+      "complete": 1.0,
+      "correct": 0.5,
+      "elapsed": 33.405833333326974,
+      "loss": 39.40583333332698,
+      "open": 0.0,
+      "reads": 0.75,
+      "unsupported": 0.0
+    }
+  },
+  "paired": {
+    "early": {
+      "ci95": [
+        1.9341649305557067,
+        1.9725000000000623
+      ],
+      "mean": 1.954583333333438
+    },
+    "late": {
+      "ci95": [
+        15.8372187499963,
+        20.665144097218924
+      ],
+      "mean": 18.222152777774344
+    },
+    "matched_early_probability": {
+      "ci95": [
+        8.896872395831531,
+        11.306876736109519
+      ],
+      "mean": 10.088368055553891
+    },
+    "scheduled": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    },
+    "test_oracle": {
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "mean": 0.0
+    }
+  },
+  "scheduled_early_probability": 0.5,
+  "strata": {
+    "24/12": {
+      "early": true,
+      "gain": 0,
+      "lose": 12.0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 29.405000000002968,
+          "loss": 37.405000000002964,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.0,
+          "elapsed": 35.469166666655504,
+          "loss": 84.4691666666555,
+          "open": 0.5,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.25,
+          "elapsed": 32.437083333329234,
+          "loss": 60.937083333329234,
+          "open": 0.25,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 29.405000000002968,
+          "loss": 37.405000000002964,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 29.405000000002968,
+          "loss": 37.405000000002964,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": 47.06416666665253
+    },
+    "24/4": {
+      "early": true,
+      "gain": 0,
+      "lose": 12.0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 29.405000000002968,
+          "loss": 37.405000000002964,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.0,
+          "elapsed": 31.468333333331497,
+          "loss": 80.4683333333315,
+          "open": 0.5,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.25,
+          "elapsed": 30.436666666667232,
+          "loss": 58.93666666666723,
+          "open": 0.25,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 29.405000000002968,
+          "loss": 37.405000000002964,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 29.405000000002968,
+          "loss": 37.405000000002964,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": 43.06333333332852
+    },
+    "24/8": {
+      "early": true,
+      "gain": 0,
+      "lose": 12.0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 29.405000000002968,
+          "loss": 37.405000000002964,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.0,
+          "elapsed": 33.469166666660165,
+          "loss": 82.46916666666017,
+          "open": 0.5,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.25,
+          "elapsed": 31.437083333331568,
+          "loss": 59.937083333331564,
+          "open": 0.25,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 29.405000000002968,
+          "loss": 37.405000000002964,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 29.405000000002968,
+          "loss": 37.405000000002964,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": 45.064166666657194
+    },
+    "31/12": {
+      "early": true,
+      "gain": 0,
+      "lose": 12.0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.174166666665514,
+          "loss": 39.17416666666551,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.0,
+          "elapsed": 35.469166666655504,
+          "loss": 84.4691666666555,
+          "open": 0.5,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.25,
+          "elapsed": 33.32166666666051,
+          "loss": 61.8216666666605,
+          "open": 0.25,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.174166666665514,
+          "loss": 39.17416666666551,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.174166666665514,
+          "loss": 39.17416666666551,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": 45.29499999998999
+    },
+    "31/4": {
+      "early": false,
+      "gain": 0,
+      "lose": 0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.174166666665514,
+          "loss": 39.17416666666551,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.553333333331295,
+          "loss": 35.553333333331295,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.3637499999984,
+          "loss": 37.3637499999984,
+          "open": 0.0,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.553333333331295,
+          "loss": 35.553333333331295,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.553333333331295,
+          "loss": 35.553333333331295,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": -3.620833333334217
+    },
+    "31/8": {
+      "early": true,
+      "gain": 0,
+      "lose": 3.0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.174166666665514,
+          "loss": 39.17416666666551,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.375,
+          "elapsed": 33.474999999993486,
+          "loss": 59.974999999993486,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.125
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.4375,
+          "elapsed": 32.3245833333295,
+          "loss": 49.57458333332949,
+          "open": 0.0,
+          "reads": 0.75,
+          "unsupported": 0.0625
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.174166666665514,
+          "loss": 39.17416666666551,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 31.174166666665514,
+          "loss": 39.17416666666551,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": 20.800833333327972
+    },
+    "38/12": {
+      "early": true,
+      "gain": 0,
+      "lose": 3.0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.68333333332401,
+          "loss": 42.68333333332401,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 0.875,
+          "correct": 0.375,
+          "elapsed": 33.56166666665995,
+          "loss": 60.06166666665994,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.125
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 0.9375,
+          "correct": 0.4375,
+          "elapsed": 34.12249999999197,
+          "loss": 51.37249999999198,
+          "open": 0.0,
+          "reads": 0.75,
+          "unsupported": 0.0625
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.68333333332401,
+          "loss": 42.68333333332401,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.68333333332401,
+          "loss": 42.68333333332401,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": 17.37833333333595
+    },
+    "38/4": {
+      "early": false,
+      "gain": 0,
+      "lose": 0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.68333333332401,
+          "loss": 42.68333333332401,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.73499999999055,
+          "loss": 38.73499999999055,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.709166666657275,
+          "loss": 40.70916666665727,
+          "open": 0.0,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.73499999999055,
+          "loss": 38.73499999999055,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.73499999999055,
+          "loss": 38.73499999999055,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": -3.9483333333334536
+    },
+    "38/8": {
+      "early": false,
+      "gain": 0,
+      "lose": 0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.68333333332401,
+          "loss": 42.68333333332401,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.728333333323896,
+          "loss": 38.728333333323896,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.705833333323945,
+          "loss": 40.705833333323945,
+          "open": 0.0,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.728333333323896,
+          "loss": 38.728333333323896,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 34.728333333323896,
+          "loss": 38.728333333323896,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": -3.955000000000105
+    },
+    "45/12": {
+      "early": false,
+      "gain": 0,
+      "lose": 0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.17916666664919,
+          "loss": 46.17916666664919,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.21499999998243,
+          "loss": 42.21499999998243,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.19708333331581,
+          "loss": 44.19708333331581,
+          "open": 0.0,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.21499999998243,
+          "loss": 42.21499999998243,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.21499999998243,
+          "loss": 42.21499999998243,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": -3.9641666666667503
+    },
+    "45/4": {
+      "early": false,
+      "gain": 0,
+      "lose": 0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.17916666664919,
+          "loss": 46.17916666664919,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.1874999999825,
+          "loss": 42.1874999999825,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.183333333315844,
+          "loss": 44.18333333331585,
+          "open": 0.0,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.1874999999825,
+          "loss": 42.1874999999825,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.1874999999825,
+          "loss": 42.1874999999825,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": -3.9916666666666862
+    },
+    "45/8": {
+      "early": false,
+      "gain": 0,
+      "lose": 0,
+      "metrics": {
+        "early": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.17916666664919,
+          "loss": 46.17916666664919,
+          "open": 0.0,
+          "reads": 1.0,
+          "unsupported": 0.0
+        },
+        "late": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.20416666664912,
+          "loss": 42.20416666664912,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "matched_early_probability": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.191666666649155,
+          "loss": 44.19166666664916,
+          "open": 0.0,
+          "reads": 0.75,
+          "unsupported": 0.0
+        },
+        "scheduled": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.20416666664912,
+          "loss": 42.20416666664912,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        },
+        "test_oracle": {
+          "active": 0.5,
+          "complete": 1.0,
+          "correct": 0.5,
+          "elapsed": 38.20416666664912,
+          "loss": 42.20416666664912,
+          "open": 0.0,
+          "reads": 0.5,
+          "unsupported": 0.0
+        }
+      },
+      "test_gain": -3.9750000000000583
+    }
+  },
+  "test_conditions": 12
+}

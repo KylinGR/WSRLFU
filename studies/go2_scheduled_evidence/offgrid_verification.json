@@ -1,0 +1,184 @@
+{
+  "calibration_thresholds_verified": 13,
+  "cold_physics": {
+    "identical_navigation_rgbs": 63,
+    "identical_terminal_rgbs": 48,
+    "segmentation_maps_recomputed": 24,
+    "subset": [
+      [
+        "offgrid",
+        0,
+        0,
+        28,
+        0
+      ],
+      [
+        "offgrid",
+        0,
+        0,
+        28,
+        6
+      ],
+      [
+        "offgrid",
+        0,
+        0,
+        36,
+        14
+      ],
+      [
+        "offgrid",
+        0,
+        1,
+        33,
+        2
+      ],
+      [
+        "offgrid",
+        1,
+        0,
+        33,
+        2
+      ],
+      [
+        "offgrid",
+        1,
+        1,
+        36,
+        6
+      ],
+      [
+        "offgrid",
+        2,
+        0,
+        36,
+        6
+      ],
+      [
+        "offgrid",
+        2,
+        1,
+        41,
+        10
+      ],
+      [
+        "offgrid",
+        3,
+        0,
+        41,
+        10
+      ],
+      [
+        "offgrid",
+        3,
+        1,
+        28,
+        14
+      ],
+      [
+        "offgrid",
+        4,
+        0,
+        28,
+        14
+      ],
+      [
+        "offgrid",
+        4,
+        1,
+        33,
+        0
+      ],
+      [
+        "offgrid",
+        5,
+        0,
+        33,
+        0
+      ],
+      [
+        "offgrid",
+        5,
+        1,
+        36,
+        2
+      ],
+      [
+        "offgrid",
+        6,
+        0,
+        28,
+        2
+      ],
+      [
+        "offgrid",
+        6,
+        0,
+        36,
+        2
+      ],
+      [
+        "offgrid",
+        6,
+        1,
+        41,
+        6
+      ],
+      [
+        "offgrid",
+        7,
+        0,
+        41,
+        6
+      ],
+      [
+        "offgrid",
+        7,
+        1,
+        28,
+        10
+      ],
+      [
+        "offgrid",
+        8,
+        0,
+        28,
+        10
+      ],
+      [
+        "offgrid",
+        8,
+        1,
+        33,
+        14
+      ]
+    ],
+    "trajectories": 21
+  },
+  "correctly_predicted": {
+    "margin": 15,
+    "nearest": 13
+  },
+  "cutoff": 26.5,
+  "observed_counts": {
+    "candidate_on_invalid_physical_receipt": 10,
+    "candidate_on_unfinished_patrol": 2,
+    "covered_negative_frames": 356,
+    "inactive": 180,
+    "matched_early_late_prefixes": 288,
+    "no_side_symbol": 0,
+    "open_frames": 356,
+    "open_no_reading": 82,
+    "sim_actuator_timeout": 3,
+    "trajectories": 360,
+    "unserved": 3,
+    "unsupported_frames": 12,
+    "verified_frames": 262,
+    "wrong_decoded_name": 0
+  },
+  "original_fit_new_layout_seeds_disjoint": true,
+  "same_grid_test_new_layout_seeds_disjoint": true,
+  "scored_methods": 6,
+  "source_manifest_sha256": "701f9d3c8c83556ca71637fc36524c8f1ea8b7bd257c3f5ebdb4e5bd2bebfe4b",
+  "tested_strata": 16
+}
