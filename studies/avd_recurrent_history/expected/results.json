@@ -1,0 +1,139 @@
+{
+  "groups": {
+    "Home_010_1/2/policy_reachable": {
+      "agreement_groups": 143,
+      "agreement_histories": 303,
+      "ambiguous_previous_groups": 200,
+      "ambiguous_previous_histories": 425,
+      "common_move_multiple_legal": 142,
+      "common_nonempty_proposal": 1,
+      "common_paid_move": 142,
+      "disagreement_groups": 57,
+      "disagreement_histories": 122,
+      "groups": 1054,
+      "histories": 1279
+    },
+    "Home_010_1/2/scheduled": {
+      "agreement_groups": 790,
+      "agreement_histories": 3683,
+      "ambiguous_previous_groups": 1346,
+      "ambiguous_previous_histories": 6426,
+      "common_move_multiple_legal": 763,
+      "common_nonempty_proposal": 27,
+      "common_paid_move": 763,
+      "disagreement_groups": 556,
+      "disagreement_histories": 2743,
+      "groups": 1419,
+      "histories": 6499
+    },
+    "Home_010_1/5/policy_reachable": {
+      "agreement_groups": 96,
+      "agreement_histories": 193,
+      "ambiguous_previous_groups": 262,
+      "ambiguous_previous_histories": 529,
+      "common_move_multiple_legal": 96,
+      "common_paid_move": 96,
+      "disagreement_groups": 166,
+      "disagreement_histories": 336,
+      "groups": 1048,
+      "histories": 1315
+    },
+    "Home_010_1/5/scheduled": {
+      "agreement_groups": 483,
+      "agreement_histories": 2140,
+      "ambiguous_previous_groups": 1346,
+      "ambiguous_previous_histories": 6426,
+      "common_move_multiple_legal": 481,
+      "common_no_displacement": 1,
+      "common_nonempty_proposal": 1,
+      "common_paid_move": 481,
+      "disagreement_groups": 863,
+      "disagreement_histories": 4286,
+      "groups": 1419,
+      "histories": 6499
+    },
+    "Home_015_1/25/policy_reachable": {
+      "agreement_groups": 66,
+      "agreement_histories": 132,
+      "ambiguous_previous_groups": 135,
+      "ambiguous_previous_histories": 272,
+      "common_move_multiple_legal": 65,
+      "common_nonempty_proposal": 1,
+      "common_paid_move": 65,
+      "disagreement_groups": 69,
+      "disagreement_histories": 140,
+      "groups": 814,
+      "histories": 951
+    },
+    "Home_015_1/25/scheduled": {
+      "agreement_groups": 684,
+      "agreement_histories": 2769,
+      "ambiguous_previous_groups": 1068,
+      "ambiguous_previous_histories": 4611,
+      "common_move_multiple_legal": 666,
+      "common_no_displacement": 2,
+      "common_nonempty_proposal": 16,
+      "common_paid_move": 666,
+      "disagreement_groups": 384,
+      "disagreement_histories": 1842,
+      "groups": 1212,
+      "histories": 4755
+    },
+    "Home_015_1/5/policy_reachable": {
+      "agreement_groups": 50,
+      "agreement_histories": 100,
+      "ambiguous_previous_groups": 145,
+      "ambiguous_previous_histories": 291,
+      "common_move_multiple_legal": 49,
+      "common_nonempty_proposal": 1,
+      "common_paid_move": 49,
+      "disagreement_groups": 95,
+      "disagreement_histories": 191,
+      "groups": 733,
+      "histories": 879
+    },
+    "Home_015_1/5/scheduled": {
+      "agreement_groups": 476,
+      "agreement_histories": 1905,
+      "ambiguous_previous_groups": 1068,
+      "ambiguous_previous_histories": 4611,
+      "common_move_multiple_legal": 399,
+      "common_no_displacement": 1,
+      "common_nonempty_proposal": 76,
+      "common_paid_move": 399,
+      "disagreement_groups": 592,
+      "disagreement_histories": 2706,
+      "groups": 1212,
+      "histories": 4755
+    }
+  },
+  "summary": {
+    "policy_reachable": {
+      "agreement_groups": 355,
+      "agreement_histories": 728,
+      "ambiguous_previous_groups": 742,
+      "ambiguous_previous_histories": 1517,
+      "common_move_multiple_legal": 352,
+      "common_nonempty_proposal": 3,
+      "common_paid_move": 352,
+      "disagreement_groups": 387,
+      "disagreement_histories": 789,
+      "groups": 3649,
+      "histories": 4424
+    },
+    "scheduled": {
+      "agreement_groups": 2433,
+      "agreement_histories": 10497,
+      "ambiguous_previous_groups": 4828,
+      "ambiguous_previous_histories": 22074,
+      "common_move_multiple_legal": 2309,
+      "common_no_displacement": 4,
+      "common_nonempty_proposal": 120,
+      "common_paid_move": 2309,
+      "disagreement_groups": 2395,
+      "disagreement_histories": 11577,
+      "groups": 5262,
+      "histories": 22508
+    }
+  }
+}

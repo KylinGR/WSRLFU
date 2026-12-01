@@ -1,0 +1,125 @@
+{
+  "cells": {
+    "claim/Home_010_1": {
+      "before_new_question": 61,
+      "eager_grants": 123,
+      "full_correct_positive": 9,
+      "full_positive": 18,
+      "jobs": 123,
+      "lost_correct_if_original_erased": 0,
+      "new_grants": 13,
+      "resolved_without_any_read": 49,
+      "without_new_correct_positive": 9,
+      "without_new_positive": 13
+    },
+    "claim/Home_015_1": {
+      "before_new_question": 55,
+      "eager_grants": 91,
+      "full_correct_positive": 5,
+      "full_positive": 11,
+      "jobs": 91,
+      "lost_correct_if_original_erased": 2,
+      "new_grants": 7,
+      "resolved_without_any_read": 29,
+      "without_new_correct_positive": 3,
+      "without_new_positive": 5
+    },
+    "claim/action_compatible": {
+      "before_new_question": 0,
+      "eager_grants": 98,
+      "full_correct_positive": 7,
+      "full_positive": 16,
+      "jobs": 98,
+      "lost_correct_if_original_erased": 2,
+      "new_grants": 20,
+      "resolved_without_any_read": 78,
+      "without_new_correct_positive": 5,
+      "without_new_positive": 5
+    },
+    "claim/action_required_old": {
+      "before_new_question": 116,
+      "eager_grants": 116,
+      "full_correct_positive": 7,
+      "full_positive": 13,
+      "jobs": 116,
+      "lost_correct_if_original_erased": 0,
+      "new_grants": 0,
+      "resolved_without_any_read": 0,
+      "without_new_correct_positive": 7,
+      "without_new_positive": 13
+    },
+    "claim/all": {
+      "before_new_question": 116,
+      "eager_grants": 214,
+      "full_correct_positive": 14,
+      "full_positive": 29,
+      "jobs": 214,
+      "lost_correct_if_original_erased": 2,
+      "new_grants": 20,
+      "resolved_without_any_read": 78,
+      "without_new_correct_positive": 12,
+      "without_new_positive": 18
+    },
+    "region/Home_010_1": {
+      "before_new_question": 61,
+      "eager_grants": 123,
+      "full_correct_positive": 9,
+      "full_positive": 18,
+      "jobs": 123,
+      "lost_correct_if_original_erased": 5,
+      "new_grants": 18,
+      "resolved_without_any_read": 44,
+      "without_new_correct_positive": 4,
+      "without_new_positive": 8
+    },
+    "region/Home_015_1": {
+      "before_new_question": 55,
+      "eager_grants": 91,
+      "full_correct_positive": 5,
+      "full_positive": 11,
+      "jobs": 91,
+      "lost_correct_if_original_erased": 2,
+      "new_grants": 7,
+      "resolved_without_any_read": 29,
+      "without_new_correct_positive": 3,
+      "without_new_positive": 5
+    },
+    "region/action_compatible": {
+      "before_new_question": 0,
+      "eager_grants": 98,
+      "full_correct_positive": 7,
+      "full_positive": 16,
+      "jobs": 98,
+      "lost_correct_if_original_erased": 7,
+      "new_grants": 25,
+      "resolved_without_any_read": 73,
+      "without_new_correct_positive": 0,
+      "without_new_positive": 0
+    },
+    "region/action_required_old": {
+      "before_new_question": 116,
+      "eager_grants": 116,
+      "full_correct_positive": 7,
+      "full_positive": 13,
+      "jobs": 116,
+      "lost_correct_if_original_erased": 0,
+      "new_grants": 0,
+      "resolved_without_any_read": 0,
+      "without_new_correct_positive": 7,
+      "without_new_positive": 13
+    },
+    "region/all": {
+      "before_new_question": 116,
+      "eager_grants": 214,
+      "full_correct_positive": 14,
+      "full_positive": 29,
+      "jobs": 214,
+      "lost_correct_if_original_erased": 7,
+      "new_grants": 25,
+      "resolved_without_any_read": 73,
+      "without_new_correct_positive": 7,
+      "without_new_positive": 13
+    }
+  },
+  "trace_sha256": "631ae9e9dcebad28a954df13a7145c7efccfd6bdffaac851f1bd61c0a93a04c5"
+}

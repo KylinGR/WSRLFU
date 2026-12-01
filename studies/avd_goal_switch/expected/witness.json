@@ -1,0 +1,58 @@
+{
+  "branches": [
+    {
+      "changed_camera_views": 124,
+      "incoming_command": "rotate_ccw",
+      "new_object": "bumblebee_albacore",
+      "new_onward_command": "rotate_ccw",
+      "old_object": 20,
+      "old_target_annotated": true,
+      "original_goal_onward_command": "rotate_ccw",
+      "room": "Home_001_2",
+      "strict_instance_IoU": null,
+      "switched_actions": 124,
+      "terminal_outcome": "open"
+    },
+    {
+      "changed_camera_views": 36,
+      "incoming_command": "rotate_cw",
+      "new_object": "bumblebee_albacore",
+      "new_onward_command": "left",
+      "old_object": 20,
+      "old_target_annotated": false,
+      "original_goal_onward_command": "rotate_ccw",
+      "room": "Home_001_2",
+      "strict_instance_IoU": 0.5862068965517241,
+      "switched_actions": 37,
+      "terminal_outcome": "correct"
+    },
+    {
+      "changed_camera_views": 6,
+      "incoming_command": "rotate_ccw",
+      "new_object": "nature_valley_sweet_and_salty_nut_almond",
+      "new_onward_command": "rotate_ccw",
+      "old_object": 20,
+      "old_target_annotated": true,
+      "original_goal_onward_command": "rotate_ccw",
+      "room": "Home_001_2",
+      "strict_instance_IoU": 0.8740157480314961,
+      "switched_actions": 7,
+      "terminal_outcome": "correct"
+    },
+    {
+      "changed_camera_views": 6,
+      "incoming_command": "rotate_cw",
+      "new_object": "nature_valley_sweet_and_salty_nut_almond",
+      "new_onward_command": "rotate_ccw",
+      "old_object": 20,
+      "old_target_annotated": false,
+      "original_goal_onward_command": "rotate_ccw",
+      "room": "Home_001_2",
+      "strict_instance_IoU": 0.8740157480314961,
+      "switched_actions": 7,
+      "terminal_outcome": "correct"
+    }
+  ],
+  "native_source_sha256": "48ecba4fd0ebd08b5cda687dacb8bb5a8a2110d815fe127e1d06fd814f55ceb8",
+  "selected_scope_sha256": "5efb7b24cab24ff9e55470dde9f0a104b24998f7f9090d25d1c031b7c7b8e2e2"
+}

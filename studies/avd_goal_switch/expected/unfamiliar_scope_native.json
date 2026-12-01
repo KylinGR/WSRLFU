@@ -1,0 +1,10 @@
+{
+  "cohort": "unfamiliar",
+  "native_checks": {
+    "complete_old_new_interface_paths": 8,
+    "new_target_actions": 269,
+    "old_target_first_actions": 8
+  },
+  "original_graph_sha256": "6e5cc395687dbc3e2b6b5958182ed497d75d1edd28f32e170cbd79de9d2463a8",
+  "sealed_paths_sha256": "bc8f02dc9d969425b69963ee5d72c4dbb253fbc04a8e4d7704cf5c061bfd3783"
+}

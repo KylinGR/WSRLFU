@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "identical_full_native_trajectories": 11,
+    "identical_native_steps": 1058,
+    "independently_reproduced_deferrals": 9
+  },
+  "frozen_fit_sha256": "8e015427cd39b95b151bb18e9fd6f97c3906f1a86f2eb01c20411427f6ee37b8",
+  "test_trace_sha256": "6f34e32e3ffd3604c941748576cf2e0151aef9d86a0a8fcaa2d04b9c71f9acfd"
+}

@@ -1,0 +1,2133 @@
+{
+  "available_scene_counts": {
+    "test": 1000,
+    "train": 10000,
+    "validation": 1000
+  },
+  "molmospaces_commit": "1320b266d2b47aaa81c5f7a419cb9d3474e6994d",
+  "resource_versions": {
+    "test": "20251121_with_occupancy",
+    "train": "20251122_with_occupancy",
+    "val": "20251217_with_occupancy"
+  },
+  "schema": "safevantage_scene_manifest_v1",
+  "selection_seed": "fresh-msproc-active-v0.1",
+  "splits": {
+    "test": [
+      {
+        "ceiling_relpath": "scenes/procthor-10k-test/test_587_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-test/test_587_map.png",
+        "resource_version": "20251121_with_occupancy",
+        "scene_id": 587,
+        "scene_relpath": "scenes/procthor-10k-test/test_587.xml",
+        "selection_hash": "007799bd4890b3206f8ffc18da3d9ef1dcfebc7db68f082105ec3cccf03ea03f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-test/test_480_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-test/test_480_map.png",
+        "resource_version": "20251121_with_occupancy",
+        "scene_id": 480,
+        "scene_relpath": "scenes/procthor-10k-test/test_480.xml",
+        "selection_hash": "0096218e1c769997a6ed55ffbb5f07793c7e909788780211f646661e47a7af6a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-test/test_787_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-test/test_787_map.png",
+        "resource_version": "20251121_with_occupancy",
+        "scene_id": 787,
+        "scene_relpath": "scenes/procthor-10k-test/test_787.xml",
+        "selection_hash": "00d0cd6527170b439485a01dc21763c7e26265e2fe79b7cf9dca7305af17d8f4"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-test/test_3_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-test/test_3_map.png",
+        "resource_version": "20251121_with_occupancy",
+        "scene_id": 3,
+        "scene_relpath": "scenes/procthor-10k-test/test_3.xml",
+        "selection_hash": "00fb736368b4416b21db61de731e610813024faa636dbf763ec48ab2d1163a87"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-test/test_603_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-test/test_603_map.png",
+        "resource_version": "20251121_with_occupancy",
+        "scene_id": 603,
+        "scene_relpath": "scenes/procthor-10k-test/test_603.xml",
+        "selection_hash": "010bfb7b68ff0598b875ebb51ac1fda525fe65c7c7f99550029c5eca44e1a5d5"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-test/test_985_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-test/test_985_map.png",
+        "resource_version": "20251121_with_occupancy",
+        "scene_id": 985,
+        "scene_relpath": "scenes/procthor-10k-test/test_985.xml",
+        "selection_hash": "017ca6a07f31c937627e6acb7effe2f6c5adee9a6970208bd2ba77356269e3a3"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-test/test_448_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-test/test_448_map.png",
+        "resource_version": "20251121_with_occupancy",
+        "scene_id": 448,
+        "scene_relpath": "scenes/procthor-10k-test/test_448.xml",
+        "selection_hash": "019ae86daa7694a5801780aae54c384436833ce9d551f23cbcec25d86b4cb0b3"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-test/test_774_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-test/test_774_map.png",
+        "resource_version": "20251121_with_occupancy",
+        "scene_id": 774,
+        "scene_relpath": "scenes/procthor-10k-test/test_774.xml",
+        "selection_hash": "02276c092107138620d0892d5eb356a8ee498fbdf6de25759e557e698e94e3bc"
+      }
+    ],
+    "train": [
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1995_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1995_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1995,
+        "scene_relpath": "scenes/procthor-10k-train/train_1995.xml",
+        "selection_hash": "000bf6528b8ba9ebac544cc3bc2e57b6837461ef834f9837e1d927df6933d827"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_542_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_542_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 542,
+        "scene_relpath": "scenes/procthor-10k-train/train_542.xml",
+        "selection_hash": "0014f47ffbff4b3c468619865c8ec853f77460d2b7b5924483e7c539b1eed7f3"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2675_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2675_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2675,
+        "scene_relpath": "scenes/procthor-10k-train/train_2675.xml",
+        "selection_hash": "00162542fd8681019c678e31f2b355e269c9b79b49e62a8790226f542eea9b14"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9499_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9499_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9499,
+        "scene_relpath": "scenes/procthor-10k-train/train_9499.xml",
+        "selection_hash": "0027a4915edcf11f24217a23bfc80ea2eb1ae4652fbed31089cec59a0af85b14"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9456_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9456_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9456,
+        "scene_relpath": "scenes/procthor-10k-train/train_9456.xml",
+        "selection_hash": "0033a0438f8c6e6a797b6e48e76196c58113f9602df7449c36d1be9bcfe28cd0"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4372_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4372_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4372,
+        "scene_relpath": "scenes/procthor-10k-train/train_4372.xml",
+        "selection_hash": "003b4960d63ca718d84bbae9b9ff65679117732047cb39676fde4b14e41e1d6c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7631_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7631_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7631,
+        "scene_relpath": "scenes/procthor-10k-train/train_7631.xml",
+        "selection_hash": "003c0980c1df61711d372d87845fb050cc7d70e86b56646c87c74cd3fb5f35b4"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5884_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5884_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5884,
+        "scene_relpath": "scenes/procthor-10k-train/train_5884.xml",
+        "selection_hash": "00416472145eb68ebc8496d27f599e8b6f033be44dba0fa680b6e4254be6b884"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5586_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5586_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5586,
+        "scene_relpath": "scenes/procthor-10k-train/train_5586.xml",
+        "selection_hash": "0041969592ddb15af09ae5d394b71528d6854dc5e163b9c691037a19ac927725"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1142_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1142_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1142,
+        "scene_relpath": "scenes/procthor-10k-train/train_1142.xml",
+        "selection_hash": "00439e6aa52c5d05e4487f615ee2fac63bc19ff5dd6f9dbbf24c7e226a704aea"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7434_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7434_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7434,
+        "scene_relpath": "scenes/procthor-10k-train/train_7434.xml",
+        "selection_hash": "004962710c1a12c3c0917450ed554e63cb65e7fa3ad7401a6aa7488994a54155"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2451_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2451_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2451,
+        "scene_relpath": "scenes/procthor-10k-train/train_2451.xml",
+        "selection_hash": "004c86a814de37b29674dbd285e84facbb156f48fb394ff73a29c04c250916b2"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1135_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1135_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1135,
+        "scene_relpath": "scenes/procthor-10k-train/train_1135.xml",
+        "selection_hash": "00538f60ca409713a2cf18788677a6ffb568361daeb2e5dd24e6ad1b749c9901"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_708_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_708_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 708,
+        "scene_relpath": "scenes/procthor-10k-train/train_708.xml",
+        "selection_hash": "006c6e392a6bbec338b81cf0703f719e8fbc6560fd88c5738c1c23b05047645a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6006_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6006_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6006,
+        "scene_relpath": "scenes/procthor-10k-train/train_6006.xml",
+        "selection_hash": "007029b8851e363556d333970bf8738def71f9b108ebf299e2155827824735ba"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_664_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_664_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 664,
+        "scene_relpath": "scenes/procthor-10k-train/train_664.xml",
+        "selection_hash": "0072e4c97be81f72aca1af0bae120d876ce959aa2ff6ed60753516aa64cf5156"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9786_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9786_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9786,
+        "scene_relpath": "scenes/procthor-10k-train/train_9786.xml",
+        "selection_hash": "0078d3eb7f670ce0eff30454bf25c8460a9cf6833fdfd15648b822f2c96e8c56"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6337_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6337_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6337,
+        "scene_relpath": "scenes/procthor-10k-train/train_6337.xml",
+        "selection_hash": "007c402b52455c3c787f4acbcff369f3fe44ec7a2f385424fb814504451c80ba"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7395_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7395_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7395,
+        "scene_relpath": "scenes/procthor-10k-train/train_7395.xml",
+        "selection_hash": "007ca3fcde329714ff3dcbd1cb0f198977719662fa18337927a96c4e067a970f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7213_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7213_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7213,
+        "scene_relpath": "scenes/procthor-10k-train/train_7213.xml",
+        "selection_hash": "007d50882d92ad15f5d2849997619cc1fd652b2a4ab4b098cde98cac1bdee256"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5075_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5075_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5075,
+        "scene_relpath": "scenes/procthor-10k-train/train_5075.xml",
+        "selection_hash": "00848984c45211c70f931ba19eb1b11ddcd9dce5120dfc8363ff38d69468fe4a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1350_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1350_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1350,
+        "scene_relpath": "scenes/procthor-10k-train/train_1350.xml",
+        "selection_hash": "0085799a02a14cb8aa46a7a106bb7a16c2e694152243cfeb8f7eb4011cb38e5c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_344_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_344_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 344,
+        "scene_relpath": "scenes/procthor-10k-train/train_344.xml",
+        "selection_hash": "009935a6fb1ad555d7c276c87e098f850935a36adc7666ce19affd798e708266"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3621_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3621_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3621,
+        "scene_relpath": "scenes/procthor-10k-train/train_3621.xml",
+        "selection_hash": "009c90d8dfe089fdb5930d52ee7aaaf98bbad839bc98f206c5c595fb186b2219"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8971_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8971_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8971,
+        "scene_relpath": "scenes/procthor-10k-train/train_8971.xml",
+        "selection_hash": "00ace47dff9388e7d6608580d3c18ba829caafc788b284f30f516af795298399"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8399_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8399_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8399,
+        "scene_relpath": "scenes/procthor-10k-train/train_8399.xml",
+        "selection_hash": "00b87540c8d1b90cf9d5a76a8c2d756f6288fc487702a07eefa1ad34447ac8c4"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_965_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_965_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 965,
+        "scene_relpath": "scenes/procthor-10k-train/train_965.xml",
+        "selection_hash": "00c2db2c92509114398d39ab0aee3d3c6dd6f55b59193bf401f5c21646ae8306"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2989_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2989_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2989,
+        "scene_relpath": "scenes/procthor-10k-train/train_2989.xml",
+        "selection_hash": "00c4a9ec6881d9f476f91f79a9228e2cbf87d72d74de34d6ce1dee1240dd34f9"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1571_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1571_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1571,
+        "scene_relpath": "scenes/procthor-10k-train/train_1571.xml",
+        "selection_hash": "00d06840e59438e0ad8e4ec430373878ce4637560f1fd19b1bed00c64c1f9843"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8836_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8836_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8836,
+        "scene_relpath": "scenes/procthor-10k-train/train_8836.xml",
+        "selection_hash": "00d421ef038fdea03136514b74e24ff78228a1ebcb4fa3ac04e753263a8fc995"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1080_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1080_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1080,
+        "scene_relpath": "scenes/procthor-10k-train/train_1080.xml",
+        "selection_hash": "00d6b2d0f71e32a1c87f27cad4cb161455638d859f7d4b483b81286e72e57c3c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2923_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2923_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2923,
+        "scene_relpath": "scenes/procthor-10k-train/train_2923.xml",
+        "selection_hash": "00db01bcc5789c9874171aa92da65ebbe0608b64bf5ae9df6c0a95987fbf9116"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9951_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9951_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9951,
+        "scene_relpath": "scenes/procthor-10k-train/train_9951.xml",
+        "selection_hash": "00dc175efbee555dc438e25c83b9c8524ccca537c739ab4d1a44c4b78b833a34"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5106_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5106_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5106,
+        "scene_relpath": "scenes/procthor-10k-train/train_5106.xml",
+        "selection_hash": "00e2efb404686a9ac18ba7fe0bd6dec107c36a3646a15d951b8e798c36eb60d5"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7802_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7802_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7802,
+        "scene_relpath": "scenes/procthor-10k-train/train_7802.xml",
+        "selection_hash": "00e542095829db5500d9efd425737dcaa4d9324e14b5a82f7aa6e5b9393d209b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2811_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2811_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2811,
+        "scene_relpath": "scenes/procthor-10k-train/train_2811.xml",
+        "selection_hash": "00e888625ad7cc64ee792e221785e3629e4e0cd0cc75771252054333f388b06a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4703_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4703_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4703,
+        "scene_relpath": "scenes/procthor-10k-train/train_4703.xml",
+        "selection_hash": "00f2bf98ca3aa2fe0703ca7d1680dfc791cdea8ba81f347f8ffde0f81a7d77da"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8263_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8263_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8263,
+        "scene_relpath": "scenes/procthor-10k-train/train_8263.xml",
+        "selection_hash": "00fbe4eea3b81b900b7008b0cc1f25d489e94da373040764b68b546fd058f469"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6004_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6004_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6004,
+        "scene_relpath": "scenes/procthor-10k-train/train_6004.xml",
+        "selection_hash": "0101504017dbdffb7e0c320a7dfb23bf741ba92e8acb1fd44197fd403472ba9e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8806_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8806_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8806,
+        "scene_relpath": "scenes/procthor-10k-train/train_8806.xml",
+        "selection_hash": "010affb5c2f96c386fc196270ebf1d7a3a6c521ab4f2e1f7d4a8c7afcef88678"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1960_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1960_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1960,
+        "scene_relpath": "scenes/procthor-10k-train/train_1960.xml",
+        "selection_hash": "010d77d1419e2de2b315d36a54696e32da5b3b4a92dcb1b8d89ffb9f8ae6e5c3"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9588_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9588_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9588,
+        "scene_relpath": "scenes/procthor-10k-train/train_9588.xml",
+        "selection_hash": "0116a7306198c0f1c6c538c2e5a6d360a502a3af3c64053a63a972100e076a08"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2317_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2317_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2317,
+        "scene_relpath": "scenes/procthor-10k-train/train_2317.xml",
+        "selection_hash": "012ad1c6df5dfdf7692d20397b08f71ecf120939708b13ccebf28c6f6d1d9a88"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_382_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_382_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 382,
+        "scene_relpath": "scenes/procthor-10k-train/train_382.xml",
+        "selection_hash": "0134f68fbac110a43fdfee433d6ab1ee5df02bb61a0d191462b76d1a1eb723a6"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6843_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6843_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6843,
+        "scene_relpath": "scenes/procthor-10k-train/train_6843.xml",
+        "selection_hash": "013629c31435b899a2d0477c2eb55a65363ac8d8edb0778b0e11b761fe53fe6f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2550_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2550_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2550,
+        "scene_relpath": "scenes/procthor-10k-train/train_2550.xml",
+        "selection_hash": "01378e89fcb0905b0f3e3364919cb7cbcef04e8918bf95995604da5b1bfc6337"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7100_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7100_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7100,
+        "scene_relpath": "scenes/procthor-10k-train/train_7100.xml",
+        "selection_hash": "01548cfaa96515051b4ef76e0b658e7cd989db698d11c639d56fb7640227407a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3870_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3870_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3870,
+        "scene_relpath": "scenes/procthor-10k-train/train_3870.xml",
+        "selection_hash": "0155c58885362444412f5199d90fcc4b67a38239d2533653e7f7219ffb4e7f0f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1489_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1489_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1489,
+        "scene_relpath": "scenes/procthor-10k-train/train_1489.xml",
+        "selection_hash": "0155ff75a433d6d06751e2d9545224dc8d68b3507e0e5521e50d13251054cb03"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2073_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2073_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2073,
+        "scene_relpath": "scenes/procthor-10k-train/train_2073.xml",
+        "selection_hash": "015820dccf3165b000dd93a28bd37c2721896f78881edf8e18958e098e7ff46d"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6797_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6797_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6797,
+        "scene_relpath": "scenes/procthor-10k-train/train_6797.xml",
+        "selection_hash": "015a76624719dce6ad3f238dbc2742c5e5b01ac6ead1b75d23079d0a39634b3e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8666_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8666_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8666,
+        "scene_relpath": "scenes/procthor-10k-train/train_8666.xml",
+        "selection_hash": "015b8888820e6c81717629d45873d983c289e702edb47690fda7df3ae208e2f0"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3285_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3285_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3285,
+        "scene_relpath": "scenes/procthor-10k-train/train_3285.xml",
+        "selection_hash": "016549dfe55b16acb0912f0d854247252923f4312f491f57ceee89e4f77586cb"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6633_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6633_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6633,
+        "scene_relpath": "scenes/procthor-10k-train/train_6633.xml",
+        "selection_hash": "01784451dfe42b40154875fc155f49ecfc2aed415ad43e97c3c0a81955ef8a24"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8879_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8879_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8879,
+        "scene_relpath": "scenes/procthor-10k-train/train_8879.xml",
+        "selection_hash": "0179483213787a5b71a847c6e36c4c4bb69ce7a878b53090e927e574547d79d4"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6460_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6460_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6460,
+        "scene_relpath": "scenes/procthor-10k-train/train_6460.xml",
+        "selection_hash": "0179f7e4cf7cb87c1f619432446d0e9bb6bfa9d42c11a0286c8b377ee0cddcfb"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3494_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3494_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3494,
+        "scene_relpath": "scenes/procthor-10k-train/train_3494.xml",
+        "selection_hash": "017dbab922d1bf203c7a6dff977ec016e99a4c52fe3259671aa117127f8bfdc1"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_95_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_95_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 95,
+        "scene_relpath": "scenes/procthor-10k-train/train_95.xml",
+        "selection_hash": "018c316026a588cc07338e635a6657a5fbe36208f170e492fe479583e77ce058"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4502_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4502_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4502,
+        "scene_relpath": "scenes/procthor-10k-train/train_4502.xml",
+        "selection_hash": "019852c0fcf6aade7229279f4387f02dc31760efc4e2e03ad4e90ae1ad8a6ec9"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4493_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4493_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4493,
+        "scene_relpath": "scenes/procthor-10k-train/train_4493.xml",
+        "selection_hash": "01990175d44232af5e43917802f4f440bd7ea07a29fde5fd0de0a6ca89bc7f4d"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7650_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7650_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7650,
+        "scene_relpath": "scenes/procthor-10k-train/train_7650.xml",
+        "selection_hash": "0199bb9104097b2497ce09933e10e75624333ee5a8550b83ae4b5fbf376e2ab4"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1723_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1723_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1723,
+        "scene_relpath": "scenes/procthor-10k-train/train_1723.xml",
+        "selection_hash": "019af73dde69f9d80861420719eff90478fedf4f02731f15184b77fca391efb9"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9340_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9340_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9340,
+        "scene_relpath": "scenes/procthor-10k-train/train_9340.xml",
+        "selection_hash": "01a0661ebc127497f6f8c91209df58f60997417d3fbcaddccca3525397f9cb67"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5535_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5535_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5535,
+        "scene_relpath": "scenes/procthor-10k-train/train_5535.xml",
+        "selection_hash": "01a6026f8a4de2ef07cdd84c6980b033c75658594705ea8c3783ce04634fb993"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9404_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9404_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9404,
+        "scene_relpath": "scenes/procthor-10k-train/train_9404.xml",
+        "selection_hash": "01a606043bb699fb2990429e7afbc9ef91f454e1b26b54ce34e9b346f42e2e3f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2623_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2623_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2623,
+        "scene_relpath": "scenes/procthor-10k-train/train_2623.xml",
+        "selection_hash": "01c74424ab68dc7ab3857b5efafbac254540a40e0ce975af56919115daf29827"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4728_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4728_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4728,
+        "scene_relpath": "scenes/procthor-10k-train/train_4728.xml",
+        "selection_hash": "01e764c823492c8bde0f8e5700a153d4330213a58b6fa7a046d749a42e5e5994"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3456_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3456_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3456,
+        "scene_relpath": "scenes/procthor-10k-train/train_3456.xml",
+        "selection_hash": "01efce8291bfa75b9e15d7f865c6b00a5fd0d3a952bba498933a670b6ee954cc"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7366_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7366_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7366,
+        "scene_relpath": "scenes/procthor-10k-train/train_7366.xml",
+        "selection_hash": "01f20598b51576845bf7f562e24d239346d1436b16c0ca8a16fa2151755dc1f2"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_313_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_313_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 313,
+        "scene_relpath": "scenes/procthor-10k-train/train_313.xml",
+        "selection_hash": "01f753a5627f2f728a70230a09c6d7e103ff0d8a14d58a9e8391def3e6b12ace"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5096_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5096_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5096,
+        "scene_relpath": "scenes/procthor-10k-train/train_5096.xml",
+        "selection_hash": "01f9b35bf520e96598a13ed4529739c8f20c1f9822b510c5cd4ac5694a868c78"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5828_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5828_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5828,
+        "scene_relpath": "scenes/procthor-10k-train/train_5828.xml",
+        "selection_hash": "01ffd16ce81b4a50e6806bd134d33e1ab1854179a7c8b4fc9ec966169db5b950"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8370_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8370_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8370,
+        "scene_relpath": "scenes/procthor-10k-train/train_8370.xml",
+        "selection_hash": "02071cfd6bdb97b26e7b1e6571b764bb3f3328c045089e76e2fb44b88ade69ac"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6884_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6884_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6884,
+        "scene_relpath": "scenes/procthor-10k-train/train_6884.xml",
+        "selection_hash": "020c46fe254412cb5cec688c80b393d1d169bdad82a5ad1397e8b6159800f346"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9874_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9874_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9874,
+        "scene_relpath": "scenes/procthor-10k-train/train_9874.xml",
+        "selection_hash": "020cec01549c705bee4368d90006720aa3694d54d59787b891d3082cb878b71b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8424_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8424_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8424,
+        "scene_relpath": "scenes/procthor-10k-train/train_8424.xml",
+        "selection_hash": "020d0bfd452e1247bb6a4a3ea3b4e440a301d413cb10a3e65a116e4a0b46b9e6"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4531_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4531_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4531,
+        "scene_relpath": "scenes/procthor-10k-train/train_4531.xml",
+        "selection_hash": "02247277c1617e085cc33020006e94bf297d9fc7cfa00664c13159b3b2e16094"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7377_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7377_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7377,
+        "scene_relpath": "scenes/procthor-10k-train/train_7377.xml",
+        "selection_hash": "0228ee1b48ed46658c85b49f17ed6eb90263aff06782ff36677d28bfbb2aec49"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6301_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6301_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6301,
+        "scene_relpath": "scenes/procthor-10k-train/train_6301.xml",
+        "selection_hash": "0230114f40e82ea46f989ca946f0e6df60fadfa3d68c4203aa5a7fdccb9bae19"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7169_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7169_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7169,
+        "scene_relpath": "scenes/procthor-10k-train/train_7169.xml",
+        "selection_hash": "023394a1744c5669235ac9e367cbfa7b248fd91760ecb36042fd80144c3e8066"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_241_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_241_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 241,
+        "scene_relpath": "scenes/procthor-10k-train/train_241.xml",
+        "selection_hash": "023732a3d8dfa1026a261f09ff6e0d84cc8f0a92cf64066444c92b2283558fd6"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3686_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3686_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3686,
+        "scene_relpath": "scenes/procthor-10k-train/train_3686.xml",
+        "selection_hash": "02544a8adcd184f1e86c65f96cfc67e3b0505a34942549092cd67f0a6fda713f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8558_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8558_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8558,
+        "scene_relpath": "scenes/procthor-10k-train/train_8558.xml",
+        "selection_hash": "0259723b600fd1fc5522af288b92e4e19311bf1158f032118a751f10f555321d"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5339_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5339_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5339,
+        "scene_relpath": "scenes/procthor-10k-train/train_5339.xml",
+        "selection_hash": "025b89507373c5e2f24829764650d2eec23a5a5fdec889d16c7f24a0f34bdc3e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4073_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4073_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4073,
+        "scene_relpath": "scenes/procthor-10k-train/train_4073.xml",
+        "selection_hash": "025da933229c32cce69b0224f7f8b98af875d3e176edf3e409e9e065422d1b0e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1417_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1417_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1417,
+        "scene_relpath": "scenes/procthor-10k-train/train_1417.xml",
+        "selection_hash": "0260ca917d5ada37d0b9bc3e510fd7c5d40782ce4599fb1f1bc9040f8a4744b3"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5400_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5400_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5400,
+        "scene_relpath": "scenes/procthor-10k-train/train_5400.xml",
+        "selection_hash": "0261c53c1ffe3a47b934a4ea3fbeb5f3b66ef5ffe29a26470308782332afcd6c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8063_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8063_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8063,
+        "scene_relpath": "scenes/procthor-10k-train/train_8063.xml",
+        "selection_hash": "0264b1966bd6c9f3c9fd15a506c6a0976cb9a564ed1bed1a49eb3f10adf76034"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8672_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8672_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8672,
+        "scene_relpath": "scenes/procthor-10k-train/train_8672.xml",
+        "selection_hash": "026d80bb5eb3ab912a64228d20dd7ea9a68aa79754b9aefb21ea603b21be91f0"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5966_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5966_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5966,
+        "scene_relpath": "scenes/procthor-10k-train/train_5966.xml",
+        "selection_hash": "02837d36afdeaa0b463c6186f2bc4bd6f1e7e225ba17804b18410005be519682"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1157_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1157_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1157,
+        "scene_relpath": "scenes/procthor-10k-train/train_1157.xml",
+        "selection_hash": "0288137db5564d045646f4f4617cf7a02126232a6c5665057939de203ac39998"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2394_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2394_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2394,
+        "scene_relpath": "scenes/procthor-10k-train/train_2394.xml",
+        "selection_hash": "028fef87da2ed034522e8f0df98e330a5ff93c36de0c5779a12b4b2c1797d745"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1209_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1209_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1209,
+        "scene_relpath": "scenes/procthor-10k-train/train_1209.xml",
+        "selection_hash": "02979344475fa42adf3377af2cd35742f0a10863b1f4b65b42f209caec65c876"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7372_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7372_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7372,
+        "scene_relpath": "scenes/procthor-10k-train/train_7372.xml",
+        "selection_hash": "029e9e2c1cd48030bf7d71714d92440b208d78357399dfd396272469c99cfac5"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7081_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7081_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7081,
+        "scene_relpath": "scenes/procthor-10k-train/train_7081.xml",
+        "selection_hash": "02b295a2c04687ee43ef5f29d4cd9eb201340a7945ab9eb16cfb86ee693db277"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6800_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6800_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6800,
+        "scene_relpath": "scenes/procthor-10k-train/train_6800.xml",
+        "selection_hash": "02b5301466c29388878909e23373cfd7a1396e722395a842ea78f42ba9370936"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8353_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8353_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8353,
+        "scene_relpath": "scenes/procthor-10k-train/train_8353.xml",
+        "selection_hash": "02b7ba9a7b4cc1e472afb03338246ec67c0117175e8c201a3cbf6adfcd5d7a00"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6182_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6182_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6182,
+        "scene_relpath": "scenes/procthor-10k-train/train_6182.xml",
+        "selection_hash": "02bf57de8f69effc022bddb54e08d83f6edf40a2a849a0583a57c630b9d00e9e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8949_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8949_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8949,
+        "scene_relpath": "scenes/procthor-10k-train/train_8949.xml",
+        "selection_hash": "02c2f205feb887a9bb6490bff77572c5562faef0ae0d63d03425dcdd38e7b534"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5597_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5597_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5597,
+        "scene_relpath": "scenes/procthor-10k-train/train_5597.xml",
+        "selection_hash": "02c4e3c834d702477c262e5935d4bc636276d5ed99ee4ebf24b0559e5076faeb"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9403_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9403_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9403,
+        "scene_relpath": "scenes/procthor-10k-train/train_9403.xml",
+        "selection_hash": "02c4ee42d10a43756ed09975bde335ecd69ed2d3976607f5f17356c258d19313"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6827_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6827_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6827,
+        "scene_relpath": "scenes/procthor-10k-train/train_6827.xml",
+        "selection_hash": "02caa33cfbe7513c763a067568145e99fb39840d1d213519edbae84f5236c00b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1837_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1837_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1837,
+        "scene_relpath": "scenes/procthor-10k-train/train_1837.xml",
+        "selection_hash": "02cc02575faf68ca075dc82863cefd6faac38b6c21f3cb35b538ea90176df02f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5540_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5540_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5540,
+        "scene_relpath": "scenes/procthor-10k-train/train_5540.xml",
+        "selection_hash": "02ddb5b075d05d3d4e4c44ab196d85b5f8210de7d33907c9e5ee681c3a3646e0"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7934_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7934_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7934,
+        "scene_relpath": "scenes/procthor-10k-train/train_7934.xml",
+        "selection_hash": "02dfacc591add2bfaf8fa766682c22439f5bfd85ba625647618d150f83246ede"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7702_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7702_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7702,
+        "scene_relpath": "scenes/procthor-10k-train/train_7702.xml",
+        "selection_hash": "02e366849de9ddc3a4dd615df73f96151a200b4de760a496d27e1647ec3a47ba"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6917_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6917_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6917,
+        "scene_relpath": "scenes/procthor-10k-train/train_6917.xml",
+        "selection_hash": "02ef7b8f1b6ca3d5e17118626c01c1be001d5d6c733d9dd8f8252d097c58a126"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6610_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6610_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6610,
+        "scene_relpath": "scenes/procthor-10k-train/train_6610.xml",
+        "selection_hash": "02fb2644d065bcf9a222cbd92a5ffc7924c1f39423ae2e1800c009312fa76f71"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_901_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_901_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 901,
+        "scene_relpath": "scenes/procthor-10k-train/train_901.xml",
+        "selection_hash": "02ff0c5521383417aa32e0301efd01e8e542014dc945e985f901aa50793c1b05"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7553_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7553_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7553,
+        "scene_relpath": "scenes/procthor-10k-train/train_7553.xml",
+        "selection_hash": "02fff55b4637cc3764773eb35fc97d6952c93a1f5ea36b7877564c83d27a3a32"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5625_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5625_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5625,
+        "scene_relpath": "scenes/procthor-10k-train/train_5625.xml",
+        "selection_hash": "0305414234835c4f46419aa7fb586188568737dc75a5a8894826400162c343f9"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4471_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4471_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4471,
+        "scene_relpath": "scenes/procthor-10k-train/train_4471.xml",
+        "selection_hash": "0308a05ded0a74e87cb800cc521fdb04059e6b034b3694c3d8dbd5f044b1c81b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9330_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9330_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9330,
+        "scene_relpath": "scenes/procthor-10k-train/train_9330.xml",
+        "selection_hash": "030bfe5ee2ea596d88d0520ca0806bcf50e282364b75a49a9f1feaae0c2bcdf5"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4989_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4989_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4989,
+        "scene_relpath": "scenes/procthor-10k-train/train_4989.xml",
+        "selection_hash": "030c27548f53f1b7baac66e5197a55fd501f9645c5595ab0fbdcc7b4c84e9c2b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9719_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9719_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9719,
+        "scene_relpath": "scenes/procthor-10k-train/train_9719.xml",
+        "selection_hash": "030d5af51d4864ac2076858363f6dee7e0b0ce0e0669ebc634b33ee4fb5a5c0e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_383_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_383_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 383,
+        "scene_relpath": "scenes/procthor-10k-train/train_383.xml",
+        "selection_hash": "0319af53f497956b84fae5d9983b6395654ce9c8dc9ad66cb300628d38dd2978"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9974_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9974_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9974,
+        "scene_relpath": "scenes/procthor-10k-train/train_9974.xml",
+        "selection_hash": "031efb8c2ed2a5bf40f2f6b44a3b1f1cd72762f65566377a792117c4f262aaa3"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8113_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8113_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8113,
+        "scene_relpath": "scenes/procthor-10k-train/train_8113.xml",
+        "selection_hash": "0320a6f5029f6bcb63300532931c4cc33ca0799d9ba0141b686a110f7f26ce23"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_324_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_324_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 324,
+        "scene_relpath": "scenes/procthor-10k-train/train_324.xml",
+        "selection_hash": "03230e3122bd815f40c6d4a0a51a566db8b7dae8f00c7a0e62ab3387eef71ab8"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4031_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4031_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4031,
+        "scene_relpath": "scenes/procthor-10k-train/train_4031.xml",
+        "selection_hash": "0325ed3374846b3ac4d51537a92f66c0432ff4cf7f45f11ff587f9b05418bc9a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_339_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_339_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 339,
+        "scene_relpath": "scenes/procthor-10k-train/train_339.xml",
+        "selection_hash": "0326fb67ea823fabd5d261f790c14bd1a3cf44efb61ce0baa4792fdcf7393bb7"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3835_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3835_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3835,
+        "scene_relpath": "scenes/procthor-10k-train/train_3835.xml",
+        "selection_hash": "032c42ac7e157ed7b8ae3446600345183f4c3b51455e5032533a8464ceeac1fb"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_486_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_486_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 486,
+        "scene_relpath": "scenes/procthor-10k-train/train_486.xml",
+        "selection_hash": "032ebef97c3d7516c38e803c97802d156f307951b51f628979a647d5958cba40"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5962_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5962_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5962,
+        "scene_relpath": "scenes/procthor-10k-train/train_5962.xml",
+        "selection_hash": "03473a75cfc3cb85df3282e2d32f30fc1c6d5203f5f6935a0e4f09ad8e59ae61"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1642_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1642_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1642,
+        "scene_relpath": "scenes/procthor-10k-train/train_1642.xml",
+        "selection_hash": "034fecf380339bcb07516155f5e008a0c755c67a96637c4c37831f85f8a9670e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_895_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_895_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 895,
+        "scene_relpath": "scenes/procthor-10k-train/train_895.xml",
+        "selection_hash": "036d7747730e447623f130d4639eb1aeaf994277d85f7d04371349425da30b64"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6250_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6250_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6250,
+        "scene_relpath": "scenes/procthor-10k-train/train_6250.xml",
+        "selection_hash": "0372f5bacc879afdc9a0d86d2d3d0d20cc103fee818b5cdfa716e42a70ef18b9"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1319_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1319_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1319,
+        "scene_relpath": "scenes/procthor-10k-train/train_1319.xml",
+        "selection_hash": "03737e30808d0cc24f3ea8bb3fdc9891c43c9ba57e901a3cd88307d27a9b5e54"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9732_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9732_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9732,
+        "scene_relpath": "scenes/procthor-10k-train/train_9732.xml",
+        "selection_hash": "037e86c445a413cbd4c23dbe39a7cda145373368bff3b784e51e5d0411433d98"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_898_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_898_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 898,
+        "scene_relpath": "scenes/procthor-10k-train/train_898.xml",
+        "selection_hash": "03834e00457d1dcc5f09d096836a91e712e27b30b0e42db88ebed737f2cd1d96"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9478_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9478_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9478,
+        "scene_relpath": "scenes/procthor-10k-train/train_9478.xml",
+        "selection_hash": "038738676106860803d6d7e6dccf8fa1b6b78c670ea4542033c1fce8b9d1c887"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9369_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9369_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9369,
+        "scene_relpath": "scenes/procthor-10k-train/train_9369.xml",
+        "selection_hash": "0387d508f60db0a09b627192611f0e28db90def81b8ce248e42b7c799a095124"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5656_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5656_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5656,
+        "scene_relpath": "scenes/procthor-10k-train/train_5656.xml",
+        "selection_hash": "0389d6d210239afd65e3e0df260f8485ae1e0d94e32da11a36e7f1403fabce54"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4590_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4590_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4590,
+        "scene_relpath": "scenes/procthor-10k-train/train_4590.xml",
+        "selection_hash": "039425084b92504d337c10919f2bad36cbae9544142366eeb98c128fbac8cff6"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2176_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2176_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2176,
+        "scene_relpath": "scenes/procthor-10k-train/train_2176.xml",
+        "selection_hash": "03956c74601ab0ea4fec1e2f04d11174f2385701584d29b195eba35c1f6bf2bc"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3121_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3121_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3121,
+        "scene_relpath": "scenes/procthor-10k-train/train_3121.xml",
+        "selection_hash": "0399aacd89cb83ee1ae1c851f142856a15b4d049db3b6534efe2a061616a0700"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4481_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4481_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4481,
+        "scene_relpath": "scenes/procthor-10k-train/train_4481.xml",
+        "selection_hash": "03a76f8a1f72b4cf4d5b1ca2882f6adbe6dca390ffff860abf5ca12610f80e44"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5478_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5478_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5478,
+        "scene_relpath": "scenes/procthor-10k-train/train_5478.xml",
+        "selection_hash": "03ac6d03d34c64990e4b15edaf38914d47869c1313a646a69b54543b3d9fd55d"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8308_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8308_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8308,
+        "scene_relpath": "scenes/procthor-10k-train/train_8308.xml",
+        "selection_hash": "03b14cedbec2c87315c6401392659761c3c15f1518386bdf00861df45b607c12"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7588_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7588_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7588,
+        "scene_relpath": "scenes/procthor-10k-train/train_7588.xml",
+        "selection_hash": "03b8c949faf0e8fca1b48ea812822fe0be0cb7d16fcd15787b6019dbc7fcb403"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2405_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2405_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2405,
+        "scene_relpath": "scenes/procthor-10k-train/train_2405.xml",
+        "selection_hash": "03bc34f2e69a1ac2f5ba381adb5295c0632bf2e5da7282557b71f6b0881c1a09"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_561_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_561_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 561,
+        "scene_relpath": "scenes/procthor-10k-train/train_561.xml",
+        "selection_hash": "03c221ba3cb3627215a40aeff5c1109282db4d17e912ff9f991e015d031ba615"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2444_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2444_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2444,
+        "scene_relpath": "scenes/procthor-10k-train/train_2444.xml",
+        "selection_hash": "03c695994af3c7c7271b1aff8978cec27167f02018a2ff3df7aaec12c73d7f13"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6865_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6865_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6865,
+        "scene_relpath": "scenes/procthor-10k-train/train_6865.xml",
+        "selection_hash": "03ce31dd21d85fbd9f386dfc82f10cfc6113371ac197cc91d027a3ad5905daad"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7435_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7435_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7435,
+        "scene_relpath": "scenes/procthor-10k-train/train_7435.xml",
+        "selection_hash": "03d19f9e4652825f7e17b674c562c821fa019a873be55d2cb378f7a1116fb72e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1423_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1423_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1423,
+        "scene_relpath": "scenes/procthor-10k-train/train_1423.xml",
+        "selection_hash": "03d32eda8e8d34f31818bd2974c95febe855e9ab994dfb36969ac86350861b9c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2530_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2530_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2530,
+        "scene_relpath": "scenes/procthor-10k-train/train_2530.xml",
+        "selection_hash": "03d78931c3c42e699ed9422ca7235f2cc9304715a9bd8d1041ea41c88b54c9a6"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5451_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5451_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5451,
+        "scene_relpath": "scenes/procthor-10k-train/train_5451.xml",
+        "selection_hash": "03d8db339ce2e5d0038b9be22a9244e1501fdbd4f89e9e63a4aeb8848fcbc9a5"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2494_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2494_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2494,
+        "scene_relpath": "scenes/procthor-10k-train/train_2494.xml",
+        "selection_hash": "03dcd19c7b875c480ef26ea4ae14b72c145923b5c25ca84b3846c4113d9fef7e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6693_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6693_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6693,
+        "scene_relpath": "scenes/procthor-10k-train/train_6693.xml",
+        "selection_hash": "03dfde87b880d10587327a89d2abaee337669f1db38536eec18aedf92cf9f5c3"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8548_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8548_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8548,
+        "scene_relpath": "scenes/procthor-10k-train/train_8548.xml",
+        "selection_hash": "03e0d8647a95b871e63aa4e49e403d654ac8a10b1bc3cfc0512fdd6c3020355b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5422_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5422_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5422,
+        "scene_relpath": "scenes/procthor-10k-train/train_5422.xml",
+        "selection_hash": "03ed346ea506c7228e2b3afef23b9845dee5d45913394a8eb96b0a86a4aeb8a3"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5701_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5701_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5701,
+        "scene_relpath": "scenes/procthor-10k-train/train_5701.xml",
+        "selection_hash": "03ef3da3df7b5d845d5cdf8db367c5a8c787120f7f4a0f8eda30963ae93f881d"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5892_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5892_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5892,
+        "scene_relpath": "scenes/procthor-10k-train/train_5892.xml",
+        "selection_hash": "03fc03d9db9a5e47c13275797c4b1f997cb7b80571f0c97acbec18bbf5ea8f86"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7125_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7125_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7125,
+        "scene_relpath": "scenes/procthor-10k-train/train_7125.xml",
+        "selection_hash": "03fe83557898bcdc3d61c15b80ac6ffc046a9af7ca906a173392be2e1909cb58"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9533_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9533_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9533,
+        "scene_relpath": "scenes/procthor-10k-train/train_9533.xml",
+        "selection_hash": "03fec99b2a4446fee7e5331652fe14edad8db3b2511ad442ee31aeb1c1e79459"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7578_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7578_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7578,
+        "scene_relpath": "scenes/procthor-10k-train/train_7578.xml",
+        "selection_hash": "0402a4e74d840050cfa9fdc979e51afe3d5d3bfafe64c5c009bb6074ed2c1bed"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8005_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8005_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8005,
+        "scene_relpath": "scenes/procthor-10k-train/train_8005.xml",
+        "selection_hash": "040ab249f4854341def1ea76cf8c3033917dbff0ed7e73b6a73a02b7e379afac"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3715_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3715_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3715,
+        "scene_relpath": "scenes/procthor-10k-train/train_3715.xml",
+        "selection_hash": "0411e1d48398dbe286491075d60c781e31f1e9bdc4f4109fc574bc4272c2da96"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7339_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7339_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7339,
+        "scene_relpath": "scenes/procthor-10k-train/train_7339.xml",
+        "selection_hash": "0417ee8573e8fe3fcf3de5f5fb3258b277aee7e70ed46649c3467831fa316a4e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8636_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8636_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8636,
+        "scene_relpath": "scenes/procthor-10k-train/train_8636.xml",
+        "selection_hash": "04214fbc76ffc853453c2af4efadf01a287026ba7950184f3ef6e84ffecf98cd"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2574_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2574_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2574,
+        "scene_relpath": "scenes/procthor-10k-train/train_2574.xml",
+        "selection_hash": "0422707d6d33d886ee53aaa5332baf098b1b70117f498855dad3e42b9f692796"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8045_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8045_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8045,
+        "scene_relpath": "scenes/procthor-10k-train/train_8045.xml",
+        "selection_hash": "0425ae25944998322bdc63194a445b8dbfb3e3312a38f70dc36a37f149d2d025"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7855_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7855_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7855,
+        "scene_relpath": "scenes/procthor-10k-train/train_7855.xml",
+        "selection_hash": "0427202daf54f7a6269cae5f5f9c8aac00388f3c81876bb9d59736a030a74bc1"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8008_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8008_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8008,
+        "scene_relpath": "scenes/procthor-10k-train/train_8008.xml",
+        "selection_hash": "04291efd94e784be6cc3c9b2a29d3e2e4c941777e82d6073d25681c75c525e46"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8083_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8083_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8083,
+        "scene_relpath": "scenes/procthor-10k-train/train_8083.xml",
+        "selection_hash": "04300cbecae82093241999cfafac4d6527888a563436469165e86653a2edb99c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4816_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4816_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4816,
+        "scene_relpath": "scenes/procthor-10k-train/train_4816.xml",
+        "selection_hash": "043a2cd5feaca2ad8e287a896017a70e6a15d43a9f2a9ae4b499f0ab7535a79c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7008_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7008_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7008,
+        "scene_relpath": "scenes/procthor-10k-train/train_7008.xml",
+        "selection_hash": "044100c33dd66d06cb7eb6590e47453514519845f5ceb0cef847d449261a7e7c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5340_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5340_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5340,
+        "scene_relpath": "scenes/procthor-10k-train/train_5340.xml",
+        "selection_hash": "0478016d2b0dae8cddedb202a65037b139e16a31b11959ccf48d08579a717a89"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3318_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3318_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3318,
+        "scene_relpath": "scenes/procthor-10k-train/train_3318.xml",
+        "selection_hash": "047e45d50508fc5ca31f7179fd97122b93996b7bf8e6a25fef2498521fcf9c4a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6206_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6206_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6206,
+        "scene_relpath": "scenes/procthor-10k-train/train_6206.xml",
+        "selection_hash": "0487a826d4be7e7e7d0a44de814b2c09b829c5675d8fc8b4b39abc92289b046a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6254_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6254_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6254,
+        "scene_relpath": "scenes/procthor-10k-train/train_6254.xml",
+        "selection_hash": "048d0582bcbacf546666cd7361da03060f74cee6955b939a2059f02b3384864e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2252_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2252_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2252,
+        "scene_relpath": "scenes/procthor-10k-train/train_2252.xml",
+        "selection_hash": "04943fd7496d935d9a7469a1294999ab639dc717910231103450accad84f969b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6920_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6920_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6920,
+        "scene_relpath": "scenes/procthor-10k-train/train_6920.xml",
+        "selection_hash": "0497600dc83a50f06afe2f233f5298d4c5c0c9a1563e24b93155a8ee68eec494"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8988_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8988_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8988,
+        "scene_relpath": "scenes/procthor-10k-train/train_8988.xml",
+        "selection_hash": "049779777a780471cfaa6b6a14a53ec16c51341fe682f24fdbf3147efc65569b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4049_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4049_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4049,
+        "scene_relpath": "scenes/procthor-10k-train/train_4049.xml",
+        "selection_hash": "049968a2204c3d3c3d2f87367e682105c60ac47bced9b9a0ab461d13f3098799"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_643_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_643_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 643,
+        "scene_relpath": "scenes/procthor-10k-train/train_643.xml",
+        "selection_hash": "04a4164e150a724f58bc08d5f018f1d5c4597c9085c335e3fda4eb86a86005d7"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3381_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3381_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3381,
+        "scene_relpath": "scenes/procthor-10k-train/train_3381.xml",
+        "selection_hash": "04a534fbf714f88d1d45004fdd844c9bd6b1065b17cb984ccdaf650c1c7cf68c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6568_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6568_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6568,
+        "scene_relpath": "scenes/procthor-10k-train/train_6568.xml",
+        "selection_hash": "04ac2e75424e1adf2efa3fa4690336f7e03b345f1bfe03d27235527abde5f45d"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3795_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3795_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3795,
+        "scene_relpath": "scenes/procthor-10k-train/train_3795.xml",
+        "selection_hash": "04bc43f01f5b9a18c67cdddcdbdd5d90a4c7e7dcf64db3bca36f49850297b0c0"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6287_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6287_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6287,
+        "scene_relpath": "scenes/procthor-10k-train/train_6287.xml",
+        "selection_hash": "04bd842aa5f222f9202d6ea01a741f7d40df5ec88f024704d73bbd3bc2673ab2"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4103_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4103_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4103,
+        "scene_relpath": "scenes/procthor-10k-train/train_4103.xml",
+        "selection_hash": "04be33a47c791299cb8208b37dc5d3c3ed28ac29c9c934047d1f797866544163"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5650_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5650_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5650,
+        "scene_relpath": "scenes/procthor-10k-train/train_5650.xml",
+        "selection_hash": "04bf10ea7b216a38b26b557bf1fde30b3b61da419e8a67dd3d57590239c4bcdb"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5336_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5336_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5336,
+        "scene_relpath": "scenes/procthor-10k-train/train_5336.xml",
+        "selection_hash": "04c242eba2a8ac41845fd74329cd890a4114e46a17e935d45201bacc9b570a92"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8460_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8460_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8460,
+        "scene_relpath": "scenes/procthor-10k-train/train_8460.xml",
+        "selection_hash": "04d15b57d11d7406fed4f1b44fd0c08ec25d45daa7e42271e670c3ff82e37e01"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9299_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9299_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9299,
+        "scene_relpath": "scenes/procthor-10k-train/train_9299.xml",
+        "selection_hash": "04d4eae6fdfcbe526ec6c58638be3dcd3f49317008f1df608439367e739266bb"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3937_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3937_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3937,
+        "scene_relpath": "scenes/procthor-10k-train/train_3937.xml",
+        "selection_hash": "04dd29d87459083239b374747c8bba95c2bd691d2a52c2f81e2179e6e679e7aa"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9841_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9841_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9841,
+        "scene_relpath": "scenes/procthor-10k-train/train_9841.xml",
+        "selection_hash": "04dd519c31733061669eb6606e477e9347392a009cb6c755f05dfda9e0f1907b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1777_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1777_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1777,
+        "scene_relpath": "scenes/procthor-10k-train/train_1777.xml",
+        "selection_hash": "04e43188df4a8888ece5ecd1c663b541690a64cf1e535e6d0149897753665a52"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6062_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6062_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6062,
+        "scene_relpath": "scenes/procthor-10k-train/train_6062.xml",
+        "selection_hash": "04e56afda30e73c7566c388278e942a4c6c8475c823d8c208c9c7946e62383cc"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6873_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6873_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6873,
+        "scene_relpath": "scenes/procthor-10k-train/train_6873.xml",
+        "selection_hash": "04f4a45516a76a8dd18492bc0ccc5e78ab9901466152cfddf5a83ffad9659000"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6220_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6220_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6220,
+        "scene_relpath": "scenes/procthor-10k-train/train_6220.xml",
+        "selection_hash": "05159738af7f431bebc3071d7afb2e729b74e4dd87f0887f2ebbcfe0d67eed09"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9605_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9605_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9605,
+        "scene_relpath": "scenes/procthor-10k-train/train_9605.xml",
+        "selection_hash": "051b3ea3c2bacfcdb02ad4a5efb6371f3c11065e10a78a8ef53d3ffebcc83992"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_435_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_435_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 435,
+        "scene_relpath": "scenes/procthor-10k-train/train_435.xml",
+        "selection_hash": "051c9cfc2a99956674725083c8cba1863576834b133eaadfa41ae4e25114f0d3"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5496_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5496_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5496,
+        "scene_relpath": "scenes/procthor-10k-train/train_5496.xml",
+        "selection_hash": "05238c84e03ccffa5bbb65e7fc2ef3d753a37468d27e2ece8a2185ce8b7a2a06"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6219_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6219_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6219,
+        "scene_relpath": "scenes/procthor-10k-train/train_6219.xml",
+        "selection_hash": "05337bd643a9d432e7d600c17ebfb36c547cff509199bb81eb12c9d6692b5c8e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5677_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5677_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5677,
+        "scene_relpath": "scenes/procthor-10k-train/train_5677.xml",
+        "selection_hash": "053510a957b013d1925f513c688ba17636d4c7f11ef3120418046fe681a797e9"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5734_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5734_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5734,
+        "scene_relpath": "scenes/procthor-10k-train/train_5734.xml",
+        "selection_hash": "053fadfdb2ccdea7434f5593b4e69ae9bb1c0100e2f20dc86d8018d91e68e2e1"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6481_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6481_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6481,
+        "scene_relpath": "scenes/procthor-10k-train/train_6481.xml",
+        "selection_hash": "0555ed30e78ea1e45bfe09a3a882ee39114d83b18131c694218d3dfbddfd148a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7327_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7327_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7327,
+        "scene_relpath": "scenes/procthor-10k-train/train_7327.xml",
+        "selection_hash": "05598076bc1c5d95727eaf7f41bbabdc905d6ac0ea0fef59dc3c9bbb87b8b881"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1607_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1607_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1607,
+        "scene_relpath": "scenes/procthor-10k-train/train_1607.xml",
+        "selection_hash": "055c53d87b8204c804def8b3665c5fc1207406749116ac7361fcd2ee0e74d7c8"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4712_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4712_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4712,
+        "scene_relpath": "scenes/procthor-10k-train/train_4712.xml",
+        "selection_hash": "055c88818c17455190d4e997b6ab782b3228ea761e397c741ee86507277a8c5f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4429_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4429_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4429,
+        "scene_relpath": "scenes/procthor-10k-train/train_4429.xml",
+        "selection_hash": "055e610b95e2eb580ca7dd444b781bef109c73b5c78b21da15e0baa0bd2f509f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1310_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1310_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1310,
+        "scene_relpath": "scenes/procthor-10k-train/train_1310.xml",
+        "selection_hash": "0561581e7d8199fee4edd909e834885d53ac74d3800e007e7eedd2d104a6ef19"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5558_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5558_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5558,
+        "scene_relpath": "scenes/procthor-10k-train/train_5558.xml",
+        "selection_hash": "056bf4d0696b4acae94a37ec79942368e85dd7874616f693ce24b49b9cd4be92"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6906_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6906_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6906,
+        "scene_relpath": "scenes/procthor-10k-train/train_6906.xml",
+        "selection_hash": "056d9309afa2bb2a6e79ce506433245ebb07673d3bb65996559ecf20372938d9"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6308_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6308_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6308,
+        "scene_relpath": "scenes/procthor-10k-train/train_6308.xml",
+        "selection_hash": "0579fcef05cc4f52d6525de374d6092c3647660007197625490c05fa45d0260a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7080_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7080_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7080,
+        "scene_relpath": "scenes/procthor-10k-train/train_7080.xml",
+        "selection_hash": "057f22b64bffa21734c30df552a0c5af67ad361d23675b7358022f2b8ace6922"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7783_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7783_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7783,
+        "scene_relpath": "scenes/procthor-10k-train/train_7783.xml",
+        "selection_hash": "058169d25e92ef61502f0ce8f652e4f9d89e158e7fee0a830c060aba603796dd"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2890_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2890_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2890,
+        "scene_relpath": "scenes/procthor-10k-train/train_2890.xml",
+        "selection_hash": "0583ea680d707f02f7a05165fb933c8f4f067110193367e5255c0abcf9543bb0"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4484_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4484_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4484,
+        "scene_relpath": "scenes/procthor-10k-train/train_4484.xml",
+        "selection_hash": "0591db8e4db8a2b467ff1251b4c1481cbb2ed9ff9a7636a6c6062799ea8c6182"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6424_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6424_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6424,
+        "scene_relpath": "scenes/procthor-10k-train/train_6424.xml",
+        "selection_hash": "05a03e83ef3a199259ae7ae125e0c71b371b5f332d7ad3d754a19ff6943c6436"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9175_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9175_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9175,
+        "scene_relpath": "scenes/procthor-10k-train/train_9175.xml",
+        "selection_hash": "05a255aace45b1382a1a594000c2393652ea79fa0637a2a07fdb4c0e1fcab0f9"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5237_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5237_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5237,
+        "scene_relpath": "scenes/procthor-10k-train/train_5237.xml",
+        "selection_hash": "05a9f86bb57697f8fdca716432a999305846836a452c4281d24bc5c072629554"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4057_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4057_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4057,
+        "scene_relpath": "scenes/procthor-10k-train/train_4057.xml",
+        "selection_hash": "05aaa8de814d39d6df9e7aa830ae7b2181c0f91d19f502965a6b21e92a5c1ae6"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5504_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5504_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5504,
+        "scene_relpath": "scenes/procthor-10k-train/train_5504.xml",
+        "selection_hash": "05ac43a19c965d6dc98a00c7c6a2566fd163a3b73c768d2b3624fb1f614d6d81"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2562_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2562_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2562,
+        "scene_relpath": "scenes/procthor-10k-train/train_2562.xml",
+        "selection_hash": "05ade1e518e8b0d8913a44aff1ef13d0d7af7e88b4bd6b44c7252889fae61978"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4917_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4917_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4917,
+        "scene_relpath": "scenes/procthor-10k-train/train_4917.xml",
+        "selection_hash": "05ae7fd2e231ab2166e48bf8ce87a13fb7e6d3b3f38a0c48c9a8e69f28ce0322"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3247_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3247_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3247,
+        "scene_relpath": "scenes/procthor-10k-train/train_3247.xml",
+        "selection_hash": "05b36369099de412dc32123370ea579392a8e8f1f26a1c3adae3422827561565"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5747_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5747_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5747,
+        "scene_relpath": "scenes/procthor-10k-train/train_5747.xml",
+        "selection_hash": "05b410fbba2318b11b719a35a54a826486434d5aa356abf7e379a6503d041955"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8457_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8457_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8457,
+        "scene_relpath": "scenes/procthor-10k-train/train_8457.xml",
+        "selection_hash": "05b79d931db6680afa1b411b1a41f8be14461e398d322fa4fd0ffcd180ff828c"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5002_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5002_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5002,
+        "scene_relpath": "scenes/procthor-10k-train/train_5002.xml",
+        "selection_hash": "05bdd91667daf34be8f1778a5f1bd20a3dd5d455a59a86a3b49aacfd5f130887"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4727_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4727_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4727,
+        "scene_relpath": "scenes/procthor-10k-train/train_4727.xml",
+        "selection_hash": "05c032269c812eaccdbda5afccbf7809be242403f7eb799cb1493900efc2146b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9464_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9464_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9464,
+        "scene_relpath": "scenes/procthor-10k-train/train_9464.xml",
+        "selection_hash": "05cebedafbe41be192a4d659f98b71e8f88e31572f49b290e0e0bb7620c66cea"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7776_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7776_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7776,
+        "scene_relpath": "scenes/procthor-10k-train/train_7776.xml",
+        "selection_hash": "05de2ae96f16a63822935c18117e32a810c37078f54f2087eb31b0130c5587ab"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9517_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9517_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9517,
+        "scene_relpath": "scenes/procthor-10k-train/train_9517.xml",
+        "selection_hash": "05def978b1cb7541720c490858d901d5d3be7c454e21603323b9957105653f62"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4113_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4113_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4113,
+        "scene_relpath": "scenes/procthor-10k-train/train_4113.xml",
+        "selection_hash": "05e104ae04c3fbc85cf365630c8047edb049fd83979eb291ae3457f927aaea46"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1660_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1660_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1660,
+        "scene_relpath": "scenes/procthor-10k-train/train_1660.xml",
+        "selection_hash": "05ed3ecc7582a172a594f9d20a713fd8d5023bd3b2a1230dbfc565b287d54d5e"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6346_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6346_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6346,
+        "scene_relpath": "scenes/procthor-10k-train/train_6346.xml",
+        "selection_hash": "0601499a6fa05410182f8619be59a32b0ac79848ff462ff55252a134385fff74"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6588_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6588_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6588,
+        "scene_relpath": "scenes/procthor-10k-train/train_6588.xml",
+        "selection_hash": "0602d9feae057d31f0654b273b90326d36161aa89c7d7eee73215c8ffe1ddf15"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7926_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7926_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7926,
+        "scene_relpath": "scenes/procthor-10k-train/train_7926.xml",
+        "selection_hash": "06121cd2ff05be90dce6ed69f9bafa27d6d93c690257e5057ee23dd4fbe2b039"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1279_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1279_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1279,
+        "scene_relpath": "scenes/procthor-10k-train/train_1279.xml",
+        "selection_hash": "0617bae91340a02d315a244179c51a6e240711c765b1176b096ca4bd19a22c0b"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6537_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6537_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6537,
+        "scene_relpath": "scenes/procthor-10k-train/train_6537.xml",
+        "selection_hash": "061c0d2e7a381d72524576d04ad37f1dca571fa42f7cdf620f8eca863c1e9d74"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2177_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2177_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2177,
+        "scene_relpath": "scenes/procthor-10k-train/train_2177.xml",
+        "selection_hash": "0625d28d74868c54fad68dda8b1942b81b11557c0ed86a2e36c0c756c89a59bc"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4071_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4071_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4071,
+        "scene_relpath": "scenes/procthor-10k-train/train_4071.xml",
+        "selection_hash": "063631f838d6bb77440f394f7d55662e22c5da798f8cae6dc88b61be8832dbb4"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_5967_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_5967_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 5967,
+        "scene_relpath": "scenes/procthor-10k-train/train_5967.xml",
+        "selection_hash": "06498c8d2005a3236628292607de4d2cfe93f2498936791778cb396bcbbf4ff0"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_519_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_519_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 519,
+        "scene_relpath": "scenes/procthor-10k-train/train_519.xml",
+        "selection_hash": "064aeaa3fb4f642ee289c4650b3c87b27065e1e55b0f1752194db241191ae3b8"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6985_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6985_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6985,
+        "scene_relpath": "scenes/procthor-10k-train/train_6985.xml",
+        "selection_hash": "064f1b1a2b940dfad5f40754d12ec4fa867294a859814a5dd2a81a88b57285bd"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_2569_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_2569_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 2569,
+        "scene_relpath": "scenes/procthor-10k-train/train_2569.xml",
+        "selection_hash": "0651ffb45cfdad1f411a9832c3cab8518720f02658a8d8033fe345a92dd2a447"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7506_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7506_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7506,
+        "scene_relpath": "scenes/procthor-10k-train/train_7506.xml",
+        "selection_hash": "0656e8c328faa451d7a4535bd044f5ade0cbafaf45f24beb046042877aff87e7"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3144_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3144_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3144,
+        "scene_relpath": "scenes/procthor-10k-train/train_3144.xml",
+        "selection_hash": "065a67eabecbf8d5cae09fa358a636af170a282e24a83d1586955a93f22e7fd2"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_6752_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_6752_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 6752,
+        "scene_relpath": "scenes/procthor-10k-train/train_6752.xml",
+        "selection_hash": "0665aa49da28e320862e8570b0cf192648e411a70ac5d9d42e2c4720fa2009b1"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_9579_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_9579_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 9579,
+        "scene_relpath": "scenes/procthor-10k-train/train_9579.xml",
+        "selection_hash": "066f16ffc6a7a2912cbc6181a37e52d5ddb5574f6f24178d29d188f0d47d6cb2"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1106_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1106_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1106,
+        "scene_relpath": "scenes/procthor-10k-train/train_1106.xml",
+        "selection_hash": "067217c965ae90e386d183a58b8cff3aadabf1933bcc4d9c157f7ba4c80404ba"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4445_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4445_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4445,
+        "scene_relpath": "scenes/procthor-10k-train/train_4445.xml",
+        "selection_hash": "068c7b10733e95023b5dcb293e044f7b92c1bccbfa4483149c18271107d2453f"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7338_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7338_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7338,
+        "scene_relpath": "scenes/procthor-10k-train/train_7338.xml",
+        "selection_hash": "0690ad1b22538c04cf451cb6612fbfe8d0ddc26cb134c0a0a83d79c9b74a8a1a"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_453_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_453_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 453,
+        "scene_relpath": "scenes/procthor-10k-train/train_453.xml",
+        "selection_hash": "06939a21b7ea4cb2cb4db67a47fd374ff1c12d7c5dd9fc46fb9f70fd26a33231"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_1230_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_1230_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 1230,
+        "scene_relpath": "scenes/procthor-10k-train/train_1230.xml",
+        "selection_hash": "06971329b066bb4c61235c683644a1804c7c45624400a53d39009dae25c00ac0"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3159_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3159_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3159,
+        "scene_relpath": "scenes/procthor-10k-train/train_3159.xml",
+        "selection_hash": "069c64fa56132f2d04b5d3775f04fbd9d699cc47196c50eaa1b4c4dc527ceca4"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8967_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8967_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8967,
+        "scene_relpath": "scenes/procthor-10k-train/train_8967.xml",
+        "selection_hash": "069d212e76a1d36e75a1b34cc96e6a54a87f222e62da600199cba635574b2154"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8414_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8414_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8414,
+        "scene_relpath": "scenes/procthor-10k-train/train_8414.xml",
+        "selection_hash": "069d9b77f7d68641aa119dc39a18ee65bc0495fc97b8789b68b44f24a4e99bf7"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3757_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3757_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3757,
+        "scene_relpath": "scenes/procthor-10k-train/train_3757.xml",
+        "selection_hash": "06a11a3bd66d9d115c0a7d15d0268ddabf7a63e7bec3920788db70b0577b2cc8"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_8860_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_8860_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 8860,
+        "scene_relpath": "scenes/procthor-10k-train/train_8860.xml",
+        "selection_hash": "06a42791d926667003c3088f63af94e99fa1486f07d448fdfb165d7ae0e99381"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_7068_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_7068_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 7068,
+        "scene_relpath": "scenes/procthor-10k-train/train_7068.xml",
+        "selection_hash": "06af9152510c0e02ac898cf95ab1c753dc031fedfc5038ab0012c0ec55fed6dd"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_4992_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_4992_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 4992,
+        "scene_relpath": "scenes/procthor-10k-train/train_4992.xml",
+        "selection_hash": "06b4dadb894f123c4b1bb7983f96fbfca9ab77abf4ede9141aed9b57ab1ec2d7"
+      },
+      {
+        "ceiling_relpath": "scenes/procthor-10k-train/train_3032_ceiling.xml",
+        "map_relpath": "scenes/procthor-10k-train/train_3032_map.png",
+        "resource_version": "20251122_with_occupancy",
+        "scene_id": 3032,
+        "scene_relpath": "scenes/procthor-10k-train/train_3032.xml",
+        "selection_hash": "06b8b813370271efd815e1a94a9f73f1aa2f6356984312f873336f1982f2bfe5"
+      }
+    ]
+  }
+}

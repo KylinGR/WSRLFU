@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "distinct_archive_cells": 4,
+    "fine_varies": 0,
+    "fine_varies_same_positive_support": 0,
+    "settings": 18,
+    "support_varies_same_priority": 0,
+    "with_a_next_dated_target_query": 3
+  },
+  "named_source_date_surfaces": 69,
+  "room_counts": {
+    "BigRoom": 2,
+    "Kitchen": 1,
+    "Office": 1
+  }
+}

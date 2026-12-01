@@ -1,0 +1,139 @@
+{
+  "aggregate_checks": 53,
+  "base_revision": "da370da703b9607d51768d833b6ba78e1f8455ca",
+  "graph_checkpoint_archive_sha256": "eea777101017f8c39f98eca15289504d637631580aa0f14cfaa0a80dfc4c0245",
+  "native_checks": {
+    "controlled_sensing_policy_rollouts": 896,
+    "controlled_sensing_simulated_houses_screened": 8,
+    "controlled_sensing_simulated_houses_with_queries": 7,
+    "controlled_sensing_start_category_queries": 224,
+    "discovery_distinct_physical_starts": 581,
+    "discovery_jobs": 600,
+    "discovery_two_step_pairs": 128,
+    "gate_training_houses": 12,
+    "gate_training_starts": 595,
+    "gate_transfer_environment_jobs": 5790,
+    "gate_transfer_native_actions": 651,
+    "hsr_dated_jobs": 176,
+    "hsr_interventions": 63,
+    "later_work_orders_with_initially_identical_command": 98,
+    "simulated_houses_in_source_tables": 232,
+    "switched_target_one_pair_shared_seven_action_report_iou": 0.8740157480314961,
+    "switched_target_other_pair_actions": [
+      124,
+      37
+    ],
+    "switched_target_other_pair_strict_report_iou": 0.5862068965517241,
+    "transfer_environment_actions": 154925,
+    "transfer_exact_success_with_unresolved_old_visibility": 4,
+    "transfer_jobs": 1930,
+    "transfer_masked_actions": 1435553,
+    "transfer_semantic_successes_distinct_old_sources": 6,
+    "transfer_semantic_successes_native_actions": 216,
+    "transfer_tf_actions": 2531
+  },
+  "original_avd_archive_sha256": "326590f5da31a0bd35c86630cb86607ae2a56672ab1076612f605c7ec063404c",
+  "rebuilt_figures_pdf_sha256": {
+    "dated_hsr_memory": "835d23f7eae9e240cab09527b15228c6489bc238d4df7e556abef90975b62086",
+    "independent_transfer_geometry": "2177ffccfec824954612aa78fa9e4ca1a0232696d1bd4d6a19324d40cb78fa7c",
+    "old_sighting_geometry": "02bf7f6ae15edff95444d2136c6bacdf38e5f7e02cb7dec5d32e2552c6db5749"
+  },
+  "rgbd_archive_sha256": "f01f53be4b63dabf5986c15ce626079a20ec9fef00f44f1ac512098dcbad7346",
+  "supplementary_spot_native_rebuild": {
+    "archives_screened": 3,
+    "per_pass_restored": [
+      10,
+      20
+    ],
+    "per_pass_unresolved_upstairs": [
+      12,
+      23
+    ],
+    "primary_and_sensitivity_sha256": {
+      "receipts.json": "b1fb61e1b960bb905715b531d1768bcae7ab3ad2efeb81116e07659cc6b4f384",
+      "results.json": "d496d5cb9edd4750c838883e4b39e62b768ea936a0dd317ed73e9da1bb61f1d9",
+      "start_receipts.json": "97461daba1c126399b740e687eb2a504b3a75c26e14f91b3a0a608b4f01b92f3",
+      "start_sensitivity.json": "fa7cf2a6a00edaaded612db2cf76ebacdb555b4ca98f985c4eee69caf0aeb0c0"
+    },
+    "reference_supported_regions": 28,
+    "registered_regions": 36,
+    "seconds": 100.19,
+    "selected_traversals": 1
+  },
+  "trained_sensor_data_sha256": "2203bea96d0b74e31953dbfe70ba67c0310841ab5b44394b7c0e4835f7eeb3cd",
+  "verified_aggregates_sha256": {
+    "avd_goal_switch": {
+      "familiar_commands.json": "e8dbcf7e7dd119cc839612bd0cc7a64e65dc95a7bc954e2e24915bee7d84667e",
+      "familiar_native.json": "5544b3476056dd84e18ed2de01b495cc3f2cafe86a6b871332c765458af48dd4",
+      "familiar_results.json": "ecf96e96763fef22cb10442d84f8b7aafa0a61c58b2d3eb65522cfd849974719",
+      "familiar_scope.json": "9c53284042f8dd70da4162e310ec59dbe31f4856b37262dbbd91af79031e8060",
+      "familiar_scope_native.json": "29cfb954bbd4a6954c2462c0476128117ddaf53a990cb24fde440bed6d5c3dca",
+      "familiar_verification.json": "6b5134bf5e052a3051ef6b865f717aed674b04449b8140362f17e473896843c0",
+      "unfamiliar_commands.json": "6977c5234cb3327fdac3704bc665dcf6c5db7270029357c78a9cce287d33472f",
+      "unfamiliar_native.json": "182139afdd3bb772e794ab89caa764034d9689d0213e72100eebc1a6c2a5f1dc",
+      "unfamiliar_results.json": "5c1d1a4c97ab55155036b0c3a67c4ea7d8fb3540832e3e2ab55da2e384d21c39",
+      "unfamiliar_scope.json": "f762d9bcc13296deff2dc22b5d09e4d25c17a951a8c45a8466b0b7bb4932ad56",
+      "unfamiliar_scope_native.json": "cc5eebf12cde8ae852298e6e0c727fbfe8d619dc7938ce91d0897b4d69f8f22e",
+      "unfamiliar_verification.json": "0d97f4b569b98b72f523530a7331a693f6705a534135aa1021360163489c6384",
+      "witness.json": "03e24cd2a08eb425f17f3e7a4393a09d79050032ff2a9b110e1b9ef48be2561f"
+    },
+    "avd_house_calibration": {
+      "branch_results.json": "fd752f71e22010cc36bd525c9e77d060ca102420004b257055a64f123613fda5",
+      "results.json": "14c41e67d4a41a223df283162a180e79b4dae9b9901e59b1f449bbb68a4d4ef5",
+      "verification.json": "eea81d6eb06b65f94846269e387ffff96fc78e99324fc5c367ae27880b6a5bc4"
+    },
+    "avd_later_question": {
+      "results.json": "5847d6a89815bbd9d300542d681b993d64dc40d42d1e8bc35b2544ea0515d697"
+    },
+    "avd_recurrent_deferral": {
+      "fit.json": "8e015427cd39b95b151bb18e9fd6f97c3906f1a86f2eb01c20411427f6ee37b8",
+      "native_verification.json": "2a986344b1da3d73e743b6e6432456566e163d917aea414e02f6b9bd9657e3ee",
+      "results.json": "607b6cc03403010f8f43e298fbeddeed910ad1aeb26a55e909f9f1d73c3e4575",
+      "start_audit.json": "11094d79ced39b1696f6ccb78e68885727cb98c3114e2dc2f7dd6319481ce8e3",
+      "transfer_native_verification.json": "463f6f0f873b278ad15586d4f40fe8e4b2c43ffc5161cce60a04827e9e0b9aaa",
+      "transfer_results.json": "a5e2223cca3463750e9ec9145e94ba5dca57a0bec2098a188f97431e16e98fa6",
+      "transfer_verification.json": "19218400e570d3daf597cd5ec0c74a81b312b663ea5d8a571852d070db0a2039",
+      "utility.json": "7b19bd035486fa31dae3e1d2533f37b23e9b2774f14e51e0bc2e9d271d457a08",
+      "verification.json": "2f03170c61b91604ff658e6978a0576bd25ae198b988852eb125c0a7e7416f42"
+    },
+    "avd_recurrent_history": {
+      "continuation_results.json": "835eae75d40de356b65f7a842347c364af071095510c4bf946cc71d8fcc318c9",
+      "ego_controls.json": "88f539c46bfe0714caa4263f8dac8dc08c003ad8f26118289fbce1d7565993ff",
+      "graph_long_verification.json": "a32ebaee008bd50e926391bff5c20f8b06913b98718a3d381e0b3a29461bcdae",
+      "information_results.json": "e934ef1675c2259af624201dee89231306e57f116df82de9181dfd5228127bd0",
+      "information_verification.json": "cece7622b10c56e19a40fad8f8e814b48f98e9dd3c9de8678788b6718b0414c9",
+      "native_graph_verification.json": "e4c8674dd88b4c7000fb0e04fb0687d6a4c3054dc60019edb6c04cc32b683e04",
+      "odometry_results.json": "43d756ab67acefe305d851097857cd59ff9c16bbd91c36ffa44275cb7573f078",
+      "official_results.json": "6afb3315ea7c2db1874f00efd168042402027fe03f866eca63aa611075ebd743",
+      "official_verification.json": "61bb10196571f855841c576c96efca67e3636d56cc8036185ad2b9a92962b9d8",
+      "results.json": "490193c06023d7120724d51a2f4f16e09560281149676d276c7b281d82f82dd4",
+      "semantic_results.json": "f29d9faf13b5e68b074872c4a229eda7bc1b282355f5df5c41f2ef2111704422"
+    },
+    "avd_recurrent_transfer": {
+      "native_driver_verification.json": "482ef562ebb06184c06c05ffcd7f3a1793b2c1d697f0fcb6ef2695b5665921f9",
+      "native_graph_verification.json": "cc1c8537b24be811b5483915f972d23880fa65e6dc9202cd58bd50a929aab8b6",
+      "pose_summary.json": "0b4d878accab0e6cc6885d9665a77b1abf94b59731782fd0d471a8bcd7be4f62",
+      "results.json": "42e5c1e59df2114db47e0fe5a3c80c8ea37c5a417b6da043127f00939f1f521b",
+      "semantic_success.json": "59b90aafb94cc2eb3b8d5c47e853e8822f9f56dbdead9f363873cbbe9d3a0e95",
+      "semantic_success_graph.json": "51b02c693dc3e1975fad50feb0694997b5e0e39eaa95af5ad8f30a0e4da7fa4d"
+    },
+    "avd_sensorimotor_suffix": {
+      "results.json": "15089b764e604eebc9c3f210a74d69c7edd9e414a9f31c3b6a2fa7ad963af2fc",
+      "verification.json": "9ea51a2230d2e90e913a7883f0af24f54cab7bb9267b51e0c2a8c6996e658a89"
+    },
+    "hsr_natural_template_pairs": {
+      "results.json": "abfa3399677a787cf73ce1222af6d183b0f2f8cfb0270a2c1379fa27124d2b84"
+    },
+    "hsr_signed_error_propagation": {
+      "access_verification.json": "3835f46de5025bba41f9c92d3d1950f2546809f30c446f2d8966f8de86c286e0",
+      "crosscheck.json": "bd3eba44b5e9c2654212b8eaf76f224a66a3c3a4d247334cb8b15adccd477c7b",
+      "results.json": "c202c187bb4079625954cbc0a76b927329930f9f004c0b85289fcc50dfca079b"
+    },
+    "vantage_provenance": {
+      "intervention_results.json": "668c01d141dea1ffbfac1f18550c29132f195baf17609dd7376956da54cd09cb",
+      "paired_reconstruction.json": "89e4321beb6dab19b416941b0bc68204c2873f96710b858f77112e8910abcc83",
+      "pilot_results.json": "56f60eb8b665279e186215fe8ac8f9950955b51d48dfae30510e3b8f1dcb2f03",
+      "training_name_audit.json": "108ce820ec4c5ab877d6a304656bc2f9ca11b30d290d44c676ffa5d1d24e2b3d"
+    }
+  }
+}

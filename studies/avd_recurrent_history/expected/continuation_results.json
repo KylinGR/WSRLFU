@@ -1,0 +1,79 @@
+{
+  "by_home_target": {
+    "Home_010_1/2": {
+      "at_least_10_physical_moves": 54,
+      "at_least_1_physical_moves": 142,
+      "at_least_2_physical_moves": 120,
+      "at_least_3_physical_moves": 113,
+      "at_least_5_physical_moves": 93,
+      "cap": 49,
+      "opposite_visibility": 24,
+      "opposite_visibility_five_or_more_moves": 11,
+      "opposite_visibility_two_or_more_moves": 15,
+      "pairs_or_larger": 200,
+      "proposal": 12,
+      "refine": 139,
+      "signed_after_continued_motion": 11
+    },
+    "Home_010_1/5": {
+      "at_least_10_physical_moves": 21,
+      "at_least_1_physical_moves": 96,
+      "at_least_2_physical_moves": 76,
+      "at_least_3_physical_moves": 55,
+      "at_least_5_physical_moves": 39,
+      "cap": 17,
+      "opposite_visibility": 59,
+      "opposite_visibility_five_or_more_moves": 12,
+      "opposite_visibility_two_or_more_moves": 23,
+      "pairs_or_larger": 262,
+      "proposal": 7,
+      "refine": 238,
+      "signed_after_continued_motion": 7
+    },
+    "Home_015_1/25": {
+      "at_least_10_physical_moves": 8,
+      "at_least_1_physical_moves": 65,
+      "at_least_2_physical_moves": 38,
+      "at_least_3_physical_moves": 24,
+      "at_least_5_physical_moves": 16,
+      "cap": 9,
+      "opposite_visibility": 47,
+      "opposite_visibility_five_or_more_moves": 5,
+      "opposite_visibility_two_or_more_moves": 11,
+      "pairs_or_larger": 135,
+      "proposal": 1,
+      "refine": 125
+    },
+    "Home_015_1/5": {
+      "at_least_10_physical_moves": 10,
+      "at_least_1_physical_moves": 49,
+      "at_least_2_physical_moves": 36,
+      "at_least_3_physical_moves": 27,
+      "at_least_5_physical_moves": 18,
+      "cap": 10,
+      "opposite_visibility": 14,
+      "opposite_visibility_five_or_more_moves": 0,
+      "opposite_visibility_two_or_more_moves": 4,
+      "pairs_or_larger": 145,
+      "proposal": 8,
+      "refine": 127,
+      "signed_after_continued_motion": 7
+    }
+  },
+  "horizon": 12,
+  "total": {
+    "at_least_10_physical_moves": 93,
+    "at_least_1_physical_moves": 352,
+    "at_least_2_physical_moves": 270,
+    "at_least_3_physical_moves": 219,
+    "at_least_5_physical_moves": 166,
+    "cap": 85,
+    "opposite_visibility": 144,
+    "opposite_visibility_five_or_more_moves": 28,
+    "opposite_visibility_two_or_more_moves": 53,
+    "pairs_or_larger": 742,
+    "proposal": 28,
+    "refine": 629,
+    "signed_after_continued_motion": 25
+  }
+}

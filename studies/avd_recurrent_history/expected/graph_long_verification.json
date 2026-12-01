@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "equal_outcomes": 12,
+    "exact_paths": 12,
+    "jobs": 12,
+    "jobs_over_60": 7,
+    "total_native_decisions": 824
+  },
+  "native_125_decision_jobs": 5,
+  "native_terminal_counts": {
+    "step_limit": 3,
+    "success": 8,
+    "wrong_proposal": 1
+  },
+  "private_trace_sha256": "dd42fed941d2be521b1daca44729e7241f3e4ad182d93cafc2e6b2937b043715",
+  "tf_version": "2.15.1",
+  "torch_original_jobs_sha256": "a660d3c78aaf7f6b5c09a4fe7e1a08f42a81c913540e82db8a847818823f59a4",
+  "torch_original_sealed_paths_sha256": "6d1d9639bce90788b4e43d40adf72c979c034de40a7b026c7e946294759bf9cf"
+}

@@ -1,0 +1,39 @@
+{
+  "cohort": "familiar",
+  "distinct_class_goal_counts": {
+    "old_whole_common": 18,
+    "old_whole_common_then_new_first_divergence": 6,
+    "old_whole_common_then_new_first_divergence_and_mixed_success": 3,
+    "old_whole_common_then_new_first_divergence_and_mixed_success_with_opposite_annotation": 2,
+    "old_whole_common_then_new_mixed_success": 6
+  },
+  "job_goal_counts": {
+    "old_whole_common": 19,
+    "old_whole_common_then_new_first_divergence": 7,
+    "old_whole_common_then_new_first_divergence_and_mixed_success": 3,
+    "old_whole_common_then_new_first_divergence_and_mixed_success_with_opposite_annotation": 2,
+    "old_whole_common_then_new_mixed_success": 6
+  },
+  "previous_whole_agreement_counterexample": {
+    "all_correct": false,
+    "lengths": [
+      124,
+      11
+    ],
+    "new_target": 2,
+    "old_annotation": [
+      false,
+      true
+    ],
+    "old_target": 5,
+    "old_whole_agrees": true,
+    "outcomes": [
+      "open",
+      "correct"
+    ],
+    "room": "Home_010_1",
+    "same_first_destination": false,
+    "whole_agrees": false
+  },
+  "scope_comparison": null
+}

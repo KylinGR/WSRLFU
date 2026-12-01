@@ -1,0 +1,70 @@
+{
+  "conditions": {
+    "12/coverage_gain": {
+      "answer_rate": 0.58203125,
+      "answered_accuracy": 0.8632261050682712,
+      "episodes": 7424,
+      "macro_f1": 0.6052743100010166,
+      "mean_geodesic_m": 8.969499017071813,
+      "mean_risk": 0.3779754257412101
+    },
+    "12/detector_confidence_gain": {
+      "answer_rate": 0.6120689655172413,
+      "answered_accuracy": 0.8688380281690141,
+      "episodes": 7424,
+      "macro_f1": 0.6361913808935753,
+      "mean_geodesic_m": 8.160542085469732,
+      "mean_risk": 0.3630904989820215
+    },
+    "12/safevantage_active": {
+      "answer_rate": 0.6225754310344828,
+      "answered_accuracy": 0.8565556036347901,
+      "episodes": 7424,
+      "macro_f1": 0.6385733470045722,
+      "mean_geodesic_m": 5.928402678519166,
+      "mean_risk": 0.37446288543713935
+    },
+    "12/safevantage_dc_full": {
+      "answer_rate": 0.6388739224137931,
+      "answered_accuracy": 0.8619017499472907,
+      "episodes": 7424,
+      "macro_f1": 0.65588916014516,
+      "mean_geodesic_m": 7.442518113068594,
+      "mean_risk": 0.3648643931130688
+    },
+    "8/coverage_gain": {
+      "answer_rate": 0.5087553879310345,
+      "answered_accuracy": 0.8461742123378343,
+      "episodes": 7424,
+      "macro_f1": 0.5232327211412117,
+      "mean_geodesic_m": 6.313664670005955,
+      "mean_risk": 0.4084553672562129
+    },
+    "8/detector_confidence_gain": {
+      "answer_rate": 0.5264008620689655,
+      "answered_accuracy": 0.8508188331627431,
+      "episodes": 7424,
+      "macro_f1": 0.5458101596976558,
+      "mean_geodesic_m": 5.766016505871385,
+      "mean_risk": 0.3996237751265611
+    },
+    "8/safevantage_active": {
+      "answer_rate": 0.5544181034482759,
+      "answered_accuracy": 0.8491253644314869,
+      "episodes": 7424,
+      "macro_f1": 0.5765244910705295,
+      "mean_geodesic_m": 3.942005556048665,
+      "mean_risk": 0.3948364021077727
+    },
+    "8/safevantage_dc_full": {
+      "answer_rate": 0.5806842672413793,
+      "answered_accuracy": 0.8550220366504291,
+      "episodes": 7424,
+      "macro_f1": 0.6044030377700178,
+      "mean_geodesic_m": 4.938275009285305,
+      "mean_risk": 0.38418127069894037
+    }
+  },
+  "source_commit": "9f508a1f6c360a0f5f7b00bc5abbb30492954e13",
+  "source_table_sha256": "9dd6f2ec46aa0d6bf2e6ee5213f9003f04eff6d0005e10a9fbaaf3657b047de1"
+}

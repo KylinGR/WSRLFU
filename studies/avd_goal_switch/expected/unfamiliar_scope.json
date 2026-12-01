@@ -1,0 +1,70 @@
+{
+  "cohort": "unfamiliar",
+  "distinct_class_goal_counts": {
+    "available_goal_pairs": 1923,
+    "old_whole_common": 454,
+    "old_whole_common_then_new_first_divergence": 65,
+    "old_whole_common_then_new_first_divergence_and_mixed_success": 5,
+    "old_whole_common_then_new_first_divergence_and_mixed_success_with_opposite_annotation": 0,
+    "old_whole_common_then_new_mixed_success": 27,
+    "one_common_exact_success_and_other_next_divergent": 34,
+    "only_one_new_goal_preserves_next": 338,
+    "opposite_old_annotation_and_one_common_exact_success_and_other_next_divergent": 14
+  },
+  "job_goal_counts": {
+    "available_goal_pairs": 2148,
+    "old_whole_common": 501,
+    "old_whole_common_then_new_first_divergence": 77,
+    "old_whole_common_then_new_first_divergence_and_mixed_success": 5,
+    "old_whole_common_then_new_first_divergence_and_mixed_success_with_opposite_annotation": 0,
+    "old_whole_common_then_new_mixed_success": 28,
+    "one_common_exact_success_and_other_next_divergent": 38,
+    "only_one_new_goal_preserves_next": 380,
+    "opposite_old_annotation_and_one_common_exact_success_and_other_next_divergent": 15
+  },
+  "previous_whole_agreement_counterexample": null,
+  "scope_comparison": {
+    "a": {
+      "all_correct": false,
+      "lengths": [
+        124,
+        37
+      ],
+      "new_target": 3,
+      "old_annotation": [
+        true,
+        false
+      ],
+      "old_target": 20,
+      "old_whole_agrees": false,
+      "outcomes": [
+        "open",
+        "correct"
+      ],
+      "room": "Home_001_2",
+      "same_first_destination": false,
+      "whole_agrees": false
+    },
+    "b": {
+      "all_correct": true,
+      "lengths": [
+        7,
+        7
+      ],
+      "new_target": 28,
+      "old_annotation": [
+        true,
+        false
+      ],
+      "old_target": 20,
+      "old_whole_agrees": false,
+      "outcomes": [
+        "correct",
+        "correct"
+      ],
+      "room": "Home_001_2",
+      "same_first_destination": true,
+      "whole_agrees": true
+    }
+  }
+}

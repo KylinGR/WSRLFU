@@ -1,0 +1,26 @@
+{
+  "full_direction": {
+    "all_groups": 4404,
+    "common_action": 17,
+    "common_nonself_motion_with_unknown_prior_visibility": 0,
+    "histories": 4424,
+    "older_view_unresolved": 19,
+    "unknown_target_visibility": 0
+  },
+  "no_old_direction": {
+    "all_groups": 3649,
+    "common_action": 355,
+    "common_nonself_motion_with_unknown_prior_visibility": 67,
+    "histories": 4424,
+    "older_view_unresolved": 742,
+    "unknown_target_visibility": 144
+  },
+  "rotation_or_translation": {
+    "all_groups": 3796,
+    "common_action": 293,
+    "common_nonself_motion_with_unknown_prior_visibility": 62,
+    "histories": 4424,
+    "older_view_unresolved": 627,
+    "unknown_target_visibility": 127
+  }
+}

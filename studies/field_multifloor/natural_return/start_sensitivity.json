@@ -1,0 +1,98 @@
+{
+  "sequence": "spot_indoor_stairs",
+  "labels": 28,
+  "surface": 10,
+  "open": 18,
+  "outcomes": {
+    "early": {
+      "agree": 28,
+      "unknown": 0,
+      "disagree": 0
+    },
+    "upper1": {
+      "agree": 14,
+      "unknown": 12,
+      "disagree": 2
+    },
+    "return1": {
+      "agree": 24,
+      "unknown": 3,
+      "disagree": 1
+    },
+    "upper2": {
+      "agree": 4,
+      "unknown": 24,
+      "disagree": 0
+    },
+    "return2": {
+      "agree": 25,
+      "unknown": 3,
+      "disagree": 0
+    }
+  },
+  "pairs": {
+    "early": {
+      "n": 10,
+      "raw_reads": 20,
+      "bool_reads": 16,
+      "raw_agree": 10,
+      "raw_unknown": 0,
+      "bool_agree": 10,
+      "bool_unknown": 0
+    },
+    "upper1": {
+      "n": 10,
+      "raw_reads": 20,
+      "bool_reads": 17,
+      "raw_agree": 5,
+      "raw_unknown": 4,
+      "bool_agree": 7,
+      "bool_unknown": 3
+    },
+    "return1": {
+      "n": 10,
+      "raw_reads": 20,
+      "bool_reads": 15,
+      "raw_agree": 9,
+      "raw_unknown": 0,
+      "bool_agree": 10,
+      "bool_unknown": 0
+    },
+    "upper2": {
+      "n": 10,
+      "raw_reads": 20,
+      "bool_reads": 20,
+      "raw_agree": 1,
+      "raw_unknown": 9,
+      "bool_agree": 1,
+      "bool_unknown": 9
+    },
+    "return2": {
+      "n": 10,
+      "raw_reads": 20,
+      "bool_reads": 16,
+      "raw_agree": 9,
+      "raw_unknown": 1,
+      "bool_agree": 10,
+      "bool_unknown": 0
+    }
+  },
+  "cycles": [
+    {
+      "index": 1,
+      "early_agreed_upper_unknown": 12,
+      "restored": 10,
+      "still_unknown": 2,
+      "different": 0
+    },
+    {
+      "index": 2,
+      "early_agreed_upper_unknown": 24,
+      "restored": 21,
+      "still_unknown": 3,
+      "different": 0
+    }
+  ],
+  "max_raw_end_pose_difference_ms": 101.229,
+  "max_rgb_pose_difference_ms": 13.223
+}

@@ -1,0 +1,55 @@
+# When a signed point region becomes a harmful visual template
+
+A Toyota HSR recorded five rooms on multiple dates. A replayed controller searched for objects on the recorded surfaces, signed a current point region, and reused that region's appearance and surface on its next visit. One physical timeline shows how an unsupported signature produced a later verifiably false identification. Suppressing the appearance update kept the next answer open. Suppressing nine signatures that already matched a different named object yielded zero subsequent corrections. The sensitivity of a future decision to an update depended on which information was reused and what the robot subsequently saw.
+
+## A baseball and a pudding box
+
+BigRoom had a documented baseball on surface 11 in visits 3 and 4. Its two historical cards contain 751 and 1,099 annotated points respectively. On visit 5 the learned reader selected a 220-point region on surface 1 as the baseball. Those points overlap zero source object-mask points and the baseball has no documented mask in that survey. The source cannot establish what the region actually depicted.
+
+On visit 6 the robot using that new appearance signed another surface-1 region as the baseball. Of its 201 points, 189 belong to the annotated pudding box (189 of its 306 mask points, center separation 2.17 cm). The author documents the actual baseball on surface 5. With the visit-5 report preserved and only the appearance update suppressed, the visit-6 reader kept the baseball location open on the same purchased evidence. Suppressing only the new route cue left the false signature intact. The same physical point clouds appear in two overlapping windows initialized from the distinct visit-3 and visit-4 historical observations. These are two interventions on **one physical target-date**.
+
+On the next available date in the longer window, visit 7, the full policy again found the actual baseball. Suppressing its visit-6 pudding-box write changed which proposal on the baseball it chose. The original and suppressed picks both satisfy the correct baseball mask. This is a concrete recovery after a confirmed incorrect write.
+
+The Kitchen pitcher supplies the opposite case. At visit 4 its signed region contains 5,981 pitcher points out of 6,009. On visit 5 the route and bought scans agree under both treatments. Retaining the visit-4 appearance identifies a region with 6,550 pitcher points out of 6,630, covering 6,550 of the 6,724 annotated points. Suppressing that correct write leaves the new report open.
+
+## All eligible interventions
+
+The internal protocol fixed the outcome definitions before joining the old 63 individual-write ablations to current object masks. The earlier paper had already disclosed six changed next reports, 17 changed first requests and seven changed purchased sets. The actor and its two other-room acceptance thresholds were frozen. The denominator is every signed update in dates one and two of 11 three-visit windows, 63 writes across 53 distinct room/target/physical-date combinations. World labels come from source point indices. A signature needs at least half the candidate's points, at least one tenth of an annotation mask and centers within 10 cm. An insufficient or missing match stays unconfirmed. Masked annotations smaller than 32 valid points and source-excluded annotations are outside the evaluation. [Registration](PROTOCOL.md) · [Aggregate results](expected/results.json)
+
+| Original signed region | Writes (distinct target-dates) | Suppressing it changes first request | Shared scan set changes | Next exact region changes | Change in next ground-truth grade |
+|---|---:|---:|---:|---:|---|
+| Correct named target | 50 (42) | 12 | 5 | 3 | Three correct reports become open with the target witnessed |
+| Different named object | 9 (8) | 3 | 1 | 1 | The two alternative regions both match the actual target |
+| Unconfirmed | 4 (3) | 2 | 1 | 2 | Two wrong reports become open with the target witnessed, the baseball example above |
+| All | 63 (53) | 17 | 7 | 6 | Five grade changes |
+
+For the nine confirmed incorrect writes, the next complete-policy grades were four correct, two unconfirmed, and three open. On the three changed first requests, both competing first surfaces lacked the documented target twice, and the future target was undocumented once. One of these three switches changed the shared scan set and increased acquisitions by one under suppression. Across all 17 changed first requests, suppressing a **correct** write left a surface on which the target was independently documented three times. The nine wrong names concerned four surfaces where the requested object was documented elsewhere, one surface that also held the requested target, and four visits where its whereabouts were undocumented.
+
+Thirty-six early writes also have a second future date. Suppressing a correct write lost two further correct focal reports at that horizon. One other target also lost a correct report through shared acquisition at that horizon. Outcomes across multiple interventions on the same window overlap. None of the confirmed wrong writes caused a wrong-to-correct or wrong-to-open next transition. The finite cohort supports a causal change in future priorities following three wrong writes, but it does not establish that writing them worsened future identification or bought worse evidence.
+
+A second, exploratory pair of interventions separated the components on all 63 original writes. Keeping only the newly learned appearance reproduced all 63 original next reports despite changing 17 first requests and seven shared scan sets. Keeping only the newly learned route reproduced all 63 original next first requests and scan sets, and reproduced all six next-report changes from fully blocking the write. These are paired changes at the immediately following visit. The archived data fix physical motion between scans.
+
+## Choosing when to use new evidence as memory
+
+Every policy still signs current evidence at the original 80% calibration-target cutoff. The write affects its active template and/or routing only. A deferred template stays old until another signature is allowed to replace it. Two rules were specified in advance. The high-confidence rule requires the same signed region under the stricter frozen 90% cutoff. The surface-agreement rule accepts a write when the new region lies on the existing priority surface. Rejecting every surface change makes that rule's priority stay on its initial surface. Four follow-up comparisons separate this simple routing effect from appearance reuse. These exploratory controls were registered after seeing the first four arms. [Component controls](COMPONENT_GATES.md)
+
+Each row represents the same 176 follow-up work orders evaluated on that policy's own acquisitions. “No mask match” is a signed but unconfirmed report. Open reports include cases independently witnessed elsewhere and cases lacking any documented current target. Bytes are summed compressed raw PCD sizes for shared grants across 22 follow-up dates.
+
+| Active memory rule | Correct | Wrong name | No mask match | Open | Shared scans | PCD bytes |
+|---|---:|---:|---:|---:|---:|---:|
+| Always write both fields | 36 | 7 | 5 | 128 | 118 | 787,297,151 |
+| Never write either field | 31 | 5 | 4 | 136 | 119 | 782,345,642 |
+| Write both on high confidence | 34 | 5 | 4 | 133 | 119 | 782,345,642 |
+| Write both on surface agreement | 36 | 5 | 4 | 131 | 119 | 782,345,642 |
+| Write appearance only, keep initial route | 36 | 7 | 5 | 128 | 119 | 782,345,642 |
+| Write route only, keep initial appearance | 31 | 5 | 4 | 136 | 118 | 787,297,151 |
+| Write route, require high confidence for appearance | 34 | 5 | 4 | 133 | 118 | 787,297,151 |
+| Write route, require surface agreement for appearance | 36 | 5 | 5 | 130 | 118 | 787,297,151 |
+
+The registered surface-agreement rule deferred 14 verified correct, three verified wrong, and three unconfirmed active-memory writes on its own path. It retained 36 correct, five wrong and one unconfirmed write. The high-confidence rule deferred 29 correct, four wrong and four unconfirmed writes. It retained 19 correct and four wrong. Among all eligible accepted writes, including ones with unconfirmed labels, the named-error fractions are 9/63 for always-write, 5/42 for the surface-agreement writes, and 4/23 for the high-confidence writes. The latter gate's stricter threshold thus has no empirical guarantee of a lower error fraction among retained writes. Eligible write counts can change with each policy's history.
+
+The exploratory surface-agreement gate on **appearance alone** preserved every correct follow-up signature, all target first requests, all bought sets and their actual byte totals. Two wrong signatures became open. Its signed coverage fell from 48/176 to 46/176. The proportion of signed reports that matched a different named object fell from 7/48 (14.6%) to 5/46 (10.9%). These 176 jobs cover 145 distinct physical room/target/dates. The full policy signed a wrong name on five distinct physical target-dates and the selective appearance policy on four; both correctly identified 31 distinct target-dates. Four target-dates receive different grades in different historical contexts under both policies. Both wrong-to-open decisions concern the single baseball episode. The other five wrong labels and all five unsupported signatures persisted. Always writing appearance with an initial frozen route preserved all seven wrong names. Always freezing appearance lost five correct signatures. This comparison identifies a circumstance where keeping a route cue and withholding an appearance update is advantageous when a false name costs more than an open answer. The number of distinct changed physical examples is one, and this gate was developed with the mechanism results visible. A separate physical cohort would be required to estimate its generalization.
+
+## Audit trail
+
+The actor recreated all 11 sealed full histories and all 63 original joint suppressions exactly before computing the component interventions. The source evaluator reconstructed 1,412 point proposals from 12,558,789 native points on the 39 surfaces needed for fine adjudication, and decoded 217 annotation masks covering 471,509 source indices. Historical exemplar sizes and centers came directly from the original masked point clouds. The grade and acquisition cross-check used separately extracted mask tables and per-round receipts. In an additional access test all 88 policy histories reproduced exactly with 1,920 unpurchased learned files absent across the runs, 1,252 native PCD grants hash-checked, and 188 attempted unauthorized native reads rejected. The evaluator retains private native member hashes, per-proposal overlaps, dispatch history and paired scan actions for every original intervention. [Input-access verification](expected/access_verification.json) · [Independent check](expected/crosscheck.json) · [Reproduction](../../RETAINED_DISTINCTIONS.md)

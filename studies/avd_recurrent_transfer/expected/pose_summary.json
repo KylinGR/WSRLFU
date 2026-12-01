@@ -1,0 +1,107 @@
+{
+  "case_statistics": [
+    {
+      "absolute_xz_yaw_difference_degrees": 0.19318301276609873,
+      "arrival_Q_l2_difference": 1.3701636864854463,
+      "camera_separation_native": 293.58246284316476,
+      "common_command": "left",
+      "common_station": 49,
+      "has_alternative_successors": true,
+      "initial_hidden_state_l2_difference": 5.014485836029053,
+      "old_stations": [
+        46,
+        47
+      ],
+      "onward_station": 60,
+      "original_difficulty_field": 5,
+      "positive_annotation_area_px": 288,
+      "room": "Home_001_2",
+      "successor_is_a_new_station": true,
+      "target_id": 3
+    },
+    {
+      "absolute_xz_yaw_difference_degrees": 0.9025164595460069,
+      "arrival_Q_l2_difference": 2.572051586122275,
+      "camera_separation_native": 316.9795489600461,
+      "common_command": "rotate_ccw",
+      "common_station": 77,
+      "has_alternative_successors": true,
+      "initial_hidden_state_l2_difference": 5.02931547164917,
+      "old_stations": [
+        19,
+        20
+      ],
+      "onward_station": 77,
+      "original_difficulty_field": 5,
+      "positive_annotation_area_px": 1980,
+      "room": "Home_003_2",
+      "successor_is_a_new_station": false,
+      "target_id": 20
+    },
+    {
+      "absolute_xz_yaw_difference_degrees": 6.400913160750747,
+      "arrival_Q_l2_difference": 7.156753648387667,
+      "camera_separation_native": 693.0490480718416,
+      "common_command": "rotate_ccw",
+      "common_station": 86,
+      "has_alternative_successors": true,
+      "initial_hidden_state_l2_difference": 3.3866615295410156,
+      "old_stations": [
+        12,
+        85
+      ],
+      "onward_station": 86,
+      "original_difficulty_field": 5,
+      "positive_annotation_area_px": 1876,
+      "room": "Home_003_2",
+      "successor_is_a_new_station": false,
+      "target_id": 7
+    },
+    {
+      "absolute_xz_yaw_difference_degrees": 1.6417087672450918,
+      "arrival_Q_l2_difference": 0.293569038697845,
+      "camera_separation_native": 289.8400116677218,
+      "common_command": "rotate_ccw",
+      "common_station": 30,
+      "has_alternative_successors": true,
+      "initial_hidden_state_l2_difference": 1.8081002235412598,
+      "old_stations": [
+        42,
+        43
+      ],
+      "onward_station": 30,
+      "original_difficulty_field": 3,
+      "positive_annotation_area_px": 9263,
+      "room": "Home_003_2",
+      "successor_is_a_new_station": false,
+      "target_id": 7
+    },
+    {
+      "absolute_xz_yaw_difference_degrees": 3.6670906318053085,
+      "arrival_Q_l2_difference": 2.6229474928913006,
+      "camera_separation_native": 156.6732220414692,
+      "common_command": "rotate_ccw",
+      "common_station": 76,
+      "has_alternative_successors": true,
+      "initial_hidden_state_l2_difference": 5.282037258148193,
+      "old_stations": [
+        64,
+        75
+      ],
+      "onward_station": 76,
+      "original_difficulty_field": 4,
+      "positive_annotation_area_px": 6154,
+      "room": "Home_003_2",
+      "successor_is_a_new_station": false,
+      "target_id": 7
+    }
+  ],
+  "distinct_targets": 3,
+  "equal_discrete_commands_and_successors_by_original_TF": true,
+  "original_scans": [
+    "Home_001_2",
+    "Home_003_2"
+  ],
+  "source_declares_physical_date": false,
+  "unique_directed_station_triplets": 5
+}

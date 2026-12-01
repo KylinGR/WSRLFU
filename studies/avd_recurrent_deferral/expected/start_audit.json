@@ -1,0 +1,265 @@
+{
+  "methods": {
+    "detector": {
+      "counts": {
+        "correct": 339,
+        "deferrals": 21,
+        "open": 227,
+        "steps": 39852,
+        "wrong": 15
+      },
+      "gains": {
+        "unique_final_views": 2,
+        "unique_first_proposal_views": 1,
+        "unique_proposal_and_end_pairs": 2,
+        "unique_room_objects": 1,
+        "unique_rooms": 1,
+        "unique_starts": 5
+      },
+      "losses": {
+        "unique_final_views": 0,
+        "unique_first_proposal_views": 0,
+        "unique_proposal_and_end_pairs": 0,
+        "unique_room_objects": 0,
+        "unique_rooms": 0,
+        "unique_starts": 0
+      },
+      "transitions": {
+        "correct_to_correct": 334,
+        "open_to_open": 212,
+        "wrong_to_correct": 5,
+        "wrong_to_open": 15,
+        "wrong_to_wrong": 15
+      }
+    },
+    "fixed_0.50": {
+      "counts": {
+        "correct": 336,
+        "deferrals": 5,
+        "open": 215,
+        "steps": 38918,
+        "wrong": 30
+      },
+      "gains": {
+        "unique_final_views": 1,
+        "unique_first_proposal_views": 1,
+        "unique_proposal_and_end_pairs": 1,
+        "unique_room_objects": 1,
+        "unique_rooms": 1,
+        "unique_starts": 2
+      },
+      "losses": {
+        "unique_final_views": 0,
+        "unique_first_proposal_views": 0,
+        "unique_proposal_and_end_pairs": 0,
+        "unique_room_objects": 0,
+        "unique_rooms": 0,
+        "unique_starts": 0
+      },
+      "transitions": {
+        "correct_to_correct": 334,
+        "open_to_open": 212,
+        "wrong_to_correct": 2,
+        "wrong_to_open": 3,
+        "wrong_to_wrong": 30
+      }
+    },
+    "fixed_0.80": {
+      "counts": {
+        "correct": 339,
+        "deferrals": 13,
+        "open": 220,
+        "steps": 39205,
+        "wrong": 22
+      },
+      "gains": {
+        "unique_final_views": 2,
+        "unique_first_proposal_views": 1,
+        "unique_proposal_and_end_pairs": 2,
+        "unique_room_objects": 1,
+        "unique_rooms": 1,
+        "unique_starts": 5
+      },
+      "losses": {
+        "unique_final_views": 0,
+        "unique_first_proposal_views": 0,
+        "unique_proposal_and_end_pairs": 0,
+        "unique_room_objects": 0,
+        "unique_rooms": 0,
+        "unique_starts": 0
+      },
+      "transitions": {
+        "correct_to_correct": 334,
+        "open_to_open": 212,
+        "wrong_to_correct": 5,
+        "wrong_to_open": 8,
+        "wrong_to_wrong": 22
+      }
+    },
+    "fixed_0.95": {
+      "counts": {
+        "correct": 322,
+        "deferrals": 84,
+        "open": 235,
+        "steps": 41143,
+        "wrong": 24
+      },
+      "gains": {
+        "unique_final_views": 2,
+        "unique_first_proposal_views": 1,
+        "unique_proposal_and_end_pairs": 2,
+        "unique_room_objects": 1,
+        "unique_rooms": 1,
+        "unique_starts": 5
+      },
+      "losses": {
+        "unique_final_views": 11,
+        "unique_first_proposal_views": 4,
+        "unique_proposal_and_end_pairs": 11,
+        "unique_room_objects": 3,
+        "unique_rooms": 2,
+        "unique_starts": 17
+      },
+      "transitions": {
+        "correct_to_correct": 317,
+        "correct_to_open": 9,
+        "correct_to_wrong": 8,
+        "open_to_open": 212,
+        "wrong_to_correct": 5,
+        "wrong_to_open": 14,
+        "wrong_to_wrong": 16
+      }
+    },
+    "learned": {
+      "counts": {
+        "correct": 334,
+        "deferrals": 0,
+        "open": 212,
+        "steps": 38610,
+        "wrong": 35
+      },
+      "gains": {
+        "unique_final_views": 0,
+        "unique_first_proposal_views": 0,
+        "unique_proposal_and_end_pairs": 0,
+        "unique_room_objects": 0,
+        "unique_rooms": 0,
+        "unique_starts": 0
+      },
+      "losses": {
+        "unique_final_views": 0,
+        "unique_first_proposal_views": 0,
+        "unique_proposal_and_end_pairs": 0,
+        "unique_room_objects": 0,
+        "unique_rooms": 0,
+        "unique_starts": 0
+      },
+      "transitions": {
+        "correct_to_correct": 334,
+        "open_to_open": 212,
+        "wrong_to_wrong": 35
+      }
+    },
+    "never": {
+      "counts": {
+        "correct": 334,
+        "deferrals": 0,
+        "open": 212,
+        "steps": 38610,
+        "wrong": 35
+      },
+      "gains": {
+        "unique_final_views": 0,
+        "unique_first_proposal_views": 0,
+        "unique_proposal_and_end_pairs": 0,
+        "unique_room_objects": 0,
+        "unique_rooms": 0,
+        "unique_starts": 0
+      },
+      "losses": {
+        "unique_final_views": 0,
+        "unique_first_proposal_views": 0,
+        "unique_proposal_and_end_pairs": 0,
+        "unique_room_objects": 0,
+        "unique_rooms": 0,
+        "unique_starts": 0
+      },
+      "transitions": {
+        "correct_to_correct": 334,
+        "open_to_open": 212,
+        "wrong_to_wrong": 35
+      }
+    },
+    "once": {
+      "counts": {
+        "correct": 292,
+        "deferrals": 364,
+        "open": 260,
+        "steps": 44727,
+        "wrong": 29
+      },
+      "gains": {
+        "unique_final_views": 6,
+        "unique_first_proposal_views": 5,
+        "unique_proposal_and_end_pairs": 6,
+        "unique_room_objects": 3,
+        "unique_rooms": 2,
+        "unique_starts": 11
+      },
+      "losses": {
+        "unique_final_views": 30,
+        "unique_first_proposal_views": 13,
+        "unique_proposal_and_end_pairs": 35,
+        "unique_room_objects": 4,
+        "unique_rooms": 2,
+        "unique_starts": 53
+      },
+      "transitions": {
+        "correct_to_correct": 281,
+        "correct_to_open": 31,
+        "correct_to_wrong": 22,
+        "open_to_open": 212,
+        "wrong_to_correct": 11,
+        "wrong_to_open": 17,
+        "wrong_to_wrong": 7
+      }
+    },
+    "value": {
+      "counts": {
+        "correct": 334,
+        "deferrals": 0,
+        "open": 212,
+        "steps": 38610,
+        "wrong": 35
+      },
+      "gains": {
+        "unique_final_views": 0,
+        "unique_first_proposal_views": 0,
+        "unique_proposal_and_end_pairs": 0,
+        "unique_room_objects": 0,
+        "unique_rooms": 0,
+        "unique_starts": 0
+      },
+      "losses": {
+        "unique_final_views": 0,
+        "unique_first_proposal_views": 0,
+        "unique_proposal_and_end_pairs": 0,
+        "unique_room_objects": 0,
+        "unique_rooms": 0,
+        "unique_starts": 0
+      },
+      "transitions": {
+        "correct_to_correct": 334,
+        "open_to_open": 212,
+        "wrong_to_wrong": 35
+      }
+    }
+  },
+  "multiplicities": {
+    "1": 562,
+    "2": 19
+  },
+  "official_rows": 600,
+  "trace_sha256": "6f34e32e3ffd3604c941748576cf2e0151aef9d86a0a8fcaa2d04b9c71f9acfd",
+  "unique_physical_starts": 581
+}

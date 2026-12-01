@@ -1,0 +1,29 @@
+{
+  "actual_switch_weights": {
+    "alternative_goal_pairs": 129,
+    "first_diverges": 12,
+    "old_annotation_opposite": 8,
+    "one_common_exact_success_other_first_diverges": 0,
+    "only_one_new_goal_preserves_next": 27,
+    "opposite_and_common_success": 0,
+    "opposite_and_first_diverges": 0,
+    "opposite_and_one_common_exact_success_other_first_diverges": 0,
+    "original_qualified_switches": 1732,
+    "remaining_multiple": 93,
+    "success_varies_by_predecessor": 5,
+    "whole_common": 26,
+    "whole_common_strict_success": 6
+  },
+  "cohort": "unfamiliar",
+  "distinct_class_goal_weights": {
+    "first_diverges": 11,
+    "old_annotation_opposite": 8,
+    "opposite_and_common_success": 0,
+    "opposite_and_first_diverges": 0,
+    "remaining_multiple": 89,
+    "success_varies_by_predecessor": 5,
+    "whole_common": 26,
+    "whole_common_strict_success": 6
+  },
+  "posthoc": "retaining the measured previous discrete command"
+}

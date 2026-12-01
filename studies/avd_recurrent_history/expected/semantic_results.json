@@ -1,0 +1,127 @@
+{
+  "by_room_target": {
+    "Home_010_1/2/policy_reachable": {
+      "ambiguous_groups": 200,
+      "common_action": 143,
+      "common_action_known_prior_target_visibility": 125,
+      "common_action_unknown_prior_target_visibility": 18,
+      "common_movement": 142,
+      "common_movement_different_named_set": 98,
+      "common_movement_opposite_target_visibility": 17,
+      "different_annotated_names": 140,
+      "native_pasts_in_these_groups": 36,
+      "opposite_target_visibility": 24
+    },
+    "Home_010_1/2/scheduled": {
+      "ambiguous_groups": 1346,
+      "common_action": 790,
+      "common_action_known_prior_target_visibility": 649,
+      "common_action_unknown_prior_target_visibility": 141,
+      "common_movement": 763,
+      "common_movement_different_named_set": 612,
+      "common_movement_opposite_target_visibility": 121,
+      "different_annotated_names": 1136,
+      "native_pasts_in_these_groups": 595,
+      "opposite_target_visibility": 313
+    },
+    "Home_010_1/5/policy_reachable": {
+      "ambiguous_groups": 262,
+      "common_action": 96,
+      "common_action_known_prior_target_visibility": 69,
+      "common_action_unknown_prior_target_visibility": 27,
+      "common_movement": 96,
+      "common_movement_different_named_set": 81,
+      "common_movement_opposite_target_visibility": 27,
+      "different_annotated_names": 226,
+      "native_pasts_in_these_groups": 54,
+      "opposite_target_visibility": 59
+    },
+    "Home_010_1/5/scheduled": {
+      "ambiguous_groups": 1346,
+      "common_action": 483,
+      "common_action_known_prior_target_visibility": 402,
+      "common_action_unknown_prior_target_visibility": 81,
+      "common_movement": 481,
+      "common_movement_different_named_set": 358,
+      "common_movement_opposite_target_visibility": 80,
+      "different_annotated_names": 1136,
+      "native_pasts_in_these_groups": 398,
+      "opposite_target_visibility": 237
+    },
+    "Home_015_1/25/policy_reachable": {
+      "ambiguous_groups": 135,
+      "common_action": 66,
+      "common_action_known_prior_target_visibility": 47,
+      "common_action_unknown_prior_target_visibility": 19,
+      "common_movement": 65,
+      "common_movement_different_named_set": 65,
+      "common_movement_opposite_target_visibility": 18,
+      "different_annotated_names": 133,
+      "native_pasts_in_these_groups": 36,
+      "opposite_target_visibility": 47
+    },
+    "Home_015_1/25/scheduled": {
+      "ambiguous_groups": 1068,
+      "common_action": 684,
+      "common_action_known_prior_target_visibility": 606,
+      "common_action_unknown_prior_target_visibility": 78,
+      "common_movement": 666,
+      "common_movement_different_named_set": 508,
+      "common_movement_opposite_target_visibility": 67,
+      "different_annotated_names": 875,
+      "native_pasts_in_these_groups": 314,
+      "opposite_target_visibility": 233
+    },
+    "Home_015_1/5/policy_reachable": {
+      "ambiguous_groups": 145,
+      "common_action": 50,
+      "common_action_known_prior_target_visibility": 44,
+      "common_action_unknown_prior_target_visibility": 6,
+      "common_movement": 49,
+      "common_movement_different_named_set": 48,
+      "common_movement_opposite_target_visibility": 5,
+      "different_annotated_names": 136,
+      "native_pasts_in_these_groups": 10,
+      "opposite_target_visibility": 14
+    },
+    "Home_015_1/5/scheduled": {
+      "ambiguous_groups": 1068,
+      "common_action": 476,
+      "common_action_known_prior_target_visibility": 401,
+      "common_action_unknown_prior_target_visibility": 75,
+      "common_movement": 399,
+      "common_movement_different_named_set": 277,
+      "common_movement_opposite_target_visibility": 25,
+      "different_annotated_names": 875,
+      "native_pasts_in_these_groups": 94,
+      "opposite_target_visibility": 236
+    }
+  },
+  "rows_sha256": "be0bac6a397fb7e305abd0b82997d84dab4f07bf4db84a5ee93af27327b9e992",
+  "summary": {
+    "policy_reachable": {
+      "ambiguous_groups": 742,
+      "common_action": 355,
+      "common_action_known_prior_target_visibility": 285,
+      "common_action_unknown_prior_target_visibility": 70,
+      "common_movement": 352,
+      "common_movement_different_named_set": 292,
+      "common_movement_opposite_target_visibility": 67,
+      "different_annotated_names": 635,
+      "native_pasts_in_these_groups": 136,
+      "opposite_target_visibility": 144
+    },
+    "scheduled": {
+      "ambiguous_groups": 4828,
+      "common_action": 2433,
+      "common_action_known_prior_target_visibility": 2058,
+      "common_action_unknown_prior_target_visibility": 375,
+      "common_movement": 2309,
+      "common_movement_different_named_set": 1755,
+      "common_movement_opposite_target_visibility": 293,
+      "different_annotated_names": 4022,
+      "native_pasts_in_these_groups": 1401,
+      "opposite_target_visibility": 1019
+    }
+  }
+}

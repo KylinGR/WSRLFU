@@ -1,0 +1,134 @@
+{
+  "source_url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/spot_indoor_stairs/spot_indoor_stairs_data.h5",
+  "etag": "\"d77c4d24fb5fc7ec20c4ecb5c7d5779f-3971\"",
+  "total_bytes": 33303164645,
+  "downloaded_bytes": 8650752,
+  "rows": [
+    {
+      "pose": 23,
+      "pose_us": 2551810,
+      "lidar": 24,
+      "lidar_s": 2451810,
+      "lidar_e": 2551705,
+      "rgb": 63,
+      "rgb_us": 2560000,
+      "rgb_image_shape": [
+        800,
+        1280,
+        3
+      ],
+      "lidar_packet_sha256": "5514385f299373ba980df0e6a9e0c0d01f9c76728c4b614bbfaf57be88b2c85f",
+      "lidar_ranges_sha256": "ec7f7dbf89eac084fc9947169739de6935e6d6063da37d3035880450de45a83c",
+      "camera_array_sha256": "2ea908d40fa8759b4b17db7d203e882c853571ac26cc1823bbcac47f9748bc63",
+      "valid": 89181
+    },
+    {
+      "pose": 27,
+      "pose_us": 2951889,
+      "lidar": 28,
+      "lidar_s": 2851889,
+      "lidar_e": 2951898,
+      "rgb": 73,
+      "rgb_us": 2960000,
+      "rgb_image_shape": [
+        800,
+        1280,
+        3
+      ],
+      "lidar_packet_sha256": "0a16e22990b8e350ea90aa8e3da7caa0cc51a7fe9be33cf35c715ccd0dc58b6c",
+      "lidar_ranges_sha256": "fb18d9c9f87c173a1e07915b231d945091109832a88d0e6b947883dcf92787e6",
+      "camera_array_sha256": "cc6aaf7f3d6c7b01f40c576ff50e115f0b05aff142b1a4c78512bf23b8cc9d8f",
+      "valid": 89263
+    },
+    {
+      "pose": 31,
+      "pose_us": 3352029,
+      "lidar": 32,
+      "lidar_s": 3252029,
+      "lidar_e": 3351934,
+      "rgb": 83,
+      "rgb_us": 3360000,
+      "rgb_image_shape": [
+        800,
+        1280,
+        3
+      ],
+      "lidar_packet_sha256": "4eb53dd893869b24b940f1810e52c3edd2b51e6e34082cad4a4c7d883e32fd85",
+      "lidar_ranges_sha256": "10363f96968a194710f86977a449820fa99dd5c435f305f233596098bf93ca40",
+      "camera_array_sha256": "6a0b2e95ce6fde3a49a30c79d503e0c703361140033a596941dbbc5b12fedb5e",
+      "valid": 89104
+    },
+    {
+      "pose": 225,
+      "pose_us": 22754468,
+      "lidar": 226,
+      "lidar_s": 22654468,
+      "lidar_e": 22754024,
+      "rgb": 568,
+      "rgb_us": 22760000,
+      "rgb_image_shape": [
+        800,
+        1280,
+        3
+      ],
+      "lidar_packet_sha256": "5bdae4d8bf21f264ec6738fb59c2ef0d1156164405b45ce24b36ff9b591a3a1a",
+      "lidar_ranges_sha256": "f5080e1e63367573601bc8e3f8d50619ddd0c967dec986070f1678ecbacb49df",
+      "camera_array_sha256": "6547ba6e3726f743ee3ee1d7d3e6b5b1c7a39212a7abeb031cfd110a1d020aac",
+      "valid": 105702
+    },
+    {
+      "pose": 540,
+      "pose_us": 54252913,
+      "lidar": 541,
+      "lidar_s": 54152913,
+      "lidar_e": 54252533,
+      "rgb": 1355,
+      "rgb_us": 54240000,
+      "rgb_image_shape": [
+        800,
+        1280,
+        3
+      ],
+      "lidar_packet_sha256": "e4283b68d04aa179d93bbd5f44e7124876c797987c44bb8de11a306eac784a2e",
+      "lidar_ranges_sha256": "03520f750cd7e373f474985a0ba228ef2fa4191ae98de54404f8b3486c197440",
+      "camera_array_sha256": "d76f9dc1b34b81c822c33762755a9ca154f5928283138eb4fb89555c6324f788",
+      "valid": 97574
+    },
+    {
+      "pose": 716,
+      "pose_us": 71853223,
+      "lidar": 717,
+      "lidar_s": 71753223,
+      "lidar_e": 71853232,
+      "rgb": 1795,
+      "rgb_us": 71840000,
+      "rgb_image_shape": [
+        800,
+        1280,
+        3
+      ],
+      "lidar_packet_sha256": "10d27be52750d1a1b3850155eae1465aa23c1b696fbaf509e4fc0e4bc71254ee",
+      "lidar_ranges_sha256": "d5150ffeb472c57d43b00884ea3debbc5f1d601523d16ccc84715c32f6ddc86b",
+      "camera_array_sha256": "ab329cbdf3d92f88a8fde34ede78d8548447951888d654f46235154ef9cc7c09",
+      "valid": 95265
+    },
+    {
+      "pose": 883,
+      "pose_us": 88551866,
+      "lidar": 884,
+      "lidar_s": 88451866,
+      "lidar_e": 88552623,
+      "rgb": 2213,
+      "rgb_us": 88560000,
+      "rgb_image_shape": [
+        800,
+        1280,
+        3
+      ],
+      "lidar_packet_sha256": "8e1739b42b543642bdf6510e980f4f363b1ecf63c90a2276745c1521cdda3aa9",
+      "lidar_ranges_sha256": "2b93b704560efc1801dbe56cfa3db338ea9f9f1d659b911d3900f8b2f36880bb",
+      "camera_array_sha256": "e54eccc864bb19ce2c899f706b2edf2316facf0fefa0b6038c58cd2dce1718ec",
+      "valid": 97304
+    }
+  ]
+}

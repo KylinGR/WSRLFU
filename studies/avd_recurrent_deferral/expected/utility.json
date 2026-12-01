@@ -1,0 +1,161 @@
+{
+  "condition": "delta_correct + avoided_wrong*w - extra_actions*c > 0; equality is a tie",
+  "sources": {
+    "results.json": "937b28fe93a8d2875cc3c75787a32082c99ca7f735bcc62657e68165e2d815ed",
+    "transfer_results.json": "a43554e18e8f964acfd391ec87713aa80dcf1802922f58eeb07de4132916bc52"
+  },
+  "strict_instance_utility": "correct - w*wrong - c*actions; timeout=0, w>=0, c>=0",
+  "thresholds": {
+    "familiar_targets": {
+      "Home_010_1": {
+        "abstention_strictly_preferred_at_zero_action_cost_if_w_greater_than": "0",
+        "avoided_wrong": 11,
+        "extra_actions": 703,
+        "frozen_gate": {
+          "correct": 140,
+          "open": 152,
+          "steps": 23358,
+          "wrong": 8
+        },
+        "gain_correct": 0,
+        "jobs": 300,
+        "maximum_action_cost_intercept": "0",
+        "maximum_action_cost_slope_in_w": "11/703",
+        "original": {
+          "correct": 140,
+          "open": 141,
+          "steps": 22655,
+          "wrong": 19
+        }
+      },
+      "Home_015_1": {
+        "abstention_strictly_preferred_at_zero_action_cost_if_w_greater_than": "-5/9",
+        "avoided_wrong": 9,
+        "extra_actions": 539,
+        "frozen_gate": {
+          "correct": 217,
+          "open": 76,
+          "steps": 17006,
+          "wrong": 7
+        },
+        "gain_correct": 5,
+        "jobs": 300,
+        "maximum_action_cost_intercept": "5/539",
+        "maximum_action_cost_slope_in_w": "9/539",
+        "original": {
+          "correct": 212,
+          "open": 72,
+          "steps": 16467,
+          "wrong": 16
+        }
+      },
+      "all": {
+        "abstention_strictly_preferred_at_zero_action_cost_if_w_greater_than": "-1/4",
+        "avoided_wrong": 20,
+        "extra_actions": 1242,
+        "frozen_gate": {
+          "correct": 357,
+          "open": 228,
+          "steps": 40364,
+          "wrong": 15
+        },
+        "gain_correct": 5,
+        "jobs": 600,
+        "maximum_action_cost_intercept": "5/1242",
+        "maximum_action_cost_slope_in_w": "10/621",
+        "original": {
+          "correct": 352,
+          "open": 213,
+          "steps": 39122,
+          "wrong": 35
+        }
+      }
+    },
+    "unfamiliar_targets": {
+      "Home_001_2": {
+        "abstention_strictly_preferred_at_zero_action_cost_if_w_greater_than": "5/18",
+        "avoided_wrong": 36,
+        "extra_actions": 5024,
+        "frozen_gate": {
+          "correct": 74,
+          "open": 340,
+          "steps": 49135,
+          "wrong": 186
+        },
+        "gain_correct": -10,
+        "jobs": 600,
+        "maximum_action_cost_intercept": "-5/2512",
+        "maximum_action_cost_slope_in_w": "9/1256",
+        "original": {
+          "correct": 84,
+          "open": 294,
+          "steps": 44111,
+          "wrong": 222
+        }
+      },
+      "Home_003_2": {
+        "abstention_strictly_preferred_at_zero_action_cost_if_w_greater_than": "11/25",
+        "avoided_wrong": 25,
+        "extra_actions": 3676,
+        "frozen_gate": {
+          "correct": 40,
+          "open": 621,
+          "steps": 81683,
+          "wrong": 69
+        },
+        "gain_correct": -11,
+        "jobs": 730,
+        "maximum_action_cost_intercept": "-11/3676",
+        "maximum_action_cost_slope_in_w": "25/3676",
+        "original": {
+          "correct": 51,
+          "open": 585,
+          "steps": 78007,
+          "wrong": 94
+        }
+      },
+      "Home_005_2": {
+        "abstention_strictly_preferred_at_zero_action_cost_if_w_greater_than": "-10/91",
+        "avoided_wrong": 91,
+        "extra_actions": 9219,
+        "frozen_gate": {
+          "correct": 213,
+          "open": 237,
+          "steps": 42026,
+          "wrong": 150
+        },
+        "gain_correct": 10,
+        "jobs": 600,
+        "maximum_action_cost_intercept": "10/9219",
+        "maximum_action_cost_slope_in_w": "13/1317",
+        "original": {
+          "correct": 203,
+          "open": 156,
+          "steps": 32807,
+          "wrong": 241
+        }
+      },
+      "jobs": {
+        "abstention_strictly_preferred_at_zero_action_cost_if_w_greater_than": "11/152",
+        "avoided_wrong": 152,
+        "extra_actions": 17919,
+        "frozen_gate": {
+          "correct": 327,
+          "open": 1198,
+          "steps": 172844,
+          "wrong": 405
+        },
+        "gain_correct": -11,
+        "jobs": 1930,
+        "maximum_action_cost_intercept": "-1/1629",
+        "maximum_action_cost_slope_in_w": "152/17919",
+        "original": {
+          "correct": 338,
+          "open": 1035,
+          "steps": 154925,
+          "wrong": 557
+        }
+      }
+    }
+  }
+}

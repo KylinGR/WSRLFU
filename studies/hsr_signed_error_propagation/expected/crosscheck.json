@@ -1,0 +1,261 @@
+{
+  "firsts": {
+    "correct": 12,
+    "unsupported": 2,
+    "wrong": 3
+  },
+  "gates": {
+    "aligned_appearance": {
+      "acquisitions": {
+        "pcd_bytes": 787297151,
+        "scans": 118
+      },
+      "distinct_target_dates": 145,
+      "distinct_target_dates_with_grade": {
+        "correct": 31,
+        "open_unwitnessed": 52,
+        "open_witnessed": 58,
+        "unsupported": 4,
+        "wrong": 4
+      },
+      "eligible": {
+        "correct retained": 50,
+        "unsupported retained": 4,
+        "wrong retained": 8
+      },
+      "followup": {
+        "correct": 36,
+        "open_unwitnessed": 57,
+        "open_witnessed": 73,
+        "unsupported": 5,
+        "wrong": 5
+      },
+      "target_dates_with_different_grades_across_contexts": 4
+    },
+    "always": {
+      "acquisitions": {
+        "pcd_bytes": 787297151,
+        "scans": 118
+      },
+      "distinct_target_dates": 145,
+      "distinct_target_dates_with_grade": {
+        "correct": 31,
+        "open_unwitnessed": 52,
+        "open_witnessed": 57,
+        "unsupported": 4,
+        "wrong": 5
+      },
+      "eligible": {
+        "correct retained": 50,
+        "unsupported retained": 4,
+        "wrong retained": 9
+      },
+      "followup": {
+        "correct": 36,
+        "open_unwitnessed": 57,
+        "open_witnessed": 71,
+        "unsupported": 5,
+        "wrong": 7
+      },
+      "target_dates_with_different_grades_across_contexts": 4
+    },
+    "always_appearance": {
+      "acquisitions": {
+        "pcd_bytes": 782345642,
+        "scans": 119
+      },
+      "distinct_target_dates": 145,
+      "distinct_target_dates_with_grade": {
+        "correct": 31,
+        "open_unwitnessed": 52,
+        "open_witnessed": 57,
+        "unsupported": 4,
+        "wrong": 5
+      },
+      "eligible": {
+        "correct retained": 50,
+        "unsupported retained": 4,
+        "wrong retained": 9
+      },
+      "followup": {
+        "correct": 36,
+        "open_unwitnessed": 57,
+        "open_witnessed": 71,
+        "unsupported": 5,
+        "wrong": 7
+      },
+      "target_dates_with_different_grades_across_contexts": 4
+    },
+    "always_route": {
+      "acquisitions": {
+        "pcd_bytes": 787297151,
+        "scans": 118
+      },
+      "distinct_target_dates": 145,
+      "distinct_target_dates_with_grade": {
+        "correct": 26,
+        "open_unwitnessed": 53,
+        "open_witnessed": 61,
+        "unsupported": 3,
+        "wrong": 4
+      },
+      "eligible": {
+        "correct retained": 47,
+        "unsupported retained": 4,
+        "wrong retained": 8
+      },
+      "followup": {
+        "correct": 31,
+        "open_unwitnessed": 58,
+        "open_witnessed": 78,
+        "unsupported": 4,
+        "wrong": 5
+      },
+      "target_dates_with_different_grades_across_contexts": 2
+    },
+    "high": {
+      "acquisitions": {
+        "pcd_bytes": 782345642,
+        "scans": 119
+      },
+      "distinct_target_dates": 145,
+      "distinct_target_dates_with_grade": {
+        "correct": 29,
+        "open_unwitnessed": 53,
+        "open_witnessed": 60,
+        "unsupported": 3,
+        "wrong": 4
+      },
+      "eligible": {
+        "correct deferred": 29,
+        "correct retained": 19,
+        "unsupported deferred": 4,
+        "wrong deferred": 4,
+        "wrong retained": 4
+      },
+      "followup": {
+        "correct": 34,
+        "open_unwitnessed": 58,
+        "open_witnessed": 75,
+        "unsupported": 4,
+        "wrong": 5
+      },
+      "target_dates_with_different_grades_across_contexts": 4
+    },
+    "never": {
+      "acquisitions": {
+        "pcd_bytes": 782345642,
+        "scans": 119
+      },
+      "distinct_target_dates": 145,
+      "distinct_target_dates_with_grade": {
+        "correct": 26,
+        "open_unwitnessed": 53,
+        "open_witnessed": 61,
+        "unsupported": 3,
+        "wrong": 4
+      },
+      "eligible": {
+        "correct deferred": 47,
+        "unsupported deferred": 4,
+        "wrong deferred": 8
+      },
+      "followup": {
+        "correct": 31,
+        "open_unwitnessed": 58,
+        "open_witnessed": 78,
+        "unsupported": 4,
+        "wrong": 5
+      },
+      "target_dates_with_different_grades_across_contexts": 2
+    },
+    "same_surface": {
+      "acquisitions": {
+        "pcd_bytes": 782345642,
+        "scans": 119
+      },
+      "distinct_target_dates": 145,
+      "distinct_target_dates_with_grade": {
+        "correct": 31,
+        "open_unwitnessed": 53,
+        "open_witnessed": 58,
+        "unsupported": 3,
+        "wrong": 4
+      },
+      "eligible": {
+        "correct deferred": 14,
+        "correct retained": 36,
+        "unsupported deferred": 3,
+        "unsupported retained": 1,
+        "wrong deferred": 3,
+        "wrong retained": 5
+      },
+      "followup": {
+        "correct": 36,
+        "open_unwitnessed": 58,
+        "open_witnessed": 73,
+        "unsupported": 4,
+        "wrong": 5
+      },
+      "target_dates_with_different_grades_across_contexts": 4
+    },
+    "strict_appearance": {
+      "acquisitions": {
+        "pcd_bytes": 787297151,
+        "scans": 118
+      },
+      "distinct_target_dates": 145,
+      "distinct_target_dates_with_grade": {
+        "correct": 29,
+        "open_unwitnessed": 53,
+        "open_witnessed": 60,
+        "unsupported": 3,
+        "wrong": 4
+      },
+      "eligible": {
+        "correct retained": 48,
+        "unsupported retained": 4,
+        "wrong retained": 8
+      },
+      "followup": {
+        "correct": 34,
+        "open_unwitnessed": 58,
+        "open_witnessed": 75,
+        "unsupported": 4,
+        "wrong": 5
+      },
+      "target_dates_with_different_grades_across_contexts": 4
+    }
+  },
+  "grants": {
+    "correct": 5,
+    "unsupported": 1,
+    "wrong": 1
+  },
+  "reports": {
+    "correct": 3,
+    "unsupported": 2,
+    "wrong": 1
+  },
+  "transitions": {
+    "correct": {
+      "correct -> correct": 17,
+      "correct -> open_witnessed": 3,
+      "open_unwitnessed -> open_unwitnessed": 7,
+      "open_witnessed -> open_witnessed": 22,
+      "unsupported -> unsupported": 1
+    },
+    "unsupported": {
+      "unsupported -> unsupported": 1,
+      "wrong -> open_witnessed": 2,
+      "wrong -> wrong": 1
+    },
+    "wrong": {
+      "correct -> correct": 4,
+      "open_unwitnessed -> open_unwitnessed": 2,
+      "open_witnessed -> open_witnessed": 1,
+      "unsupported -> unsupported": 2
+    }
+  },
+  "writes": 63
+}

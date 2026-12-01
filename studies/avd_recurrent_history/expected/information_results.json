@@ -1,0 +1,114 @@
+{
+  "commands/1": {
+    "conditional_bits": 0.5214625247369555,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.5260382333553065,
+    "no_detail_groups": 355,
+    "no_detail_histories": 728
+  },
+  "commands/12": {
+    "conditional_bits": 0.8654398072208875,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.8813447593935398,
+    "no_detail_groups": 113,
+    "no_detail_histories": 232
+  },
+  "commands/2": {
+    "conditional_bits": 0.6310634888150638,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.6381015161502966,
+    "no_detail_groups": 276,
+    "no_detail_histories": 568
+  },
+  "commands/3": {
+    "conditional_bits": 0.6979783042430974,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.7053394858272907,
+    "no_detail_groups": 226,
+    "no_detail_histories": 466
+  },
+  "commands/5": {
+    "conditional_bits": 0.7611124093919552,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.7699406723796968,
+    "no_detail_groups": 181,
+    "no_detail_histories": 371
+  },
+  "commands/8": {
+    "conditional_bits": 0.8187984838839307,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.8325642715886619,
+    "no_detail_groups": 145,
+    "no_detail_histories": 297
+  },
+  "commands_and_prior_visibility/1": {
+    "conditional_bits": 0.618700346097751,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.6255767963085036,
+    "no_detail_groups": 285,
+    "no_detail_histories": 586
+  },
+  "commands_and_prior_visibility/12": {
+    "conditional_bits": 0.8936236486857283,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.9110085695451549,
+    "no_detail_groups": 94,
+    "no_detail_histories": 193
+  },
+  "commands_and_prior_visibility/2": {
+    "conditional_bits": 0.7111622198660374,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.7205009887936717,
+    "no_detail_groups": 219,
+    "no_detail_histories": 452
+  },
+  "commands_and_prior_visibility/3": {
+    "conditional_bits": 0.7622563365465429,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.7719182597231378,
+    "no_detail_groups": 181,
+    "no_detail_histories": 374
+  },
+  "commands_and_prior_visibility/5": {
+    "conditional_bits": 0.813027298978088,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.8246539222148979,
+    "no_detail_groups": 146,
+    "no_detail_histories": 300
+  },
+  "commands_and_prior_visibility/8": {
+    "conditional_bits": 0.8588478494094175,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.8747528015820699,
+    "no_detail_groups": 118,
+    "no_detail_histories": 242
+  },
+  "prior_source": {
+    "conditional_bits": 1.0384980306968141,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 1.063941990771259,
+    "no_detail_groups": 0,
+    "no_detail_histories": 0
+  },
+  "prior_target_visibility": {
+    "conditional_bits": 0.1938293342236702,
+    "groups": 742,
+    "histories": 1517,
+    "mean_fixed_length_bits": 0.1951219512195122,
+    "no_detail_groups": 598,
+    "no_detail_histories": 1221
+  }
+}

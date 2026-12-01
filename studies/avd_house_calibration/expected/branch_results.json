@@ -1,0 +1,262 @@
+{
+  "alternate_actions_sha256": "662515bf900943627a998e13a0ffab1b61e661f7d32846f1160519aeb276f91d",
+  "arms": {
+    "f1": {
+      "distinct_jobs_per_transition": {
+        "all": {
+          "correct_to_correct": 27,
+          "correct_to_open": 26,
+          "correct_to_wrong": 1,
+          "open_to_correct": 45,
+          "open_to_open": 351,
+          "open_to_wrong": 8,
+          "wrong_to_open": 12,
+          "wrong_to_wrong": 6
+        },
+        "correct_cue": {
+          "correct_to_correct": 13,
+          "correct_to_open": 8,
+          "correct_to_wrong": 1,
+          "open_to_correct": 11,
+          "open_to_open": 40,
+          "open_to_wrong": 6
+        },
+        "home/Home_010_1": {
+          "correct_to_correct": 15,
+          "correct_to_open": 15,
+          "correct_to_wrong": 1,
+          "open_to_correct": 29,
+          "open_to_open": 202,
+          "open_to_wrong": 4,
+          "wrong_to_open": 2,
+          "wrong_to_wrong": 1
+        },
+        "home/Home_015_1": {
+          "correct_to_correct": 12,
+          "correct_to_open": 11,
+          "open_to_correct": 16,
+          "open_to_open": 149,
+          "open_to_wrong": 4,
+          "wrong_to_open": 10,
+          "wrong_to_wrong": 5
+        },
+        "target/2": {
+          "correct_to_correct": 14,
+          "correct_to_open": 13,
+          "correct_to_wrong": 1,
+          "open_to_correct": 17,
+          "open_to_open": 86,
+          "open_to_wrong": 4,
+          "wrong_to_open": 2,
+          "wrong_to_wrong": 1
+        },
+        "target/25": {
+          "correct_to_correct": 2,
+          "open_to_correct": 5,
+          "open_to_open": 83
+        },
+        "target/5": {
+          "correct_to_correct": 11,
+          "correct_to_open": 13,
+          "open_to_correct": 23,
+          "open_to_open": 182,
+          "open_to_wrong": 4,
+          "wrong_to_open": 10,
+          "wrong_to_wrong": 5
+        },
+        "wrong_cue": {
+          "correct_to_correct": 15,
+          "correct_to_open": 20,
+          "open_to_correct": 45,
+          "open_to_open": 342,
+          "open_to_wrong": 5,
+          "wrong_to_open": 12,
+          "wrong_to_wrong": 6
+        }
+      },
+      "occurrences": {
+        "all": {
+          "correct_to_correct": 37,
+          "correct_to_open": 45,
+          "correct_to_wrong": 1,
+          "open_to_correct": 76,
+          "open_to_open": 776,
+          "open_to_wrong": 11,
+          "wrong_to_open": 17,
+          "wrong_to_wrong": 6
+        },
+        "correct_cue": {
+          "correct_to_correct": 16,
+          "correct_to_open": 9,
+          "correct_to_wrong": 1,
+          "open_to_correct": 11,
+          "open_to_open": 41,
+          "open_to_wrong": 6
+        },
+        "home/Home_010_1": {
+          "correct_to_correct": 23,
+          "correct_to_open": 27,
+          "correct_to_wrong": 1,
+          "open_to_correct": 49,
+          "open_to_open": 494,
+          "open_to_wrong": 4,
+          "wrong_to_open": 7,
+          "wrong_to_wrong": 1
+        },
+        "home/Home_015_1": {
+          "correct_to_correct": 14,
+          "correct_to_open": 18,
+          "open_to_correct": 27,
+          "open_to_open": 282,
+          "open_to_wrong": 7,
+          "wrong_to_open": 10,
+          "wrong_to_wrong": 5
+        },
+        "target/2": {
+          "correct_to_correct": 22,
+          "correct_to_open": 21,
+          "correct_to_wrong": 1,
+          "open_to_correct": 25,
+          "open_to_open": 219,
+          "open_to_wrong": 4,
+          "wrong_to_open": 7,
+          "wrong_to_wrong": 1
+        },
+        "target/25": {
+          "correct_to_correct": 2,
+          "open_to_correct": 7,
+          "open_to_open": 149
+        },
+        "target/5": {
+          "correct_to_correct": 13,
+          "correct_to_open": 24,
+          "open_to_correct": 44,
+          "open_to_open": 408,
+          "open_to_wrong": 7,
+          "wrong_to_open": 10,
+          "wrong_to_wrong": 5
+        },
+        "wrong_cue": {
+          "correct_to_correct": 21,
+          "correct_to_open": 36,
+          "open_to_correct": 65,
+          "open_to_open": 735,
+          "open_to_wrong": 5,
+          "wrong_to_open": 17,
+          "wrong_to_wrong": 6
+        }
+      }
+    },
+    "p80": {
+      "distinct_jobs_per_transition": {
+        "all": {
+          "correct_to_correct": 29,
+          "correct_to_open": 25,
+          "open_to_correct": 46,
+          "open_to_open": 368,
+          "open_to_wrong": 3
+        },
+        "correct_cue": {
+          "correct_to_correct": 17,
+          "correct_to_open": 10,
+          "open_to_correct": 12,
+          "open_to_open": 46,
+          "open_to_wrong": 3
+        },
+        "home/Home_010_1": {
+          "correct_to_correct": 17,
+          "correct_to_open": 14,
+          "open_to_correct": 30,
+          "open_to_open": 208
+        },
+        "home/Home_015_1": {
+          "correct_to_correct": 12,
+          "correct_to_open": 11,
+          "open_to_correct": 16,
+          "open_to_open": 160,
+          "open_to_wrong": 3
+        },
+        "target/2": {
+          "correct_to_correct": 16,
+          "correct_to_open": 12,
+          "open_to_correct": 18,
+          "open_to_open": 92
+        },
+        "target/25": {
+          "correct_to_correct": 2,
+          "open_to_correct": 5,
+          "open_to_open": 83
+        },
+        "target/5": {
+          "correct_to_correct": 11,
+          "correct_to_open": 13,
+          "open_to_correct": 23,
+          "open_to_open": 193,
+          "open_to_wrong": 3
+        },
+        "wrong_cue": {
+          "correct_to_correct": 13,
+          "correct_to_open": 18,
+          "open_to_correct": 45,
+          "open_to_open": 359,
+          "open_to_wrong": 3
+        }
+      },
+      "occurrences": {
+        "all": {
+          "correct_to_correct": 36,
+          "correct_to_open": 44,
+          "open_to_correct": 80,
+          "open_to_open": 816,
+          "open_to_wrong": 6
+        },
+        "correct_cue": {
+          "correct_to_correct": 19,
+          "correct_to_open": 11,
+          "open_to_correct": 13,
+          "open_to_open": 47,
+          "open_to_wrong": 3
+        },
+        "home/Home_010_1": {
+          "correct_to_correct": 22,
+          "correct_to_open": 26,
+          "open_to_correct": 53,
+          "open_to_open": 516
+        },
+        "home/Home_015_1": {
+          "correct_to_correct": 14,
+          "correct_to_open": 18,
+          "open_to_correct": 27,
+          "open_to_open": 300,
+          "open_to_wrong": 6
+        },
+        "target/2": {
+          "correct_to_correct": 21,
+          "correct_to_open": 20,
+          "open_to_correct": 29,
+          "open_to_open": 241
+        },
+        "target/25": {
+          "correct_to_correct": 2,
+          "open_to_correct": 7,
+          "open_to_open": 149
+        },
+        "target/5": {
+          "correct_to_correct": 13,
+          "correct_to_open": 24,
+          "open_to_correct": 44,
+          "open_to_open": 426,
+          "open_to_wrong": 6
+        },
+        "wrong_cue": {
+          "correct_to_correct": 17,
+          "correct_to_open": 33,
+          "open_to_correct": 67,
+          "open_to_open": 769,
+          "open_to_wrong": 3
+        }
+      }
+    }
+  },
+  "original_actions_sha256": "58a9e237fb52d7007931358829931d12cf0bcc92b32903232618daa4b6387de6"
+}

@@ -1,0 +1,8 @@
+{
+  "distinct_history_groups": 3,
+  "distinct_nominated_starts": 4,
+  "original_catalog_jobs": 1930,
+  "original_environment_sha256": "48ecba4fd0ebd08b5cda687dacb8bb5a8a2110d815fe127e1d06fd814f55ceb8",
+  "recovered_rows": 4,
+  "source_details_sha256": "c4bde658b7becfc76f12b246678e444cd14c95e0d9e8a0568c5f7568e74c5325"
+}

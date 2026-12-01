@@ -1,0 +1,110 @@
+{
+  "adapted_training_names": [
+    "lettuce",
+    "bottle",
+    "spatula",
+    "sofa",
+    "refrigerator",
+    "chair",
+    "plate",
+    "papertowel",
+    "shelf",
+    "pillow",
+    "creditcard",
+    "tennisracket",
+    "tablelamp",
+    "basketball",
+    "television",
+    "laptop",
+    "cellulartelephone",
+    "alarmclock",
+    "book",
+    "tomato",
+    "toilettissue",
+    "countertop",
+    "ladle",
+    "saltshaker"
+  ],
+  "author_selected_names_outside_renderer_output_alphabet": 24,
+  "distinct_labels": [
+    4074,
+    92
+  ],
+  "eligible_labels": [
+    383,
+    79
+  ],
+  "native_training_names": [
+    "doorway 299e0290580ae7f39f463743b9c7a2e7 1 3",
+    "window aba84c35029e34c5a7e807b17919bc88 1 1",
+    "painting 46a48fc2364572687fb03db59e5ca930 1 1",
+    "doorway a2e95c160d95ef7cd711574d6d390657 1 0",
+    "chestofdrawers fdf8ab53e7ce731f1fcbde4be80ad603 1 4",
+    "painting b70ebc078c13089ff0b3661a468f5118 1 0",
+    "doorway 134711093898293b5c02cd98015ce5b7 1 2",
+    "cellulartelephone 7e064d39aa61ae3983505d5955fcd947 1 1",
+    "painting 8cbaf499936a0f66ced34354e5215369 1 1",
+    "window efa6efaf63aa55372b40399d22d3c276 1 0",
+    "teddybear 574b0f47b00ecbeedf501b30823fcae1 1 1",
+    "candle 09223ab74c3b4b8525bb3f1f1bd405c2 1 1",
+    "spoon 573130d7496422c068be3abf14b0dcf0 1 0",
+    "stand a443035b64c6a1d8ec56016b4848acfd 1 1",
+    "statue c1ca41050692ad4a2d2e80d2a1b1ad5f 1 1",
+    "remotecontrol 9e0a946ebd9862fe7ffbf14025fdf9f9 1 0",
+    "doorway a2e95c160d95ef7cd711574d6d390657 1 2",
+    "doorway 5f21793c473db851bf7da2aefb0af351 1 0",
+    "painting 15263d2b255589f4c092ac496ce41840 1 1",
+    "cellulartelephone 8c2887320948bf2580f27f36caf806e5 1 1",
+    "diningtable 9ad22c85731f44adaa87de6c1f5efb23 1 0",
+    "mug 8caf1bb3f88e9a00e02dfe9e6518aeb0 1 0",
+    "cellulartelephone 8c2887320948bf2580f27f36caf806e5 1 0",
+    "cellulartelephone f65c71e22b7e94dd68f01167ec92b467 1 0"
+  ],
+  "native_training_selected_sha256": "04ee5891b6a74a04211fbbc75893419fc044430b8c40dfd08cb8d08db1b509cf",
+  "raw_bodies": 54474,
+  "selected_name_examples": {
+    "doorway 299e0290580ae7f39f463743b9c7a2e7 1 3": [
+      "doorway_299e0290580ae7f39f463743b9c7a2e7_1_3_2",
+      null
+    ],
+    "painting 46a48fc2364572687fb03db59e5ca930 1 1": [
+      "painting_46a48fc2364572687fb03db59e5ca930_1_1_7",
+      "painting"
+    ],
+    "window aba84c35029e34c5a7e807b17919bc88 1 1": [
+      "window_aba84c35029e34c5a7e807b17919bc88_1_1_2",
+      "window"
+    ]
+  },
+  "source_commit": "9f508a1f6c360a0f5f7b00bc5abbb30492954e13",
+  "training_adapter_selected_intersect_actual_training_renderer": [
+    "alarmclock",
+    "basketball",
+    "book",
+    "bottle",
+    "cellulartelephone",
+    "chair",
+    "countertop",
+    "creditcard",
+    "ladle",
+    "laptop",
+    "lettuce",
+    "papertowel",
+    "pillow",
+    "plate",
+    "refrigerator",
+    "saltshaker",
+    "shelf",
+    "sofa",
+    "spatula",
+    "tablelamp",
+    "television",
+    "tennisracket",
+    "toilettissue",
+    "tomato"
+  ],
+  "training_native_selected_intersect_actual_training_renderer": [],
+  "training_scenes": 256,
+  "training_scenes_with_adapted_match": 256,
+  "training_scenes_with_native_match": 0
+}

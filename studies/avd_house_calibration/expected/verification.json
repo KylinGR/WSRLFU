@@ -1,0 +1,12 @@
+{
+  "checks": {
+    "audited_witnessed_move_occurrences": 761,
+    "counterfactual_single_branch_routes_independently_checked": 1951,
+    "counterfactual_suffix_native_step_matches": 12945,
+    "distinct_native_view_target_pairs_among_witnesses": 145,
+    "distinct_reconstructed_witness_specs": 385,
+    "native_step_matches": 26684,
+    "reconstructed_template_changes": 469
+  },
+  "results_sha256": "500ba7be9fcc287c78a7b6011582eed23d11eba0c3a9c2121f3f177779d412de"
+}

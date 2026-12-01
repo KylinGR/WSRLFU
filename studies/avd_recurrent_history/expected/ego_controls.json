@@ -1,0 +1,70 @@
+{
+  "all_original_target_trajectory_tables_unchanged": true,
+  "expanded_raw_trace_sha256": "c3f1663e85e383fa496ef5fe756657c1dfb8a820c081cffc9a1aa007ff1c86f5",
+  "terms": {
+    "both": {
+      "all_actions_without_restore_across_all_eligible": 529,
+      "all_actions_without_restore_on_multiple": 2,
+      "assigned": 600,
+      "at_least_two_on_multiple": 5,
+      "common_prefix_actions_multiple": 259,
+      "eligible_nonzero_displacement": 532,
+      "first_decision_available_on_multiple": 5,
+      "initial_divergence_multiple": 0,
+      "multiple_predecessors": 5,
+      "no_first_displacement": 68,
+      "restore_before_termination_across_all_eligible": 3,
+      "success_without_restore_on_multiple": 1,
+      "unique_predecessor": 527,
+      "unique_success": 283
+    },
+    "last_movement": {
+      "all_actions_without_restore_across_all_eligible": 529,
+      "all_actions_without_restore_on_multiple": 2,
+      "assigned": 600,
+      "at_least_two_on_multiple": 5,
+      "common_prefix_actions_multiple": 259,
+      "eligible_nonzero_displacement": 532,
+      "first_decision_available_on_multiple": 5,
+      "initial_divergence_multiple": 0,
+      "multiple_predecessors": 5,
+      "no_first_displacement": 68,
+      "restore_before_termination_across_all_eligible": 3,
+      "success_without_restore_on_multiple": 1,
+      "unique_predecessor": 527,
+      "unique_success": 283
+    },
+    "last_proposal_flag": {
+      "all_actions_without_restore_across_all_eligible": 337,
+      "all_actions_without_restore_on_multiple": 19,
+      "assigned": 600,
+      "at_least_two_on_multiple": 75,
+      "common_prefix_actions_multiple": 1488,
+      "eligible_nonzero_displacement": 532,
+      "first_decision_available_on_multiple": 98,
+      "initial_divergence_multiple": 116,
+      "multiple_predecessors": 214,
+      "no_first_displacement": 68,
+      "restore_before_termination_across_all_eligible": 195,
+      "success_without_restore_on_multiple": 17,
+      "unique_predecessor": 318,
+      "unique_success": 168
+    },
+    "neither": {
+      "all_actions_without_restore_across_all_eligible": 318,
+      "all_actions_without_restore_on_multiple": 19,
+      "assigned": 600,
+      "at_least_two_on_multiple": 80,
+      "common_prefix_actions_multiple": 1551,
+      "eligible_nonzero_displacement": 532,
+      "first_decision_available_on_multiple": 110,
+      "initial_divergence_multiple": 123,
+      "multiple_predecessors": 233,
+      "no_first_displacement": 68,
+      "restore_before_termination_across_all_eligible": 214,
+      "success_without_restore_on_multiple": 17,
+      "unique_predecessor": 299,
+      "unique_success": 153
+    }
+  }
+}

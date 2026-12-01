@@ -1,0 +1,60 @@
+{
+  "batch_size": 1,
+  "checkpoint_sha256": {
+    "network-dqn-315000.data-00000-of-00001": "2203bea96d0b74e31953dbfe70ba67c0310841ab5b44394b7c0e4835f7eeb3cd",
+    "network-dqn-315000.index": "dc91e39b6439b47a1a0bf2e978249708f1659ab273381ae8c643327fe6e9e76b",
+    "network-dqn-315000.meta": "6e5cc395687dbc3e2b6b5958182ed497d75d1edd28f32e170cbd79de9d2463a8"
+  },
+  "cpu_threads": 4,
+  "cross_framework": {
+    "argmax_agreement_by_step": [
+      128,
+      128
+    ],
+    "matched_unique_directed_source_target_pairs": 128,
+    "max_abs_q_error_by_step": [
+      3.0517578125e-05,
+      6.866455078125e-05
+    ],
+    "mean_pathwise_max_abs_q_error_by_step": [
+      1.1183321475982666e-05,
+      1.337006688117981e-05
+    ],
+    "native_paths": 128,
+    "other_rows_sha256": "be0bac6a397fb7e305abd0b82997d84dab4f07bf4db84a5ee93af27327b9e992"
+  },
+  "inference": {
+    "action_selection": "unmasked argmax, allowed actions enter the network",
+    "checkpoint_q_tensor": "add:0",
+    "detector_noise": 0.0,
+    "epsilon": 0.0,
+    "image_noise": 0.0,
+    "keep_prob": 1.0,
+    "keep_prob_per_input": 1.0,
+    "rnn_zero_on_start": true,
+    "test_mode": true
+  },
+  "invalid_argmax_in_sample": 0,
+  "native_action_order": [
+    "propose",
+    "forward",
+    "backward",
+    "left",
+    "right",
+    "rotate_ccw",
+    "rotate_cw"
+  ],
+  "original_repository_commit": "86f684643cab23337d3aca5deb6e164fae52c63b",
+  "scheduled_legal_edge_counts": {
+    "Home_010_1/2": 6783,
+    "Home_010_1/5": 6783,
+    "Home_015_1/25": 4755,
+    "Home_015_1/5": 4755
+  },
+  "selected_records": 128,
+  "skipped_paths": [],
+  "stepwise_vs_sequence_argmax_agreements": 256,
+  "stepwise_vs_sequence_max_abs_q_after": 3.814697265625e-05,
+  "stepwise_vs_sequence_max_abs_q_start": 3.4332275390625e-05,
+  "tensorflow": "2.15.1"
+}

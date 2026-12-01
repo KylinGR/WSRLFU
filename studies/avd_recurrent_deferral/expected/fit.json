@@ -1,0 +1,358 @@
+{
+  "counts": {
+    "addition": 520,
+    "author": 75,
+    "correct_first_offer": 479,
+    "episodes": 595,
+    "first_offers": 489,
+    "incorrect_first_offer": 10
+  },
+  "detector_cutoff": 0.1,
+  "home_folds": {
+    "Home_001": {
+      "held": 34,
+      "train": 455
+    },
+    "Home_002": {
+      "held": 51,
+      "train": 438
+    },
+    "Home_003": {
+      "held": 17,
+      "train": 472
+    },
+    "Home_004": {
+      "held": 35,
+      "train": 454
+    },
+    "Home_005": {
+      "held": 45,
+      "train": 444
+    },
+    "Home_006": {
+      "held": 20,
+      "train": 469
+    },
+    "Home_007": {
+      "held": 33,
+      "train": 456
+    },
+    "Home_008": {
+      "held": 43,
+      "train": 446
+    },
+    "Home_011": {
+      "held": 42,
+      "train": 447
+    },
+    "Home_013": {
+      "held": 34,
+      "train": 455
+    },
+    "Home_014": {
+      "held": 96,
+      "train": 393
+    },
+    "Home_016": {
+      "held": 39,
+      "train": 450
+    }
+  },
+  "logistic": {
+    "coefficients": [
+      0.8299301204102386,
+      -0.38007657554391255,
+      -0.028523510362335053
+    ],
+    "intercept": 4.37037049403144,
+    "mean": [
+      3.8420427731243807,
+      3.594044628806397,
+      -1.668445609600667
+    ],
+    "scale": [
+      3.2479393490484245,
+      1.9658729893732332,
+      3.3788629677229443
+    ]
+  },
+  "primary_cutoff": 0.0,
+  "train_detector_grid": {
+    "0.0": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.1": {
+      "actions": 25970,
+      "correct": 480,
+      "deferrals": 26,
+      "open": 107,
+      "wrong": 8
+    },
+    "0.2": {
+      "actions": 26191,
+      "correct": 479,
+      "deferrals": 42,
+      "open": 108,
+      "wrong": 8
+    },
+    "0.3": {
+      "actions": 26244,
+      "correct": 479,
+      "deferrals": 52,
+      "open": 108,
+      "wrong": 8
+    },
+    "0.4": {
+      "actions": 26388,
+      "correct": 478,
+      "deferrals": 59,
+      "open": 109,
+      "wrong": 8
+    },
+    "0.5": {
+      "actions": 26504,
+      "correct": 478,
+      "deferrals": 75,
+      "open": 109,
+      "wrong": 8
+    },
+    "0.6": {
+      "actions": 26616,
+      "correct": 478,
+      "deferrals": 85,
+      "open": 109,
+      "wrong": 8
+    },
+    "0.7": {
+      "actions": 26853,
+      "correct": 477,
+      "deferrals": 103,
+      "open": 110,
+      "wrong": 8
+    },
+    "0.8": {
+      "actions": 27003,
+      "correct": 476,
+      "deferrals": 126,
+      "open": 110,
+      "wrong": 9
+    },
+    "0.9": {
+      "actions": 27109,
+      "correct": 476,
+      "deferrals": 155,
+      "open": 110,
+      "wrong": 9
+    },
+    "0.95": {
+      "actions": 27193,
+      "correct": 476,
+      "deferrals": 189,
+      "open": 110,
+      "wrong": 9
+    },
+    "0.99": {
+      "actions": 27459,
+      "correct": 476,
+      "deferrals": 245,
+      "open": 111,
+      "wrong": 8
+    },
+    "1.0": {
+      "actions": 28301,
+      "correct": 474,
+      "deferrals": 456,
+      "open": 114,
+      "wrong": 7
+    }
+  },
+  "train_logistic_cv_grid": {
+    "0.0": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.1": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.2": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.3": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.4": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.5": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.6": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.7": {
+      "actions": 25722,
+      "correct": 479,
+      "deferrals": 1,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.8": {
+      "actions": 25722,
+      "correct": 479,
+      "deferrals": 1,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.9": {
+      "actions": 25904,
+      "correct": 478,
+      "deferrals": 8,
+      "open": 107,
+      "wrong": 10
+    },
+    "0.95": {
+      "actions": 26617,
+      "correct": 475,
+      "deferrals": 55,
+      "open": 111,
+      "wrong": 9
+    },
+    "0.99": {
+      "actions": 27686,
+      "correct": 474,
+      "deferrals": 263,
+      "open": 113,
+      "wrong": 8
+    },
+    "1.0": {
+      "actions": 28703,
+      "correct": 472,
+      "deferrals": 489,
+      "open": 116,
+      "wrong": 7
+    }
+  },
+  "train_value_cv_grid": {
+    "-0.1": {
+      "actions": 28542,
+      "correct": 471,
+      "deferrals": 480,
+      "open": 115,
+      "wrong": 9
+    },
+    "-0.25": {
+      "actions": 28696,
+      "correct": 471,
+      "deferrals": 485,
+      "open": 116,
+      "wrong": 8
+    },
+    "0.0": {
+      "actions": 26072,
+      "correct": 477,
+      "deferrals": 52,
+      "open": 108,
+      "wrong": 10
+    },
+    "0.05": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.1": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.2": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "0.3": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    },
+    "1.0": {
+      "actions": 25721,
+      "correct": 479,
+      "deferrals": 0,
+      "open": 106,
+      "wrong": 10
+    }
+  },
+  "training_homes": [
+    "Home_001",
+    "Home_002",
+    "Home_003",
+    "Home_004",
+    "Home_005",
+    "Home_006",
+    "Home_007",
+    "Home_008",
+    "Home_011",
+    "Home_013",
+    "Home_014",
+    "Home_016"
+  ],
+  "training_trajectory_sha256": "363bae29a72395dcedab67a868589f1515a8f0b8183881dfc2f221d0287e98c9",
+  "value_cutoff": 1.0,
+  "value_model": {
+    "coefficients": [
+      0.49504410726707937,
+      -0.5198814843629862,
+      -0.42864880146965206
+    ],
+    "intercept": 3.6732735241933185,
+    "mean": [
+      3.8420427731243807,
+      3.594044628806397,
+      -1.668445609600667
+    ],
+    "scale": [
+      3.2479393490484245,
+      1.9658729893732332,
+      3.3788629677229443
+    ]
+  }
+}

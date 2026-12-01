@@ -1,0 +1,61 @@
+{
+  "checks": {
+    "distinct_complete_native_trajectories": 982,
+    "independently_stepped_distinct_action_events": 57544,
+    "method_job_comparisons": 4800
+  },
+  "heldout_physical_homes": 2,
+  "methods": {
+    "detector": {
+      "actions": 40364,
+      "correct": 357,
+      "open": 228,
+      "wrong": 15
+    },
+    "fixed_0.50": {
+      "actions": 39430,
+      "correct": 354,
+      "open": 216,
+      "wrong": 30
+    },
+    "fixed_0.80": {
+      "actions": 39717,
+      "correct": 357,
+      "open": 221,
+      "wrong": 22
+    },
+    "fixed_0.95": {
+      "actions": 41677,
+      "correct": 339,
+      "open": 236,
+      "wrong": 25
+    },
+    "learned": {
+      "actions": 39122,
+      "correct": 352,
+      "open": 213,
+      "wrong": 35
+    },
+    "never": {
+      "actions": 39122,
+      "correct": 352,
+      "open": 213,
+      "wrong": 35
+    },
+    "once": {
+      "actions": 45672,
+      "correct": 304,
+      "open": 264,
+      "wrong": 32
+    },
+    "value": {
+      "actions": 39122,
+      "correct": 352,
+      "open": 213,
+      "wrong": 35
+    }
+  },
+  "original_environment_source_sha256": "48ecba4fd0ebd08b5cda687dacb8bb5a8a2110d815fe127e1d06fd814f55ceb8",
+  "results_sha256": "937b28fe93a8d2875cc3c75787a32082c99ca7f735bcc62657e68165e2d815ed",
+  "training_physical_homes": 12
+}

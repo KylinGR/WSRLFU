@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "complete_policy_steps": 216,
+    "distinct_old_views_complete_trajectories": 6,
+    "official_witnesses": 4
+  },
+  "original_checkpoint_graph_sha256": "6e5cc395687dbc3e2b6b5958182ed497d75d1edd28f32e170cbd79de9d2463a8",
+  "witness_file_sha256": "17f83958b7981127ac5b7cceeba01022bb70a0093af43b8418f4d8ff36fff295"
+}

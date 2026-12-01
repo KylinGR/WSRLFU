@@ -1,0 +1,19 @@
+{
+  "actual_endpoints": {
+    "actual_carry_correct": 45,
+    "actual_carry_open": 45,
+    "actual_carry_wrong": 8,
+    "actual_reset_correct": 42,
+    "actual_reset_open": 43,
+    "actual_reset_wrong": 13,
+    "reset_gains_success": 10,
+    "reset_loses_success": 13
+  },
+  "cohort": "familiar",
+  "hash_of_scored_file": "fdadb27128af850afebf802b4ddd40cb51e7bc4dbce60712b29611fe2879b873",
+  "verified_checks": {
+    "distinct_origin_interface_paths": 362,
+    "official_switch_comparisons": 98,
+    "source_executed_actions_including_old_first": 27906
+  }
+}

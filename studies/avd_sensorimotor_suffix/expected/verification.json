@@ -1,0 +1,11 @@
+{
+  "checked": {
+    "complete_sensor_observations_byte_equal": 661,
+    "distinct_native_controller_starts": 69,
+    "native_decisions": 661
+  },
+  "checkpoint_graph_version": "2.15.1",
+  "independently_rebuilt_cells": 40,
+  "minimum_tested_q_margin": 0.0031299591064453125,
+  "sealed_routes_sha256": "7f44dba973a1ef88c4e31d384b3dee2082e1f0c64e855da2cc62feb84ba71896"
+}

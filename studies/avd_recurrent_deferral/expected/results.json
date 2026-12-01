@@ -1,0 +1,2340 @@
+{
+  "baseline_source_sha256": "6d1d9639bce90788b4e43d40adf72c979c034de40a7b026c7e946294759bf9cf",
+  "fit_sha256": "8e015427cd39b95b151bb18e9fd6f97c3906f1a86f2eb01c20411427f6ee37b8",
+  "metrics": {
+    "detector": {
+      "Home_010_1": {
+        "counts": {
+          "actions": 23358,
+          "assigned": 300,
+          "correct": 140,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 11,
+          "extra_actions": 703,
+          "first_sign": 159,
+          "mean_actions": 77.86,
+          "open": 152,
+          "original_correct": 140,
+          "precision_on_signed": 0.9459459459459459,
+          "wrong": 8
+        },
+        "median_extra_actions_on_deferred": 74.0,
+        "transitions": {
+          "correct_to_correct": 140,
+          "open_to_open": 141,
+          "wrong_to_open": 11,
+          "wrong_to_wrong": 8
+        }
+      },
+      "Home_010_1/target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "Home_010_1/target/5": {
+        "counts": {
+          "actions": 15905,
+          "assigned": 150,
+          "correct": 27,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 11,
+          "extra_actions": 703,
+          "first_sign": 40,
+          "mean_actions": 106.03333333333333,
+          "open": 121,
+          "original_correct": 27,
+          "precision_on_signed": 0.9310344827586207,
+          "wrong": 2
+        },
+        "median_extra_actions_on_deferred": 74.0,
+        "transitions": {
+          "correct_to_correct": 27,
+          "open_to_open": 110,
+          "wrong_to_open": 11,
+          "wrong_to_wrong": 2
+        }
+      },
+      "Home_015_1": {
+        "counts": {
+          "actions": 17006,
+          "assigned": 300,
+          "correct": 217,
+          "correct_gained": 5,
+          "correct_lost": 0,
+          "deferrals": 10,
+          "extra_actions": 539,
+          "first_sign": 228,
+          "mean_actions": 56.68666666666667,
+          "open": 76,
+          "original_correct": 212,
+          "precision_on_signed": 0.96875,
+          "wrong": 7
+        },
+        "median_extra_actions_on_deferred": 29.0,
+        "transitions": {
+          "correct_to_correct": 212,
+          "open_to_open": 72,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4,
+          "wrong_to_wrong": 7
+        }
+      },
+      "Home_015_1/target/25": {
+        "counts": {
+          "actions": 12708,
+          "assigned": 150,
+          "correct": 83,
+          "correct_gained": 5,
+          "correct_lost": 0,
+          "deferrals": 9,
+          "extra_actions": 464,
+          "first_sign": 87,
+          "mean_actions": 84.72,
+          "open": 67,
+          "original_correct": 78,
+          "precision_on_signed": 1.0,
+          "wrong": 0
+        },
+        "median_extra_actions_on_deferred": 23.0,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4
+        }
+      },
+      "Home_015_1/target/5": {
+        "counts": {
+          "actions": 4298,
+          "assigned": 150,
+          "correct": 134,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 1,
+          "extra_actions": 75,
+          "first_sign": 141,
+          "mean_actions": 28.653333333333332,
+          "open": 9,
+          "original_correct": 134,
+          "precision_on_signed": 0.950354609929078,
+          "wrong": 7
+        },
+        "median_extra_actions_on_deferred": 75.0,
+        "transitions": {
+          "correct_to_correct": 134,
+          "open_to_open": 9,
+          "wrong_to_wrong": 7
+        }
+      },
+      "all": {
+        "counts": {
+          "actions": 40364,
+          "assigned": 600,
+          "correct": 357,
+          "correct_gained": 5,
+          "correct_lost": 0,
+          "deferrals": 21,
+          "extra_actions": 1242,
+          "first_sign": 387,
+          "mean_actions": 67.27333333333333,
+          "open": 228,
+          "original_correct": 352,
+          "precision_on_signed": 0.9596774193548387,
+          "wrong": 15
+        },
+        "median_extra_actions_on_deferred": 68.0,
+        "transitions": {
+          "correct_to_correct": 352,
+          "open_to_open": 213,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 15,
+          "wrong_to_wrong": 15
+        }
+      },
+      "approaching": {
+        "counts": {
+          "actions": 11057,
+          "assigned": 200,
+          "correct": 132,
+          "correct_gained": 2,
+          "correct_lost": 0,
+          "deferrals": 9,
+          "extra_actions": 417,
+          "first_sign": 142,
+          "mean_actions": 55.285,
+          "open": 65,
+          "original_correct": 130,
+          "precision_on_signed": 0.9777777777777777,
+          "wrong": 3
+        },
+        "median_extra_actions_on_deferred": 35.0,
+        "transitions": {
+          "correct_to_correct": 130,
+          "open_to_open": 58,
+          "wrong_to_correct": 2,
+          "wrong_to_open": 7,
+          "wrong_to_wrong": 3
+        }
+      },
+      "exploration": {
+        "counts": {
+          "actions": 29307,
+          "assigned": 400,
+          "correct": 225,
+          "correct_gained": 3,
+          "correct_lost": 0,
+          "deferrals": 12,
+          "extra_actions": 825,
+          "first_sign": 245,
+          "mean_actions": 73.2675,
+          "open": 163,
+          "original_correct": 222,
+          "precision_on_signed": 0.9493670886075949,
+          "wrong": 12
+        },
+        "median_extra_actions_on_deferred": 84.0,
+        "transitions": {
+          "correct_to_correct": 222,
+          "open_to_open": 155,
+          "wrong_to_correct": 3,
+          "wrong_to_open": 8,
+          "wrong_to_wrong": 12
+        }
+      },
+      "target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "target/25": {
+        "counts": {
+          "actions": 12708,
+          "assigned": 150,
+          "correct": 83,
+          "correct_gained": 5,
+          "correct_lost": 0,
+          "deferrals": 9,
+          "extra_actions": 464,
+          "first_sign": 87,
+          "mean_actions": 84.72,
+          "open": 67,
+          "original_correct": 78,
+          "precision_on_signed": 1.0,
+          "wrong": 0
+        },
+        "median_extra_actions_on_deferred": 23.0,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4
+        }
+      },
+      "target/5": {
+        "counts": {
+          "actions": 20203,
+          "assigned": 300,
+          "correct": 161,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 12,
+          "extra_actions": 778,
+          "first_sign": 181,
+          "mean_actions": 67.34333333333333,
+          "open": 130,
+          "original_correct": 161,
+          "precision_on_signed": 0.9470588235294117,
+          "wrong": 9
+        },
+        "median_extra_actions_on_deferred": 74.5,
+        "transitions": {
+          "correct_to_correct": 161,
+          "open_to_open": 119,
+          "wrong_to_open": 11,
+          "wrong_to_wrong": 9
+        }
+      }
+    },
+    "fixed_0.50": {
+      "Home_010_1": {
+        "counts": {
+          "actions": 22655,
+          "assigned": 300,
+          "correct": 140,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 159,
+          "mean_actions": 75.51666666666667,
+          "open": 141,
+          "original_correct": 140,
+          "precision_on_signed": 0.8805031446540881,
+          "wrong": 19
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 140,
+          "open_to_open": 141,
+          "wrong_to_wrong": 19
+        }
+      },
+      "Home_010_1/target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "Home_010_1/target/5": {
+        "counts": {
+          "actions": 15202,
+          "assigned": 150,
+          "correct": 27,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 40,
+          "mean_actions": 101.34666666666666,
+          "open": 110,
+          "original_correct": 27,
+          "precision_on_signed": 0.675,
+          "wrong": 13
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 27,
+          "open_to_open": 110,
+          "wrong_to_wrong": 13
+        }
+      },
+      "Home_015_1": {
+        "counts": {
+          "actions": 16775,
+          "assigned": 300,
+          "correct": 214,
+          "correct_gained": 2,
+          "correct_lost": 0,
+          "deferrals": 5,
+          "extra_actions": 308,
+          "first_sign": 228,
+          "mean_actions": 55.916666666666664,
+          "open": 75,
+          "original_correct": 212,
+          "precision_on_signed": 0.9511111111111111,
+          "wrong": 11
+        },
+        "median_extra_actions_on_deferred": 35.0,
+        "transitions": {
+          "correct_to_correct": 212,
+          "open_to_open": 72,
+          "wrong_to_correct": 2,
+          "wrong_to_open": 3,
+          "wrong_to_wrong": 11
+        }
+      },
+      "Home_015_1/target/25": {
+        "counts": {
+          "actions": 12552,
+          "assigned": 150,
+          "correct": 80,
+          "correct_gained": 2,
+          "correct_lost": 0,
+          "deferrals": 5,
+          "extra_actions": 308,
+          "first_sign": 87,
+          "mean_actions": 83.68,
+          "open": 66,
+          "original_correct": 78,
+          "precision_on_signed": 0.9523809523809523,
+          "wrong": 4
+        },
+        "median_extra_actions_on_deferred": 35.0,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_correct": 2,
+          "wrong_to_open": 3,
+          "wrong_to_wrong": 4
+        }
+      },
+      "Home_015_1/target/5": {
+        "counts": {
+          "actions": 4223,
+          "assigned": 150,
+          "correct": 134,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 141,
+          "mean_actions": 28.153333333333332,
+          "open": 9,
+          "original_correct": 134,
+          "precision_on_signed": 0.950354609929078,
+          "wrong": 7
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 134,
+          "open_to_open": 9,
+          "wrong_to_wrong": 7
+        }
+      },
+      "all": {
+        "counts": {
+          "actions": 39430,
+          "assigned": 600,
+          "correct": 354,
+          "correct_gained": 2,
+          "correct_lost": 0,
+          "deferrals": 5,
+          "extra_actions": 308,
+          "first_sign": 387,
+          "mean_actions": 65.71666666666667,
+          "open": 216,
+          "original_correct": 352,
+          "precision_on_signed": 0.921875,
+          "wrong": 30
+        },
+        "median_extra_actions_on_deferred": 35.0,
+        "transitions": {
+          "correct_to_correct": 352,
+          "open_to_open": 213,
+          "wrong_to_correct": 2,
+          "wrong_to_open": 3,
+          "wrong_to_wrong": 30
+        }
+      },
+      "approaching": {
+        "counts": {
+          "actions": 10686,
+          "assigned": 200,
+          "correct": 131,
+          "correct_gained": 1,
+          "correct_lost": 0,
+          "deferrals": 2,
+          "extra_actions": 46,
+          "first_sign": 142,
+          "mean_actions": 53.43,
+          "open": 59,
+          "original_correct": 130,
+          "precision_on_signed": 0.9290780141843972,
+          "wrong": 10
+        },
+        "median_extra_actions_on_deferred": 23.0,
+        "transitions": {
+          "correct_to_correct": 130,
+          "open_to_open": 58,
+          "wrong_to_correct": 1,
+          "wrong_to_open": 1,
+          "wrong_to_wrong": 10
+        }
+      },
+      "exploration": {
+        "counts": {
+          "actions": 28744,
+          "assigned": 400,
+          "correct": 223,
+          "correct_gained": 1,
+          "correct_lost": 0,
+          "deferrals": 3,
+          "extra_actions": 262,
+          "first_sign": 245,
+          "mean_actions": 71.86,
+          "open": 157,
+          "original_correct": 222,
+          "precision_on_signed": 0.9176954732510288,
+          "wrong": 20
+        },
+        "median_extra_actions_on_deferred": 119.0,
+        "transitions": {
+          "correct_to_correct": 222,
+          "open_to_open": 155,
+          "wrong_to_correct": 1,
+          "wrong_to_open": 2,
+          "wrong_to_wrong": 20
+        }
+      },
+      "target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "target/25": {
+        "counts": {
+          "actions": 12552,
+          "assigned": 150,
+          "correct": 80,
+          "correct_gained": 2,
+          "correct_lost": 0,
+          "deferrals": 5,
+          "extra_actions": 308,
+          "first_sign": 87,
+          "mean_actions": 83.68,
+          "open": 66,
+          "original_correct": 78,
+          "precision_on_signed": 0.9523809523809523,
+          "wrong": 4
+        },
+        "median_extra_actions_on_deferred": 35.0,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_correct": 2,
+          "wrong_to_open": 3,
+          "wrong_to_wrong": 4
+        }
+      },
+      "target/5": {
+        "counts": {
+          "actions": 19425,
+          "assigned": 300,
+          "correct": 161,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 181,
+          "mean_actions": 64.75,
+          "open": 119,
+          "original_correct": 161,
+          "precision_on_signed": 0.8895027624309392,
+          "wrong": 20
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 161,
+          "open_to_open": 119,
+          "wrong_to_wrong": 20
+        }
+      }
+    },
+    "fixed_0.80": {
+      "Home_010_1": {
+        "counts": {
+          "actions": 22786,
+          "assigned": 300,
+          "correct": 140,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 4,
+          "extra_actions": 131,
+          "first_sign": 159,
+          "mean_actions": 75.95333333333333,
+          "open": 145,
+          "original_correct": 140,
+          "precision_on_signed": 0.9032258064516129,
+          "wrong": 15
+        },
+        "median_extra_actions_on_deferred": 20.0,
+        "transitions": {
+          "correct_to_correct": 140,
+          "open_to_open": 141,
+          "wrong_to_open": 4,
+          "wrong_to_wrong": 15
+        }
+      },
+      "Home_010_1/target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "Home_010_1/target/5": {
+        "counts": {
+          "actions": 15333,
+          "assigned": 150,
+          "correct": 27,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 4,
+          "extra_actions": 131,
+          "first_sign": 40,
+          "mean_actions": 102.22,
+          "open": 114,
+          "original_correct": 27,
+          "precision_on_signed": 0.75,
+          "wrong": 9
+        },
+        "median_extra_actions_on_deferred": 20.0,
+        "transitions": {
+          "correct_to_correct": 27,
+          "open_to_open": 110,
+          "wrong_to_open": 4,
+          "wrong_to_wrong": 9
+        }
+      },
+      "Home_015_1": {
+        "counts": {
+          "actions": 16931,
+          "assigned": 300,
+          "correct": 217,
+          "correct_gained": 5,
+          "correct_lost": 0,
+          "deferrals": 9,
+          "extra_actions": 464,
+          "first_sign": 228,
+          "mean_actions": 56.43666666666667,
+          "open": 76,
+          "original_correct": 212,
+          "precision_on_signed": 0.96875,
+          "wrong": 7
+        },
+        "median_extra_actions_on_deferred": 23.0,
+        "transitions": {
+          "correct_to_correct": 212,
+          "open_to_open": 72,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4,
+          "wrong_to_wrong": 7
+        }
+      },
+      "Home_015_1/target/25": {
+        "counts": {
+          "actions": 12708,
+          "assigned": 150,
+          "correct": 83,
+          "correct_gained": 5,
+          "correct_lost": 0,
+          "deferrals": 9,
+          "extra_actions": 464,
+          "first_sign": 87,
+          "mean_actions": 84.72,
+          "open": 67,
+          "original_correct": 78,
+          "precision_on_signed": 1.0,
+          "wrong": 0
+        },
+        "median_extra_actions_on_deferred": 23.0,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4
+        }
+      },
+      "Home_015_1/target/5": {
+        "counts": {
+          "actions": 4223,
+          "assigned": 150,
+          "correct": 134,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 141,
+          "mean_actions": 28.153333333333332,
+          "open": 9,
+          "original_correct": 134,
+          "precision_on_signed": 0.950354609929078,
+          "wrong": 7
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 134,
+          "open_to_open": 9,
+          "wrong_to_wrong": 7
+        }
+      },
+      "all": {
+        "counts": {
+          "actions": 39717,
+          "assigned": 600,
+          "correct": 357,
+          "correct_gained": 5,
+          "correct_lost": 0,
+          "deferrals": 13,
+          "extra_actions": 595,
+          "first_sign": 387,
+          "mean_actions": 66.195,
+          "open": 221,
+          "original_correct": 352,
+          "precision_on_signed": 0.941952506596306,
+          "wrong": 22
+        },
+        "median_extra_actions_on_deferred": 23.0,
+        "transitions": {
+          "correct_to_correct": 352,
+          "open_to_open": 213,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 8,
+          "wrong_to_wrong": 22
+        }
+      },
+      "approaching": {
+        "counts": {
+          "actions": 10907,
+          "assigned": 200,
+          "correct": 132,
+          "correct_gained": 2,
+          "correct_lost": 0,
+          "deferrals": 6,
+          "extra_actions": 267,
+          "first_sign": 142,
+          "mean_actions": 54.535,
+          "open": 62,
+          "original_correct": 130,
+          "precision_on_signed": 0.9565217391304348,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": 23.0,
+        "transitions": {
+          "correct_to_correct": 130,
+          "open_to_open": 58,
+          "wrong_to_correct": 2,
+          "wrong_to_open": 4,
+          "wrong_to_wrong": 6
+        }
+      },
+      "exploration": {
+        "counts": {
+          "actions": 28810,
+          "assigned": 400,
+          "correct": 225,
+          "correct_gained": 3,
+          "correct_lost": 0,
+          "deferrals": 7,
+          "extra_actions": 328,
+          "first_sign": 245,
+          "mean_actions": 72.025,
+          "open": 159,
+          "original_correct": 222,
+          "precision_on_signed": 0.9336099585062241,
+          "wrong": 16
+        },
+        "median_extra_actions_on_deferred": 23.0,
+        "transitions": {
+          "correct_to_correct": 222,
+          "open_to_open": 155,
+          "wrong_to_correct": 3,
+          "wrong_to_open": 4,
+          "wrong_to_wrong": 16
+        }
+      },
+      "target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "target/25": {
+        "counts": {
+          "actions": 12708,
+          "assigned": 150,
+          "correct": 83,
+          "correct_gained": 5,
+          "correct_lost": 0,
+          "deferrals": 9,
+          "extra_actions": 464,
+          "first_sign": 87,
+          "mean_actions": 84.72,
+          "open": 67,
+          "original_correct": 78,
+          "precision_on_signed": 1.0,
+          "wrong": 0
+        },
+        "median_extra_actions_on_deferred": 23.0,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4
+        }
+      },
+      "target/5": {
+        "counts": {
+          "actions": 19556,
+          "assigned": 300,
+          "correct": 161,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 4,
+          "extra_actions": 131,
+          "first_sign": 181,
+          "mean_actions": 65.18666666666667,
+          "open": 123,
+          "original_correct": 161,
+          "precision_on_signed": 0.9096045197740112,
+          "wrong": 16
+        },
+        "median_extra_actions_on_deferred": 20.0,
+        "transitions": {
+          "correct_to_correct": 161,
+          "open_to_open": 119,
+          "wrong_to_open": 4,
+          "wrong_to_wrong": 16
+        }
+      }
+    },
+    "fixed_0.95": {
+      "Home_010_1": {
+        "counts": {
+          "actions": 24328,
+          "assigned": 300,
+          "correct": 131,
+          "correct_gained": 0,
+          "correct_lost": 9,
+          "deferrals": 21,
+          "extra_actions": 1673,
+          "first_sign": 159,
+          "mean_actions": 81.09333333333333,
+          "open": 159,
+          "original_correct": 140,
+          "precision_on_signed": 0.9290780141843972,
+          "wrong": 10
+        },
+        "median_extra_actions_on_deferred": 93.0,
+        "transitions": {
+          "correct_to_correct": 131,
+          "correct_to_open": 8,
+          "correct_to_wrong": 1,
+          "open_to_open": 141,
+          "wrong_to_open": 10,
+          "wrong_to_wrong": 9
+        }
+      },
+      "Home_010_1/target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "Home_010_1/target/5": {
+        "counts": {
+          "actions": 16875,
+          "assigned": 150,
+          "correct": 18,
+          "correct_gained": 0,
+          "correct_lost": 9,
+          "deferrals": 21,
+          "extra_actions": 1673,
+          "first_sign": 40,
+          "mean_actions": 112.5,
+          "open": 128,
+          "original_correct": 27,
+          "precision_on_signed": 0.8181818181818182,
+          "wrong": 4
+        },
+        "median_extra_actions_on_deferred": 93.0,
+        "transitions": {
+          "correct_to_correct": 18,
+          "correct_to_open": 8,
+          "correct_to_wrong": 1,
+          "open_to_open": 110,
+          "wrong_to_open": 10,
+          "wrong_to_wrong": 3
+        }
+      },
+      "Home_015_1": {
+        "counts": {
+          "actions": 17349,
+          "assigned": 300,
+          "correct": 208,
+          "correct_gained": 5,
+          "correct_lost": 9,
+          "deferrals": 66,
+          "extra_actions": 882,
+          "first_sign": 228,
+          "mean_actions": 57.83,
+          "open": 77,
+          "original_correct": 212,
+          "precision_on_signed": 0.9327354260089686,
+          "wrong": 15
+        },
+        "median_extra_actions_on_deferred": 3.0,
+        "transitions": {
+          "correct_to_correct": 203,
+          "correct_to_open": 1,
+          "correct_to_wrong": 8,
+          "open_to_open": 72,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4,
+          "wrong_to_wrong": 7
+        }
+      },
+      "Home_015_1/target/25": {
+        "counts": {
+          "actions": 12854,
+          "assigned": 150,
+          "correct": 75,
+          "correct_gained": 5,
+          "correct_lost": 8,
+          "deferrals": 46,
+          "extra_actions": 610,
+          "first_sign": 87,
+          "mean_actions": 85.69333333333333,
+          "open": 67,
+          "original_correct": 78,
+          "precision_on_signed": 0.9036144578313253,
+          "wrong": 8
+        },
+        "median_extra_actions_on_deferred": 3.5,
+        "transitions": {
+          "correct_to_correct": 70,
+          "correct_to_wrong": 8,
+          "open_to_open": 63,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4
+        }
+      },
+      "Home_015_1/target/5": {
+        "counts": {
+          "actions": 4495,
+          "assigned": 150,
+          "correct": 133,
+          "correct_gained": 0,
+          "correct_lost": 1,
+          "deferrals": 20,
+          "extra_actions": 272,
+          "first_sign": 141,
+          "mean_actions": 29.966666666666665,
+          "open": 10,
+          "original_correct": 134,
+          "precision_on_signed": 0.95,
+          "wrong": 7
+        },
+        "median_extra_actions_on_deferred": 2.0,
+        "transitions": {
+          "correct_to_correct": 133,
+          "correct_to_open": 1,
+          "open_to_open": 9,
+          "wrong_to_wrong": 7
+        }
+      },
+      "all": {
+        "counts": {
+          "actions": 41677,
+          "assigned": 600,
+          "correct": 339,
+          "correct_gained": 5,
+          "correct_lost": 18,
+          "deferrals": 87,
+          "extra_actions": 2555,
+          "first_sign": 387,
+          "mean_actions": 69.46166666666667,
+          "open": 236,
+          "original_correct": 352,
+          "precision_on_signed": 0.9313186813186813,
+          "wrong": 25
+        },
+        "median_extra_actions_on_deferred": 6.0,
+        "transitions": {
+          "correct_to_correct": 334,
+          "correct_to_open": 9,
+          "correct_to_wrong": 9,
+          "open_to_open": 213,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 14,
+          "wrong_to_wrong": 16
+        }
+      },
+      "approaching": {
+        "counts": {
+          "actions": 11786,
+          "assigned": 200,
+          "correct": 121,
+          "correct_gained": 2,
+          "correct_lost": 11,
+          "deferrals": 31,
+          "extra_actions": 1146,
+          "first_sign": 142,
+          "mean_actions": 58.93,
+          "open": 70,
+          "original_correct": 130,
+          "precision_on_signed": 0.9307692307692308,
+          "wrong": 9
+        },
+        "median_extra_actions_on_deferred": 8.0,
+        "transitions": {
+          "correct_to_correct": 119,
+          "correct_to_open": 6,
+          "correct_to_wrong": 5,
+          "open_to_open": 58,
+          "wrong_to_correct": 2,
+          "wrong_to_open": 6,
+          "wrong_to_wrong": 4
+        }
+      },
+      "exploration": {
+        "counts": {
+          "actions": 29891,
+          "assigned": 400,
+          "correct": 218,
+          "correct_gained": 3,
+          "correct_lost": 7,
+          "deferrals": 56,
+          "extra_actions": 1409,
+          "first_sign": 245,
+          "mean_actions": 74.7275,
+          "open": 166,
+          "original_correct": 222,
+          "precision_on_signed": 0.9316239316239316,
+          "wrong": 16
+        },
+        "median_extra_actions_on_deferred": 3.0,
+        "transitions": {
+          "correct_to_correct": 215,
+          "correct_to_open": 3,
+          "correct_to_wrong": 4,
+          "open_to_open": 155,
+          "wrong_to_correct": 3,
+          "wrong_to_open": 8,
+          "wrong_to_wrong": 12
+        }
+      },
+      "target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "target/25": {
+        "counts": {
+          "actions": 12854,
+          "assigned": 150,
+          "correct": 75,
+          "correct_gained": 5,
+          "correct_lost": 8,
+          "deferrals": 46,
+          "extra_actions": 610,
+          "first_sign": 87,
+          "mean_actions": 85.69333333333333,
+          "open": 67,
+          "original_correct": 78,
+          "precision_on_signed": 0.9036144578313253,
+          "wrong": 8
+        },
+        "median_extra_actions_on_deferred": 3.5,
+        "transitions": {
+          "correct_to_correct": 70,
+          "correct_to_wrong": 8,
+          "open_to_open": 63,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4
+        }
+      },
+      "target/5": {
+        "counts": {
+          "actions": 21370,
+          "assigned": 300,
+          "correct": 151,
+          "correct_gained": 0,
+          "correct_lost": 10,
+          "deferrals": 41,
+          "extra_actions": 1945,
+          "first_sign": 181,
+          "mean_actions": 71.23333333333333,
+          "open": 138,
+          "original_correct": 161,
+          "precision_on_signed": 0.9320987654320988,
+          "wrong": 11
+        },
+        "median_extra_actions_on_deferred": 27.0,
+        "transitions": {
+          "correct_to_correct": 151,
+          "correct_to_open": 9,
+          "correct_to_wrong": 1,
+          "open_to_open": 119,
+          "wrong_to_open": 10,
+          "wrong_to_wrong": 10
+        }
+      }
+    },
+    "learned": {
+      "Home_010_1": {
+        "counts": {
+          "actions": 22655,
+          "assigned": 300,
+          "correct": 140,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 159,
+          "mean_actions": 75.51666666666667,
+          "open": 141,
+          "original_correct": 140,
+          "precision_on_signed": 0.8805031446540881,
+          "wrong": 19
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 140,
+          "open_to_open": 141,
+          "wrong_to_wrong": 19
+        }
+      },
+      "Home_010_1/target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "Home_010_1/target/5": {
+        "counts": {
+          "actions": 15202,
+          "assigned": 150,
+          "correct": 27,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 40,
+          "mean_actions": 101.34666666666666,
+          "open": 110,
+          "original_correct": 27,
+          "precision_on_signed": 0.675,
+          "wrong": 13
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 27,
+          "open_to_open": 110,
+          "wrong_to_wrong": 13
+        }
+      },
+      "Home_015_1": {
+        "counts": {
+          "actions": 16467,
+          "assigned": 300,
+          "correct": 212,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 228,
+          "mean_actions": 54.89,
+          "open": 72,
+          "original_correct": 212,
+          "precision_on_signed": 0.9298245614035088,
+          "wrong": 16
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 212,
+          "open_to_open": 72,
+          "wrong_to_wrong": 16
+        }
+      },
+      "Home_015_1/target/25": {
+        "counts": {
+          "actions": 12244,
+          "assigned": 150,
+          "correct": 78,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 87,
+          "mean_actions": 81.62666666666667,
+          "open": 63,
+          "original_correct": 78,
+          "precision_on_signed": 0.896551724137931,
+          "wrong": 9
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_wrong": 9
+        }
+      },
+      "Home_015_1/target/5": {
+        "counts": {
+          "actions": 4223,
+          "assigned": 150,
+          "correct": 134,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 141,
+          "mean_actions": 28.153333333333332,
+          "open": 9,
+          "original_correct": 134,
+          "precision_on_signed": 0.950354609929078,
+          "wrong": 7
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 134,
+          "open_to_open": 9,
+          "wrong_to_wrong": 7
+        }
+      },
+      "all": {
+        "counts": {
+          "actions": 39122,
+          "assigned": 600,
+          "correct": 352,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 387,
+          "mean_actions": 65.20333333333333,
+          "open": 213,
+          "original_correct": 352,
+          "precision_on_signed": 0.9095607235142119,
+          "wrong": 35
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 352,
+          "open_to_open": 213,
+          "wrong_to_wrong": 35
+        }
+      },
+      "approaching": {
+        "counts": {
+          "actions": 10640,
+          "assigned": 200,
+          "correct": 130,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 142,
+          "mean_actions": 53.2,
+          "open": 58,
+          "original_correct": 130,
+          "precision_on_signed": 0.9154929577464789,
+          "wrong": 12
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 130,
+          "open_to_open": 58,
+          "wrong_to_wrong": 12
+        }
+      },
+      "exploration": {
+        "counts": {
+          "actions": 28482,
+          "assigned": 400,
+          "correct": 222,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 245,
+          "mean_actions": 71.205,
+          "open": 155,
+          "original_correct": 222,
+          "precision_on_signed": 0.9061224489795918,
+          "wrong": 23
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 222,
+          "open_to_open": 155,
+          "wrong_to_wrong": 23
+        }
+      },
+      "target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "target/25": {
+        "counts": {
+          "actions": 12244,
+          "assigned": 150,
+          "correct": 78,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 87,
+          "mean_actions": 81.62666666666667,
+          "open": 63,
+          "original_correct": 78,
+          "precision_on_signed": 0.896551724137931,
+          "wrong": 9
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_wrong": 9
+        }
+      },
+      "target/5": {
+        "counts": {
+          "actions": 19425,
+          "assigned": 300,
+          "correct": 161,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 181,
+          "mean_actions": 64.75,
+          "open": 119,
+          "original_correct": 161,
+          "precision_on_signed": 0.8895027624309392,
+          "wrong": 20
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 161,
+          "open_to_open": 119,
+          "wrong_to_wrong": 20
+        }
+      }
+    },
+    "never": {
+      "Home_010_1": {
+        "counts": {
+          "actions": 22655,
+          "assigned": 300,
+          "correct": 140,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 159,
+          "mean_actions": 75.51666666666667,
+          "open": 141,
+          "original_correct": 140,
+          "precision_on_signed": 0.8805031446540881,
+          "wrong": 19
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 140,
+          "open_to_open": 141,
+          "wrong_to_wrong": 19
+        }
+      },
+      "Home_010_1/target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "Home_010_1/target/5": {
+        "counts": {
+          "actions": 15202,
+          "assigned": 150,
+          "correct": 27,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 40,
+          "mean_actions": 101.34666666666666,
+          "open": 110,
+          "original_correct": 27,
+          "precision_on_signed": 0.675,
+          "wrong": 13
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 27,
+          "open_to_open": 110,
+          "wrong_to_wrong": 13
+        }
+      },
+      "Home_015_1": {
+        "counts": {
+          "actions": 16467,
+          "assigned": 300,
+          "correct": 212,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 228,
+          "mean_actions": 54.89,
+          "open": 72,
+          "original_correct": 212,
+          "precision_on_signed": 0.9298245614035088,
+          "wrong": 16
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 212,
+          "open_to_open": 72,
+          "wrong_to_wrong": 16
+        }
+      },
+      "Home_015_1/target/25": {
+        "counts": {
+          "actions": 12244,
+          "assigned": 150,
+          "correct": 78,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 87,
+          "mean_actions": 81.62666666666667,
+          "open": 63,
+          "original_correct": 78,
+          "precision_on_signed": 0.896551724137931,
+          "wrong": 9
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_wrong": 9
+        }
+      },
+      "Home_015_1/target/5": {
+        "counts": {
+          "actions": 4223,
+          "assigned": 150,
+          "correct": 134,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 141,
+          "mean_actions": 28.153333333333332,
+          "open": 9,
+          "original_correct": 134,
+          "precision_on_signed": 0.950354609929078,
+          "wrong": 7
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 134,
+          "open_to_open": 9,
+          "wrong_to_wrong": 7
+        }
+      },
+      "all": {
+        "counts": {
+          "actions": 39122,
+          "assigned": 600,
+          "correct": 352,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 387,
+          "mean_actions": 65.20333333333333,
+          "open": 213,
+          "original_correct": 352,
+          "precision_on_signed": 0.9095607235142119,
+          "wrong": 35
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 352,
+          "open_to_open": 213,
+          "wrong_to_wrong": 35
+        }
+      },
+      "approaching": {
+        "counts": {
+          "actions": 10640,
+          "assigned": 200,
+          "correct": 130,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 142,
+          "mean_actions": 53.2,
+          "open": 58,
+          "original_correct": 130,
+          "precision_on_signed": 0.9154929577464789,
+          "wrong": 12
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 130,
+          "open_to_open": 58,
+          "wrong_to_wrong": 12
+        }
+      },
+      "exploration": {
+        "counts": {
+          "actions": 28482,
+          "assigned": 400,
+          "correct": 222,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 245,
+          "mean_actions": 71.205,
+          "open": 155,
+          "original_correct": 222,
+          "precision_on_signed": 0.9061224489795918,
+          "wrong": 23
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 222,
+          "open_to_open": 155,
+          "wrong_to_wrong": 23
+        }
+      },
+      "target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "target/25": {
+        "counts": {
+          "actions": 12244,
+          "assigned": 150,
+          "correct": 78,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 87,
+          "mean_actions": 81.62666666666667,
+          "open": 63,
+          "original_correct": 78,
+          "precision_on_signed": 0.896551724137931,
+          "wrong": 9
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_wrong": 9
+        }
+      },
+      "target/5": {
+        "counts": {
+          "actions": 19425,
+          "assigned": 300,
+          "correct": 161,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 181,
+          "mean_actions": 64.75,
+          "open": 119,
+          "original_correct": 161,
+          "precision_on_signed": 0.8895027624309392,
+          "wrong": 20
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 161,
+          "open_to_open": 119,
+          "wrong_to_wrong": 20
+        }
+      }
+    },
+    "once": {
+      "Home_010_1": {
+        "counts": {
+          "actions": 27365,
+          "assigned": 300,
+          "correct": 103,
+          "correct_gained": 5,
+          "correct_lost": 42,
+          "deferrals": 158,
+          "extra_actions": 4710,
+          "first_sign": 159,
+          "mean_actions": 91.21666666666667,
+          "open": 183,
+          "original_correct": 140,
+          "precision_on_signed": 0.8803418803418803,
+          "wrong": 14
+        },
+        "median_extra_actions_on_deferred": 3.5,
+        "transitions": {
+          "correct_to_correct": 98,
+          "correct_to_open": 30,
+          "correct_to_wrong": 12,
+          "open_to_open": 141,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 12,
+          "wrong_to_wrong": 2
+        }
+      },
+      "Home_010_1/target/2": {
+        "counts": {
+          "actions": 8839,
+          "assigned": 150,
+          "correct": 100,
+          "correct_gained": 5,
+          "correct_lost": 18,
+          "deferrals": 119,
+          "extra_actions": 1386,
+          "first_sign": 119,
+          "mean_actions": 58.92666666666667,
+          "open": 38,
+          "original_correct": 113,
+          "precision_on_signed": 0.8928571428571429,
+          "wrong": 12
+        },
+        "median_extra_actions_on_deferred": 2.0,
+        "transitions": {
+          "correct_to_correct": 95,
+          "correct_to_open": 7,
+          "correct_to_wrong": 11,
+          "open_to_open": 31,
+          "wrong_to_correct": 5,
+          "wrong_to_wrong": 1
+        }
+      },
+      "Home_010_1/target/5": {
+        "counts": {
+          "actions": 18526,
+          "assigned": 150,
+          "correct": 3,
+          "correct_gained": 0,
+          "correct_lost": 24,
+          "deferrals": 39,
+          "extra_actions": 3324,
+          "first_sign": 40,
+          "mean_actions": 123.50666666666666,
+          "open": 145,
+          "original_correct": 27,
+          "precision_on_signed": 0.6,
+          "wrong": 2
+        },
+        "median_extra_actions_on_deferred": 98.0,
+        "transitions": {
+          "correct_to_correct": 3,
+          "correct_to_open": 23,
+          "correct_to_wrong": 1,
+          "open_to_open": 110,
+          "wrong_to_open": 12,
+          "wrong_to_wrong": 1
+        }
+      },
+      "Home_015_1": {
+        "counts": {
+          "actions": 18307,
+          "assigned": 300,
+          "correct": 201,
+          "correct_gained": 6,
+          "correct_lost": 17,
+          "deferrals": 224,
+          "extra_actions": 1840,
+          "first_sign": 228,
+          "mean_actions": 61.02333333333333,
+          "open": 81,
+          "original_correct": 212,
+          "precision_on_signed": 0.9178082191780822,
+          "wrong": 18
+        },
+        "median_extra_actions_on_deferred": 2.0,
+        "transitions": {
+          "correct_to_correct": 195,
+          "correct_to_open": 4,
+          "correct_to_wrong": 13,
+          "open_to_open": 72,
+          "wrong_to_correct": 6,
+          "wrong_to_open": 5,
+          "wrong_to_wrong": 5
+        }
+      },
+      "Home_015_1/target/25": {
+        "counts": {
+          "actions": 13009,
+          "assigned": 150,
+          "correct": 71,
+          "correct_gained": 5,
+          "correct_lost": 12,
+          "deferrals": 85,
+          "extra_actions": 765,
+          "first_sign": 87,
+          "mean_actions": 86.72666666666667,
+          "open": 67,
+          "original_correct": 78,
+          "precision_on_signed": 0.8554216867469879,
+          "wrong": 12
+        },
+        "median_extra_actions_on_deferred": 3.0,
+        "transitions": {
+          "correct_to_correct": 66,
+          "correct_to_wrong": 12,
+          "open_to_open": 63,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4
+        }
+      },
+      "Home_015_1/target/5": {
+        "counts": {
+          "actions": 5298,
+          "assigned": 150,
+          "correct": 130,
+          "correct_gained": 1,
+          "correct_lost": 5,
+          "deferrals": 139,
+          "extra_actions": 1075,
+          "first_sign": 141,
+          "mean_actions": 35.32,
+          "open": 14,
+          "original_correct": 134,
+          "precision_on_signed": 0.9558823529411765,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": 1.0,
+        "transitions": {
+          "correct_to_correct": 129,
+          "correct_to_open": 4,
+          "correct_to_wrong": 1,
+          "open_to_open": 9,
+          "wrong_to_correct": 1,
+          "wrong_to_open": 1,
+          "wrong_to_wrong": 5
+        }
+      },
+      "all": {
+        "counts": {
+          "actions": 45672,
+          "assigned": 600,
+          "correct": 304,
+          "correct_gained": 11,
+          "correct_lost": 59,
+          "deferrals": 382,
+          "extra_actions": 6550,
+          "first_sign": 387,
+          "mean_actions": 76.12,
+          "open": 264,
+          "original_correct": 352,
+          "precision_on_signed": 0.9047619047619048,
+          "wrong": 32
+        },
+        "median_extra_actions_on_deferred": 2.0,
+        "transitions": {
+          "correct_to_correct": 293,
+          "correct_to_open": 34,
+          "correct_to_wrong": 25,
+          "open_to_open": 213,
+          "wrong_to_correct": 11,
+          "wrong_to_open": 17,
+          "wrong_to_wrong": 7
+        }
+      },
+      "approaching": {
+        "counts": {
+          "actions": 13600,
+          "assigned": 200,
+          "correct": 102,
+          "correct_gained": 4,
+          "correct_lost": 32,
+          "deferrals": 142,
+          "extra_actions": 2960,
+          "first_sign": 142,
+          "mean_actions": 68.0,
+          "open": 84,
+          "original_correct": 130,
+          "precision_on_signed": 0.8793103448275862,
+          "wrong": 14
+        },
+        "median_extra_actions_on_deferred": 2.0,
+        "transitions": {
+          "correct_to_correct": 98,
+          "correct_to_open": 19,
+          "correct_to_wrong": 13,
+          "open_to_open": 58,
+          "wrong_to_correct": 4,
+          "wrong_to_open": 7,
+          "wrong_to_wrong": 1
+        }
+      },
+      "exploration": {
+        "counts": {
+          "actions": 32072,
+          "assigned": 400,
+          "correct": 202,
+          "correct_gained": 7,
+          "correct_lost": 27,
+          "deferrals": 240,
+          "extra_actions": 3590,
+          "first_sign": 245,
+          "mean_actions": 80.18,
+          "open": 180,
+          "original_correct": 222,
+          "precision_on_signed": 0.9181818181818182,
+          "wrong": 18
+        },
+        "median_extra_actions_on_deferred": 2.0,
+        "transitions": {
+          "correct_to_correct": 195,
+          "correct_to_open": 15,
+          "correct_to_wrong": 12,
+          "open_to_open": 155,
+          "wrong_to_correct": 7,
+          "wrong_to_open": 10,
+          "wrong_to_wrong": 6
+        }
+      },
+      "target/2": {
+        "counts": {
+          "actions": 8839,
+          "assigned": 150,
+          "correct": 100,
+          "correct_gained": 5,
+          "correct_lost": 18,
+          "deferrals": 119,
+          "extra_actions": 1386,
+          "first_sign": 119,
+          "mean_actions": 58.92666666666667,
+          "open": 38,
+          "original_correct": 113,
+          "precision_on_signed": 0.8928571428571429,
+          "wrong": 12
+        },
+        "median_extra_actions_on_deferred": 2.0,
+        "transitions": {
+          "correct_to_correct": 95,
+          "correct_to_open": 7,
+          "correct_to_wrong": 11,
+          "open_to_open": 31,
+          "wrong_to_correct": 5,
+          "wrong_to_wrong": 1
+        }
+      },
+      "target/25": {
+        "counts": {
+          "actions": 13009,
+          "assigned": 150,
+          "correct": 71,
+          "correct_gained": 5,
+          "correct_lost": 12,
+          "deferrals": 85,
+          "extra_actions": 765,
+          "first_sign": 87,
+          "mean_actions": 86.72666666666667,
+          "open": 67,
+          "original_correct": 78,
+          "precision_on_signed": 0.8554216867469879,
+          "wrong": 12
+        },
+        "median_extra_actions_on_deferred": 3.0,
+        "transitions": {
+          "correct_to_correct": 66,
+          "correct_to_wrong": 12,
+          "open_to_open": 63,
+          "wrong_to_correct": 5,
+          "wrong_to_open": 4
+        }
+      },
+      "target/5": {
+        "counts": {
+          "actions": 23824,
+          "assigned": 300,
+          "correct": 133,
+          "correct_gained": 1,
+          "correct_lost": 29,
+          "deferrals": 178,
+          "extra_actions": 4399,
+          "first_sign": 181,
+          "mean_actions": 79.41333333333333,
+          "open": 159,
+          "original_correct": 161,
+          "precision_on_signed": 0.9432624113475178,
+          "wrong": 8
+        },
+        "median_extra_actions_on_deferred": 2.0,
+        "transitions": {
+          "correct_to_correct": 132,
+          "correct_to_open": 27,
+          "correct_to_wrong": 2,
+          "open_to_open": 119,
+          "wrong_to_correct": 1,
+          "wrong_to_open": 13,
+          "wrong_to_wrong": 6
+        }
+      }
+    },
+    "value": {
+      "Home_010_1": {
+        "counts": {
+          "actions": 22655,
+          "assigned": 300,
+          "correct": 140,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 159,
+          "mean_actions": 75.51666666666667,
+          "open": 141,
+          "original_correct": 140,
+          "precision_on_signed": 0.8805031446540881,
+          "wrong": 19
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 140,
+          "open_to_open": 141,
+          "wrong_to_wrong": 19
+        }
+      },
+      "Home_010_1/target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "Home_010_1/target/5": {
+        "counts": {
+          "actions": 15202,
+          "assigned": 150,
+          "correct": 27,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 40,
+          "mean_actions": 101.34666666666666,
+          "open": 110,
+          "original_correct": 27,
+          "precision_on_signed": 0.675,
+          "wrong": 13
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 27,
+          "open_to_open": 110,
+          "wrong_to_wrong": 13
+        }
+      },
+      "Home_015_1": {
+        "counts": {
+          "actions": 16467,
+          "assigned": 300,
+          "correct": 212,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 228,
+          "mean_actions": 54.89,
+          "open": 72,
+          "original_correct": 212,
+          "precision_on_signed": 0.9298245614035088,
+          "wrong": 16
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 212,
+          "open_to_open": 72,
+          "wrong_to_wrong": 16
+        }
+      },
+      "Home_015_1/target/25": {
+        "counts": {
+          "actions": 12244,
+          "assigned": 150,
+          "correct": 78,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 87,
+          "mean_actions": 81.62666666666667,
+          "open": 63,
+          "original_correct": 78,
+          "precision_on_signed": 0.896551724137931,
+          "wrong": 9
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_wrong": 9
+        }
+      },
+      "Home_015_1/target/5": {
+        "counts": {
+          "actions": 4223,
+          "assigned": 150,
+          "correct": 134,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 141,
+          "mean_actions": 28.153333333333332,
+          "open": 9,
+          "original_correct": 134,
+          "precision_on_signed": 0.950354609929078,
+          "wrong": 7
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 134,
+          "open_to_open": 9,
+          "wrong_to_wrong": 7
+        }
+      },
+      "all": {
+        "counts": {
+          "actions": 39122,
+          "assigned": 600,
+          "correct": 352,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 387,
+          "mean_actions": 65.20333333333333,
+          "open": 213,
+          "original_correct": 352,
+          "precision_on_signed": 0.9095607235142119,
+          "wrong": 35
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 352,
+          "open_to_open": 213,
+          "wrong_to_wrong": 35
+        }
+      },
+      "approaching": {
+        "counts": {
+          "actions": 10640,
+          "assigned": 200,
+          "correct": 130,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 142,
+          "mean_actions": 53.2,
+          "open": 58,
+          "original_correct": 130,
+          "precision_on_signed": 0.9154929577464789,
+          "wrong": 12
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 130,
+          "open_to_open": 58,
+          "wrong_to_wrong": 12
+        }
+      },
+      "exploration": {
+        "counts": {
+          "actions": 28482,
+          "assigned": 400,
+          "correct": 222,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 245,
+          "mean_actions": 71.205,
+          "open": 155,
+          "original_correct": 222,
+          "precision_on_signed": 0.9061224489795918,
+          "wrong": 23
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 222,
+          "open_to_open": 155,
+          "wrong_to_wrong": 23
+        }
+      },
+      "target/2": {
+        "counts": {
+          "actions": 7453,
+          "assigned": 150,
+          "correct": 113,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 119,
+          "mean_actions": 49.68666666666667,
+          "open": 31,
+          "original_correct": 113,
+          "precision_on_signed": 0.9495798319327731,
+          "wrong": 6
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 113,
+          "open_to_open": 31,
+          "wrong_to_wrong": 6
+        }
+      },
+      "target/25": {
+        "counts": {
+          "actions": 12244,
+          "assigned": 150,
+          "correct": 78,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 87,
+          "mean_actions": 81.62666666666667,
+          "open": 63,
+          "original_correct": 78,
+          "precision_on_signed": 0.896551724137931,
+          "wrong": 9
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 78,
+          "open_to_open": 63,
+          "wrong_to_wrong": 9
+        }
+      },
+      "target/5": {
+        "counts": {
+          "actions": 19425,
+          "assigned": 300,
+          "correct": 161,
+          "correct_gained": 0,
+          "correct_lost": 0,
+          "deferrals": 0,
+          "extra_actions": 0,
+          "first_sign": 181,
+          "mean_actions": 64.75,
+          "open": 119,
+          "original_correct": 161,
+          "precision_on_signed": 0.8895027624309392,
+          "wrong": 20
+        },
+        "median_extra_actions_on_deferred": null,
+        "transitions": {
+          "correct_to_correct": 161,
+          "open_to_open": 119,
+          "wrong_to_wrong": 20
+        }
+      }
+    }
+  },
+  "test_trace_sha256": "6f34e32e3ffd3604c941748576cf2e0151aef9d86a0a8fcaa2d04b9c71f9acfd"
+}

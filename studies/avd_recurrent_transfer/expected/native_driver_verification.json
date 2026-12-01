@@ -1,0 +1,12 @@
+{
+  "checked": {
+    "exact_target_success": 338,
+    "initial_histories": 16332,
+    "native_action_steps": 154925,
+    "official_jobs": 1930,
+    "true_native_success": 354
+  },
+  "masked_sensor_directories_reproduced_all_scores": true,
+  "original_driver_sha256": "7f3134233f508a36f42c4a0e5b59d805e8838499412c1e35b8c02ea22fc63636",
+  "original_environment_sha256": "48ecba4fd0ebd08b5cda687dacb8bb5a8a2110d815fe127e1d06fd814f55ceb8"
+}

@@ -1,0 +1,285 @@
+{
+  "aggregate": {
+    "aggregate_strict_entropy_increases_for_both_queries": true,
+    "all_groups_satisfy_weak_prefix_monotonicity": true,
+    "registered_horizons": [
+      1,
+      2,
+      3,
+      5,
+      8,
+      12
+    ]
+  },
+  "group_size_histogram": {
+    "2": 710,
+    "3": 31,
+    "4": 1
+  },
+  "groups": 742,
+  "models": {
+    "commands/1": {
+      "conditional_bits": 0.5214625247369558,
+      "group_alphabet_size_histogram": {
+        "1": 355,
+        "2": 384,
+        "3": 3
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.5260382333553065,
+      "no_detail_groups": 355,
+      "no_detail_histories": 728,
+      "sum_of_minimal_group_alphabets": 1132
+    },
+    "commands/12": {
+      "conditional_bits": 0.8654398072208878,
+      "group_alphabet_size_histogram": {
+        "1": 113,
+        "2": 612,
+        "3": 17
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.8813447593935398,
+      "no_detail_groups": 113,
+      "no_detail_histories": 232,
+      "sum_of_minimal_group_alphabets": 1388
+    },
+    "commands/2": {
+      "conditional_bits": 0.6310634888150641,
+      "group_alphabet_size_histogram": {
+        "1": 276,
+        "2": 460,
+        "3": 6
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.6381015161502966,
+      "no_detail_groups": 276,
+      "no_detail_histories": 568,
+      "sum_of_minimal_group_alphabets": 1214
+    },
+    "commands/3": {
+      "conditional_bits": 0.6979783042430974,
+      "group_alphabet_size_histogram": {
+        "1": 226,
+        "2": 510,
+        "3": 6
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.7053394858272907,
+      "no_detail_groups": 226,
+      "no_detail_histories": 466,
+      "sum_of_minimal_group_alphabets": 1264
+    },
+    "commands/5": {
+      "conditional_bits": 0.7611124093919557,
+      "group_alphabet_size_histogram": {
+        "1": 181,
+        "2": 554,
+        "3": 7
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.7699406723796968,
+      "no_detail_groups": 181,
+      "no_detail_histories": 371,
+      "sum_of_minimal_group_alphabets": 1310
+    },
+    "commands/8": {
+      "conditional_bits": 0.8187984838839313,
+      "group_alphabet_size_histogram": {
+        "1": 145,
+        "2": 583,
+        "3": 14
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.8325642715886619,
+      "no_detail_groups": 145,
+      "no_detail_histories": 297,
+      "sum_of_minimal_group_alphabets": 1353
+    },
+    "commands_and_prior_visibility/1": {
+      "conditional_bits": 0.6187003460977518,
+      "group_alphabet_size_histogram": {
+        "1": 285,
+        "2": 451,
+        "3": 6
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.6255767963085036,
+      "no_detail_groups": 285,
+      "no_detail_histories": 586,
+      "sum_of_minimal_group_alphabets": 1205
+    },
+    "commands_and_prior_visibility/12": {
+      "conditional_bits": 0.893623648685729,
+      "group_alphabet_size_histogram": {
+        "1": 94,
+        "2": 629,
+        "3": 19
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.9110085695451549,
+      "no_detail_groups": 94,
+      "no_detail_histories": 193,
+      "sum_of_minimal_group_alphabets": 1409
+    },
+    "commands_and_prior_visibility/2": {
+      "conditional_bits": 0.7111622198660381,
+      "group_alphabet_size_histogram": {
+        "1": 219,
+        "2": 514,
+        "3": 9
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.7205009887936717,
+      "no_detail_groups": 219,
+      "no_detail_histories": 452,
+      "sum_of_minimal_group_alphabets": 1274
+    },
+    "commands_and_prior_visibility/3": {
+      "conditional_bits": 0.7622563365465425,
+      "group_alphabet_size_histogram": {
+        "1": 181,
+        "2": 552,
+        "3": 9
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.7719182597231378,
+      "no_detail_groups": 181,
+      "no_detail_histories": 374,
+      "sum_of_minimal_group_alphabets": 1312
+    },
+    "commands_and_prior_visibility/5": {
+      "conditional_bits": 0.8130272989780885,
+      "group_alphabet_size_histogram": {
+        "1": 146,
+        "2": 585,
+        "3": 11
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.8246539222148979,
+      "no_detail_groups": 146,
+      "no_detail_histories": 300,
+      "sum_of_minimal_group_alphabets": 1349
+    },
+    "commands_and_prior_visibility/8": {
+      "conditional_bits": 0.8588478494094183,
+      "group_alphabet_size_histogram": {
+        "1": 118,
+        "2": 607,
+        "3": 17
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 3,
+      "mean_fixed_length_bits": 0.8747528015820699,
+      "no_detail_groups": 118,
+      "no_detail_histories": 242,
+      "sum_of_minimal_group_alphabets": 1383
+    },
+    "prior_source": {
+      "conditional_bits": 1.0384980306968146,
+      "group_alphabet_size_histogram": {
+        "2": 710,
+        "3": 31,
+        "4": 1
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 4,
+      "mean_fixed_length_bits": 1.063941990771259,
+      "no_detail_groups": 0,
+      "no_detail_histories": 0,
+      "sum_of_minimal_group_alphabets": 1517
+    },
+    "prior_target_visibility": {
+      "conditional_bits": 0.1938293342236701,
+      "group_alphabet_size_histogram": {
+        "1": 598,
+        "2": 144
+      },
+      "groups": 742,
+      "histories": 1517,
+      "max_minimal_alphabet": 2,
+      "mean_fixed_length_bits": 0.1951219512195122,
+      "no_detail_groups": 598,
+      "no_detail_histories": 1221,
+      "sum_of_minimal_group_alphabets": 886
+    }
+  },
+  "monotonicity": {
+    "commands/1-2": {
+      "groups_with_same_alphabet": 660,
+      "groups_with_strictly_larger_minimal_alphabet": 82
+    },
+    "commands/2-3": {
+      "groups_with_same_alphabet": 692,
+      "groups_with_strictly_larger_minimal_alphabet": 50
+    },
+    "commands/3-5": {
+      "groups_with_same_alphabet": 696,
+      "groups_with_strictly_larger_minimal_alphabet": 46
+    },
+    "commands/5-8": {
+      "groups_with_same_alphabet": 700,
+      "groups_with_strictly_larger_minimal_alphabet": 42
+    },
+    "commands/8-12": {
+      "groups_with_same_alphabet": 708,
+      "groups_with_strictly_larger_minimal_alphabet": 34
+    },
+    "commands_and_prior_visibility/1-2": {
+      "groups_with_same_alphabet": 673,
+      "groups_with_strictly_larger_minimal_alphabet": 69
+    },
+    "commands_and_prior_visibility/2-3": {
+      "groups_with_same_alphabet": 704,
+      "groups_with_strictly_larger_minimal_alphabet": 38
+    },
+    "commands_and_prior_visibility/3-5": {
+      "groups_with_same_alphabet": 705,
+      "groups_with_strictly_larger_minimal_alphabet": 37
+    },
+    "commands_and_prior_visibility/5-8": {
+      "groups_with_same_alphabet": 709,
+      "groups_with_strictly_larger_minimal_alphabet": 33
+    },
+    "commands_and_prior_visibility/8-12": {
+      "groups_with_same_alphabet": 717,
+      "groups_with_strictly_larger_minimal_alphabet": 25
+    }
+  },
+  "raw_traces_sha256": "e2d8f79e8693ddbae76c42c0c468769d1ba5f855d7887d6e24f02b4a7bf1869b",
+  "released_summary_sha256": "e934ef1675c2259af624201dee89231306e57f116df82de9181dfd5228127bd0",
+  "remaining_prior_visibility_bits_given_commands": [
+    0.09723782136079606,
+    0.08009873105097398,
+    0.06427803230344509,
+    0.05191488958613277,
+    0.04004936552548699,
+    0.02818384146484121
+  ],
+  "rows": 1517,
+  "weight": "Equal weight to each observed predecessor row; group probability equals its number of predecessor rows divided by 1517."
+}

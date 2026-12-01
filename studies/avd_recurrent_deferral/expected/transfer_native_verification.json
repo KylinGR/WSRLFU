@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "complete_policy_source_paths": 9,
+    "native_deferrals": 9,
+    "source_policy_actions": 651
+  },
+  "source_graph_sha256": "6e5cc395687dbc3e2b6b5958182ed497d75d1edd28f32e170cbd79de9d2463a8",
+  "trace_sha256": "1eae3be61a97f75440daca6afa563a2dcf8b3aa7575659e175b52feb85964aaf"
+}

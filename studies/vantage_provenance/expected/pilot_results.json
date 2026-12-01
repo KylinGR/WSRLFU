@@ -1,0 +1,132 @@
+{
+  "activity": {
+    "checked_transitions": 7166
+  },
+  "compiled_arms": 2,
+  "compiled_scenes": 8,
+  "distinct_queried_categories": 23,
+  "eligible_scenes": 7,
+  "house_category_queries": 56,
+  "native_start_category_dispatches": 224,
+  "original_eligible": 0,
+  "post_head": {
+    "coverage_gain": {
+      "answer_rate": 0.5401785714285714,
+      "answered_accuracy": 0.9008264462809917,
+      "episodes": 224,
+      "false_positive_rate": 0.0,
+      "macro_f1": 0.5893719806763285,
+      "mean_geodesic_m": 7.304089471697807,
+      "mean_risk": 0.3443576609002692,
+      "predictions": {
+        "no": 95,
+        "wait": 103,
+        "yes": 26
+      }
+    },
+    "detector_confidence_gain": {
+      "answer_rate": 0.5491071428571429,
+      "answered_accuracy": 0.9105691056910569,
+      "episodes": 224,
+      "false_positive_rate": 0.0,
+      "macro_f1": 0.5935321996097017,
+      "mean_geodesic_m": 6.547625494322607,
+      "mean_risk": 0.3302083397800369,
+      "predictions": {
+        "no": 99,
+        "wait": 101,
+        "yes": 24
+      }
+    },
+    "safevantage_active": {
+      "answer_rate": 0.5491071428571429,
+      "answered_accuracy": 0.9024390243902439,
+      "episodes": 224,
+      "false_positive_rate": 0.0,
+      "macro_f1": 0.615961289443195,
+      "mean_geodesic_m": 4.969622461391347,
+      "mean_risk": 0.3375589081756771,
+      "predictions": {
+        "no": 89,
+        "wait": 101,
+        "yes": 34
+      }
+    },
+    "safevantage_dc_full": {
+      "answer_rate": 0.5535714285714286,
+      "answered_accuracy": 0.9112903225806451,
+      "episodes": 224,
+      "false_positive_rate": 0.0,
+      "macro_f1": 0.6321212121212121,
+      "mean_geodesic_m": 5.594871571553605,
+      "mean_risk": 0.32702344300012504,
+      "predictions": {
+        "no": 86,
+        "wait": 100,
+        "yes": 38
+      }
+    }
+  },
+  "release_bootstrap_matching_to_12_decimal_places": true,
+  "release_bootstrap_resamples": 5000,
+  "rollouts": 896,
+  "scene_table": {
+    "3": {
+      "compiled_categories": 18,
+      "eligible": true,
+      "queries": 8,
+      "views": 160,
+      "vocabulary_matches": 6
+    },
+    "448": {
+      "compiled_categories": 68,
+      "eligible": true,
+      "queries": 8,
+      "views": 160,
+      "vocabulary_matches": 19
+    },
+    "480": {
+      "compiled_categories": 45,
+      "eligible": true,
+      "queries": 8,
+      "views": 160,
+      "vocabulary_matches": 15
+    },
+    "587": {
+      "compiled_categories": 55,
+      "eligible": true,
+      "queries": 8,
+      "views": 160,
+      "vocabulary_matches": 16
+    },
+    "603": {
+      "compiled_categories": 64,
+      "eligible": true,
+      "queries": 8,
+      "views": 160,
+      "vocabulary_matches": 19
+    },
+    "774": {
+      "compiled_categories": 19,
+      "eligible": true,
+      "queries": 8,
+      "views": 160,
+      "vocabulary_matches": 6
+    },
+    "787": {
+      "compiled_categories": 12,
+      "eligible": false,
+      "queries": 0,
+      "views": 160,
+      "vocabulary_matches": 2
+    },
+    "985": {
+      "compiled_categories": 48,
+      "eligible": true,
+      "queries": 8,
+      "views": 160,
+      "vocabulary_matches": 16
+    }
+  },
+  "source_training_categories_equal_archived_models": 24
+}
