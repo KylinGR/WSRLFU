@@ -1,0 +1,3567 @@
+{
+  "acquisition": {
+    "office1-3": {
+      "eligible": 0
+    },
+    "office1-4": {
+      "chunks": 41,
+      "eligible": 5,
+      "frames": 8,
+      "image_shape": [
+        480,
+        848
+      ],
+      "native_chunk_bytes": 4487026,
+      "native_index_sha256": "c137fafcb00fb7577c9ba388172ae8fcf916a82ba286ce7d749d1e716775e493",
+      "options": 8
+    },
+    "office1-5": {
+      "chunks": 132,
+      "eligible": 83,
+      "frames": 26,
+      "image_shape": [
+        480,
+        848
+      ],
+      "native_chunk_bytes": 14277818,
+      "native_index_sha256": "f9c6177d30a172458eb40ff63621a9f593d323b91e541830128a4178ff377440",
+      "options": 26
+    },
+    "office1-6": {
+      "chunks": 172,
+      "eligible": 79,
+      "frames": 34,
+      "image_shape": [
+        480,
+        848
+      ],
+      "native_chunk_bytes": 18488087,
+      "native_index_sha256": "758d19381f577596394f1b8f158fe7f665b782475708e249637f64b3ced202a3",
+      "options": 34
+    },
+    "office1-7": {
+      "chunks": 108,
+      "eligible": 7,
+      "frames": 21,
+      "image_shape": [
+        480,
+        848
+      ],
+      "native_chunk_bytes": 10985775,
+      "native_index_sha256": "64196108eb9183e3272dc87166ff63c7657907401cffbef8b750ac74a3217dd0",
+      "options": 21
+    }
+  },
+  "cohorts": {
+    "all": {
+      "acquisition_status": {
+        "measured": 1149,
+        "outside_at_exposure": 1,
+        "outside_view": 1742
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 48,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "wrong_date": {
+          "A": {
+            "common_issued_and_judged": 22,
+            "other_confirmed": 19,
+            "paired_confirmed": 19
+          },
+          "B": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          }
+        }
+      },
+      "distinct_imager_frames": 89,
+      "legal": 174,
+      "pixel_visits": [
+        "office1-4",
+        "office1-5",
+        "office1-6",
+        "office1-7"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 45,
+          "A_confirmed_surface": 9,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 61,
+          "A_withheld": 60,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 19,
+          "B_reason_regional_unknown": 110,
+          "B_reason_selected_unknown": 45,
+          "B_reference_known": 19,
+          "B_unverified": 98,
+          "B_withheld": 60,
+          "certificates": 157,
+          "n": 174,
+          "negative_issued": 70,
+          "no_opportunity": 246,
+          "positive_issued": 44,
+          "reads": 4438
+        },
+        "independent_identity": {
+          "A_confirmed": 46,
+          "A_confirmed_surface": 10,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 61,
+          "A_withheld": 59,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 18,
+          "B_reason_regional_unknown": 110,
+          "B_reason_selected_unknown": 46,
+          "B_reference_known": 18,
+          "B_unverified": 99,
+          "B_withheld": 59,
+          "certificates": 123,
+          "n": 174,
+          "negative_issued": 70,
+          "no_opportunity": 246,
+          "positive_issued": 45,
+          "reads": 3402
+        },
+        "midpoint": {
+          "A_confirmed": 46,
+          "A_confirmed_surface": 10,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 61,
+          "A_withheld": 59,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 18,
+          "B_reason_regional_unknown": 110,
+          "B_reason_selected_unknown": 46,
+          "B_reference_known": 18,
+          "B_unverified": 99,
+          "B_withheld": 59,
+          "certificates": 0,
+          "n": 174,
+          "negative_issued": 69,
+          "no_opportunity": 246,
+          "positive_issued": 46,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 46,
+          "A_confirmed_surface": 10,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 61,
+          "A_withheld": 59,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 18,
+          "B_reason_regional_unknown": 110,
+          "B_reason_selected_unknown": 46,
+          "B_reference_known": 18,
+          "B_unverified": 99,
+          "B_withheld": 59,
+          "certificates": 0,
+          "n": 174,
+          "negative_issued": 69,
+          "no_opportunity": 246,
+          "positive_issued": 46,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 45,
+          "A_confirmed_surface": 9,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 61,
+          "A_withheld": 60,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 19,
+          "B_reason_regional_unknown": 110,
+          "B_reason_selected_unknown": 45,
+          "B_reference_known": 19,
+          "B_unverified": 98,
+          "B_withheld": 60,
+          "certificates": 157,
+          "n": 174,
+          "negative_issued": 70,
+          "no_opportunity": 246,
+          "positive_issued": 44,
+          "reads": 2403
+        },
+        "stale": {
+          "A_confirmed": 59,
+          "A_confirmed_surface": 18,
+          "A_confirmed_through": 41,
+          "A_contradicted": 5,
+          "A_contradicted_through": 5,
+          "A_reference_known": 64,
+          "A_unverified": 98,
+          "A_withheld": 12,
+          "B_confirmed": 18,
+          "B_confirmed_surface": 6,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 19,
+          "B_reason_regional_unknown": 110,
+          "B_reason_selected_unknown": 45,
+          "B_reference_known": 19,
+          "B_unverified": 143,
+          "B_withheld": 12,
+          "certificates": 0,
+          "n": 174,
+          "negative_issued": 85,
+          "no_opportunity": 246,
+          "positive_issued": 77,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_confirmed": 20,
+          "A_confirmed_surface": 4,
+          "A_confirmed_through": 16,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 64,
+          "A_unverified": 30,
+          "A_withheld": 121,
+          "B_confirmed": 3,
+          "B_confirmed_through": 3,
+          "B_reason_determinate": 19,
+          "B_reason_regional_unknown": 110,
+          "B_reason_selected_unknown": 45,
+          "B_reference_known": 19,
+          "B_unverified": 50,
+          "B_withheld": 121,
+          "certificates": 0,
+          "n": 174,
+          "negative_issued": 33,
+          "no_opportunity": 246,
+          "positive_issued": 20,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 16,
+      "prior_queries": 1,
+      "regional_reasons": {
+        "conflicting_signs": 13,
+        "determinate": 64,
+        "insufficient_distinct_stations": 29,
+        "no_decisive_sign": 68
+      },
+      "scheduled": 420
+    },
+    "extra_cert": {
+      "acquisition_status": {
+        "measured": 249,
+        "outside_view": 244
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "wrong_date": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 2,
+            "paired_confirmed": 2
+          },
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 54,
+      "legal": 34,
+      "pixel_visits": [
+        "office1-5",
+        "office1-6",
+        "office1-7"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 15,
+          "A_confirmed_surface": 3,
+          "A_confirmed_through": 12,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 20,
+          "A_unverified": 8,
+          "A_withheld": 10,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 4,
+          "B_reason_determinate": 8,
+          "B_reason_regional_unknown": 14,
+          "B_reason_selected_unknown": 12,
+          "B_reference_known": 8,
+          "B_unverified": 18,
+          "B_withheld": 10,
+          "certificates": 34,
+          "n": 34,
+          "negative_issued": 14,
+          "positive_issued": 10,
+          "reads": 668
+        },
+        "independent_identity": {
+          "A_confirmed": 16,
+          "A_confirmed_surface": 4,
+          "A_confirmed_through": 12,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 20,
+          "A_unverified": 8,
+          "A_withheld": 9,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 4,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 14,
+          "B_reason_selected_unknown": 13,
+          "B_reference_known": 7,
+          "B_unverified": 19,
+          "B_withheld": 9,
+          "certificates": 0,
+          "n": 34,
+          "negative_issued": 14,
+          "positive_issued": 11,
+          "reads": 668
+        },
+        "midpoint": {
+          "A_confirmed": 16,
+          "A_confirmed_surface": 4,
+          "A_confirmed_through": 12,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 20,
+          "A_unverified": 8,
+          "A_withheld": 9,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 4,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 14,
+          "B_reason_selected_unknown": 13,
+          "B_reference_known": 7,
+          "B_unverified": 19,
+          "B_withheld": 9,
+          "certificates": 0,
+          "n": 34,
+          "negative_issued": 14,
+          "positive_issued": 11,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 16,
+          "A_confirmed_surface": 4,
+          "A_confirmed_through": 12,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 20,
+          "A_unverified": 8,
+          "A_withheld": 9,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 4,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 14,
+          "B_reason_selected_unknown": 13,
+          "B_reference_known": 7,
+          "B_unverified": 19,
+          "B_withheld": 9,
+          "certificates": 0,
+          "n": 34,
+          "negative_issued": 14,
+          "positive_issued": 11,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 15,
+          "A_confirmed_surface": 3,
+          "A_confirmed_through": 12,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 20,
+          "A_unverified": 8,
+          "A_withheld": 10,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 4,
+          "B_reason_determinate": 8,
+          "B_reason_regional_unknown": 14,
+          "B_reason_selected_unknown": 12,
+          "B_reference_known": 8,
+          "B_unverified": 18,
+          "B_withheld": 10,
+          "certificates": 34,
+          "n": 34,
+          "negative_issued": 14,
+          "positive_issued": 10,
+          "reads": 214
+        },
+        "stale": {
+          "A_confirmed": 19,
+          "A_confirmed_surface": 6,
+          "A_confirmed_through": 13,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 20,
+          "A_unverified": 13,
+          "A_withheld": 1,
+          "B_confirmed": 8,
+          "B_confirmed_surface": 4,
+          "B_confirmed_through": 4,
+          "B_reason_determinate": 8,
+          "B_reason_regional_unknown": 14,
+          "B_reason_selected_unknown": 12,
+          "B_reference_known": 8,
+          "B_unverified": 25,
+          "B_withheld": 1,
+          "certificates": 0,
+          "n": 34,
+          "negative_issued": 18,
+          "positive_issued": 15,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_confirmed": 2,
+          "A_confirmed_through": 2,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 20,
+          "A_unverified": 3,
+          "A_withheld": 28,
+          "B_reason_determinate": 8,
+          "B_reason_regional_unknown": 14,
+          "B_reason_selected_unknown": 12,
+          "B_reference_known": 8,
+          "B_unverified": 6,
+          "B_withheld": 28,
+          "certificates": 0,
+          "n": 34,
+          "negative_issued": 4,
+          "positive_issued": 2,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 14,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "conflicting_signs": 2,
+        "determinate": 20,
+        "insufficient_distinct_stations": 2,
+        "no_decisive_sign": 10
+      },
+      "scheduled": 34
+    },
+    "extra_office1-3": {
+      "acquisition_status": {},
+      "common_with_partial": {
+        "full": {
+          "A": {},
+          "B": {}
+        },
+        "independent_identity": {
+          "A": {},
+          "B": {}
+        },
+        "midpoint": {
+          "A": {},
+          "B": {}
+        },
+        "nearer": {
+          "A": {},
+          "B": {}
+        },
+        "paired": {
+          "A": {},
+          "B": {}
+        },
+        "stale": {
+          "A": {},
+          "B": {}
+        },
+        "wrong_date": {
+          "A": {},
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 0,
+      "legal": 0,
+      "pixel_visits": [],
+      "policy": {
+        "full": {},
+        "independent_identity": {},
+        "midpoint": {},
+        "nearer": {},
+        "paired": {},
+        "stale": {},
+        "wrong_date": {}
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {},
+      "scheduled": 0
+    },
+    "extra_office1-4": {
+      "acquisition_status": {},
+      "common_with_partial": {
+        "full": {
+          "A": {},
+          "B": {}
+        },
+        "independent_identity": {
+          "A": {},
+          "B": {}
+        },
+        "midpoint": {
+          "A": {},
+          "B": {}
+        },
+        "nearer": {
+          "A": {},
+          "B": {}
+        },
+        "paired": {
+          "A": {},
+          "B": {}
+        },
+        "stale": {
+          "A": {},
+          "B": {}
+        },
+        "wrong_date": {
+          "A": {},
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 0,
+      "legal": 0,
+      "pixel_visits": [],
+      "policy": {
+        "full": {},
+        "independent_identity": {},
+        "midpoint": {},
+        "nearer": {},
+        "paired": {},
+        "stale": {},
+        "wrong_date": {}
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {},
+      "scheduled": 0
+    },
+    "extra_office1-5": {
+      "acquisition_status": {
+        "measured": 117,
+        "outside_view": 137
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 8,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 2,
+            "other_confirmed": 2,
+            "paired_confirmed": 2
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 8,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 2,
+            "other_confirmed": 2,
+            "paired_confirmed": 2
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 8,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 2,
+            "other_confirmed": 2,
+            "paired_confirmed": 2
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 8,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 2,
+            "other_confirmed": 2,
+            "paired_confirmed": 2
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 8,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 2,
+            "other_confirmed": 2,
+            "paired_confirmed": 2
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 8,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 2,
+            "other_confirmed": 2,
+            "paired_confirmed": 2
+          }
+        },
+        "wrong_date": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 2,
+            "paired_confirmed": 2
+          },
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 21,
+      "legal": 20,
+      "pixel_visits": [
+        "office1-5"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 7,
+          "A_confirmed_through": 7,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 11,
+          "A_unverified": 5,
+          "A_withheld": 7,
+          "B_confirmed": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 3,
+          "B_reason_regional_unknown": 9,
+          "B_reason_selected_unknown": 8,
+          "B_reference_known": 3,
+          "B_unverified": 11,
+          "B_withheld": 7,
+          "certificates": 20,
+          "n": 20,
+          "negative_issued": 9,
+          "positive_issued": 4,
+          "reads": 400
+        },
+        "independent_identity": {
+          "A_confirmed": 8,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 7,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 11,
+          "A_unverified": 5,
+          "A_withheld": 6,
+          "B_confirmed": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 2,
+          "B_reason_regional_unknown": 9,
+          "B_reason_selected_unknown": 9,
+          "B_reference_known": 2,
+          "B_unverified": 12,
+          "B_withheld": 6,
+          "certificates": 0,
+          "n": 20,
+          "negative_issued": 9,
+          "positive_issued": 5,
+          "reads": 400
+        },
+        "midpoint": {
+          "A_confirmed": 8,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 7,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 11,
+          "A_unverified": 5,
+          "A_withheld": 6,
+          "B_confirmed": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 2,
+          "B_reason_regional_unknown": 9,
+          "B_reason_selected_unknown": 9,
+          "B_reference_known": 2,
+          "B_unverified": 12,
+          "B_withheld": 6,
+          "certificates": 0,
+          "n": 20,
+          "negative_issued": 9,
+          "positive_issued": 5,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 8,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 7,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 11,
+          "A_unverified": 5,
+          "A_withheld": 6,
+          "B_confirmed": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 2,
+          "B_reason_regional_unknown": 9,
+          "B_reason_selected_unknown": 9,
+          "B_reference_known": 2,
+          "B_unverified": 12,
+          "B_withheld": 6,
+          "certificates": 0,
+          "n": 20,
+          "negative_issued": 9,
+          "positive_issued": 5,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 7,
+          "A_confirmed_through": 7,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 11,
+          "A_unverified": 5,
+          "A_withheld": 7,
+          "B_confirmed": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 3,
+          "B_reason_regional_unknown": 9,
+          "B_reason_selected_unknown": 8,
+          "B_reference_known": 3,
+          "B_unverified": 11,
+          "B_withheld": 7,
+          "certificates": 20,
+          "n": 20,
+          "negative_issued": 9,
+          "positive_issued": 4,
+          "reads": 140
+        },
+        "stale": {
+          "A_confirmed": 10,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 8,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 11,
+          "A_unverified": 8,
+          "A_withheld": 1,
+          "B_confirmed": 3,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 3,
+          "B_reason_regional_unknown": 9,
+          "B_reason_selected_unknown": 8,
+          "B_reference_known": 3,
+          "B_unverified": 16,
+          "B_withheld": 1,
+          "certificates": 0,
+          "n": 20,
+          "negative_issued": 12,
+          "positive_issued": 7,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_confirmed": 2,
+          "A_confirmed_through": 2,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 11,
+          "A_unverified": 2,
+          "A_withheld": 15,
+          "B_reason_determinate": 3,
+          "B_reason_regional_unknown": 9,
+          "B_reason_selected_unknown": 8,
+          "B_reference_known": 3,
+          "B_unverified": 5,
+          "B_withheld": 15,
+          "certificates": 0,
+          "n": 20,
+          "negative_issued": 4,
+          "positive_issued": 1,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "conflicting_signs": 2,
+        "determinate": 11,
+        "insufficient_distinct_stations": 2,
+        "no_decisive_sign": 5
+      },
+      "scheduled": 20
+    },
+    "extra_office1-6": {
+      "acquisition_status": {
+        "measured": 119,
+        "outside_view": 82
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 7,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 4,
+            "other_confirmed": 4,
+            "paired_confirmed": 4
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 7,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 4,
+            "other_confirmed": 4,
+            "paired_confirmed": 4
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 7,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 4,
+            "other_confirmed": 4,
+            "paired_confirmed": 4
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 7,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 4,
+            "other_confirmed": 4,
+            "paired_confirmed": 4
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 7,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 4,
+            "other_confirmed": 4,
+            "paired_confirmed": 4
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 7,
+            "other_confirmed": 7,
+            "paired_confirmed": 7
+          },
+          "B": {
+            "common_issued_and_judged": 4,
+            "other_confirmed": 4,
+            "paired_confirmed": 4
+          }
+        },
+        "wrong_date": {
+          "A": {},
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 20,
+      "legal": 12,
+      "pixel_visits": [
+        "office1-6"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 7,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 5,
+          "A_reference_known": 8,
+          "A_unverified": 3,
+          "A_withheld": 2,
+          "B_confirmed": 4,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 5,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 5,
+          "B_unverified": 6,
+          "B_withheld": 2,
+          "certificates": 12,
+          "n": 12,
+          "negative_issued": 5,
+          "positive_issued": 5,
+          "reads": 226
+        },
+        "independent_identity": {
+          "A_confirmed": 7,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 5,
+          "A_reference_known": 8,
+          "A_unverified": 3,
+          "A_withheld": 2,
+          "B_confirmed": 4,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 5,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 5,
+          "B_unverified": 6,
+          "B_withheld": 2,
+          "certificates": 0,
+          "n": 12,
+          "negative_issued": 5,
+          "positive_issued": 5,
+          "reads": 226
+        },
+        "midpoint": {
+          "A_confirmed": 7,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 5,
+          "A_reference_known": 8,
+          "A_unverified": 3,
+          "A_withheld": 2,
+          "B_confirmed": 4,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 5,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 5,
+          "B_unverified": 6,
+          "B_withheld": 2,
+          "certificates": 0,
+          "n": 12,
+          "negative_issued": 5,
+          "positive_issued": 5,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 7,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 5,
+          "A_reference_known": 8,
+          "A_unverified": 3,
+          "A_withheld": 2,
+          "B_confirmed": 4,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 5,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 5,
+          "B_unverified": 6,
+          "B_withheld": 2,
+          "certificates": 0,
+          "n": 12,
+          "negative_issued": 5,
+          "positive_issued": 5,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 7,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 5,
+          "A_reference_known": 8,
+          "A_unverified": 3,
+          "A_withheld": 2,
+          "B_confirmed": 4,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 5,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 5,
+          "B_unverified": 6,
+          "B_withheld": 2,
+          "certificates": 12,
+          "n": 12,
+          "negative_issued": 5,
+          "positive_issued": 5,
+          "reads": 55
+        },
+        "stale": {
+          "A_confirmed": 8,
+          "A_confirmed_surface": 3,
+          "A_confirmed_through": 5,
+          "A_reference_known": 8,
+          "A_unverified": 4,
+          "B_confirmed": 5,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 2,
+          "B_reason_determinate": 5,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 5,
+          "B_unverified": 7,
+          "certificates": 0,
+          "n": 12,
+          "negative_issued": 5,
+          "positive_issued": 7,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_reference_known": 8,
+          "A_unverified": 1,
+          "A_withheld": 11,
+          "B_reason_determinate": 5,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 5,
+          "B_unverified": 1,
+          "B_withheld": 11,
+          "certificates": 0,
+          "n": 12,
+          "negative_issued": 0,
+          "positive_issued": 1,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 14,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "determinate": 8,
+        "no_decisive_sign": 4
+      },
+      "scheduled": 12
+    },
+    "extra_office1-7": {
+      "acquisition_status": {
+        "measured": 13,
+        "outside_view": 25
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {}
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {}
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {}
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {}
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {}
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {}
+        },
+        "wrong_date": {
+          "A": {},
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 13,
+      "legal": 2,
+      "pixel_visits": [
+        "office1-7"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 1,
+          "A_confirmed_surface": 1,
+          "A_reference_known": 1,
+          "A_withheld": 1,
+          "B_reason_regional_unknown": 1,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 0,
+          "B_unverified": 1,
+          "B_withheld": 1,
+          "certificates": 2,
+          "n": 2,
+          "negative_issued": 0,
+          "positive_issued": 1,
+          "reads": 42
+        },
+        "independent_identity": {
+          "A_confirmed": 1,
+          "A_confirmed_surface": 1,
+          "A_reference_known": 1,
+          "A_withheld": 1,
+          "B_reason_regional_unknown": 1,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 0,
+          "B_unverified": 1,
+          "B_withheld": 1,
+          "certificates": 0,
+          "n": 2,
+          "negative_issued": 0,
+          "positive_issued": 1,
+          "reads": 42
+        },
+        "midpoint": {
+          "A_confirmed": 1,
+          "A_confirmed_surface": 1,
+          "A_reference_known": 1,
+          "A_withheld": 1,
+          "B_reason_regional_unknown": 1,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 0,
+          "B_unverified": 1,
+          "B_withheld": 1,
+          "certificates": 0,
+          "n": 2,
+          "negative_issued": 0,
+          "positive_issued": 1,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 1,
+          "A_confirmed_surface": 1,
+          "A_reference_known": 1,
+          "A_withheld": 1,
+          "B_reason_regional_unknown": 1,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 0,
+          "B_unverified": 1,
+          "B_withheld": 1,
+          "certificates": 0,
+          "n": 2,
+          "negative_issued": 0,
+          "positive_issued": 1,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 1,
+          "A_confirmed_surface": 1,
+          "A_reference_known": 1,
+          "A_withheld": 1,
+          "B_reason_regional_unknown": 1,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 0,
+          "B_unverified": 1,
+          "B_withheld": 1,
+          "certificates": 2,
+          "n": 2,
+          "negative_issued": 0,
+          "positive_issued": 1,
+          "reads": 19
+        },
+        "stale": {
+          "A_confirmed": 1,
+          "A_confirmed_surface": 1,
+          "A_reference_known": 1,
+          "A_unverified": 1,
+          "B_reason_regional_unknown": 1,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 0,
+          "B_unverified": 2,
+          "certificates": 0,
+          "n": 2,
+          "negative_issued": 1,
+          "positive_issued": 1,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_reference_known": 1,
+          "A_withheld": 2,
+          "B_reason_regional_unknown": 1,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 0,
+          "B_withheld": 2,
+          "certificates": 0,
+          "n": 2,
+          "negative_issued": 0,
+          "positive_issued": 0,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "determinate": 1,
+        "no_decisive_sign": 1
+      },
+      "scheduled": 2
+    },
+    "midpoint_diff": {
+      "acquisition_status": {
+        "measured": 35,
+        "outside_view": 52
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          },
+          "B": {
+            "common_issued_and_judged": 1,
+            "other_confirmed": 1,
+            "paired_confirmed": 1
+          }
+        },
+        "wrong_date": {
+          "A": {},
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 35,
+      "legal": 5,
+      "pixel_visits": [
+        "office1-5",
+        "office1-6"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 1,
+          "A_confirmed_through": 1,
+          "A_reference_known": 2,
+          "A_unverified": 1,
+          "A_withheld": 3,
+          "B_confirmed": 1,
+          "B_confirmed_through": 1,
+          "B_reason_determinate": 2,
+          "B_reason_regional_unknown": 3,
+          "B_reference_known": 2,
+          "B_unverified": 1,
+          "B_withheld": 3,
+          "certificates": 5,
+          "n": 5,
+          "negative_issued": 2,
+          "positive_issued": 0,
+          "reads": 148
+        },
+        "independent_identity": {
+          "A_confirmed": 2,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 1,
+          "A_reference_known": 2,
+          "A_unverified": 1,
+          "A_withheld": 2,
+          "B_confirmed": 1,
+          "B_confirmed_through": 1,
+          "B_reason_determinate": 1,
+          "B_reason_regional_unknown": 3,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 1,
+          "B_unverified": 2,
+          "B_withheld": 2,
+          "certificates": 4,
+          "n": 5,
+          "negative_issued": 2,
+          "positive_issued": 1,
+          "reads": 123
+        },
+        "midpoint": {
+          "A_confirmed": 2,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 1,
+          "A_reference_known": 2,
+          "A_unverified": 1,
+          "A_withheld": 2,
+          "B_confirmed": 1,
+          "B_confirmed_through": 1,
+          "B_reason_determinate": 1,
+          "B_reason_regional_unknown": 3,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 1,
+          "B_unverified": 2,
+          "B_withheld": 2,
+          "certificates": 0,
+          "n": 5,
+          "negative_issued": 1,
+          "positive_issued": 2,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 2,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 1,
+          "A_reference_known": 2,
+          "A_unverified": 1,
+          "A_withheld": 2,
+          "B_confirmed": 1,
+          "B_confirmed_through": 1,
+          "B_reason_determinate": 1,
+          "B_reason_regional_unknown": 3,
+          "B_reason_selected_unknown": 1,
+          "B_reference_known": 1,
+          "B_unverified": 2,
+          "B_withheld": 2,
+          "certificates": 0,
+          "n": 5,
+          "negative_issued": 1,
+          "positive_issued": 2,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 1,
+          "A_confirmed_through": 1,
+          "A_reference_known": 2,
+          "A_unverified": 1,
+          "A_withheld": 3,
+          "B_confirmed": 1,
+          "B_confirmed_through": 1,
+          "B_reason_determinate": 2,
+          "B_reason_regional_unknown": 3,
+          "B_reference_known": 2,
+          "B_unverified": 1,
+          "B_withheld": 3,
+          "certificates": 5,
+          "n": 5,
+          "negative_issued": 2,
+          "positive_issued": 0,
+          "reads": 111
+        },
+        "stale": {
+          "A_confirmed": 2,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 1,
+          "A_reference_known": 2,
+          "A_unverified": 2,
+          "A_withheld": 1,
+          "B_confirmed": 2,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 1,
+          "B_reason_determinate": 2,
+          "B_reason_regional_unknown": 3,
+          "B_reference_known": 2,
+          "B_unverified": 2,
+          "B_withheld": 1,
+          "certificates": 0,
+          "n": 5,
+          "negative_issued": 2,
+          "positive_issued": 2,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_reference_known": 2,
+          "A_withheld": 5,
+          "B_reason_determinate": 2,
+          "B_reason_regional_unknown": 3,
+          "B_reference_known": 2,
+          "B_withheld": 5,
+          "certificates": 0,
+          "n": 5,
+          "negative_issued": 0,
+          "positive_issued": 0,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 16,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "determinate": 2,
+        "insufficient_distinct_stations": 1,
+        "no_decisive_sign": 2
+      },
+      "scheduled": 5
+    },
+    "new_query": {
+      "acquisition_status": {
+        "measured": 1133,
+        "outside_at_exposure": 1,
+        "outside_view": 1740
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 45,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 53,
+            "other_confirmed": 48,
+            "paired_confirmed": 45
+          },
+          "B": {
+            "common_issued_and_judged": 16,
+            "other_confirmed": 15,
+            "paired_confirmed": 15
+          }
+        },
+        "wrong_date": {
+          "A": {
+            "common_issued_and_judged": 22,
+            "other_confirmed": 19,
+            "paired_confirmed": 19
+          },
+          "B": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          }
+        }
+      },
+      "distinct_imager_frames": 89,
+      "legal": 173,
+      "pixel_visits": [
+        "office1-4",
+        "office1-5",
+        "office1-6",
+        "office1-7"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 45,
+          "A_confirmed_surface": 9,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 60,
+          "A_withheld": 60,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 19,
+          "B_reason_regional_unknown": 109,
+          "B_reason_selected_unknown": 45,
+          "B_reference_known": 19,
+          "B_unverified": 97,
+          "B_withheld": 60,
+          "certificates": 156,
+          "n": 173,
+          "negative_issued": 69,
+          "no_opportunity": 246,
+          "positive_issued": 44,
+          "reads": 4406
+        },
+        "independent_identity": {
+          "A_confirmed": 46,
+          "A_confirmed_surface": 10,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 60,
+          "A_withheld": 59,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 18,
+          "B_reason_regional_unknown": 109,
+          "B_reason_selected_unknown": 46,
+          "B_reference_known": 18,
+          "B_unverified": 98,
+          "B_withheld": 59,
+          "certificates": 122,
+          "n": 173,
+          "negative_issued": 69,
+          "no_opportunity": 246,
+          "positive_issued": 45,
+          "reads": 3381
+        },
+        "midpoint": {
+          "A_confirmed": 46,
+          "A_confirmed_surface": 10,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 60,
+          "A_withheld": 59,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 18,
+          "B_reason_regional_unknown": 109,
+          "B_reason_selected_unknown": 46,
+          "B_reference_known": 18,
+          "B_unverified": 98,
+          "B_withheld": 59,
+          "certificates": 0,
+          "n": 173,
+          "negative_issued": 68,
+          "no_opportunity": 246,
+          "positive_issued": 46,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 46,
+          "A_confirmed_surface": 10,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 60,
+          "A_withheld": 59,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 18,
+          "B_reason_regional_unknown": 109,
+          "B_reason_selected_unknown": 46,
+          "B_reference_known": 18,
+          "B_unverified": 98,
+          "B_withheld": 59,
+          "certificates": 0,
+          "n": 173,
+          "negative_issued": 68,
+          "no_opportunity": 246,
+          "positive_issued": 46,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 45,
+          "A_confirmed_surface": 9,
+          "A_confirmed_through": 36,
+          "A_contradicted": 8,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 6,
+          "A_reference_known": 64,
+          "A_unverified": 60,
+          "A_withheld": 60,
+          "B_confirmed": 15,
+          "B_confirmed_surface": 3,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 19,
+          "B_reason_regional_unknown": 109,
+          "B_reason_selected_unknown": 45,
+          "B_reference_known": 19,
+          "B_unverified": 97,
+          "B_withheld": 60,
+          "certificates": 156,
+          "n": 173,
+          "negative_issued": 69,
+          "no_opportunity": 246,
+          "positive_issued": 44,
+          "reads": 2382
+        },
+        "stale": {
+          "A_confirmed": 59,
+          "A_confirmed_surface": 18,
+          "A_confirmed_through": 41,
+          "A_contradicted": 5,
+          "A_contradicted_through": 5,
+          "A_reference_known": 64,
+          "A_unverified": 97,
+          "A_withheld": 12,
+          "B_confirmed": 18,
+          "B_confirmed_surface": 6,
+          "B_confirmed_through": 12,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 19,
+          "B_reason_regional_unknown": 109,
+          "B_reason_selected_unknown": 45,
+          "B_reference_known": 19,
+          "B_unverified": 142,
+          "B_withheld": 12,
+          "certificates": 0,
+          "n": 173,
+          "negative_issued": 85,
+          "no_opportunity": 246,
+          "positive_issued": 76,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_confirmed": 20,
+          "A_confirmed_surface": 4,
+          "A_confirmed_through": 16,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 64,
+          "A_unverified": 30,
+          "A_withheld": 120,
+          "B_confirmed": 3,
+          "B_confirmed_through": 3,
+          "B_reason_determinate": 19,
+          "B_reason_regional_unknown": 109,
+          "B_reason_selected_unknown": 45,
+          "B_reference_known": 19,
+          "B_unverified": 50,
+          "B_withheld": 120,
+          "certificates": 0,
+          "n": 173,
+          "negative_issued": 33,
+          "no_opportunity": 246,
+          "positive_issued": 20,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 16,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "conflicting_signs": 13,
+        "determinate": 64,
+        "insufficient_distinct_stations": 29,
+        "no_decisive_sign": 67
+      },
+      "scheduled": 419
+    },
+    "new_recording": {
+      "acquisition_status": {
+        "measured": 541,
+        "outside_at_exposure": 1,
+        "outside_view": 763
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 31,
+            "other_confirmed": 29,
+            "paired_confirmed": 29
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 31,
+            "other_confirmed": 29,
+            "paired_confirmed": 29
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 31,
+            "other_confirmed": 29,
+            "paired_confirmed": 29
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 31,
+            "other_confirmed": 29,
+            "paired_confirmed": 29
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 31,
+            "other_confirmed": 29,
+            "paired_confirmed": 29
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 31,
+            "other_confirmed": 28,
+            "paired_confirmed": 29
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 5,
+            "paired_confirmed": 6
+          }
+        },
+        "wrong_date": {
+          "A": {
+            "common_issued_and_judged": 20,
+            "other_confirmed": 19,
+            "paired_confirmed": 19
+          },
+          "B": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          }
+        }
+      },
+      "distinct_imager_frames": 55,
+      "legal": 95,
+      "pixel_visits": [
+        "office1-4",
+        "office1-5",
+        "office1-7"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 29,
+          "A_confirmed_surface": 7,
+          "A_confirmed_through": 22,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 37,
+          "A_unverified": 28,
+          "A_withheld": 36,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 58,
+          "B_reason_selected_unknown": 30,
+          "B_reference_known": 7,
+          "B_unverified": 53,
+          "B_withheld": 36,
+          "certificates": 83,
+          "n": 95,
+          "negative_issued": 31,
+          "no_opportunity": 241,
+          "positive_issued": 28,
+          "reads": 2199
+        },
+        "independent_identity": {
+          "A_confirmed": 30,
+          "A_confirmed_surface": 8,
+          "A_confirmed_through": 22,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 37,
+          "A_unverified": 28,
+          "A_withheld": 35,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 6,
+          "B_reason_regional_unknown": 58,
+          "B_reason_selected_unknown": 31,
+          "B_reference_known": 6,
+          "B_unverified": 54,
+          "B_withheld": 35,
+          "certificates": 61,
+          "n": 95,
+          "negative_issued": 31,
+          "no_opportunity": 241,
+          "positive_issued": 29,
+          "reads": 1980
+        },
+        "midpoint": {
+          "A_confirmed": 30,
+          "A_confirmed_surface": 8,
+          "A_confirmed_through": 22,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 37,
+          "A_unverified": 28,
+          "A_withheld": 35,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 6,
+          "B_reason_regional_unknown": 58,
+          "B_reason_selected_unknown": 31,
+          "B_reference_known": 6,
+          "B_unverified": 54,
+          "B_withheld": 35,
+          "certificates": 0,
+          "n": 95,
+          "negative_issued": 30,
+          "no_opportunity": 241,
+          "positive_issued": 30,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 30,
+          "A_confirmed_surface": 8,
+          "A_confirmed_through": 22,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 37,
+          "A_unverified": 28,
+          "A_withheld": 35,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 6,
+          "B_reason_regional_unknown": 58,
+          "B_reason_selected_unknown": 31,
+          "B_reference_known": 6,
+          "B_unverified": 54,
+          "B_withheld": 35,
+          "certificates": 0,
+          "n": 95,
+          "negative_issued": 30,
+          "no_opportunity": 241,
+          "positive_issued": 30,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 29,
+          "A_confirmed_surface": 7,
+          "A_confirmed_through": 22,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 37,
+          "A_unverified": 28,
+          "A_withheld": 36,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 58,
+          "B_reason_selected_unknown": 30,
+          "B_reference_known": 7,
+          "B_unverified": 53,
+          "B_withheld": 36,
+          "certificates": 83,
+          "n": 95,
+          "negative_issued": 31,
+          "no_opportunity": 241,
+          "positive_issued": 28,
+          "reads": 1206
+        },
+        "stale": {
+          "A_confirmed": 34,
+          "A_confirmed_surface": 10,
+          "A_confirmed_through": 24,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 37,
+          "A_unverified": 52,
+          "A_withheld": 6,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 58,
+          "B_reason_selected_unknown": 30,
+          "B_reference_known": 7,
+          "B_unverified": 82,
+          "B_withheld": 6,
+          "certificates": 0,
+          "n": 95,
+          "negative_issued": 47,
+          "no_opportunity": 241,
+          "positive_issued": 42,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_confirmed": 20,
+          "A_confirmed_surface": 4,
+          "A_confirmed_through": 16,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 37,
+          "A_unverified": 28,
+          "A_withheld": 46,
+          "B_confirmed": 3,
+          "B_confirmed_through": 3,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 58,
+          "B_reason_selected_unknown": 30,
+          "B_reference_known": 7,
+          "B_unverified": 46,
+          "B_withheld": 46,
+          "certificates": 0,
+          "n": 95,
+          "negative_issued": 31,
+          "no_opportunity": 241,
+          "positive_issued": 18,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "conflicting_signs": 8,
+        "determinate": 37,
+        "insufficient_distinct_stations": 16,
+        "no_decisive_sign": 34
+      },
+      "scheduled": 336
+    },
+    "no_prior_frame_legal": {
+      "acquisition_status": {
+        "measured": 614,
+        "outside_at_exposure": 1,
+        "outside_view": 1259
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 34,
+            "other_confirmed": 31,
+            "paired_confirmed": 31
+          },
+          "B": {
+            "common_issued_and_judged": 9,
+            "other_confirmed": 8,
+            "paired_confirmed": 8
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 34,
+            "other_confirmed": 31,
+            "paired_confirmed": 31
+          },
+          "B": {
+            "common_issued_and_judged": 9,
+            "other_confirmed": 8,
+            "paired_confirmed": 8
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 34,
+            "other_confirmed": 31,
+            "paired_confirmed": 31
+          },
+          "B": {
+            "common_issued_and_judged": 9,
+            "other_confirmed": 8,
+            "paired_confirmed": 8
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 34,
+            "other_confirmed": 31,
+            "paired_confirmed": 31
+          },
+          "B": {
+            "common_issued_and_judged": 9,
+            "other_confirmed": 8,
+            "paired_confirmed": 8
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 34,
+            "other_confirmed": 31,
+            "paired_confirmed": 31
+          },
+          "B": {
+            "common_issued_and_judged": 9,
+            "other_confirmed": 8,
+            "paired_confirmed": 8
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 34,
+            "other_confirmed": 31,
+            "paired_confirmed": 31
+          },
+          "B": {
+            "common_issued_and_judged": 9,
+            "other_confirmed": 8,
+            "paired_confirmed": 8
+          }
+        },
+        "wrong_date": {
+          "A": {
+            "common_issued_and_judged": 20,
+            "other_confirmed": 19,
+            "paired_confirmed": 19
+          },
+          "B": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          }
+        }
+      },
+      "distinct_imager_frames": 64,
+      "legal": 122,
+      "pixel_visits": [
+        "office1-4",
+        "office1-5",
+        "office1-6",
+        "office1-7"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 31,
+          "A_confirmed_surface": 7,
+          "A_confirmed_through": 24,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 40,
+          "A_unverified": 42,
+          "A_withheld": 46,
+          "B_confirmed": 8,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 10,
+          "B_reason_regional_unknown": 82,
+          "B_reason_selected_unknown": 30,
+          "B_reference_known": 10,
+          "B_unverified": 67,
+          "B_withheld": 46,
+          "certificates": 108,
+          "n": 122,
+          "negative_issued": 43,
+          "positive_issued": 33,
+          "reads": 2983
+        },
+        "independent_identity": {
+          "A_confirmed": 32,
+          "A_confirmed_surface": 8,
+          "A_confirmed_through": 24,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 40,
+          "A_unverified": 42,
+          "A_withheld": 45,
+          "B_confirmed": 8,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 9,
+          "B_reason_regional_unknown": 82,
+          "B_reason_selected_unknown": 31,
+          "B_reference_known": 9,
+          "B_unverified": 68,
+          "B_withheld": 45,
+          "certificates": 83,
+          "n": 122,
+          "negative_issued": 43,
+          "positive_issued": 34,
+          "reads": 2490
+        },
+        "midpoint": {
+          "A_confirmed": 32,
+          "A_confirmed_surface": 8,
+          "A_confirmed_through": 24,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 40,
+          "A_unverified": 42,
+          "A_withheld": 45,
+          "B_confirmed": 8,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 9,
+          "B_reason_regional_unknown": 82,
+          "B_reason_selected_unknown": 31,
+          "B_reference_known": 9,
+          "B_unverified": 68,
+          "B_withheld": 45,
+          "certificates": 0,
+          "n": 122,
+          "negative_issued": 42,
+          "positive_issued": 35,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 32,
+          "A_confirmed_surface": 8,
+          "A_confirmed_through": 24,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 40,
+          "A_unverified": 42,
+          "A_withheld": 45,
+          "B_confirmed": 8,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 9,
+          "B_reason_regional_unknown": 82,
+          "B_reason_selected_unknown": 31,
+          "B_reference_known": 9,
+          "B_unverified": 68,
+          "B_withheld": 45,
+          "certificates": 0,
+          "n": 122,
+          "negative_issued": 42,
+          "positive_issued": 35,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 31,
+          "A_confirmed_surface": 7,
+          "A_confirmed_through": 24,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 40,
+          "A_unverified": 42,
+          "A_withheld": 46,
+          "B_confirmed": 8,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 10,
+          "B_reason_regional_unknown": 82,
+          "B_reason_selected_unknown": 30,
+          "B_reference_known": 10,
+          "B_unverified": 67,
+          "B_withheld": 46,
+          "certificates": 108,
+          "n": 122,
+          "negative_issued": 43,
+          "positive_issued": 33,
+          "reads": 1645
+        },
+        "stale": {
+          "A_confirmed": 37,
+          "A_confirmed_surface": 11,
+          "A_confirmed_through": 26,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 40,
+          "A_unverified": 72,
+          "A_withheld": 10,
+          "B_confirmed": 9,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 10,
+          "B_reason_regional_unknown": 82,
+          "B_reason_selected_unknown": 30,
+          "B_reference_known": 10,
+          "B_unverified": 102,
+          "B_withheld": 10,
+          "certificates": 0,
+          "n": 122,
+          "negative_issued": 58,
+          "positive_issued": 54,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_confirmed": 20,
+          "A_confirmed_surface": 4,
+          "A_confirmed_through": 16,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 40,
+          "A_unverified": 29,
+          "A_withheld": 72,
+          "B_confirmed": 3,
+          "B_confirmed_through": 3,
+          "B_reason_determinate": 10,
+          "B_reason_regional_unknown": 82,
+          "B_reason_selected_unknown": 30,
+          "B_reference_known": 10,
+          "B_unverified": 47,
+          "B_withheld": 72,
+          "certificates": 0,
+          "n": 122,
+          "negative_issued": 31,
+          "positive_issued": 19,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "conflicting_signs": 8,
+        "determinate": 40,
+        "insufficient_distinct_stations": 20,
+        "no_decisive_sign": 54
+      },
+      "scheduled": 122
+    },
+    "office1-3": {
+      "acquisition_status": {},
+      "common_with_partial": {
+        "full": {
+          "A": {},
+          "B": {}
+        },
+        "independent_identity": {
+          "A": {},
+          "B": {}
+        },
+        "midpoint": {
+          "A": {},
+          "B": {}
+        },
+        "nearer": {
+          "A": {},
+          "B": {}
+        },
+        "paired": {
+          "A": {},
+          "B": {}
+        },
+        "stale": {
+          "A": {},
+          "B": {}
+        },
+        "wrong_date": {
+          "A": {},
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 0,
+      "legal": 0,
+      "pixel_visits": [],
+      "policy": {
+        "full": {
+          "no_opportunity": 84
+        },
+        "independent_identity": {
+          "no_opportunity": 84
+        },
+        "midpoint": {
+          "no_opportunity": 84
+        },
+        "nearer": {
+          "no_opportunity": 84
+        },
+        "paired": {
+          "no_opportunity": 84
+        },
+        "stale": {
+          "no_opportunity": 84
+        },
+        "wrong_date": {
+          "no_opportunity": 84
+        }
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {},
+      "scheduled": 84
+    },
+    "office1-4": {
+      "acquisition_status": {
+        "measured": 40,
+        "outside_view": 25
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "wrong_date": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 8,
+      "legal": 5,
+      "pixel_visits": [
+        "office1-4"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 2,
+          "B_reason_regional_unknown": 2,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 5,
+          "certificates": 5,
+          "n": 5,
+          "negative_issued": 3,
+          "no_opportunity": 79,
+          "positive_issued": 2,
+          "reads": 156
+        },
+        "independent_identity": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 2,
+          "B_reason_regional_unknown": 2,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 5,
+          "certificates": 5,
+          "n": 5,
+          "negative_issued": 3,
+          "no_opportunity": 79,
+          "positive_issued": 2,
+          "reads": 146
+        },
+        "midpoint": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 2,
+          "B_reason_regional_unknown": 2,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 5,
+          "certificates": 0,
+          "n": 5,
+          "negative_issued": 3,
+          "no_opportunity": 79,
+          "positive_issued": 2,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 2,
+          "B_reason_regional_unknown": 2,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 5,
+          "certificates": 0,
+          "n": 5,
+          "negative_issued": 3,
+          "no_opportunity": 79,
+          "positive_issued": 2,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 2,
+          "B_reason_regional_unknown": 2,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 5,
+          "certificates": 5,
+          "n": 5,
+          "negative_issued": 3,
+          "no_opportunity": 79,
+          "positive_issued": 2,
+          "reads": 142
+        },
+        "stale": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 2,
+          "B_reason_regional_unknown": 2,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 5,
+          "certificates": 0,
+          "n": 5,
+          "negative_issued": 3,
+          "no_opportunity": 79,
+          "positive_issued": 2,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 2,
+          "B_reason_regional_unknown": 2,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 5,
+          "certificates": 0,
+          "n": 5,
+          "negative_issued": 3,
+          "no_opportunity": 79,
+          "positive_issued": 2,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "conflicting_signs": 1,
+        "determinate": 3,
+        "insufficient_distinct_stations": 1
+      },
+      "scheduled": 84
+    },
+    "office1-5": {
+      "acquisition_status": {
+        "measured": 446,
+        "outside_at_exposure": 1,
+        "outside_view": 661
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 25,
+            "other_confirmed": 23,
+            "paired_confirmed": 23
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 25,
+            "other_confirmed": 23,
+            "paired_confirmed": 23
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 25,
+            "other_confirmed": 23,
+            "paired_confirmed": 23
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 25,
+            "other_confirmed": 23,
+            "paired_confirmed": 23
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 25,
+            "other_confirmed": 23,
+            "paired_confirmed": 23
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 6,
+            "paired_confirmed": 6
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 25,
+            "other_confirmed": 22,
+            "paired_confirmed": 23
+          },
+          "B": {
+            "common_issued_and_judged": 6,
+            "other_confirmed": 5,
+            "paired_confirmed": 6
+          }
+        },
+        "wrong_date": {
+          "A": {
+            "common_issued_and_judged": 17,
+            "other_confirmed": 16,
+            "paired_confirmed": 16
+          },
+          "B": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          }
+        }
+      },
+      "distinct_imager_frames": 26,
+      "legal": 83,
+      "pixel_visits": [
+        "office1-5"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 23,
+          "A_confirmed_surface": 5,
+          "A_confirmed_through": 18,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 31,
+          "A_unverified": 25,
+          "A_withheld": 33,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 24,
+          "B_reference_known": 7,
+          "B_unverified": 44,
+          "B_withheld": 33,
+          "certificates": 72,
+          "n": 83,
+          "negative_issued": 26,
+          "no_opportunity": 1,
+          "positive_issued": 24,
+          "reads": 1881
+        },
+        "independent_identity": {
+          "A_confirmed": 24,
+          "A_confirmed_surface": 6,
+          "A_confirmed_through": 18,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 31,
+          "A_unverified": 25,
+          "A_withheld": 32,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 6,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 25,
+          "B_reference_known": 6,
+          "B_unverified": 45,
+          "B_withheld": 32,
+          "certificates": 52,
+          "n": 83,
+          "negative_issued": 26,
+          "no_opportunity": 1,
+          "positive_issued": 25,
+          "reads": 1691
+        },
+        "midpoint": {
+          "A_confirmed": 24,
+          "A_confirmed_surface": 6,
+          "A_confirmed_through": 18,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 31,
+          "A_unverified": 25,
+          "A_withheld": 32,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 6,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 25,
+          "B_reference_known": 6,
+          "B_unverified": 45,
+          "B_withheld": 32,
+          "certificates": 0,
+          "n": 83,
+          "negative_issued": 25,
+          "no_opportunity": 1,
+          "positive_issued": 26,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 24,
+          "A_confirmed_surface": 6,
+          "A_confirmed_through": 18,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 31,
+          "A_unverified": 25,
+          "A_withheld": 32,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 6,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 25,
+          "B_reference_known": 6,
+          "B_unverified": 45,
+          "B_withheld": 32,
+          "certificates": 0,
+          "n": 83,
+          "negative_issued": 25,
+          "no_opportunity": 1,
+          "positive_issued": 26,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 23,
+          "A_confirmed_surface": 5,
+          "A_confirmed_through": 18,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 31,
+          "A_unverified": 25,
+          "A_withheld": 33,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 24,
+          "B_reference_known": 7,
+          "B_unverified": 44,
+          "B_withheld": 33,
+          "certificates": 72,
+          "n": 83,
+          "negative_issued": 26,
+          "no_opportunity": 1,
+          "positive_issued": 24,
+          "reads": 965
+        },
+        "stale": {
+          "A_confirmed": 28,
+          "A_confirmed_surface": 8,
+          "A_confirmed_through": 20,
+          "A_contradicted": 3,
+          "A_contradicted_through": 3,
+          "A_reference_known": 31,
+          "A_unverified": 46,
+          "A_withheld": 6,
+          "B_confirmed": 6,
+          "B_confirmed_surface": 1,
+          "B_confirmed_through": 5,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 24,
+          "B_reference_known": 7,
+          "B_unverified": 70,
+          "B_withheld": 6,
+          "certificates": 0,
+          "n": 83,
+          "negative_issued": 41,
+          "no_opportunity": 1,
+          "positive_issued": 36,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_confirmed": 17,
+          "A_confirmed_surface": 3,
+          "A_confirmed_through": 14,
+          "A_contradicted": 1,
+          "A_contradicted_through": 1,
+          "A_reference_known": 31,
+          "A_unverified": 26,
+          "A_withheld": 39,
+          "B_confirmed": 3,
+          "B_confirmed_through": 3,
+          "B_reason_determinate": 7,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 24,
+          "B_reference_known": 7,
+          "B_unverified": 41,
+          "B_withheld": 39,
+          "certificates": 0,
+          "n": 83,
+          "negative_issued": 28,
+          "no_opportunity": 1,
+          "positive_issued": 16,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "conflicting_signs": 7,
+        "determinate": 31,
+        "insufficient_distinct_stations": 14,
+        "no_decisive_sign": 31
+      },
+      "scheduled": 84
+    },
+    "office1-6": {
+      "acquisition_status": {
+        "measured": 608,
+        "outside_view": 979
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 22,
+            "other_confirmed": 16,
+            "paired_confirmed": 16
+          },
+          "B": {
+            "common_issued_and_judged": 10,
+            "other_confirmed": 9,
+            "paired_confirmed": 9
+          }
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 22,
+            "other_confirmed": 16,
+            "paired_confirmed": 16
+          },
+          "B": {
+            "common_issued_and_judged": 10,
+            "other_confirmed": 9,
+            "paired_confirmed": 9
+          }
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 22,
+            "other_confirmed": 16,
+            "paired_confirmed": 16
+          },
+          "B": {
+            "common_issued_and_judged": 10,
+            "other_confirmed": 9,
+            "paired_confirmed": 9
+          }
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 22,
+            "other_confirmed": 16,
+            "paired_confirmed": 16
+          },
+          "B": {
+            "common_issued_and_judged": 10,
+            "other_confirmed": 9,
+            "paired_confirmed": 9
+          }
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 22,
+            "other_confirmed": 16,
+            "paired_confirmed": 16
+          },
+          "B": {
+            "common_issued_and_judged": 10,
+            "other_confirmed": 9,
+            "paired_confirmed": 9
+          }
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 22,
+            "other_confirmed": 20,
+            "paired_confirmed": 16
+          },
+          "B": {
+            "common_issued_and_judged": 10,
+            "other_confirmed": 10,
+            "paired_confirmed": 9
+          }
+        },
+        "wrong_date": {
+          "A": {
+            "common_issued_and_judged": 2,
+            "other_confirmed": 0,
+            "paired_confirmed": 0
+          },
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 34,
+      "legal": 79,
+      "pixel_visits": [
+        "office1-6"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 16,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 14,
+          "A_contradicted": 6,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 4,
+          "A_reference_known": 27,
+          "A_unverified": 33,
+          "A_withheld": 24,
+          "B_confirmed": 9,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 12,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 15,
+          "B_reference_known": 12,
+          "B_unverified": 45,
+          "B_withheld": 24,
+          "certificates": 74,
+          "n": 79,
+          "negative_issued": 39,
+          "no_opportunity": 5,
+          "positive_issued": 16,
+          "reads": 2239
+        },
+        "independent_identity": {
+          "A_confirmed": 16,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 14,
+          "A_contradicted": 6,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 4,
+          "A_reference_known": 27,
+          "A_unverified": 33,
+          "A_withheld": 24,
+          "B_confirmed": 9,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 12,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 15,
+          "B_reference_known": 12,
+          "B_unverified": 45,
+          "B_withheld": 24,
+          "certificates": 62,
+          "n": 79,
+          "negative_issued": 39,
+          "no_opportunity": 5,
+          "positive_issued": 16,
+          "reads": 1422
+        },
+        "midpoint": {
+          "A_confirmed": 16,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 14,
+          "A_contradicted": 6,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 4,
+          "A_reference_known": 27,
+          "A_unverified": 33,
+          "A_withheld": 24,
+          "B_confirmed": 9,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 12,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 15,
+          "B_reference_known": 12,
+          "B_unverified": 45,
+          "B_withheld": 24,
+          "certificates": 0,
+          "n": 79,
+          "negative_issued": 39,
+          "no_opportunity": 5,
+          "positive_issued": 16,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 16,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 14,
+          "A_contradicted": 6,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 4,
+          "A_reference_known": 27,
+          "A_unverified": 33,
+          "A_withheld": 24,
+          "B_confirmed": 9,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 12,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 15,
+          "B_reference_known": 12,
+          "B_unverified": 45,
+          "B_withheld": 24,
+          "certificates": 0,
+          "n": 79,
+          "negative_issued": 39,
+          "no_opportunity": 5,
+          "positive_issued": 16,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 16,
+          "A_confirmed_surface": 2,
+          "A_confirmed_through": 14,
+          "A_contradicted": 6,
+          "A_contradicted_surface": 2,
+          "A_contradicted_through": 4,
+          "A_reference_known": 27,
+          "A_unverified": 33,
+          "A_withheld": 24,
+          "B_confirmed": 9,
+          "B_confirmed_surface": 2,
+          "B_confirmed_through": 7,
+          "B_contradicted": 1,
+          "B_contradicted_through": 1,
+          "B_reason_determinate": 12,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 15,
+          "B_reference_known": 12,
+          "B_unverified": 45,
+          "B_withheld": 24,
+          "certificates": 74,
+          "n": 79,
+          "negative_issued": 39,
+          "no_opportunity": 5,
+          "positive_issued": 16,
+          "reads": 1197
+        },
+        "stale": {
+          "A_confirmed": 25,
+          "A_confirmed_surface": 8,
+          "A_confirmed_through": 17,
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 27,
+          "A_unverified": 46,
+          "A_withheld": 6,
+          "B_confirmed": 12,
+          "B_confirmed_surface": 5,
+          "B_confirmed_through": 7,
+          "B_reason_determinate": 12,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 15,
+          "B_reference_known": 12,
+          "B_unverified": 61,
+          "B_withheld": 6,
+          "certificates": 0,
+          "n": 79,
+          "negative_issued": 38,
+          "no_opportunity": 5,
+          "positive_issued": 35,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_contradicted": 2,
+          "A_contradicted_through": 2,
+          "A_reference_known": 27,
+          "A_unverified": 2,
+          "A_withheld": 75,
+          "B_reason_determinate": 12,
+          "B_reason_regional_unknown": 52,
+          "B_reason_selected_unknown": 15,
+          "B_reference_known": 12,
+          "B_unverified": 4,
+          "B_withheld": 75,
+          "certificates": 0,
+          "n": 79,
+          "negative_issued": 2,
+          "no_opportunity": 5,
+          "positive_issued": 2,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 16,
+      "prior_queries": 1,
+      "regional_reasons": {
+        "conflicting_signs": 5,
+        "determinate": 27,
+        "insufficient_distinct_stations": 13,
+        "no_decisive_sign": 34
+      },
+      "scheduled": 84
+    },
+    "office1-7": {
+      "acquisition_status": {
+        "measured": 55,
+        "outside_view": 77
+      },
+      "common_with_partial": {
+        "full": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "independent_identity": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "midpoint": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "nearer": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "paired": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "stale": {
+          "A": {
+            "common_issued_and_judged": 3,
+            "other_confirmed": 3,
+            "paired_confirmed": 3
+          },
+          "B": {}
+        },
+        "wrong_date": {
+          "A": {},
+          "B": {}
+        }
+      },
+      "distinct_imager_frames": 21,
+      "legal": 7,
+      "pixel_visits": [
+        "office1-7"
+      ],
+      "policy": {
+        "full": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 1,
+          "A_withheld": 3,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 4,
+          "B_withheld": 3,
+          "certificates": 6,
+          "n": 7,
+          "negative_issued": 2,
+          "no_opportunity": 77,
+          "positive_issued": 2,
+          "reads": 162
+        },
+        "independent_identity": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 1,
+          "A_withheld": 3,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 4,
+          "B_withheld": 3,
+          "certificates": 4,
+          "n": 7,
+          "negative_issued": 2,
+          "no_opportunity": 77,
+          "positive_issued": 2,
+          "reads": 143
+        },
+        "midpoint": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 1,
+          "A_withheld": 3,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 4,
+          "B_withheld": 3,
+          "certificates": 0,
+          "n": 7,
+          "negative_issued": 2,
+          "no_opportunity": 77,
+          "positive_issued": 2,
+          "reads": 0
+        },
+        "nearer": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 1,
+          "A_withheld": 3,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 4,
+          "B_withheld": 3,
+          "certificates": 0,
+          "n": 7,
+          "negative_issued": 2,
+          "no_opportunity": 77,
+          "positive_issued": 2,
+          "reads": 0
+        },
+        "paired": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 1,
+          "A_withheld": 3,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 4,
+          "B_withheld": 3,
+          "certificates": 6,
+          "n": 7,
+          "negative_issued": 2,
+          "no_opportunity": 77,
+          "positive_issued": 2,
+          "reads": 99
+        },
+        "stale": {
+          "A_confirmed": 3,
+          "A_confirmed_surface": 1,
+          "A_confirmed_through": 2,
+          "A_reference_known": 3,
+          "A_unverified": 4,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_unverified": 7,
+          "certificates": 0,
+          "n": 7,
+          "negative_issued": 3,
+          "no_opportunity": 77,
+          "positive_issued": 4,
+          "reads": 0
+        },
+        "wrong_date": {
+          "A_reference_known": 3,
+          "A_withheld": 7,
+          "B_reason_regional_unknown": 4,
+          "B_reason_selected_unknown": 3,
+          "B_reference_known": 0,
+          "B_withheld": 7,
+          "certificates": 0,
+          "n": 7,
+          "negative_issued": 0,
+          "no_opportunity": 77,
+          "positive_issued": 0,
+          "reads": 0
+        }
+      },
+      "prior_frame_overlap": 0,
+      "prior_queries": 0,
+      "regional_reasons": {
+        "determinate": 3,
+        "insufficient_distinct_stations": 1,
+        "no_decisive_sign": 3
+      },
+      "scheduled": 84
+    }
+  },
+  "prior_case_all_station_measurements_exactly_reproduced": 16
+}

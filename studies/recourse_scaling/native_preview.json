@@ -1,0 +1,240 @@
+{
+  "bounds": [
+    {
+      "cell_check": [
+        3.7783333333334683,
+        21.646666666656458
+      ],
+      "cell_seconds": 0.027233267988776788,
+      "directed_max_side_minus_probe_and_reverse": [
+        3.778333333333464,
+        21.646666666656447
+      ],
+      "max_materialized_local_combinations": 8,
+      "mip": [
+        {
+          "binary": 26,
+          "bnb_nodes": 1,
+          "constraints": 54,
+          "gap": 3.778333333333464,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "nonzeros": 113,
+          "proof_gap": 0.0,
+          "status": 0,
+          "upper": 3.778333333333464,
+          "variables": 42
+        },
+        {
+          "binary": 20,
+          "bnb_nodes": 1,
+          "constraints": 52,
+          "gap": 21.646666666656447,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "nonzeros": 107,
+          "proof_gap": 0.0,
+          "status": 0,
+          "upper": 21.646666666656447,
+          "variables": 36
+        }
+      ],
+      "mip_seconds": 0.05559851601719856,
+      "region_counts": [
+        6,
+        4
+      ],
+      "width": 90.0
+    },
+    {
+      "cell_check": [
+        -8.012499999985906,
+        15.512499999985906
+      ],
+      "cell_seconds": 0.008092797012068331,
+      "directed_max_side_minus_probe_and_reverse": [
+        -8.012499999985902,
+        15.512499999985902
+      ],
+      "max_materialized_local_combinations": 1,
+      "mip": [
+        {
+          "binary": 26,
+          "bnb_nodes": 0,
+          "constraints": 54,
+          "gap": -8.012499999985902,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "nonzeros": 113,
+          "proof_gap": 0.0,
+          "status": 0,
+          "upper": -8.012499999985902,
+          "variables": 42
+        },
+        {
+          "binary": 20,
+          "bnb_nodes": 0,
+          "constraints": 52,
+          "gap": 15.512499999985902,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "nonzeros": 107,
+          "proof_gap": -7.105427357601002e-15,
+          "status": 0,
+          "upper": 15.512499999985895,
+          "variables": 36
+        }
+      ],
+      "mip_seconds": 0.010960548999719322,
+      "region_counts": [
+        1,
+        1
+      ],
+      "width": 11.25
+    },
+    {
+      "cell_check": [
+        -12.699999999985906,
+        12.699999999985906
+      ],
+      "cell_seconds": 0.001744027977110818,
+      "directed_max_side_minus_probe_and_reverse": [
+        -12.69999999998591,
+        12.69999999998591
+      ],
+      "max_materialized_local_combinations": 1,
+      "mip": [
+        {
+          "binary": 26,
+          "bnb_nodes": 0,
+          "constraints": 54,
+          "gap": -12.69999999998591,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "nonzeros": 108,
+          "proof_gap": 0.0,
+          "status": 0,
+          "upper": -12.69999999998591,
+          "variables": 42
+        },
+        {
+          "binary": 20,
+          "bnb_nodes": 0,
+          "constraints": 52,
+          "gap": 12.69999999998591,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "nonzeros": 102,
+          "proof_gap": -3.552713678800501e-15,
+          "status": 0,
+          "upper": 12.699999999985906,
+          "variables": 36
+        }
+      ],
+      "mip_seconds": 0.008313284983159974,
+      "region_counts": null,
+      "width": 0.0
+    }
+  ],
+  "fit_layouts": 12,
+  "native_episodes": 1440,
+  "nodes": 14,
+  "normal_form_size_guard": true,
+  "order": [
+    "side-probe",
+    "probe-side"
+  ],
+  "per_root_continuations": [
+    144,
+    900
+  ],
+  "post_primary_all_five_roots": [
+    {
+      "actions": [
+        {
+          "action": "pass",
+          "certified": false,
+          "maximum_pairwise_excess": 34.12374999998113
+        },
+        {
+          "action": "wait",
+          "certified": false,
+          "maximum_pairwise_excess": 68.27541666668338
+        },
+        {
+          "action": "descend",
+          "certified": false,
+          "maximum_pairwise_excess": 91.69999999994675
+        },
+        {
+          "action": "side",
+          "certified": false,
+          "maximum_pairwise_excess": 4.809999999999718
+        },
+        {
+          "action": "probe",
+          "certified": false,
+          "maximum_pairwise_excess": 21.646666666656447
+        }
+      ],
+      "width": 90.0
+    },
+    {
+      "actions": [
+        {
+          "action": "pass",
+          "certified": false,
+          "maximum_pairwise_excess": 34.12374999998113
+        },
+        {
+          "action": "wait",
+          "certified": false,
+          "maximum_pairwise_excess": 68.27541666668338
+        },
+        {
+          "action": "descend",
+          "certified": false,
+          "maximum_pairwise_excess": 58.45041666661261
+        },
+        {
+          "action": "side",
+          "certified": true,
+          "maximum_pairwise_excess": -8.012499999985902
+        },
+        {
+          "action": "probe",
+          "certified": false,
+          "maximum_pairwise_excess": 15.512499999985902
+        }
+      ],
+      "width": 11.25
+    },
+    {
+      "actions": [
+        {
+          "action": "pass",
+          "certified": false,
+          "maximum_pairwise_excess": 34.12374999998113
+        },
+        {
+          "action": "wait",
+          "certified": false,
+          "maximum_pairwise_excess": 68.27541666668338
+        },
+        {
+          "action": "descend",
+          "certified": false,
+          "maximum_pairwise_excess": 55.63791666661261
+        },
+        {
+          "action": "side",
+          "certified": true,
+          "maximum_pairwise_excess": -12.69999999998591
+        },
+        {
+          "action": "probe",
+          "certified": false,
+          "maximum_pairwise_excess": 12.69999999998591
+        }
+      ],
+      "width": 0.0
+    }
+  ],
+  "source_paths_per_world": 15,
+  "source_sha256": "dcd92175d9301f9bf358e62bef4de2810bc14de761d7834a784f6bb3a4f706e9",
+  "worlds": 96
+}

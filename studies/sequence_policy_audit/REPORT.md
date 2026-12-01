@@ -1,0 +1,30 @@
+# Does a robot gain from randomizing a complete inspection plan?
+
+A mobile robot sees the wing of a two-floor building, can pay to open either camera's past maintenance record, and receives at most one current verification image. It may name the received class or leave the report open. The present probability of shutter mismatch can differ across floors and stays hidden from the robot. The benchmark publishes a small mixture of deterministic history-contingent controllers. This independent study asks whether any *single* deterministic feedback controller, including one absent from that mixture, could achieve the same fitted minimax regret under precisely the same sensor, clock and lookup interface.
+
+We built the finite perfect-recall decision tree directly from all 576 training trajectory branches, with a realization variable for each available action at each public history. The child actions for each possible observation sum to the parent's chosen realization weight. At a terminal route both named observations have separate sign/omit decisions. All branch costs come directly from recorded route times, shutter/photo conditionals and registered fees. This implementation uses NumPy and SciPy. It imports no code from any other planner, tree solver, optical estimator or policy evaluation module in the project. Removing integrality solves the standard sequence-form LP for behavioral randomization. Enforcing 0/1 control on every realization gives the best deterministic contingent strategy without restricting its ability to react to paid facts and navigation observations. Under perfect recall and a private coin the LP can implement the same outcome distributions as an initial mixture of complete policies.
+
+| Dock / after-side clock (s) | Fee | Fitted pure | Fitted mixed | Held-out pure | Held-out mixed |
+|---|---:|---:|---:|---:|---:|
+| 0 / 12 | 0 | 4.33292 | 3.42433 | 4.27417 | 3.42737 |
+| 0 / 12 | 8 | 10.16833 | 6.76505 | 10.29708 | 6.90903 |
+| 0 / 0 | 8 | 7.77667 | 6.38777 | 7.71208 | 6.40402 |
+| 4 / offline | 8 | 9.28833 | 5.45397 | 9.58167 | 5.62621 |
+
+Fitted entries are globally optimal worst-case expected excess loss under each information interface, in seconds-equivalent, over all pairs of mismatch rates in [0,0.5]². All four MILPs terminated optimally with lower and upper bounds agreeing. The independent sequence LP matched every previously reported forced-root game and unrestricted game (28 values) within 2.9e-14. Held-out entries apply the frozen training solutions to all twelve evaluation layouts and report their largest mean excess across seven predeclared drift pairs over a planner informed of the true rates but fit on the same training layouts. Test-data hindsight values are also reported separately. Every one of 504 directly comparable held-out quantities matched the independent policy results within 2.9e-14 or better. The primary certified nonrandom policy starts with the lower camera's historical record; the optimal mixed law can begin with a side look or either read.
+
+In the primary condition the randomization gain is 3.40328 on the training model; the corresponding difference between held-out maximum excesses is 3.38806. A descriptive paired resampling of the twelve whole layouts, stratified by floor height, puts the latter difference in [3.34259, 3.42649]. This uses the fitted policies and designed shutter laws as given. Independently sourced randomization can help even though a deterministic controller already branches on random replies. This experiment exposes the discrete sensor symbols and acquire/clock interface specified in the task. Giving a deterministic controller an auxiliary sensor, numerical jitter or timestamp bits as a random number source would define different information rights. The criterion is worst-case **expected** loss over hidden deployment rates with a private policy draw, averaged over layouts and the intervention law. It does not guarantee a particular individual walk will improve. The same strengths are available to a fully generic randomized optimization method.
+
+As a separate sanity test a direct, manually written dispatch rule scored all original 1,152 held-out native branches supporting the primary regime. It obtained 87.35542 versus 100.15896 priced units and the published individual layout results. The 38.85542 and 34.40896 physical seconds run from the upstairs dispatch until patrol completion; the common initial ascent is outside this clock. The 12-s causal delay contrast uses the same side-view-then-descend path and open camera in both arms; all 48 class, wing and layout combinations returned valid names with no post-view latency, zero did with a 12-second post-view delay.
+
+The result exploits a single terminal camera: each selected route's conditional cost depends on the mismatch at that one station. Summing preterminal reaches yields an affine function of the two rates. If a job instead requires both optical channels to succeed, even a one-action plan can succeed with probability (1−δ_lower)(1−δ_upper), and the same affine interpolation would be invalid. We tested the affine prediction after directly summing over both hidden shutters on the original held-out trajectories; the largest discrepancy in any stored outcome was 2.9e-14.
+
+From this directory with the v7 priced and implementable studies present, run the following in order. The fit step writes a deterministic digest of deployment realization vectors before evaluation. Equivalent optimal deterministic policies are possible; the protocol accepts the fixed solver output without selecting among ties using held-out outcomes.
+
+```sh
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 evaluate.py fit
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 evaluate.py score
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 verify.py
+```
+
+Files fit.json and frozen_realizations.json store the solver objectives, closed integer bounds and every nonzero action probability. results.json stores all seven shifts and reference comparators. verification.json contains the direct physical and paired-layout checks.

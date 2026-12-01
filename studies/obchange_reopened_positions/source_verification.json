@@ -1,0 +1,23 @@
+{
+  "current_depth": {
+    "all_depth_frames": 1506,
+    "posed_frames": 100,
+    "sampled": 101,
+    "valid_point_view_offset_checks": 684
+  },
+  "old_depth": {
+    "all_depth_frames": 1498,
+    "posed_frames": 99,
+    "sampled": 100,
+    "valid_point_view_offset_checks": 655
+  },
+  "point_clouds": {
+    "embedded_floor_markers": 1,
+    "floor_lines": 52,
+    "named_lines": 271,
+    "padded_surfaces": 22,
+    "qualifying_centers": 217,
+    "surfaces": 187
+  },
+  "status": "passed"
+}

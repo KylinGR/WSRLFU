@@ -1,0 +1,659 @@
+{
+  "conditions": {
+    "dock-only/8": {
+      "best_deterministic_milp": {
+        "corner_regrets": [
+          9.288333333339992,
+          9.288333333339992,
+          0.0,
+          0.0
+        ],
+        "deterministic": true,
+        "lower_bound": 9.288333333339999,
+        "maximum_regret": 9.288333333339999,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "nodes": 1,
+        "relative_gap": 0.0,
+        "solver_status": 0
+      },
+      "flow_constraints": 273,
+      "generic_lp": {
+        "*": {
+          "corner_regrets": [
+            5.453971728396226,
+            5.453971728396226,
+            5.453971728396226,
+            5.453971728396226
+          ],
+          "deterministic": false,
+          "maximum_regret": 5.453971728396223,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "descend": {
+          "corner_regrets": [
+            17.629999999990687,
+            17.629999999990687,
+            8.341666666650696,
+            8.341666666650696
+          ],
+          "deterministic": false,
+          "maximum_regret": 17.629999999990687,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "pass": {
+          "corner_regrets": [
+            11.956666666655423,
+            11.956666666655423,
+            2.668333333315431,
+            2.668333333315431
+          ],
+          "deterministic": false,
+          "maximum_regret": 11.956666666655423,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "read0": {
+          "corner_regrets": [
+            10.62273140741091,
+            10.62273140741091,
+            10.62273140741091,
+            10.62273140741091
+          ],
+          "deterministic": false,
+          "maximum_regret": 10.622731407410896,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "read1": {
+          "corner_regrets": [
+            10.488704197530353,
+            15.132870864200342,
+            10.488704197530339,
+            15.132870864200328
+          ],
+          "deterministic": false,
+          "maximum_regret": 15.132870864200335,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "side": {
+          "corner_regrets": [
+            9.288333333339992,
+            9.288333333339992,
+            0.0,
+            0.0
+          ],
+          "deterministic": false,
+          "maximum_regret": 9.288333333339999,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "wait": {
+          "corner_regrets": [
+            46.00333333335735,
+            46.00333333335735,
+            36.715000000017355,
+            36.715000000017355
+          ],
+          "deterministic": false,
+          "maximum_regret": 46.00333333335735,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        }
+      },
+      "realization_variables": 604,
+      "reference": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          81.61666666667593
+        ],
+        [
+          [
+            0.0,
+            0.5
+          ],
+          81.61666666667593
+        ],
+        [
+          [
+            0.5,
+            0.0
+          ],
+          90.90500000001592
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          90.90500000001592
+        ],
+        [
+          [
+            0.25,
+            0.25
+          ],
+          90.90500000001592
+        ],
+        [
+          [
+            0.1,
+            0.4
+          ],
+          86.11666666667593
+        ],
+        [
+          [
+            0.4,
+            0.1
+          ],
+          90.90500000001592
+        ],
+        [
+          [
+            0.15,
+            0.15
+          ],
+          88.36666666667593
+        ]
+      ]
+    },
+    "free-clock/8": {
+      "best_deterministic_milp": {
+        "corner_regrets": [
+          7.022916666675599,
+          3.331666666675204,
+          7.776666666676391,
+          4.252500000000538
+        ],
+        "deterministic": true,
+        "lower_bound": 7.776666666676395,
+        "maximum_regret": 7.776666666676395,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "nodes": 1,
+        "relative_gap": 0.0,
+        "solver_status": 0
+      },
+      "flow_constraints": 553,
+      "generic_lp": {
+        "*": {
+          "corner_regrets": [
+            6.387771327164131,
+            6.22068799383959,
+            6.387771327164131,
+            6.387771327164131
+          ],
+          "deterministic": false,
+          "maximum_regret": 6.387771327164123,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "descend": {
+          "corner_regrets": [
+            22.362083333325756,
+            18.670833333325362,
+            11.865833333326549,
+            8.341666666650696
+          ],
+          "deterministic": false,
+          "maximum_regret": 22.362083333325756,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "pass": {
+          "corner_regrets": [
+            16.688749999990492,
+            12.997499999990097,
+            6.192499999991284,
+            2.668333333315431
+          ],
+          "deterministic": false,
+          "maximum_regret": 16.688749999990492,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "read0": {
+          "corner_regrets": [
+            10.655771327164416,
+            10.488687993839875,
+            10.655771327164416,
+            10.655771327164416
+          ],
+          "deterministic": false,
+          "maximum_regret": 10.655771327164405,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "read1": {
+          "corner_regrets": [
+            12.438015725310123,
+            12.438015725310123,
+            12.270932391985582,
+            12.438015725310123
+          ],
+          "deterministic": false,
+          "maximum_regret": 12.438015725310118,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "side": {
+          "corner_regrets": [
+            6.387771327164131,
+            6.22068799383959,
+            6.387771327164131,
+            6.387771327164131
+          ],
+          "deterministic": false,
+          "maximum_regret": 6.387771327164122,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "wait": {
+          "corner_regrets": [
+            50.735416666692416,
+            47.04416666669202,
+            40.23916666669321,
+            36.715000000017355
+          ],
+          "deterministic": false,
+          "maximum_regret": 50.735416666692416,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        }
+      },
+      "realization_variables": 1224,
+      "reference": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          76.88458333334086
+        ],
+        [
+          [
+            0.0,
+            0.5
+          ],
+          80.57583333334125
+        ],
+        [
+          [
+            0.5,
+            0.0
+          ],
+          87.38083333334006
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          90.90500000001592
+        ],
+        [
+          [
+            0.25,
+            0.25
+          ],
+          89.53250000001646
+        ],
+        [
+          [
+            0.1,
+            0.4
+          ],
+          85.07583333334125
+        ],
+        [
+          [
+            0.4,
+            0.1
+          ],
+          89.63083333334006
+        ],
+        [
+          [
+            0.15,
+            0.15
+          ],
+          85.32208333334086
+        ]
+      ]
+    },
+    "late12/0": {
+      "best_deterministic_milp": {
+        "corner_regrets": [
+          -1.4210854715202004e-14,
+          4.332916666666463,
+          1.5445833333340744,
+          2.878749999991797
+        ],
+        "deterministic": true,
+        "lower_bound": 4.332916666666458,
+        "maximum_regret": 4.332916666666458,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "nodes": 0,
+        "relative_gap": 0.0,
+        "solver_status": 0
+      },
+      "flow_constraints": 553,
+      "generic_lp": {
+        "*": {
+          "corner_regrets": [
+            0.4855830864185151,
+            3.4243330864188124,
+            3.424333086418784,
+            3.3643330864103405
+          ],
+          "deterministic": false,
+          "maximum_regret": 3.4243330864187946,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "descend": {
+          "corner_regrets": [
+            33.587916666658884,
+            26.670833333325362,
+            18.257499999992973,
+            8.341666666650696
+          ],
+          "deterministic": false,
+          "maximum_regret": 33.587916666658884,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "pass": {
+          "corner_regrets": [
+            27.91458333332362,
+            20.997499999990097,
+            12.584166666657708,
+            2.668333333315431
+          ],
+          "deterministic": false,
+          "maximum_regret": 27.91458333332362,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "read0": {
+          "corner_regrets": [
+            0.4855830864185009,
+            3.4243330864188124,
+            3.424333086418798,
+            3.3643330864103262
+          ],
+          "deterministic": false,
+          "maximum_regret": 3.4243330864187964,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "read1": {
+          "corner_regrets": [
+            0.4855830864185293,
+            3.4243330864188124,
+            3.424333086418798,
+            3.3643330864103405
+          ],
+          "deterministic": false,
+          "maximum_regret": 3.424333086418798,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "side": {
+          "corner_regrets": [
+            22.467119629634354,
+            22.467119629634354,
+            7.136702962968442,
+            4.137952962959687
+          ],
+          "deterministic": false,
+          "maximum_regret": 22.467119629634354,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "wait": {
+          "corner_regrets": [
+            61.961250000025544,
+            55.04416666669202,
+            46.63083333335963,
+            36.715000000017355
+          ],
+          "deterministic": false,
+          "maximum_regret": 61.961250000025544,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        }
+      },
+      "realization_variables": 1224,
+      "reference": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          65.65875000000773
+        ],
+        [
+          [
+            0.0,
+            0.5
+          ],
+          72.57583333334125
+        ],
+        [
+          [
+            0.5,
+            0.0
+          ],
+          80.98916666667364
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          90.90500000001592
+        ],
+        [
+          [
+            0.25,
+            0.25
+          ],
+          79.72125000000773
+        ],
+        [
+          [
+            0.1,
+            0.4
+          ],
+          76.61791666667011
+        ],
+        [
+          [
+            0.4,
+            0.1
+          ],
+          81.40875000000773
+        ],
+        [
+          [
+            0.15,
+            0.15
+          ],
+          74.09625000000773
+        ]
+      ]
+    },
+    "late12/8": {
+      "best_deterministic_milp": {
+        "corner_regrets": [
+          8.289583333346343,
+          7.331666666675204,
+          10.168333333342815,
+          8.252500000000538
+        ],
+        "deterministic": true,
+        "lower_bound": 10.168333333342822,
+        "maximum_regret": 10.168333333342822,
+        "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+        "nodes": 1,
+        "relative_gap": 0.0,
+        "solver_status": 0
+      },
+      "flow_constraints": 553,
+      "generic_lp": {
+        "*": {
+          "corner_regrets": [
+            6.765054845685128,
+            6.765054845685128,
+            6.7650548456851425,
+            5.807138179014004
+          ],
+          "deterministic": false,
+          "maximum_regret": 6.765054845685128,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "descend": {
+          "corner_regrets": [
+            19.6287499999965,
+            18.670833333325362,
+            10.257499999992973,
+            8.341666666650696
+          ],
+          "deterministic": false,
+          "maximum_regret": 19.6287499999965,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "pass": {
+          "corner_regrets": [
+            13.955416666661236,
+            12.997499999990097,
+            4.584166666657708,
+            2.668333333315431
+          ],
+          "deterministic": false,
+          "maximum_regret": 13.955416666661236,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "read0": {
+          "corner_regrets": [
+            8.863489753088515,
+            9.821406419759654,
+            9.821406419759654,
+            9.821406419759654
+          ],
+          "deterministic": false,
+          "maximum_regret": 9.821406419759654,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "read1": {
+          "corner_regrets": [
+            9.380647376544346,
+            13.58731404321054,
+            10.338564043215484,
+            13.58731404321054
+          ],
+          "deterministic": false,
+          "maximum_regret": 13.587314043210531,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "side": {
+          "corner_regrets": [
+            11.242806296308103,
+            11.242806296308103,
+            1.8715562963045755,
+            0.9136396296334368
+          ],
+          "deterministic": false,
+          "maximum_regret": 11.2428062963081,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        },
+        "wait": {
+          "corner_regrets": [
+            48.00208333336316,
+            47.04416666669202,
+            38.63083333335963,
+            36.715000000017355
+          ],
+          "deterministic": false,
+          "maximum_regret": 48.00208333336316,
+          "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+          "solver_status": 0
+        }
+      },
+      "realization_variables": 1224,
+      "reference": [
+        [
+          [
+            0.0,
+            0.0
+          ],
+          79.61791666667011
+        ],
+        [
+          [
+            0.0,
+            0.5
+          ],
+          80.57583333334125
+        ],
+        [
+          [
+            0.5,
+            0.0
+          ],
+          88.98916666667364
+        ],
+        [
+          [
+            0.5,
+            0.5
+          ],
+          90.90500000001592
+        ],
+        [
+          [
+            0.25,
+            0.25
+          ],
+          90.90500000001592
+        ],
+        [
+          [
+            0.1,
+            0.4
+          ],
+          85.07583333334125
+        ],
+        [
+          [
+            0.4,
+            0.1
+          ],
+          90.90500000001592
+        ],
+        [
+          [
+            0.15,
+            0.15
+          ],
+          87.32583333334125
+        ]
+      ]
+    }
+  },
+  "native_fitting_branches": 576,
+  "policy_sha256": "d2ed155f46cd5eb2055a990923a63e556ea8892186625be60aa10dfde365d528",
+  "scipy": "1.15.3"
+}

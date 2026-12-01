@@ -1,0 +1,886 @@
+{
+  "integrations": 72,
+  "unique_worlds": 24,
+  "unique_layouts": 3,
+  "same_path_independent_rerun_matches": 24,
+  "summary": {
+    "joint": {
+      "trajectories": 24,
+      "correct": 15,
+      "wrong": 0,
+      "omitted": 9,
+      "fees": 192,
+      "total_loss": 1934.4400000001951,
+      "time": 932.4400000001956,
+      "mean_loss": 80.6016666666748
+    },
+    "legacy": {
+      "trajectories": 24,
+      "correct": 12,
+      "wrong": 0,
+      "omitted": 12,
+      "fees": 336,
+      "total_loss": 2242.4400000001733,
+      "time": 826.4400000001735,
+      "mean_loss": 93.43500000000722
+    },
+    "one_total": {
+      "trajectories": 24,
+      "correct": 15,
+      "wrong": 0,
+      "omitted": 9,
+      "fees": 192,
+      "total_loss": 1934.4400000001951,
+      "time": 932.4400000001956,
+      "mean_loss": 80.6016666666748
+    }
+  },
+  "rows": [
+    {
+      "world": "000_0_0_00_00",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "omitted",
+      "cost": 136.66000000003365,
+      "reads": 1
+    },
+    {
+      "world": "000_0_0_00_00",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 109.45999999999808,
+      "reads": 2
+    },
+    {
+      "world": "000_0_0_00_00",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "omitted",
+      "cost": 136.66000000003365,
+      "reads": 1
+    },
+    {
+      "world": "000_0_0_11_11",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 61.700000000002134,
+      "reads": 1
+    },
+    {
+      "world": "000_0_0_11_11",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.66000000003364,
+      "reads": 1
+    },
+    {
+      "world": "000_0_0_11_11",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 61.700000000002134,
+      "reads": 1
+    },
+    {
+      "world": "000_0_1_01_01",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.66000000003364,
+      "reads": 1
+    },
+    {
+      "world": "000_0_1_01_01",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.66000000003364,
+      "reads": 1
+    },
+    {
+      "world": "000_0_1_01_01",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.66000000003364,
+      "reads": 1
+    },
+    {
+      "world": "000_0_1_10_10",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 61.700000000002134,
+      "reads": 1
+    },
+    {
+      "world": "000_0_1_10_10",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 69.70000000000213,
+      "reads": 2
+    },
+    {
+      "world": "000_0_1_10_10",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 61.700000000002134,
+      "reads": 1
+    },
+    {
+      "world": "000_1_0_00_00",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.3599999999966,
+      "reads": 1
+    },
+    {
+      "world": "000_1_0_00_00",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 109.45999999999808,
+      "reads": 2
+    },
+    {
+      "world": "000_1_0_00_00",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.3599999999966,
+      "reads": 1
+    },
+    {
+      "world": "000_1_0_10_11",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 61.700000000002134,
+      "reads": 1
+    },
+    {
+      "world": "000_1_0_10_11",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 69.70000000000213,
+      "reads": 2
+    },
+    {
+      "world": "000_1_0_10_11",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 61.700000000002134,
+      "reads": 1
+    },
+    {
+      "world": "000_1_1_01_01",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.3599999999966,
+      "reads": 1
+    },
+    {
+      "world": "000_1_1_01_01",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "read0",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 126.18000000001106,
+      "reads": 2
+    },
+    {
+      "world": "000_1_1_01_01",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.3599999999966,
+      "reads": 1
+    },
+    {
+      "world": "000_1_1_11_11",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 61.700000000002134,
+      "reads": 1
+    },
+    {
+      "world": "000_1_1_11_11",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "read0",
+        "descend"
+      ],
+      "status": "omitted",
+      "cost": 167.95999999998287,
+      "reads": 2
+    },
+    {
+      "world": "000_1_1_11_11",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 61.700000000002134,
+      "reads": 1
+    },
+    {
+      "world": "001_0_0_01_01",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.82000000003451,
+      "reads": 1
+    },
+    {
+      "world": "001_0_0_01_01",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.82000000003451,
+      "reads": 1
+    },
+    {
+      "world": "001_0_0_01_01",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.82000000003451,
+      "reads": 1
+    },
+    {
+      "world": "001_0_0_10_10",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.18000000000034,
+      "reads": 1
+    },
+    {
+      "world": "001_0_0_10_10",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 70.18000000000035,
+      "reads": 2
+    },
+    {
+      "world": "001_0_0_10_10",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.18000000000034,
+      "reads": 1
+    },
+    {
+      "world": "001_0_1_00_10",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "omitted",
+      "cost": 136.8200000000345,
+      "reads": 1
+    },
+    {
+      "world": "001_0_1_00_10",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 109.45999999999808,
+      "reads": 2
+    },
+    {
+      "world": "001_0_1_00_10",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "omitted",
+      "cost": 136.8200000000345,
+      "reads": 1
+    },
+    {
+      "world": "001_0_1_11_11",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.18000000000034,
+      "reads": 1
+    },
+    {
+      "world": "001_0_1_11_11",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.82000000003451,
+      "reads": 1
+    },
+    {
+      "world": "001_0_1_11_11",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.18000000000034,
+      "reads": 1
+    },
+    {
+      "world": "001_1_0_00_00",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.45999999999741,
+      "reads": 1
+    },
+    {
+      "world": "001_1_0_00_00",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 109.45999999999808,
+      "reads": 2
+    },
+    {
+      "world": "001_1_0_00_00",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.45999999999741,
+      "reads": 1
+    },
+    {
+      "world": "001_1_0_01_01",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.45999999999741,
+      "reads": 1
+    },
+    {
+      "world": "001_1_0_01_01",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "read0",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 126.2400000000118,
+      "reads": 2
+    },
+    {
+      "world": "001_1_0_01_01",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.45999999999741,
+      "reads": 1
+    },
+    {
+      "world": "001_1_1_10_10",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.18000000000034,
+      "reads": 1
+    },
+    {
+      "world": "001_1_1_10_10",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 70.18000000000035,
+      "reads": 2
+    },
+    {
+      "world": "001_1_1_10_10",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.18000000000034,
+      "reads": 1
+    },
+    {
+      "world": "001_1_1_11_11",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.18000000000034,
+      "reads": 1
+    },
+    {
+      "world": "001_1_1_11_11",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "read0",
+        "descend"
+      ],
+      "status": "omitted",
+      "cost": 168.91999999997998,
+      "reads": 2
+    },
+    {
+      "world": "001_1_1_11_11",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.18000000000034,
+      "reads": 1
+    },
+    {
+      "world": "002_0_0_00_00",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "omitted",
+      "cost": 136.5800000000346,
+      "reads": 1
+    },
+    {
+      "world": "002_0_0_00_00",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 109.29999999999816,
+      "reads": 2
+    },
+    {
+      "world": "002_0_0_00_00",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "omitted",
+      "cost": 136.5800000000346,
+      "reads": 1
+    },
+    {
+      "world": "002_0_0_01_01",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.58000000003461,
+      "reads": 1
+    },
+    {
+      "world": "002_0_0_01_01",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.58000000003461,
+      "reads": 1
+    },
+    {
+      "world": "002_0_0_01_01",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.58000000003461,
+      "reads": 1
+    },
+    {
+      "world": "002_0_1_10_10",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.53999999999911,
+      "reads": 1
+    },
+    {
+      "world": "002_0_1_10_10",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 70.53999999999911,
+      "reads": 2
+    },
+    {
+      "world": "002_0_1_10_10",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.53999999999911,
+      "reads": 1
+    },
+    {
+      "world": "002_0_1_11_11",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.53999999999911,
+      "reads": 1
+    },
+    {
+      "world": "002_0_1_11_11",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "wait"
+      ],
+      "status": "correct",
+      "cost": 46.58000000003461,
+      "reads": 1
+    },
+    {
+      "world": "002_0_1_11_11",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.53999999999911,
+      "reads": 1
+    },
+    {
+      "world": "002_1_0_00_11",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.49999999999784,
+      "reads": 1
+    },
+    {
+      "world": "002_1_0_00_11",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 109.29999999999816,
+      "reads": 2
+    },
+    {
+      "world": "002_1_0_00_11",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.49999999999784,
+      "reads": 1
+    },
+    {
+      "world": "002_1_0_10_10",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.53999999999911,
+      "reads": 1
+    },
+    {
+      "world": "002_1_0_10_10",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 70.53999999999911,
+      "reads": 2
+    },
+    {
+      "world": "002_1_0_10_10",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.53999999999911,
+      "reads": 1
+    },
+    {
+      "world": "002_1_1_01_01",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.49999999999784,
+      "reads": 1
+    },
+    {
+      "world": "002_1_1_01_01",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "read0",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 126.2400000000122,
+      "reads": 2
+    },
+    {
+      "world": "002_1_1_01_01",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "status": "omitted",
+      "cost": 106.49999999999784,
+      "reads": 1
+    },
+    {
+      "world": "002_1_1_11_11",
+      "method": "joint",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.53999999999911,
+      "reads": 1
+    },
+    {
+      "world": "002_1_1_11_11",
+      "method": "legacy",
+      "actions": [
+        "read1",
+        "side",
+        "read0",
+        "descend"
+      ],
+      "status": "omitted",
+      "cost": 169.49999999997823,
+      "reads": 2
+    },
+    {
+      "world": "002_1_1_11_11",
+      "method": "one_total",
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "status": "correct",
+      "cost": 62.53999999999911,
+      "reads": 1
+    }
+  ]
+}

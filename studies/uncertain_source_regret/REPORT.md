@@ -1,0 +1,17 @@
+# Reliability of the next station under historical change
+
+On all 479 originally admissible OpenLORIS station choices, the number with a common weakly optimal station falls from 460 to 303 if even one historical label is allowed to change per decision in the nominal 16-neighbor model. It falls to 189 when the same decision must also survive all three prespecified laser interpretations. This is a sensitivity analysis after the original benchmark, with choices and prices held fixed. It directly quantifies a cost of treating a fitted world model as certain.
+
+| Assumptions applied together | No flips | One flip | Two flips | Four flips |
+|---|---:|---:|---:|---:|
+| Nominal sensor convention, K=16 uniform | 460 / 401 | 303 / 203 | 231 / 168 | 171 / 144 |
+| All three conventions, K=16 uniform | 369 / 304 | 189 / 129 | 134 / 121 | 121 / 104 |
+| All three conventions and all ten estimators | 244 / 192 | 96 / 64 | 64 / 0 | 0 / 0 |
+
+Each cell counts common optimal station certificates for a shared model / separate station bounds that already recognize identical supports. A flip affects the same historical calibration wherever it contributes. The tolerance convention is a single global choice. The ten estimators are K=4,8,16,32,64, each with uniform and normalized 1/(1+d) weights. Intersection over them permits unobserved choices of distance weighting and neighborhood size. These scenarios give no statistical guarantee about the true rate or process of future drift.
+
+At K=16 across the three conventions with one flip, the adaptive shared method opened 12,781 records over all cold starts. Separate bounds opened 15,224. With a global cache both eventually opened all 204. Every selected station in the adaptive shared comparison matched its fully constructed model, including fallback cases. Both shared and separate yielded 206 corroborated physical reports and one contradicted report. Selecting the nearby station without archive access yielded 204 corroborated and one contradicted. Nine of twelve held-out visits had eligible pairs. The corresponding optical evaluation is a separate experiment. Opening old records does not supply a new physical observation.
+
+For weights w equal to the difference of the two station weights, an unknown outcome contributes [min(0,w),max(0,w)]. Relative to known contributions, subtract the Gamma largest achievable downward changes for the lower endpoint, and add the Gamma largest possible upward changes for the upper. Each change of a physical record affects both uses. Computing extrema after subtracting shared weights gives the sharp ambiguity interval. With all readable labels exposed under the nominal model, 157 of its 460 originally admissible fixed choices can become strictly suboptimal after a single change. For the intersection of all ten estimators and three sensor rules, only 96 tickets can be certified after one potentially changed outcome, and none after four. Related uncertainty budgets derive from Bertsimas and Sim's formulation. [The Price of Robustness](https://pubsonline.informs.org/doi/10.1287/opre.1030.0065)
+
+Independent checks included 480 small enumerated cases, 6,240 continuous programs for source probabilities and 26 explicit sequential acquisition transcripts. Their maximum endpoint difference was 8.9e−16. Run evaluate.py then audit.py alongside the registered-ray study and its locally regenerated measurements. Published aggregate counts do not redistribute the authors' scans.

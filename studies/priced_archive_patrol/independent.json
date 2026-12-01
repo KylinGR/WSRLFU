@@ -1,0 +1,907 @@
+{
+  "total": 90,
+  "max_absolute_difference": 5.115907697472721e-13,
+  "same_roots": 90,
+  "checks": [
+    {
+      "service": "free-clock",
+      "fee": 0,
+      "drift": 0,
+      "omit": 45,
+      "value": 47.23916666667363,
+      "diff": -7.105427357601002e-15,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 0,
+      "drift": 0,
+      "omit": 90,
+      "value": 65.65875000000771,
+      "diff": -1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 0,
+      "drift": 0,
+      "omit": 180,
+      "value": 99.40875000000771,
+      "diff": -1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331526,
+      "diff": 1.7053025658242404e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 74.09625000000801,
+      "diff": 2.8421709430404007e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 116.28375000000821,
+      "diff": 4.831690603168681e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001597,
+      "diff": 5.684341886080802e-14,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.4100000000172,
+      "diff": 1.9895196601282805e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 8,
+      "drift": 0,
+      "omit": 45,
+      "value": 48.57333333333129,
+      "diff": -6.394884621840902e-14,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 8,
+      "drift": 0,
+      "omit": 90,
+      "value": 76.88458333334086,
+      "diff": 0.0,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 8,
+      "drift": 0,
+      "omit": 180,
+      "value": 110.63458333334086,
+      "diff": 0.0,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331554,
+      "diff": 1.9895196601282805e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 85.32208333334117,
+      "diff": 3.126388037344441e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 127.50958333334137,
+      "diff": 5.115907697472721e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001624,
+      "diff": 3.268496584496461e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "free-clock",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.41000000001722,
+      "diff": 2.2737367544323206e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 0,
+      "drift": 0,
+      "omit": 45,
+      "value": 48.57333333333129,
+      "diff": -6.394884621840902e-14,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 0,
+      "drift": 0,
+      "omit": 90,
+      "value": 70.62333333333893,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 0,
+      "drift": 0,
+      "omit": 180,
+      "value": 104.37333333333893,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331554,
+      "diff": 1.9895196601282805e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 79.06083333333919,
+      "diff": 2.7000623958883807e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 120.86666666667637,
+      "diff": 4.405364961712621e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001623,
+      "diff": 3.126388037344441e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.4100000000172,
+      "diff": 1.9895196601282805e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 8,
+      "drift": 0,
+      "omit": 45,
+      "value": 48.57333333333129,
+      "diff": -6.394884621840902e-14,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 8,
+      "drift": 0,
+      "omit": 90,
+      "value": 80.89708333333928,
+      "diff": 2.842170943040401e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 8,
+      "drift": 0,
+      "omit": 180,
+      "value": 114.64708333333928,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331554,
+      "diff": 1.9895196601282805e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 88.3666666666762,
+      "diff": 2.8421709430404007e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 128.86666666667637,
+      "diff": 4.263256414560601e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001624,
+      "diff": 3.268496584496461e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "equal4",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.41000000001722,
+      "diff": 2.2737367544323206e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 0,
+      "drift": 0,
+      "omit": 45,
+      "value": 48.57333333333129,
+      "diff": -6.394884621840902e-14,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 0,
+      "drift": 0,
+      "omit": 90,
+      "value": 76.39000000000718,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 0,
+      "drift": 0,
+      "omit": 180,
+      "value": 110.14000000000718,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331554,
+      "diff": 1.9895196601282805e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 83.8933333333417,
+      "diff": 2.8421709430404007e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 124.39333333334187,
+      "diff": 4.547473508864641e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001623,
+      "diff": 3.126388037344441e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.4100000000172,
+      "diff": 1.9895196601282805e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 8,
+      "drift": 0,
+      "omit": 45,
+      "value": 48.57333333333129,
+      "diff": -6.394884621840902e-14,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 8,
+      "drift": 0,
+      "omit": 90,
+      "value": 85.14333333334143,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 8,
+      "drift": 0,
+      "omit": 180,
+      "value": 118.89333333334143,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331554,
+      "diff": 1.9895196601282805e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 90.90500000001619,
+      "diff": 2.7000623958883807e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 132.39333333334187,
+      "diff": 4.547473508864641e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001624,
+      "diff": 3.268496584496461e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "equal12",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.41000000001722,
+      "diff": 2.2737367544323206e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 0,
+      "drift": 0,
+      "omit": 45,
+      "value": 47.23916666667363,
+      "diff": -7.105427357601002e-15,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 0,
+      "drift": 0,
+      "omit": 90,
+      "value": 65.65875000000771,
+      "diff": -1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 0,
+      "drift": 0,
+      "omit": 180,
+      "value": 99.40875000000771,
+      "diff": -1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331526,
+      "diff": 1.7053025658242404e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 74.09625000000801,
+      "diff": 2.8421709430404007e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 116.28375000000821,
+      "diff": 4.831690603168681e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001597,
+      "diff": 5.684341886080802e-14,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.4100000000172,
+      "diff": 1.9895196601282805e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 8,
+      "drift": 0,
+      "omit": 45,
+      "value": 48.57333333333129,
+      "diff": -6.394884621840902e-14,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 8,
+      "drift": 0,
+      "omit": 90,
+      "value": 79.61791666667014,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 8,
+      "drift": 0,
+      "omit": 180,
+      "value": 113.36791666667014,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331554,
+      "diff": 1.9895196601282805e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 87.32583333334154,
+      "diff": 2.7000623958883807e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 127.82583333334172,
+      "diff": 4.547473508864641e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001624,
+      "diff": 3.268496584496461e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "late12",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.41000000001722,
+      "diff": 2.2737367544323206e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 0,
+      "drift": 0,
+      "omit": 45,
+      "value": 48.57333333333129,
+      "diff": -6.394884621840902e-14,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 0,
+      "drift": 0,
+      "omit": 90,
+      "value": 70.62333333333893,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 0,
+      "drift": 0,
+      "omit": 180,
+      "value": 104.37333333333893,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331554,
+      "diff": 1.9895196601282805e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 79.06083333333919,
+      "diff": 2.7000623958883807e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 0,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 120.86666666667637,
+      "diff": 4.405364961712621e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001624,
+      "diff": 3.268496584496461e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 0,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.41000000001722,
+      "diff": 2.2737367544323206e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 8,
+      "drift": 0,
+      "omit": 45,
+      "value": 48.57333333333129,
+      "diff": -6.394884621840902e-14,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 8,
+      "drift": 0,
+      "omit": 90,
+      "value": 81.61666666667594,
+      "diff": 2.842170943040401e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 8,
+      "drift": 0,
+      "omit": 180,
+      "value": 115.36666666667594,
+      "diff": 1.4210854715202004e-14,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 45,
+      "value": 48.573333333331554,
+      "diff": 1.9895196601282805e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 90,
+      "value": 88.3666666666762,
+      "diff": 2.8421709430404007e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 8,
+      "drift": 0.15,
+      "omit": 180,
+      "value": 128.86666666667637,
+      "diff": 4.263256414560601e-13,
+      "root": "read0",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 45,
+      "value": 48.57333333333109,
+      "diff": -2.6290081223123707e-13,
+      "root": "pass",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 90,
+      "value": 90.90500000001624,
+      "diff": 3.268496584496461e-13,
+      "root": "side",
+      "same": true
+    },
+    {
+      "service": "dock-only",
+      "fee": 8,
+      "drift": 0.5,
+      "omit": 180,
+      "value": 136.41000000001722,
+      "diff": 2.2737367544323206e-13,
+      "root": "side",
+      "same": true
+    }
+  ]
+}

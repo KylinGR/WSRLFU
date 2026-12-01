@@ -1,0 +1,22 @@
+{
+  "maximum_gap": 2.220446049250313e-16,
+  "random_contingent_full_or_restricted_comparisons": 90,
+  "shared_first_move_optimal_everywhere": true,
+  "strict_three_support_fixture": {
+    "*": {
+      "computed": 0.5,
+      "exhaustive": 0.5,
+      "support": 3
+    },
+    "fallback": {
+      "computed": 2.0,
+      "exhaustive": 2.0,
+      "support": 1
+    },
+    "move": {
+      "computed": 0.5,
+      "exhaustive": 0.5,
+      "support": 3
+    }
+  }
+}

@@ -1,0 +1,734 @@
+{
+  "fit": {
+    "raw_native_trajectories": 576,
+    "counts": {
+      "paired_shutter_exposures": 384,
+      "eligible_open_current_receipts": 356,
+      "complete_native_job": 572,
+      "native_hold_checks": 576,
+      "holds_during_which_the_carriage_actually_moved": 0
+    },
+    "paired_descent": {
+      "0": {
+        "on_time": {
+          "rail": 0.0004720629370713989,
+          "since_release": 2.1800000000278614,
+          "time": 54.36666666666633,
+          "signed_opportunities": 12
+        },
+        "delayed": {
+          "rail": 1.6800049012592144,
+          "since_release": 10.143333333363815,
+          "time": 62.6033333333138,
+          "signed_opportunities": 0
+        }
+      },
+      "1": {
+        "on_time": {
+          "rail": 0.0004720629370713989,
+          "since_release": 2.1800000000278614,
+          "time": 54.36666666666633,
+          "signed_opportunities": 12
+        },
+        "delayed": {
+          "rail": 1.6800049012592144,
+          "since_release": 10.143333333363815,
+          "time": 62.6033333333138,
+          "signed_opportunities": 0
+        }
+      }
+    },
+    "pairs": [
+      {
+        "i": 0,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0003786305744286078,
+          "since_release": 2.2200000000275253,
+          "signed_opportunity": 2,
+          "time": 53.62000000000179,
+          "photo": "ab21e413ed80be9dc8674134ac8a617a48efeecdb59a44d42aa8df85fb58162c"
+        },
+        "delayed": {
+          "rail": 1.6800200873492641,
+          "since_release": 9.680000000031946,
+          "signed_opportunity": 0,
+          "time": 61.679999999983,
+          "photo": "e39ddf1a5d7ccfedce00c5f82a5bf1d8dfe0ff7371e57eedf31241c2e2c26e4f"
+        }
+      },
+      {
+        "i": 0,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0003786305744286078,
+          "since_release": 2.2200000000275253,
+          "signed_opportunity": 2,
+          "time": 53.62000000000179,
+          "photo": "ab21e413ed80be9dc8674134ac8a617a48efeecdb59a44d42aa8df85fb58162c"
+        },
+        "delayed": {
+          "rail": 1.6800200873492641,
+          "since_release": 9.680000000031946,
+          "signed_opportunity": 0,
+          "time": 61.679999999983,
+          "photo": "e39ddf1a5d7ccfedce00c5f82a5bf1d8dfe0ff7371e57eedf31241c2e2c26e4f"
+        }
+      },
+      {
+        "i": 1,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0003786305744286078,
+          "since_release": 2.220000000027632,
+          "signed_opportunity": 2,
+          "time": 54.49999999999963,
+          "photo": "3d9e2ad6b85eb73d1df184a38838c9eafe2ce78de6eba681d74f957dcdbdfd39"
+        },
+        "delayed": {
+          "rail": 1.6799986560640994,
+          "since_release": 10.200000000030627,
+          "signed_opportunity": 0,
+          "time": 62.559999999980846,
+          "photo": "6fd5b0d4e141f089cdec109bc8dccf489ff02a1b7b6c812d1776fe55862868bb"
+        }
+      },
+      {
+        "i": 1,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0003786305744286078,
+          "since_release": 2.220000000027632,
+          "signed_opportunity": 2,
+          "time": 54.49999999999963,
+          "photo": "3d9e2ad6b85eb73d1df184a38838c9eafe2ce78de6eba681d74f957dcdbdfd39"
+        },
+        "delayed": {
+          "rail": 1.6799986560640994,
+          "since_release": 10.200000000030627,
+          "signed_opportunity": 0,
+          "time": 62.559999999980846,
+          "photo": "6fd5b0d4e141f089cdec109bc8dccf489ff02a1b7b6c812d1776fe55862868bb"
+        }
+      },
+      {
+        "i": 2,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0005182279777831327,
+          "since_release": 2.160000000028198,
+          "signed_opportunity": 2,
+          "time": 54.579999999998805,
+          "photo": "81631bde1ef23d4667dbc8752f915a42a4e85dcc06f6b1f979fbf21192bd6dae"
+        },
+        "delayed": {
+          "rail": 1.6799989713613481,
+          "since_release": 10.480000000029335,
+          "signed_opportunity": 0,
+          "time": 63.69999999997755,
+          "photo": "e3bc9e1684893736cb5663dddcc2e000b893d1856947c64591b17ab7229bbe46"
+        }
+      },
+      {
+        "i": 2,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0005182279777831327,
+          "since_release": 2.160000000028198,
+          "signed_opportunity": 2,
+          "time": 54.579999999998805,
+          "photo": "81631bde1ef23d4667dbc8752f915a42a4e85dcc06f6b1f979fbf21192bd6dae"
+        },
+        "delayed": {
+          "rail": 1.6799989713613481,
+          "since_release": 10.480000000029335,
+          "signed_opportunity": 0,
+          "time": 63.69999999997755,
+          "photo": "e3bc9e1684893736cb5663dddcc2e000b893d1856947c64591b17ab7229bbe46"
+        }
+      },
+      {
+        "i": 3,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0005693643934032534,
+          "since_release": 2.140000000027321,
+          "signed_opportunity": 2,
+          "time": 54.36000000000017,
+          "photo": "5110b1715fa80bc454edb77fdb2662967645f701165de29ea34c2bfcc6ba8878"
+        },
+        "delayed": {
+          "rail": 1.680011719625445,
+          "since_release": 9.78000000003182,
+          "signed_opportunity": 0,
+          "time": 61.879999999982644,
+          "photo": "e4b556765ecd0c9c65d94a3574ec7e5dbfbaa6b874237b7d5610148aa8a313dc"
+        }
+      },
+      {
+        "i": 3,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0005693643934032534,
+          "since_release": 2.140000000027321,
+          "signed_opportunity": 2,
+          "time": 54.36000000000017,
+          "photo": "5110b1715fa80bc454edb77fdb2662967645f701165de29ea34c2bfcc6ba8878"
+        },
+        "delayed": {
+          "rail": 1.680011719625445,
+          "since_release": 9.78000000003182,
+          "signed_opportunity": 0,
+          "time": 61.879999999982644,
+          "photo": "e4b556765ecd0c9c65d94a3574ec7e5dbfbaa6b874237b7d5610148aa8a313dc"
+        }
+      },
+      {
+        "i": 4,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.00046929612460165914,
+          "since_release": 2.1800000000281514,
+          "signed_opportunity": 2,
+          "time": 54.23999999999967,
+          "photo": "26f252bb1424173e261d796278256a40ea142eb195cccfae42d85b87299e5dc8"
+        },
+        "delayed": {
+          "rail": 1.6800003982344274,
+          "since_release": 10.040000000030432,
+          "signed_opportunity": 0,
+          "time": 62.27999999998093,
+          "photo": "346bca7ebeaab846a6f70a56db48d32e57bf6e422d097900281cc12cdbf5de9a"
+        }
+      },
+      {
+        "i": 4,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.00046929612460165914,
+          "since_release": 2.1800000000281514,
+          "signed_opportunity": 2,
+          "time": 54.23999999999967,
+          "photo": "26f252bb1424173e261d796278256a40ea142eb195cccfae42d85b87299e5dc8"
+        },
+        "delayed": {
+          "rail": 1.6800003982344274,
+          "since_release": 10.040000000030432,
+          "signed_opportunity": 0,
+          "time": 62.27999999998093,
+          "photo": "346bca7ebeaab846a6f70a56db48d32e57bf6e422d097900281cc12cdbf5de9a"
+        }
+      },
+      {
+        "i": 5,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0005182279777831327,
+          "since_release": 2.16000000002834,
+          "signed_opportunity": 2,
+          "time": 54.89999999999792,
+          "photo": "043cb99b62c2b64b98eb67abf86cdf32920480ead38e6e52d7a47ac8b97eaf92"
+        },
+        "delayed": {
+          "rail": 1.6799995749207024,
+          "since_release": 10.680000000028727,
+          "signed_opportunity": 0,
+          "time": 63.51999999997783,
+          "photo": "749781cb8b0596b71edf19a18934ff664fad7cc3d99f65c05d22d82472352750"
+        }
+      },
+      {
+        "i": 5,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0005182279777831327,
+          "since_release": 2.16000000002834,
+          "signed_opportunity": 2,
+          "time": 54.89999999999792,
+          "photo": "043cb99b62c2b64b98eb67abf86cdf32920480ead38e6e52d7a47ac8b97eaf92"
+        },
+        "delayed": {
+          "rail": 1.6799995749207024,
+          "since_release": 10.680000000028727,
+          "signed_opportunity": 0,
+          "time": 63.51999999997783,
+          "photo": "749781cb8b0596b71edf19a18934ff664fad7cc3d99f65c05d22d82472352750"
+        }
+      }
+    ]
+  },
+  "test": {
+    "raw_native_trajectories": 1152,
+    "counts": {
+      "paired_shutter_exposures": 768,
+      "eligible_open_current_receipts": 696,
+      "complete_native_job": 1150,
+      "native_hold_checks": 1152,
+      "holds_during_which_the_carriage_actually_moved": 0
+    },
+    "paired_descent": {
+      "0": {
+        "on_time": {
+          "rail": 0.0003968778203688535,
+          "since_release": 2.2133333333611525,
+          "time": 54.343333333333135,
+          "signed_opportunities": 24
+        },
+        "delayed": {
+          "rail": 1.6800039729815313,
+          "since_release": 10.260000000030292,
+          "time": 62.67833333331371,
+          "signed_opportunities": 0
+        }
+      },
+      "1": {
+        "on_time": {
+          "rail": 0.0003968778203688535,
+          "since_release": 2.2133333333611525,
+          "time": 54.343333333333135,
+          "signed_opportunities": 24
+        },
+        "delayed": {
+          "rail": 1.6800039729815313,
+          "since_release": 10.260000000030292,
+          "time": 62.67833333331371,
+          "signed_opportunities": 0
+        }
+      }
+    },
+    "pairs": [
+      {
+        "i": 0,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0003370834810352717,
+          "since_release": 2.2400000000265905,
+          "signed_opportunity": 2,
+          "time": 53.82000000000228,
+          "photo": "0ccb48c26552d65cebdf8ecae78a39147e47eb66327ed81776f08f1a42579b8f"
+        },
+        "delayed": {
+          "rail": 1.680003160550751,
+          "since_release": 9.940000000032299,
+          "signed_opportunity": 0,
+          "time": 61.73999999998382,
+          "photo": "7650d7697b8bb817f3c1df0d67702fda404113292457b79786ee372656e6a6a7"
+        }
+      },
+      {
+        "i": 0,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0003370834810352717,
+          "since_release": 2.2400000000265905,
+          "signed_opportunity": 2,
+          "time": 53.82000000000228,
+          "photo": "0ccb48c26552d65cebdf8ecae78a39147e47eb66327ed81776f08f1a42579b8f"
+        },
+        "delayed": {
+          "rail": 1.680003160550751,
+          "since_release": 9.940000000032299,
+          "signed_opportunity": 0,
+          "time": 61.73999999998382,
+          "photo": "7650d7697b8bb817f3c1df0d67702fda404113292457b79786ee372656e6a6a7"
+        }
+      },
+      {
+        "i": 1,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0003786305744286078,
+          "since_release": 2.2200000000276674,
+          "signed_opportunity": 2,
+          "time": 54.41999999999978,
+          "photo": "f52cb51cf1eea57b02746c1915c6baa5393125e801ad485c1e4a053b75618beb"
+        },
+        "delayed": {
+          "rail": 1.6799985209324921,
+          "since_release": 10.260000000030452,
+          "signed_opportunity": 0,
+          "time": 62.699999999980484,
+          "photo": "53b3811059ac5194b57c1e3316e63f4cd979c80c14e51e76ac83dfb2fe392940"
+        }
+      },
+      {
+        "i": 1,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0003786305744286078,
+          "since_release": 2.2200000000276674,
+          "signed_opportunity": 2,
+          "time": 54.41999999999978,
+          "photo": "f52cb51cf1eea57b02746c1915c6baa5393125e801ad485c1e4a053b75618beb"
+        },
+        "delayed": {
+          "rail": 1.6799985209324921,
+          "since_release": 10.260000000030452,
+          "signed_opportunity": 0,
+          "time": 62.699999999980484,
+          "photo": "53b3811059ac5194b57c1e3316e63f4cd979c80c14e51e76ac83dfb2fe392940"
+        }
+      },
+      {
+        "i": 2,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0003370834810352717,
+          "since_release": 2.2400000000288287,
+          "signed_opportunity": 2,
+          "time": 54.959999999997386,
+          "photo": "fbff97da865b06d34b5947fac040748ff77c00b9bb5c9eef227e267c2bcfa377"
+        },
+        "delayed": {
+          "rail": 1.6799998431811036,
+          "since_release": 10.82000000002801,
+          "signed_opportunity": 0,
+          "time": 63.81999999997674,
+          "photo": "ccc2fa46cc16a0533a5328d06d8b0cf21736097bfe4072aaac69205f1f9d360a"
+        }
+      },
+      {
+        "i": 2,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0003370834810352717,
+          "since_release": 2.2400000000288287,
+          "signed_opportunity": 2,
+          "time": 54.959999999997386,
+          "photo": "fbff97da865b06d34b5947fac040748ff77c00b9bb5c9eef227e267c2bcfa377"
+        },
+        "delayed": {
+          "rail": 1.6799998431811036,
+          "since_release": 10.82000000002801,
+          "signed_opportunity": 0,
+          "time": 63.81999999997674,
+          "photo": "ccc2fa46cc16a0533a5328d06d8b0cf21736097bfe4072aaac69205f1f9d360a"
+        }
+      },
+      {
+        "i": 3,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.00046929612460165914,
+          "since_release": 2.180000000026766,
+          "signed_opportunity": 2,
+          "time": 54.10000000000138,
+          "photo": "965033be636eb911c37b06768d7a652d1cb739cebc338b38521ffd91852bab22"
+        },
+        "delayed": {
+          "rail": 1.6799987783504675,
+          "since_release": 10.420000000030932,
+          "signed_opportunity": 0,
+          "time": 62.43999999998194,
+          "photo": "8698f29b1450b3bb0172303c8ea3a422370627580024fa60063553c8982a557a"
+        }
+      },
+      {
+        "i": 3,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.00046929612460165914,
+          "since_release": 2.180000000026766,
+          "signed_opportunity": 2,
+          "time": 54.10000000000138,
+          "photo": "965033be636eb911c37b06768d7a652d1cb739cebc338b38521ffd91852bab22"
+        },
+        "delayed": {
+          "rail": 1.6799987783504675,
+          "since_release": 10.420000000030932,
+          "signed_opportunity": 0,
+          "time": 62.43999999998194,
+          "photo": "8698f29b1450b3bb0172303c8ea3a422370627580024fa60063553c8982a557a"
+        }
+      },
+      {
+        "i": 4,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0004227260237862224,
+          "since_release": 2.2000000000282114,
+          "signed_opportunity": 2,
+          "time": 54.21999999999968,
+          "photo": "4b6f9801a0c05267fb9b999c066de9f8a77adf9f87f13a1b54b97b50d827a43a"
+        },
+        "delayed": {
+          "rail": 1.6800024716717203,
+          "since_release": 9.960000000030583,
+          "signed_opportunity": 0,
+          "time": 62.19999999998108,
+          "photo": "8512a02262445c0748f77fb0d7337407aa16f38590e816848d6fa233750d41d5"
+        }
+      },
+      {
+        "i": 4,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0004227260237862224,
+          "since_release": 2.2000000000282114,
+          "signed_opportunity": 2,
+          "time": 54.21999999999968,
+          "photo": "4b6f9801a0c05267fb9b999c066de9f8a77adf9f87f13a1b54b97b50d827a43a"
+        },
+        "delayed": {
+          "rail": 1.6800024716717203,
+          "since_release": 9.960000000030583,
+          "signed_opportunity": 0,
+          "time": 62.19999999998108,
+          "photo": "8512a02262445c0748f77fb0d7337407aa16f38590e816848d6fa233750d41d5"
+        }
+      },
+      {
+        "i": 5,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0002981240119537025,
+          "since_release": 2.260000000028178,
+          "signed_opportunity": 2,
+          "time": 54.799999999998434,
+          "photo": "56e43ec1621e2b6d737d379c451e4862d4dddc654bdf2c704093a323c6f4da50"
+        },
+        "delayed": {
+          "rail": 1.6799999837754362,
+          "since_release": 10.960000000028359,
+          "signed_opportunity": 0,
+          "time": 63.839999999977366,
+          "photo": "ec368baa723a7d4c30f0009221315318060016c9d4fae3dd8fe109452458379a"
+        }
+      },
+      {
+        "i": 5,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0002981240119537025,
+          "since_release": 2.260000000028178,
+          "signed_opportunity": 2,
+          "time": 54.799999999998434,
+          "photo": "56e43ec1621e2b6d737d379c451e4862d4dddc654bdf2c704093a323c6f4da50"
+        },
+        "delayed": {
+          "rail": 1.6799999837754362,
+          "since_release": 10.960000000028359,
+          "signed_opportunity": 0,
+          "time": 63.839999999977366,
+          "photo": "ec368baa723a7d4c30f0009221315318060016c9d4fae3dd8fe109452458379a"
+        }
+      },
+      {
+        "i": 6,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0003370834810352717,
+          "since_release": 2.2400000000277984,
+          "signed_opportunity": 2,
+          "time": 53.6800000000014,
+          "photo": "ba560d15c0901af880e0d37abd77e7ca2a31ad6b2d67b96d0dd7fdc79fd1aadf"
+        },
+        "delayed": {
+          "rail": 1.6800018552684504,
+          "since_release": 9.980000000030998,
+          "signed_opportunity": 0,
+          "time": 61.75999999998257,
+          "photo": "e94daec973d68be8ffb0e69c99f6b1f9d218c4b6cb4abddb50b61a515ab1c189"
+        }
+      },
+      {
+        "i": 6,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0003370834810352717,
+          "since_release": 2.2400000000277984,
+          "signed_opportunity": 2,
+          "time": 53.6800000000014,
+          "photo": "ba560d15c0901af880e0d37abd77e7ca2a31ad6b2d67b96d0dd7fdc79fd1aadf"
+        },
+        "delayed": {
+          "rail": 1.6800018552684504,
+          "since_release": 9.980000000030998,
+          "signed_opportunity": 0,
+          "time": 61.75999999998257,
+          "photo": "e94daec973d68be8ffb0e69c99f6b1f9d218c4b6cb4abddb50b61a515ab1c189"
+        }
+      },
+      {
+        "i": 7,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0005182279777831327,
+          "since_release": 2.1600000000274164,
+          "signed_opportunity": 2,
+          "time": 54.43999999999991,
+          "photo": "9e85478a6274d66d8be6563dff6b1b2b123b810c3bd9b7a27b47a7df23e5f411"
+        },
+        "delayed": {
+          "rail": 1.6799988696807764,
+          "since_release": 10.160000000030863,
+          "signed_opportunity": 0,
+          "time": 62.719999999980615,
+          "photo": "e01272337b1a1aca0fd88473acfbf3e526a7fb40aa430c71240cf9aefd691812"
+        }
+      },
+      {
+        "i": 7,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0005182279777831327,
+          "since_release": 2.1600000000274164,
+          "signed_opportunity": 2,
+          "time": 54.43999999999991,
+          "photo": "9e85478a6274d66d8be6563dff6b1b2b123b810c3bd9b7a27b47a7df23e5f411"
+        },
+        "delayed": {
+          "rail": 1.6799988696807764,
+          "since_release": 10.160000000030863,
+          "signed_opportunity": 0,
+          "time": 62.719999999980615,
+          "photo": "e01272337b1a1aca0fd88473acfbf3e526a7fb40aa430c71240cf9aefd691812"
+        }
+      },
+      {
+        "i": 8,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0005182279777831327,
+          "since_release": 2.160000000029086,
+          "signed_opportunity": 2,
+          "time": 54.53999999999801,
+          "photo": "61378bb57e7b914912b0e5326e7cc4f00ce2c317c06bbd8e7b08b40ef22a79c7"
+        },
+        "delayed": {
+          "rail": 1.6799989053304398,
+          "since_release": 10.460000000028494,
+          "signed_opportunity": 0,
+          "time": 63.419999999977314,
+          "photo": "bc01b9a193667d4970a1b39e183c9a8dc64d792bc1d2d19d489b61075e04f7eb"
+        }
+      },
+      {
+        "i": 8,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0005182279777831327,
+          "since_release": 2.160000000029086,
+          "signed_opportunity": 2,
+          "time": 54.53999999999801,
+          "photo": "61378bb57e7b914912b0e5326e7cc4f00ce2c317c06bbd8e7b08b40ef22a79c7"
+        },
+        "delayed": {
+          "rail": 1.6799989053304398,
+          "since_release": 10.460000000028494,
+          "signed_opportunity": 0,
+          "time": 63.419999999977314,
+          "photo": "bc01b9a193667d4970a1b39e183c9a8dc64d792bc1d2d19d489b61075e04f7eb"
+        }
+      },
+      {
+        "i": 9,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0003786305744286078,
+          "since_release": 2.220000000027916,
+          "signed_opportunity": 2,
+          "time": 53.98000000000056,
+          "photo": "b2306751ab653f9d6331e3abcacf980b18e2d9b22f078e7d4f1f071ae866363d"
+        },
+        "delayed": {
+          "rail": 1.6800466034573254,
+          "since_release": 9.400000000032207,
+          "signed_opportunity": 0,
+          "time": 61.43999999998317,
+          "photo": "67954b7356e087829c3d0b4481711ea39522bfc6b016e9fd013cfa38ac6349bb"
+        }
+      },
+      {
+        "i": 9,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0003786305744286078,
+          "since_release": 2.220000000027916,
+          "signed_opportunity": 2,
+          "time": 53.98000000000056,
+          "photo": "b2306751ab653f9d6331e3abcacf980b18e2d9b22f078e7d4f1f071ae866363d"
+        },
+        "delayed": {
+          "rail": 1.6800466034573254,
+          "since_release": 9.400000000032207,
+          "signed_opportunity": 0,
+          "time": 61.43999999998317,
+          "photo": "67954b7356e087829c3d0b4481711ea39522bfc6b016e9fd013cfa38ac6349bb"
+        }
+      },
+      {
+        "i": 10,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.0002981240119537025,
+          "since_release": 2.2600000000277163,
+          "signed_opportunity": 2,
+          "time": 54.69999999999913,
+          "photo": "e85ae5305be7d19d79a7fffbe9b42968098f8cc75afca4bacc9ab3800ba2812d"
+        },
+        "delayed": {
+          "rail": 1.6799992117192997,
+          "since_release": 10.120000000030778,
+          "signed_opportunity": 0,
+          "time": 62.41999999998114,
+          "photo": "aa34e8490ad564386a3801a33612b2e8f27f68936b99595d79a9aab40aaf0596"
+        }
+      },
+      {
+        "i": 10,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.0002981240119537025,
+          "since_release": 2.2600000000277163,
+          "signed_opportunity": 2,
+          "time": 54.69999999999913,
+          "photo": "e85ae5305be7d19d79a7fffbe9b42968098f8cc75afca4bacc9ab3800ba2812d"
+        },
+        "delayed": {
+          "rail": 1.6799992117192997,
+          "since_release": 10.120000000030778,
+          "signed_opportunity": 0,
+          "time": 62.41999999998114,
+          "photo": "aa34e8490ad564386a3801a33612b2e8f27f68936b99595d79a9aab40aaf0596"
+        }
+      },
+      {
+        "i": 11,
+        "wing": 0,
+        "on_time": {
+          "rail": 0.00046929612460165914,
+          "since_release": 2.180000000027654,
+          "signed_opportunity": 2,
+          "time": 54.45999999999965,
+          "photo": "1b3b886ff8ba89b54dbe140fd1469d90b98f3eb66dec2f120c12bd49cdcfdc34"
+        },
+        "delayed": {
+          "rail": 1.6799994718601114,
+          "since_release": 10.64000000002953,
+          "signed_opportunity": 0,
+          "time": 63.63999999997826,
+          "photo": "3c6925309a268c181bab2f3c1cc2060f81974947ddd3da289c736fdc515c273f"
+        }
+      },
+      {
+        "i": 11,
+        "wing": 1,
+        "on_time": {
+          "rail": 0.00046929612460165914,
+          "since_release": 2.180000000027654,
+          "signed_opportunity": 2,
+          "time": 54.45999999999965,
+          "photo": "1b3b886ff8ba89b54dbe140fd1469d90b98f3eb66dec2f120c12bd49cdcfdc34"
+        },
+        "delayed": {
+          "rail": 1.6799994718601114,
+          "since_release": 10.64000000002953,
+          "signed_opportunity": 0,
+          "time": 63.63999999997826,
+          "photo": "3c6925309a268c181bab2f3c1cc2060f81974947ddd3da289c736fdc515c273f"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,2306 @@
+{
+  "environment": {
+    "cpu": "Intel(R) Xeon(R) Gold 5220 CPU @ 2.20GHz",
+    "numpy": "1.26.4",
+    "platform": "Linux-5.15.0-204-generic-x86_64-with-glibc2.35",
+    "protocol_sha256": "52f6cd2c2e375ef5596fdc7c8eed745603767def6ccbe2c162600d0a195f3649",
+    "python": "3.10.12",
+    "scipy": "1.15.3",
+    "started": "2026-11-30T12:58:26.921042+00:00"
+  },
+  "rows": [
+    {
+      "id": 0,
+      "method": "native",
+      "output": {
+        "interior_fixture": {
+          "comparisons": 2,
+          "details": [
+            [
+              0,
+              1,
+              0.05000000000000002,
+              0.04999999999999999
+            ],
+            [
+              1,
+              0,
+              0.2,
+              0.2
+            ]
+          ],
+          "max_error": 2.7755575615628914e-17
+        },
+        "native_full": {
+          "comparisons": 12,
+          "details": [
+            [
+              0,
+              1,
+              -34.335555555590986,
+              -34.335555555590986
+            ],
+            [
+              0,
+              2,
+              39.239999999998076,
+              39.239999999998076
+            ],
+            [
+              0,
+              3,
+              47.039444444425484,
+              47.039444444425484
+            ],
+            [
+              1,
+              0,
+              34.335555555590986,
+              34.335555555590986
+            ],
+            [
+              1,
+              2,
+              73.57555555558906,
+              73.57555555558906
+            ],
+            [
+              1,
+              3,
+              81.37500000001647,
+              81.37500000001647
+            ],
+            [
+              2,
+              0,
+              50.760000000001924,
+              50.760000000001924
+            ],
+            [
+              2,
+              1,
+              16.424444444410938,
+              16.424444444410938
+            ],
+            [
+              2,
+              3,
+              75.69111111109508,
+              75.69111111109507
+            ],
+            [
+              3,
+              0,
+              5.077777777777456,
+              5.077777777777456
+            ],
+            [
+              3,
+              1,
+              -29.25777777781353,
+              -29.25777777781353
+            ],
+            [
+              3,
+              2,
+              0.10111111111087467,
+              0.10111111111087467
+            ]
+          ],
+          "max_error": 1.4210854715202004e-14
+        },
+        "native_narrow": {
+          "comparisons": 12,
+          "details": [
+            [
+              0,
+              1,
+              -34.335555555590986,
+              -34.335555555590986
+            ],
+            [
+              0,
+              2,
+              39.239999999998076,
+              39.239999999998076
+            ],
+            [
+              0,
+              3,
+              47.039444444425484,
+              47.039444444425484
+            ],
+            [
+              1,
+              0,
+              34.335555555590986,
+              34.335555555590986
+            ],
+            [
+              1,
+              2,
+              73.57555555558906,
+              73.57555555558906
+            ],
+            [
+              1,
+              3,
+              81.37500000001647,
+              81.37500000001647
+            ],
+            [
+              2,
+              0,
+              -27.989999999998076,
+              -27.989999999998076
+            ],
+            [
+              2,
+              1,
+              -62.32555555558906,
+              -62.32555555558906
+            ],
+            [
+              2,
+              3,
+              13.424444444427408,
+              13.424444444427408
+            ],
+            [
+              3,
+              0,
+              -35.789444444425484,
+              -35.78944444442548
+            ],
+            [
+              3,
+              1,
+              -70.12500000001647,
+              -70.12500000001646
+            ],
+            [
+              3,
+              2,
+              -2.174444444427408,
+              -2.174444444427408
+            ]
+          ],
+          "max_error": 1.4210854715202004e-14
+        }
+      },
+      "sampled_peak_mib": 68.47265625,
+      "status": "ran",
+      "wall_with_startup": 1.0997139750106726
+    },
+    {
+      "config": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "id": 1,
+      "method": "structured",
+      "nodes": 2,
+      "output": {
+        "archive_groups": 1,
+        "certified": [],
+        "gaps": [
+          0.5038609780293829,
+          0.203397098167309
+        ],
+        "grid_lower_bounds": [
+          0.5038609780293829,
+          0.203397098167309
+        ],
+        "max_group_knots": 4,
+        "method": "structured",
+        "nodes": 2,
+        "policies_per_root": "2",
+        "process_peak_mib": 64.2265625,
+        "reachable": 1,
+        "realized_plan": null,
+        "seconds": 0.0010803200129885226,
+        "sum_group_knots": 4,
+        "witness_error": 0.0,
+        "witnesses": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      "policies_per_root": "2",
+      "sampled_peak_mib": 64.2265625,
+      "status": "ran",
+      "wall_with_startup": 0.5387320309819188
+    },
+    {
+      "config": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "id": 1,
+      "method": "full_dp",
+      "nodes": 2,
+      "output": {
+        "action": 1,
+        "archive_groups": 1,
+        "full_values": [
+          0.6650759240519328,
+          0.426556880603878
+        ],
+        "method": "full_dp",
+        "nodes": 2,
+        "policies_per_root": "2",
+        "process_peak_mib": 64.65625,
+        "reachable": 1,
+        "reads": 1,
+        "seconds": 0.00011186700430698693
+      },
+      "policies_per_root": "2",
+      "sampled_peak_mib": 64.65625,
+      "status": "ran",
+      "wall_with_startup": 0.5547125739976764
+    },
+    {
+      "config": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "id": 1,
+      "method": "normal",
+      "nodes": 2,
+      "output": {
+        "archive_groups": 1,
+        "gaps": [
+          0.5038609780293829,
+          0.203397098167309
+        ],
+        "method": "normal",
+        "nodes": 2,
+        "policies_per_root": "2",
+        "process_peak_mib": 67.56640625,
+        "reachable": 1,
+        "seconds": 0.01190742600010708
+      },
+      "policies_per_root": "2",
+      "sampled_peak_mib": 67.56640625,
+      "status": "ran",
+      "wall_with_startup": 0.642623680003453
+    },
+    {
+      "config": [
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "id": 1,
+      "method": "milp",
+      "nodes": 2,
+      "output": {
+        "archive_groups": 1,
+        "method": "milp",
+        "nodes": 2,
+        "policies_per_root": "2",
+        "process_peak_mib": 68.69140625,
+        "reachable": 1,
+        "seconds": 0.008499403978930786,
+        "solutions": [
+          {
+            "binary": 2,
+            "bnb_nodes": 1,
+            "constraints": 5,
+            "gap": 0.5038609780293829,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 12,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.5038609780293829,
+            "variables": 5
+          },
+          {
+            "binary": 2,
+            "bnb_nodes": 1,
+            "constraints": 5,
+            "gap": 0.203397098167309,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 12,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.203397098167309,
+            "variables": 5
+          }
+        ]
+      },
+      "policies_per_root": "2",
+      "sampled_peak_mib": 68.69140625,
+      "status": "ran",
+      "wall_with_startup": 0.6625411650165915
+    },
+    {
+      "config": [
+        2,
+        0,
+        1,
+        1,
+        0.04
+      ],
+      "id": 2,
+      "method": "structured",
+      "nodes": 4,
+      "output": {
+        "archive_groups": 2,
+        "certified": [],
+        "gaps": [
+          0.3024262065387977,
+          0.2064209393795069
+        ],
+        "grid_lower_bounds": [
+          0.3024262065387977,
+          0.20530053576367058
+        ],
+        "max_group_knots": 4,
+        "method": "structured",
+        "nodes": 4,
+        "policies_per_root": "4",
+        "process_peak_mib": 64.66796875,
+        "reachable": 2,
+        "realized_plan": null,
+        "seconds": 0.001625773002160713,
+        "sum_group_knots": 7,
+        "witness_error": 5.551115123125783e-17,
+        "witnesses": [
+          [
+            0.0,
+            1.0
+          ],
+          [
+            1.0,
+            0.6359081233870209
+          ]
+        ]
+      },
+      "policies_per_root": "4",
+      "sampled_peak_mib": 64.66796875,
+      "status": "ran",
+      "wall_with_startup": 0.6704738609842025
+    },
+    {
+      "config": [
+        2,
+        0,
+        1,
+        1,
+        0.04
+      ],
+      "id": 2,
+      "method": "full_dp",
+      "nodes": 4,
+      "output": {
+        "action": 0,
+        "archive_groups": 2,
+        "full_values": [
+          0.3016148526740008,
+          0.44210629100602206
+        ],
+        "method": "full_dp",
+        "nodes": 4,
+        "policies_per_root": "4",
+        "process_peak_mib": 64.828125,
+        "reachable": 2,
+        "reads": 2,
+        "seconds": 0.00013034700532443821
+      },
+      "policies_per_root": "4",
+      "sampled_peak_mib": 64.828125,
+      "status": "ran",
+      "wall_with_startup": 0.5743185539904516
+    },
+    {
+      "config": [
+        2,
+        0,
+        1,
+        1,
+        0.04
+      ],
+      "id": 2,
+      "method": "normal",
+      "nodes": 4,
+      "output": {
+        "archive_groups": 2,
+        "gaps": [
+          0.30242620653879765,
+          0.20642093937950684
+        ],
+        "method": "normal",
+        "nodes": 4,
+        "policies_per_root": "4",
+        "process_peak_mib": 67.12109375,
+        "reachable": 2,
+        "seconds": 0.023524399992311373
+      },
+      "policies_per_root": "4",
+      "sampled_peak_mib": 67.12109375,
+      "status": "ran",
+      "wall_with_startup": 0.5822508329874836
+    },
+    {
+      "config": [
+        2,
+        0,
+        1,
+        1,
+        0.04
+      ],
+      "id": 2,
+      "method": "milp",
+      "nodes": 4,
+      "output": {
+        "archive_groups": 2,
+        "method": "milp",
+        "nodes": 4,
+        "policies_per_root": "4",
+        "process_peak_mib": 68.78125,
+        "reachable": 2,
+        "seconds": 0.008959785976912826,
+        "solutions": [
+          {
+            "binary": 4,
+            "bnb_nodes": 1,
+            "constraints": 10,
+            "gap": 0.3024262065387977,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 24,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.3024262065387977,
+            "variables": 10
+          },
+          {
+            "binary": 4,
+            "bnb_nodes": 1,
+            "constraints": 10,
+            "gap": 0.20642093937950692,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 24,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.20642093937950692,
+            "variables": 10
+          }
+        ]
+      },
+      "policies_per_root": "4",
+      "sampled_peak_mib": 68.78125,
+      "status": "ran",
+      "wall_with_startup": 0.578171075991122
+    },
+    {
+      "config": [
+        3,
+        0,
+        1,
+        "all",
+        0
+      ],
+      "id": 3,
+      "method": "structured",
+      "nodes": 6,
+      "output": {
+        "archive_groups": 1,
+        "certified": [],
+        "gaps": [
+          0.07998945015860642,
+          0.0639081091735827
+        ],
+        "grid_lower_bounds": [
+          0.07998945015860642,
+          0.06389340660601528
+        ],
+        "max_group_knots": 7,
+        "method": "structured",
+        "nodes": 6,
+        "policies_per_root": "8",
+        "process_peak_mib": 64.81640625,
+        "reachable": 3,
+        "realized_plan": null,
+        "seconds": 0.002388253982644528,
+        "sum_group_knots": 7,
+        "witness_error": 0.0,
+        "witnesses": [
+          [
+            0.0
+          ],
+          [
+            0.5757878866966111
+          ]
+        ]
+      },
+      "policies_per_root": "8",
+      "sampled_peak_mib": 64.81640625,
+      "status": "ran",
+      "wall_with_startup": 0.6860427359933965
+    },
+    {
+      "config": [
+        3,
+        0,
+        1,
+        "all",
+        0
+      ],
+      "id": 3,
+      "method": "full_dp",
+      "nodes": 6,
+      "output": {
+        "action": 1,
+        "archive_groups": 1,
+        "full_values": [
+          0.49189877543888877,
+          0.4817535747408519
+        ],
+        "method": "full_dp",
+        "nodes": 6,
+        "policies_per_root": "8",
+        "process_peak_mib": 64.63671875,
+        "reachable": 3,
+        "reads": 1,
+        "seconds": 0.0002214929845649749
+      },
+      "policies_per_root": "8",
+      "sampled_peak_mib": 64.63671875,
+      "status": "ran",
+      "wall_with_startup": 0.5619064769998658
+    },
+    {
+      "config": [
+        3,
+        0,
+        1,
+        "all",
+        0
+      ],
+      "id": 3,
+      "method": "normal",
+      "nodes": 6,
+      "output": {
+        "archive_groups": 1,
+        "gaps": [
+          0.07998945015860642,
+          0.06390810917358267
+        ],
+        "method": "normal",
+        "nodes": 6,
+        "policies_per_root": "8",
+        "process_peak_mib": 66.82421875,
+        "reachable": 3,
+        "seconds": 0.04598472302313894
+      },
+      "policies_per_root": "8",
+      "sampled_peak_mib": 66.82421875,
+      "status": "ran",
+      "wall_with_startup": 0.6087557269784156
+    },
+    {
+      "config": [
+        3,
+        0,
+        1,
+        "all",
+        0
+      ],
+      "id": 3,
+      "method": "milp",
+      "nodes": 6,
+      "output": {
+        "archive_groups": 1,
+        "method": "milp",
+        "nodes": 6,
+        "policies_per_root": "8",
+        "process_peak_mib": 69.2109375,
+        "reachable": 3,
+        "seconds": 0.01887319897650741,
+        "solutions": [
+          {
+            "binary": 6,
+            "bnb_nodes": 1,
+            "constraints": 15,
+            "gap": 0.07998945015860648,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 36,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.07998945015860648,
+            "variables": 13
+          },
+          {
+            "binary": 6,
+            "bnb_nodes": 1,
+            "constraints": 15,
+            "gap": 0.06390810917358271,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 36,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.06390810917358271,
+            "variables": 13
+          }
+        ]
+      },
+      "policies_per_root": "8",
+      "sampled_peak_mib": 69.2109375,
+      "status": "ran",
+      "wall_with_startup": 0.573864630976459
+    },
+    {
+      "config": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "id": 4,
+      "method": "structured",
+      "nodes": 6,
+      "output": {
+        "archive_groups": 1,
+        "certified": [],
+        "gaps": [
+          0.44230569374238726,
+          0.203397098167309
+        ],
+        "grid_lower_bounds": [
+          0.44230569374238726,
+          0.203397098167309
+        ],
+        "max_group_knots": 11,
+        "method": "structured",
+        "nodes": 6,
+        "policies_per_root": "6",
+        "process_peak_mib": 64.6640625,
+        "reachable": 1,
+        "realized_plan": null,
+        "seconds": 0.0021776639914605767,
+        "sum_group_knots": 11,
+        "witness_error": 0.0,
+        "witnesses": [
+          [
+            0.0
+          ],
+          [
+            1.0
+          ]
+        ]
+      },
+      "policies_per_root": "6",
+      "sampled_peak_mib": 65.78515625,
+      "status": "ran",
+      "wall_with_startup": 0.6533982449909672
+    },
+    {
+      "config": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "id": 4,
+      "method": "full_dp",
+      "nodes": 6,
+      "output": {
+        "action": 0,
+        "archive_groups": 1,
+        "full_values": [
+          0.26194017830038774,
+          0.41678084672228505
+        ],
+        "method": "full_dp",
+        "nodes": 6,
+        "policies_per_root": "6",
+        "process_peak_mib": 64.70703125,
+        "reachable": 1,
+        "reads": 1,
+        "seconds": 0.0001724270114209503
+      },
+      "policies_per_root": "6",
+      "sampled_peak_mib": 64.70703125,
+      "status": "ran",
+      "wall_with_startup": 0.5692302139941603
+    },
+    {
+      "config": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "id": 4,
+      "method": "normal",
+      "nodes": 6,
+      "output": {
+        "archive_groups": 1,
+        "gaps": [
+          0.44230569374238715,
+          0.203397098167309
+        ],
+        "method": "normal",
+        "nodes": 6,
+        "policies_per_root": "6",
+        "process_peak_mib": 67.3828125,
+        "reachable": 1,
+        "seconds": 0.035887967998860404
+      },
+      "policies_per_root": "6",
+      "sampled_peak_mib": 67.3828125,
+      "status": "ran",
+      "wall_with_startup": 0.5891278000199236
+    },
+    {
+      "config": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ],
+      "id": 4,
+      "method": "milp",
+      "nodes": 6,
+      "output": {
+        "archive_groups": 1,
+        "method": "milp",
+        "nodes": 6,
+        "policies_per_root": "6",
+        "process_peak_mib": 68.375,
+        "reachable": 1,
+        "seconds": 0.013232720986707136,
+        "solutions": [
+          {
+            "binary": 7,
+            "bnb_nodes": 1,
+            "constraints": 17,
+            "gap": 0.44230569374238715,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 44,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.44230569374238715,
+            "variables": 14
+          },
+          {
+            "binary": 7,
+            "bnb_nodes": 1,
+            "constraints": 17,
+            "gap": 0.203397098167309,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 44,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.203397098167309,
+            "variables": 14
+          }
+        ]
+      },
+      "policies_per_root": "6",
+      "sampled_peak_mib": 68.375,
+      "status": "ran",
+      "wall_with_startup": 0.5691362830111757
+    },
+    {
+      "config": [
+        2,
+        1,
+        1,
+        "all",
+        0.04
+      ],
+      "id": 5,
+      "method": "structured",
+      "nodes": 12,
+      "output": {
+        "archive_groups": 1,
+        "certified": [],
+        "gaps": [
+          0.10034018398473485,
+          0.17985588760008345
+        ],
+        "grid_lower_bounds": [
+          0.10034018398473485,
+          0.17848673478753618
+        ],
+        "max_group_knots": 18,
+        "method": "structured",
+        "nodes": 12,
+        "policies_per_root": "36",
+        "process_peak_mib": 64.7578125,
+        "reachable": 2,
+        "realized_plan": null,
+        "seconds": 0.0038021240034140646,
+        "sum_group_knots": 18,
+        "witness_error": 8.326672684688674e-17,
+        "witnesses": [
+          [
+            0.0
+          ],
+          [
+            0.6083828559066875
+          ]
+        ]
+      },
+      "policies_per_root": "36",
+      "sampled_peak_mib": 65.74609375,
+      "status": "ran",
+      "wall_with_startup": 0.5490021079895087
+    },
+    {
+      "config": [
+        2,
+        1,
+        1,
+        "all",
+        0.04
+      ],
+      "id": 5,
+      "method": "full_dp",
+      "nodes": 12,
+      "output": {
+        "action": 0,
+        "archive_groups": 1,
+        "full_values": [
+          0.4024783645509246,
+          0.5297713979129258
+        ],
+        "method": "full_dp",
+        "nodes": 12,
+        "policies_per_root": "36",
+        "process_peak_mib": 64.6640625,
+        "reachable": 2,
+        "reads": 1,
+        "seconds": 0.00021024199668318033
+      },
+      "policies_per_root": "36",
+      "sampled_peak_mib": 64.6640625,
+      "status": "ran",
+      "wall_with_startup": 0.5489136120013427
+    },
+    {
+      "config": [
+        2,
+        1,
+        1,
+        "all",
+        0.04
+      ],
+      "id": 5,
+      "method": "normal",
+      "nodes": 12,
+      "output": {
+        "archive_groups": 1,
+        "gaps": [
+          0.10034018398473477,
+          0.17985588760008336
+        ],
+        "method": "normal",
+        "nodes": 12,
+        "policies_per_root": "36",
+        "process_peak_mib": 67.65234375,
+        "reachable": 2,
+        "seconds": 0.22008056100457907
+      },
+      "policies_per_root": "36",
+      "sampled_peak_mib": 67.65234375,
+      "status": "ran",
+      "wall_with_startup": 0.7807315219833981
+    },
+    {
+      "config": [
+        2,
+        1,
+        1,
+        "all",
+        0.04
+      ],
+      "id": 5,
+      "method": "milp",
+      "nodes": 12,
+      "output": {
+        "archive_groups": 1,
+        "method": "milp",
+        "nodes": 12,
+        "policies_per_root": "36",
+        "process_peak_mib": 69.64453125,
+        "reachable": 2,
+        "seconds": 0.04144196197739802,
+        "solutions": [
+          {
+            "binary": 14,
+            "bnb_nodes": 1,
+            "constraints": 34,
+            "gap": 0.1003401839847349,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 88,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.1003401839847349,
+            "variables": 27
+          },
+          {
+            "binary": 14,
+            "bnb_nodes": 1,
+            "constraints": 34,
+            "gap": 0.17985588760008342,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 88,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.17985588760008342,
+            "variables": 27
+          }
+        ]
+      },
+      "policies_per_root": "36",
+      "sampled_peak_mib": 69.64453125,
+      "status": "ran",
+      "wall_with_startup": 0.6046905440161936
+    },
+    {
+      "config": [
+        4,
+        1,
+        1,
+        1,
+        0
+      ],
+      "id": 6,
+      "method": "structured",
+      "nodes": 24,
+      "output": {
+        "archive_groups": 4,
+        "certified": [],
+        "gaps": [
+          0.25521166530132167,
+          0.04374163557374572
+        ],
+        "grid_lower_bounds": [
+          0.2548357944214207,
+          0.04299448344625993
+        ],
+        "max_group_knots": 11,
+        "method": "structured",
+        "nodes": 24,
+        "policies_per_root": "1296",
+        "process_peak_mib": 64.71875,
+        "reachable": 4,
+        "realized_plan": null,
+        "seconds": 0.00710992599488236,
+        "sum_group_knots": 41,
+        "witness_error": 5.551115123125783e-17,
+        "witnesses": [
+          [
+            0.0,
+            1.0,
+            0.6933280047269338,
+            0.3468593556124307
+          ],
+          [
+            0.5529807801928719,
+            0.6083828559066875,
+            0.0,
+            1.0
+          ]
+        ]
+      },
+      "policies_per_root": "1296",
+      "sampled_peak_mib": 65.77734375,
+      "status": "ran",
+      "wall_with_startup": 0.5646271040022839
+    },
+    {
+      "config": [
+        4,
+        1,
+        1,
+        1,
+        0
+      ],
+      "id": 6,
+      "method": "full_dp",
+      "nodes": 24,
+      "output": {
+        "action": 1,
+        "archive_groups": 4,
+        "full_values": [
+          0.41755390905906065,
+          0.37559845734355807
+        ],
+        "method": "full_dp",
+        "nodes": 24,
+        "policies_per_root": "1296",
+        "process_peak_mib": 64.37890625,
+        "reachable": 4,
+        "reads": 4,
+        "seconds": 0.0003359279944561422
+      },
+      "policies_per_root": "1296",
+      "sampled_peak_mib": 64.37890625,
+      "status": "ran",
+      "wall_with_startup": 0.5522140880057123
+    },
+    {
+      "config": [
+        4,
+        1,
+        1,
+        1,
+        0
+      ],
+      "id": 6,
+      "method": "normal",
+      "nodes": 24,
+      "policies_per_root": "1296",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        4,
+        1,
+        1,
+        1,
+        0
+      ],
+      "id": 6,
+      "method": "milp",
+      "nodes": 24,
+      "output": {
+        "archive_groups": 4,
+        "method": "milp",
+        "nodes": 24,
+        "policies_per_root": "1296",
+        "process_peak_mib": 70.2421875,
+        "reachable": 4,
+        "seconds": 0.2040892400254961,
+        "solutions": [
+          {
+            "binary": 28,
+            "bnb_nodes": 3,
+            "constraints": 68,
+            "gap": 0.25521166530132217,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 176,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 0.25521166530132217,
+            "variables": 56
+          },
+          {
+            "binary": 28,
+            "bnb_nodes": 1,
+            "constraints": 68,
+            "gap": 0.043741635573746024,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 176,
+            "proof_gap": -2.7755575615628914e-17,
+            "status": 0,
+            "upper": 0.043741635573745996,
+            "variables": 56
+          }
+        ]
+      },
+      "policies_per_root": "1296",
+      "sampled_peak_mib": 70.2421875,
+      "status": "ran",
+      "wall_with_startup": 0.8326583009911701
+    },
+    {
+      "config": [
+        8,
+        1,
+        1,
+        4,
+        2
+      ],
+      "id": 7,
+      "method": "structured",
+      "nodes": 48,
+      "output": {
+        "archive_groups": 2,
+        "certified": [
+          0
+        ],
+        "gaps": [
+          -1.8326330449948458,
+          2.0970890010054943
+        ],
+        "grid_lower_bounds": [
+          -1.8327705322012091,
+          2.097085677049457
+        ],
+        "max_group_knots": 36,
+        "method": "structured",
+        "nodes": 48,
+        "policies_per_root": "1679616",
+        "process_peak_mib": 65.5546875,
+        "reachable": 8,
+        "realized_plan": {
+          "actions_including_first_and_terminal": [
+            0,
+            0,
+            6,
+            2
+          ],
+          "after_arrival_per_cold_job": 1,
+          "complete_archive_reads": 2,
+          "site_executions": 8,
+          "upfront_reads": 0
+        },
+        "seconds": 0.01518203699379228,
+        "sum_group_knots": 71,
+        "witness_error": 4.440892098500626e-16,
+        "witnesses": [
+          [
+            1.0,
+            0.36932867685355136
+          ],
+          [
+            0.5203699140464694,
+            1.0
+          ]
+        ]
+      },
+      "policies_per_root": "1679616",
+      "sampled_peak_mib": 65.8984375,
+      "status": "ran",
+      "wall_with_startup": 0.600107833975926
+    },
+    {
+      "config": [
+        8,
+        1,
+        1,
+        4,
+        2
+      ],
+      "id": 7,
+      "method": "full_dp",
+      "nodes": 48,
+      "output": {
+        "action": 0,
+        "archive_groups": 2,
+        "full_values": [
+          0.42833485585766656,
+          2.3993952886776224
+        ],
+        "method": "full_dp",
+        "nodes": 48,
+        "policies_per_root": "1679616",
+        "process_peak_mib": 64.1640625,
+        "reachable": 8,
+        "reads": 2,
+        "seconds": 0.0006146680098026991
+      },
+      "policies_per_root": "1679616",
+      "sampled_peak_mib": 64.1640625,
+      "status": "ran",
+      "wall_with_startup": 0.5994764740171377
+    },
+    {
+      "config": [
+        8,
+        1,
+        1,
+        4,
+        2
+      ],
+      "id": 7,
+      "method": "normal",
+      "nodes": 48,
+      "policies_per_root": "1679616",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        8,
+        1,
+        1,
+        4,
+        2
+      ],
+      "id": 7,
+      "method": "milp",
+      "nodes": 48,
+      "output": {
+        "archive_groups": 2,
+        "method": "milp",
+        "nodes": 48,
+        "policies_per_root": "1679616",
+        "process_peak_mib": 72.9140625,
+        "reachable": 8,
+        "seconds": 0.7907613209972624,
+        "solutions": [
+          {
+            "binary": 56,
+            "bnb_nodes": 39,
+            "constraints": 136,
+            "gap": -1.8326330449948458,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 352,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": -1.8326330449948458,
+            "variables": 106
+          },
+          {
+            "binary": 56,
+            "bnb_nodes": 39,
+            "constraints": 136,
+            "gap": 2.0970890010054943,
+            "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+            "nonzeros": 352,
+            "proof_gap": 0.0,
+            "status": 0,
+            "upper": 2.0970890010054943,
+            "variables": 106
+          }
+        ]
+      },
+      "policies_per_root": "1679616",
+      "sampled_peak_mib": 72.9140625,
+      "status": "ran",
+      "wall_with_startup": 1.3523509159858804
+    },
+    {
+      "config": [
+        16,
+        2,
+        1,
+        4,
+        0.04
+      ],
+      "id": 8,
+      "method": "structured",
+      "nodes": 224,
+      "output": {
+        "archive_groups": 4,
+        "certified": [],
+        "gaps": [
+          0.09109652354766128,
+          0.06117189531069871
+        ],
+        "grid_lower_bounds": [
+          0.09076383847127534,
+          0.06057232262477423
+        ],
+        "max_group_knots": 92,
+        "method": "structured",
+        "nodes": 224,
+        "policies_per_root": "18903296479567620845142016",
+        "process_peak_mib": 65.15234375,
+        "reachable": 16,
+        "realized_plan": null,
+        "seconds": 0.06017681700177491,
+        "sum_group_knots": 363,
+        "witness_error": 1.249000902703301e-16,
+        "witnesses": [
+          [
+            1.0,
+            0.3693286768535513,
+            1.0,
+            0.761967312184244
+          ],
+          [
+            0.29807257715425733,
+            0.0,
+            0.4545960396472426,
+            0.0
+          ]
+        ]
+      },
+      "policies_per_root": "18903296479567620845142016",
+      "sampled_peak_mib": 65.15234375,
+      "status": "ran",
+      "wall_with_startup": 0.6360214820015244
+    },
+    {
+      "config": [
+        16,
+        2,
+        1,
+        4,
+        0.04
+      ],
+      "id": 8,
+      "method": "full_dp",
+      "nodes": 224,
+      "output": {
+        "action": 1,
+        "archive_groups": 4,
+        "full_values": [
+          0.4211325515603485,
+          0.3772863741840425
+        ],
+        "method": "full_dp",
+        "nodes": 224,
+        "policies_per_root": "18903296479567620845142016",
+        "process_peak_mib": 65.3125,
+        "reachable": 16,
+        "reads": 4,
+        "seconds": 0.0023848919954616576
+      },
+      "policies_per_root": "18903296479567620845142016",
+      "sampled_peak_mib": 65.3125,
+      "status": "ran",
+      "wall_with_startup": 0.5554274129972328
+    },
+    {
+      "config": [
+        16,
+        2,
+        1,
+        4,
+        0.04
+      ],
+      "id": 8,
+      "method": "normal",
+      "nodes": 224,
+      "policies_per_root": "18903296479567620845142016",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        16,
+        2,
+        1,
+        4,
+        0.04
+      ],
+      "id": 8,
+      "method": "milp",
+      "nodes": 224,
+      "output": {
+        "archive_groups": 4,
+        "method": "milp",
+        "nodes": 224,
+        "policies_per_root": "18903296479567620845142016",
+        "process_peak_mib": 93.05078125,
+        "reachable": 16,
+        "seconds": 24.11560673598433,
+        "solutions": [
+          {
+            "binary": 272,
+            "bnb_nodes": 706,
+            "constraints": 656,
+            "gap": 0.06912261669022876,
+            "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+            "nonzeros": 1728,
+            "proof_gap": 0.0967557039371815,
+            "status": 1,
+            "upper": 0.16587832062741026,
+            "variables": 500
+          },
+          {
+            "binary": 272,
+            "bnb_nodes": 103,
+            "constraints": 656,
+            "gap": 0.039601019736943056,
+            "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+            "nonzeros": 1728,
+            "proof_gap": 0.14227121617207153,
+            "status": 1,
+            "upper": 0.18187223590901458,
+            "variables": 500
+          }
+        ]
+      },
+      "policies_per_root": "18903296479567620845142016",
+      "sampled_peak_mib": 93.0546875,
+      "status": "ran",
+      "wall_with_startup": 24.78313118297956
+    },
+    {
+      "config": [
+        32,
+        2,
+        0.25,
+        "all",
+        0
+      ],
+      "id": 9,
+      "method": "structured",
+      "nodes": 112,
+      "output": {
+        "archive_groups": 1,
+        "certified": [
+          1
+        ],
+        "gaps": [
+          0.05937923940084746,
+          -0.00942122562301357
+        ],
+        "grid_lower_bounds": [
+          0.05911950257596812,
+          -0.010027182747983025
+        ],
+        "max_group_knots": 181,
+        "method": "structured",
+        "nodes": 112,
+        "policies_per_root": "4347792138496",
+        "process_peak_mib": 65.484375,
+        "reachable": 8,
+        "realized_plan": {
+          "actions_including_first_and_terminal": [
+            0,
+            0,
+            5,
+            3
+          ],
+          "after_arrival_per_cold_job": 1,
+          "complete_archive_reads": 1,
+          "site_executions": 8,
+          "upfront_reads": 0
+        },
+        "seconds": 0.03899432500475086,
+        "sum_group_knots": 181,
+        "witness_error": 1.0408340855860843e-16,
+        "witnesses": [
+          [
+            0.9852431758233953
+          ],
+          [
+            0.2548280302435319
+          ]
+        ]
+      },
+      "policies_per_root": "4347792138496",
+      "sampled_peak_mib": 65.484375,
+      "status": "ran",
+      "wall_with_startup": 0.8057135530107189
+    },
+    {
+      "config": [
+        32,
+        2,
+        0.25,
+        "all",
+        0
+      ],
+      "id": 9,
+      "method": "full_dp",
+      "nodes": 112,
+      "output": {
+        "action": 1,
+        "archive_groups": 1,
+        "full_values": [
+          0.4314971339931869,
+          0.3809917666740684
+        ],
+        "method": "full_dp",
+        "nodes": 112,
+        "policies_per_root": "4347792138496",
+        "process_peak_mib": 64.80859375,
+        "reachable": 8,
+        "reads": 1,
+        "seconds": 0.0014968100003898144
+      },
+      "policies_per_root": "4347792138496",
+      "sampled_peak_mib": 64.80859375,
+      "status": "ran",
+      "wall_with_startup": 0.8395787689951248
+    },
+    {
+      "config": [
+        32,
+        2,
+        0.25,
+        "all",
+        0
+      ],
+      "id": 9,
+      "method": "normal",
+      "nodes": 112,
+      "policies_per_root": "4347792138496",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        32,
+        2,
+        0.25,
+        "all",
+        0
+      ],
+      "id": 9,
+      "method": "milp",
+      "nodes": 112,
+      "output": {
+        "archive_groups": 1,
+        "method": "milp",
+        "nodes": 112,
+        "policies_per_root": "4347792138496",
+        "process_peak_mib": 88.2578125,
+        "reachable": 8,
+        "seconds": 24.04551390602137,
+        "solutions": [
+          {
+            "binary": 136,
+            "bnb_nodes": 2607,
+            "constraints": 328,
+            "gap": 0.029878867528381342,
+            "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+            "nonzeros": 864,
+            "proof_gap": 0.11868143495987049,
+            "status": 1,
+            "upper": 0.14856030248825183,
+            "variables": 249
+          },
+          {
+            "binary": 136,
+            "bnb_nodes": 2690,
+            "constraints": 328,
+            "gap": -0.010087825559311146,
+            "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+            "nonzeros": 864,
+            "proof_gap": 0.09335001517772812,
+            "status": 1,
+            "upper": 0.08326218961841697,
+            "variables": 249
+          }
+        ]
+      },
+      "policies_per_root": "4347792138496",
+      "sampled_peak_mib": 88.265625,
+      "status": "ran",
+      "wall_with_startup": 24.673378617997514
+    },
+    {
+      "config": [
+        64,
+        2,
+        1,
+        1,
+        2
+      ],
+      "id": 10,
+      "method": "structured",
+      "nodes": 896,
+      "output": {
+        "archive_groups": 64,
+        "certified": [
+          0
+        ],
+        "gaps": [
+          -1.7711504648791594,
+          2.195518134690538
+        ],
+        "grid_lower_bounds": [
+          -1.772809391856932,
+          2.1935578629117267
+        ],
+        "max_group_knots": 28,
+        "method": "structured",
+        "nodes": 896,
+        "policies_per_root": "127688029074293947501423076767837993610314324957452205945691592550050233685931627452391326610710593536",
+        "process_peak_mib": 66.41796875,
+        "reachable": 64,
+        "realized_plan": {
+          "actions_including_first_and_terminal": [
+            0,
+            0,
+            35,
+            17,
+            12
+          ],
+          "after_arrival_per_cold_job": 1,
+          "complete_archive_reads": 64,
+          "site_executions": 64,
+          "upfront_reads": 0
+        },
+        "seconds": 0.37426944900653325,
+        "sum_group_knots": 1570,
+        "witness_error": 1.7763568394002505e-15,
+        "witnesses": [
+          [
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.42491888308750514,
+            0.7314764627444825,
+            0.3693286768535513,
+            0.0,
+            0.0,
+            1.0,
+            1.0,
+            0.11157606285138467,
+            0.2665309945633709,
+            0.761967312184244,
+            0.0,
+            1.0,
+            0.0,
+            0.21551629622830482,
+            0.5025759232594089,
+            0.5978767372951248,
+            0.5217432798775968,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.3708711695305471,
+            0.4042260160192713,
+            0.3139248065530626,
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            0.4355898135720461,
+            0.5641158445091277,
+            0.26708355399576755,
+            1.0,
+            1.0,
+            0.0,
+            1.0,
+            0.47542669316124087,
+            0.805368458135016,
+            0.36033414442537637,
+            1.0,
+            0.0,
+            0.0,
+            1.0,
+            0.5197330689797566,
+            0.2773883140811982,
+            0.4805596314826701,
+            1.0,
+            1.0,
+            1.0,
+            0.0,
+            0.39666262840403493,
+            0.32703911192588625,
+            0.315499339708413,
+            1.0,
+            1.0,
+            0.0,
+            1.0,
+            0.5586070065892739,
+            0.5907623550337384,
+            0.5932622694453007,
+            1.0
+          ],
+          [
+            0.552980780192872,
+            0.6359081233870209,
+            0.29807257715425733,
+            0.2548280302435319,
+            0.0,
+            1.0,
+            0.0,
+            0.6259539766447475,
+            0.8899097408632431,
+            0.4545960396472426,
+            0.5768392037158316,
+            1.0,
+            1.0,
+            0.0,
+            0.7023854249004372,
+            0.4257077812755541,
+            0.48348631979826995,
+            0.7324889418564864,
+            1.0,
+            0.0,
+            1.0,
+            0.48938739463389175,
+            0.43516675848612796,
+            0.4227491082045032,
+            0.2272143979584213,
+            0.0,
+            1.0,
+            1.0,
+            0.5295216673477511,
+            0.30347440851809676,
+            0.39123405540061096,
+            0.15671108342532347,
+            0.0,
+            0.0,
+            1.0,
+            0.42551392418405765,
+            0.5032111265473391,
+            0.7255295485481654,
+            0.09400781129137198,
+            1.0,
+            0.0,
+            1.0,
+            0.31912891069903593,
+            0.6665500491087769,
+            0.5502103450804158,
+            0.45854060921439216,
+            1.0,
+            1.0,
+            1.0,
+            0.3981854348527161,
+            0.47262391442271495,
+            0.4105740696369221,
+            0.7574610737694776,
+            0.0,
+            1.0,
+            1.0,
+            0.5484143723228295,
+            0.49256172252317604,
+            0.735282213328114,
+            0.3817227101446371,
+            0.0,
+            1.0,
+            1.0,
+            0.18205430799027542
+          ]
+        ]
+      },
+      "policies_per_root": "127688029074293947501423076767837993610314324957452205945691592550050233685931627452391326610710593536",
+      "sampled_peak_mib": 66.41796875,
+      "status": "ran",
+      "wall_with_startup": 1.354681361000985
+    },
+    {
+      "config": [
+        64,
+        2,
+        1,
+        1,
+        2
+      ],
+      "id": 10,
+      "method": "full_dp",
+      "nodes": 896,
+      "output": {
+        "action": 0,
+        "archive_groups": 64,
+        "full_values": [
+          0.46594499778935794,
+          2.440221211849354
+        ],
+        "method": "full_dp",
+        "nodes": 896,
+        "policies_per_root": "127688029074293947501423076767837993610314324957452205945691592550050233685931627452391326610710593536",
+        "process_peak_mib": 65.7265625,
+        "reachable": 64,
+        "reads": 64,
+        "seconds": 0.009466537012485787
+      },
+      "policies_per_root": "127688029074293947501423076767837993610314324957452205945691592550050233685931627452391326610710593536",
+      "sampled_peak_mib": 65.7265625,
+      "status": "ran",
+      "wall_with_startup": 0.6903086740057915
+    },
+    {
+      "config": [
+        64,
+        2,
+        1,
+        1,
+        2
+      ],
+      "id": 10,
+      "method": "normal",
+      "nodes": 896,
+      "policies_per_root": "127688029074293947501423076767837993610314324957452205945691592550050233685931627452391326610710593536",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        64,
+        2,
+        1,
+        1,
+        2
+      ],
+      "id": 10,
+      "method": "milp",
+      "nodes": 896,
+      "policies_per_root": "127688029074293947501423076767837993610314324957452205945691592550050233685931627452391326610710593536",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        128,
+        3,
+        0.25,
+        4,
+        0.04
+      ],
+      "id": 11,
+      "method": "structured",
+      "nodes": 960,
+      "output": {
+        "archive_groups": 8,
+        "certified": [],
+        "gaps": [
+          0.08679469848522058,
+          0.0960016780709175
+        ],
+        "grid_lower_bounds": [
+          0.08637415684093647,
+          0.09566083976259718
+        ],
+        "max_group_knots": 207,
+        "method": "structured",
+        "nodes": 960,
+        "policies_per_root": "133470526820761939475676266634944746950834445603957792203810646197877433823320696705186345421442646016",
+        "process_peak_mib": 66.2578125,
+        "reachable": 32,
+        "realized_plan": null,
+        "seconds": 0.29578688798937947,
+        "sum_group_knots": 1578,
+        "witness_error": 8.326672684688674e-17,
+        "witnesses": [
+          [
+            1.0,
+            0.3693286768535513,
+            1.0,
+            0.5891221675147736,
+            0.24963589632650737,
+            1.0,
+            0.46349823503910004,
+            1.0
+          ],
+          [
+            0.5529807801928719,
+            1.0,
+            0.5768392037158316,
+            0.0,
+            1.0,
+            0.4799189691290282,
+            1.0,
+            0.2460119138954644
+          ]
+        ]
+      },
+      "policies_per_root": "133470526820761939475676266634944746950834445603957792203810646197877433823320696705186345421442646016",
+      "sampled_peak_mib": 66.2578125,
+      "status": "ran",
+      "wall_with_startup": 0.9872646660078317
+    },
+    {
+      "config": [
+        128,
+        3,
+        0.25,
+        4,
+        0.04
+      ],
+      "id": 11,
+      "method": "full_dp",
+      "nodes": 960,
+      "output": {
+        "action": 0,
+        "archive_groups": 8,
+        "full_values": [
+          0.4141295036842543,
+          0.4337026754411211
+        ],
+        "method": "full_dp",
+        "nodes": 960,
+        "policies_per_root": "133470526820761939475676266634944746950834445603957792203810646197877433823320696705186345421442646016",
+        "process_peak_mib": 66.21484375,
+        "reachable": 32,
+        "reads": 8,
+        "seconds": 0.010000797017710283
+      },
+      "policies_per_root": "133470526820761939475676266634944746950834445603957792203810646197877433823320696705186345421442646016",
+      "sampled_peak_mib": 66.21484375,
+      "status": "ran",
+      "wall_with_startup": 0.7259459840133786
+    },
+    {
+      "config": [
+        128,
+        3,
+        0.25,
+        4,
+        0.04
+      ],
+      "id": 11,
+      "method": "normal",
+      "nodes": 960,
+      "policies_per_root": "133470526820761939475676266634944746950834445603957792203810646197877433823320696705186345421442646016",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        128,
+        3,
+        0.25,
+        4,
+        0.04
+      ],
+      "id": 11,
+      "method": "milp",
+      "nodes": 960,
+      "policies_per_root": "133470526820761939475676266634944746950834445603957792203810646197877433823320696705186345421442646016",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        256,
+        3,
+        1,
+        "all",
+        0
+      ],
+      "id": 12,
+      "method": "structured",
+      "nodes": 7680,
+      "output": {
+        "archive_groups": 1,
+        "certified": [],
+        "gaps": [
+          0.014786532286343693,
+          0.016622634588086202
+        ],
+        "grid_lower_bounds": [
+          0.014786532286343693,
+          0.016620120964237407
+        ],
+        "max_group_knots": 12739,
+        "method": "structured",
+        "nodes": 7680,
+        "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+        "process_peak_mib": 72.7578125,
+        "reachable": 256,
+        "realized_plan": null,
+        "seconds": 2.839234426995972,
+        "sum_group_knots": 12739,
+        "witness_error": 1.249000902703301e-16,
+        "witnesses": [
+          [
+            1.0
+          ],
+          [
+            0.026702216746455572
+          ]
+        ]
+      },
+      "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+      "sampled_peak_mib": 72.73046875,
+      "status": "ran",
+      "wall_with_startup": 4.031579916976625
+    },
+    {
+      "config": [
+        256,
+        3,
+        1,
+        "all",
+        0
+      ],
+      "id": 12,
+      "method": "full_dp",
+      "nodes": 7680,
+      "output": {
+        "action": 0,
+        "archive_groups": 1,
+        "full_values": [
+          0.46392289339984083,
+          0.4738996522253795
+        ],
+        "method": "full_dp",
+        "nodes": 7680,
+        "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+        "process_peak_mib": 71.5546875,
+        "reachable": 256,
+        "reads": 1,
+        "seconds": 0.08406387199647725
+      },
+      "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+      "sampled_peak_mib": 71.5546875,
+      "status": "ran",
+      "wall_with_startup": 1.3375962189747952
+    },
+    {
+      "config": [
+        256,
+        3,
+        1,
+        "all",
+        0
+      ],
+      "id": 12,
+      "method": "normal",
+      "nodes": 7680,
+      "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        256,
+        3,
+        1,
+        "all",
+        0
+      ],
+      "id": 12,
+      "method": "milp",
+      "nodes": 7680,
+      "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        256,
+        3,
+        1,
+        4,
+        2
+      ],
+      "id": 13,
+      "method": "structured",
+      "nodes": 7680,
+      "output": {
+        "archive_groups": 64,
+        "certified": [
+          0
+        ],
+        "gaps": [
+          -1.9048077998166897,
+          2.096705392154536
+        ],
+        "grid_lower_bounds": [
+          -1.9052758161499386,
+          2.0962356911958326
+        ],
+        "max_group_knots": 220,
+        "method": "structured",
+        "nodes": 7680,
+        "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+        "process_peak_mib": 72.34765625,
+        "reachable": 256,
+        "realized_plan": {
+          "actions_including_first_and_terminal": [
+            0,
+            0,
+            134,
+            88,
+            28,
+            6
+          ],
+          "after_arrival_per_cold_job": 1,
+          "complete_archive_reads": 64,
+          "site_executions": 256,
+          "upfront_reads": 0
+        },
+        "seconds": 4.261041221005144,
+        "sum_group_knots": 12865,
+        "witness_error": 1.7763568394002505e-15,
+        "witnesses": [
+          [
+            1.0,
+            0.3693286768535513,
+            1.0,
+            1.0,
+            0.24963589632650737,
+            1.0,
+            0.46349823503910004,
+            1.0,
+            0.4315119240691151,
+            1.0,
+            0.8053684581350161,
+            0.27738831408119824,
+            0.0,
+            0.30425318196850637,
+            1.0,
+            0.5586070065892739,
+            1.0,
+            0.9103788765827485,
+            0.8167075491403971,
+            0.0,
+            0.47106248792578775,
+            1.0,
+            0.45066800656827094,
+            0.0,
+            0.30665188621846806,
+            1.0,
+            0.0,
+            0.4536734154397806,
+            1.0,
+            0.4248304977162416,
+            1.0,
+            0.47210464095724103,
+            0.28304129158009544,
+            1.0,
+            0.5898089594139418,
+            1.0,
+            0.7038009110933491,
+            1.0,
+            0.4546432144394018,
+            0.509970698344021,
+            0.6886237137876886,
+            0.697017458059362,
+            1.0,
+            0.32305372402565746,
+            0.0,
+            0.43998204739275815,
+            1.0,
+            1.0,
+            0.7349591970327453,
+            1.0,
+            0.4454997061444352,
+            1.0,
+            0.7167707381274019,
+            0.29112794791222163,
+            1.0,
+            0.2930729434085293,
+            0.0,
+            0.6732139652084678,
+            0.0,
+            0.6479777453044249,
+            0.5209342163578912,
+            0.5040955272970864,
+            0.5283795586354023,
+            0.0
+          ],
+          [
+            0.5529807801928719,
+            1.0,
+            0.5768392037158316,
+            0.0,
+            1.0,
+            0.4799189691290282,
+            1.0,
+            0.297452684522172,
+            0.0,
+            0.596367358144741,
+            0.45756349444389577,
+            0.5502103450804158,
+            0.4981157789019837,
+            1.0,
+            0.5041955341915288,
+            1.0,
+            0.5568512406088303,
+            0.5360220708134557,
+            0.38763749854223006,
+            0.4197048433090074,
+            0.0,
+            0.3357664279710877,
+            0.0,
+            0.4645983875453645,
+            1.0,
+            0.48410666173845596,
+            0.40439209419517624,
+            1.0,
+            0.36966932491377075,
+            1.0,
+            0.04487010507394926,
+            1.0,
+            1.0,
+            0.3791775450753517,
+            0.0,
+            0.3944167469692238,
+            0.0,
+            0.48857064002228284,
+            0.7685853970028826,
+            0.0,
+            0.19447720714932498,
+            0.0,
+            0.2859792192665294,
+            1.0,
+            0.9296994748900665,
+            1.0,
+            0.24880599923835248,
+            0.38511875403421686,
+            0.0,
+            0.4312561008407016,
+            0.0,
+            0.2346649450734095,
+            0.0,
+            1.0,
+            0.5546868503361126,
+            0.0,
+            0.6507496109823412,
+            0.0,
+            0.46988898066750523,
+            0.11152790254071021,
+            0.0,
+            0.8669424788395357,
+            0.0,
+            0.7789221002515727
+          ]
+        ]
+      },
+      "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+      "sampled_peak_mib": 72.34765625,
+      "status": "ran",
+      "wall_with_startup": 5.533139427978313
+    },
+    {
+      "config": [
+        256,
+        3,
+        1,
+        4,
+        2
+      ],
+      "id": 13,
+      "method": "full_dp",
+      "nodes": 7680,
+      "output": {
+        "action": 0,
+        "archive_groups": 64,
+        "full_values": [
+          0.44658488091510257,
+          2.449973963376012
+        ],
+        "method": "full_dp",
+        "nodes": 7680,
+        "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+        "process_peak_mib": 71.58984375,
+        "reachable": 256,
+        "reads": 64,
+        "seconds": 0.07588311401195824
+      },
+      "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+      "sampled_peak_mib": 71.58984375,
+      "status": "ran",
+      "wall_with_startup": 1.05775285398704
+    },
+    {
+      "config": [
+        256,
+        3,
+        1,
+        4,
+        2
+      ],
+      "id": 13,
+      "method": "normal",
+      "nodes": 7680,
+      "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+      "status": "predeclared_size_guard"
+    },
+    {
+      "config": [
+        256,
+        3,
+        1,
+        4,
+        2
+      ],
+      "id": 13,
+      "method": "milp",
+      "nodes": 7680,
+      "policies_per_root": "100712412046963924999350718523528810097503199429349332149856556450763852544033784578625414056735468909769970004292765109251558239450513994878085455097255701454265651549734699035489370995843132598197266202050523943496167996416289812445769568543370270268464365469845825216431463438074247329539771570255667747980416426259763573188230979576182292329613593688405804745272097278365380597319576166413158257906427872499160317593338023688207019652045213546820030734848112295771657326968580863878074732607232496751077394023837690212744470934790381963524676181177112297453647127464903354791023763448376539317243315042576926499847992069884230479304336060094388151000659411356689696358793762673189968985646657698819220422404735487330917767575081925414334554925656492281729399306833269214068462532463189315404543570315575296",
+      "status": "predeclared_size_guard"
+    }
+  ]
+}

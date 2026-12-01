@@ -1,0 +1,386 @@
+{
+  "actual_reads": 12,
+  "independent_native_trajectory_matches": 9,
+  "layouts": 3,
+  "mean_loss": 91.81000000001035,
+  "native_integrations": 24,
+  "rights": "simulation executed with sealed mixture, .1/.4 lower/upper actual mismatch",
+  "roots": {
+    "read0": 9,
+    "read1": 2,
+    "side": 13
+  },
+  "rows": [
+    {
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "chosen": "82c717ff8bf739c543c5b5ad56eab6fa56a77a57f1320bd46b8626f9828387c7",
+      "g": 0,
+      "history": [
+        0,
+        0
+      ],
+      "i": 0,
+      "loss": 136.66000000003365,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "chosen": "82c717ff8bf739c543c5b5ad56eab6fa56a77a57f1320bd46b8626f9828387c7",
+      "g": 0,
+      "history": [
+        0,
+        1
+      ],
+      "i": 0,
+      "loss": 46.66000000003364,
+      "status": "correct"
+    },
+    {
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "chosen": "82c717ff8bf739c543c5b5ad56eab6fa56a77a57f1320bd46b8626f9828387c7",
+      "g": 0,
+      "history": [
+        1,
+        0
+      ],
+      "i": 0,
+      "loss": 61.700000000002134,
+      "status": "correct"
+    },
+    {
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "chosen": "82c717ff8bf739c543c5b5ad56eab6fa56a77a57f1320bd46b8626f9828387c7",
+      "g": 0,
+      "history": [
+        1,
+        1
+      ],
+      "i": 0,
+      "loss": 61.700000000002134,
+      "status": "correct"
+    },
+    {
+      "actions": [
+        "side",
+        "pass"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 1,
+      "history": [
+        0,
+        0
+      ],
+      "i": 0,
+      "loss": 98.3599999999966,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "side",
+        "pass"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 1,
+      "history": [
+        0,
+        1
+      ],
+      "i": 0,
+      "loss": 98.3599999999966,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "side",
+        "pass"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 1,
+      "history": [
+        1,
+        0
+      ],
+      "i": 0,
+      "loss": 98.3599999999966,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "side",
+        "pass"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 1,
+      "history": [
+        1,
+        1
+      ],
+      "i": 0,
+      "loss": 98.3599999999966,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "side",
+        "wait"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 0,
+      "history": [
+        0,
+        0
+      ],
+      "i": 1,
+      "loss": 128.8200000000345,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "read1",
+        "side",
+        "wait"
+      ],
+      "chosen": "6c94e19fe60200c3789f5e44a68a9c4484c21d8cd9242a1b5d6815ff4d0eb6dd",
+      "g": 0,
+      "history": [
+        0,
+        1
+      ],
+      "i": 1,
+      "loss": 136.8200000000345,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "side",
+        "wait"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 0,
+      "history": [
+        1,
+        0
+      ],
+      "i": 1,
+      "loss": 128.8200000000345,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "chosen": "82c717ff8bf739c543c5b5ad56eab6fa56a77a57f1320bd46b8626f9828387c7",
+      "g": 0,
+      "history": [
+        1,
+        1
+      ],
+      "i": 1,
+      "loss": 62.18000000000034,
+      "status": "correct"
+    },
+    {
+      "actions": [
+        "side",
+        "pass"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 1,
+      "history": [
+        0,
+        0
+      ],
+      "i": 1,
+      "loss": 98.45999999999741,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "read0",
+        "side",
+        "pass"
+      ],
+      "chosen": "82c717ff8bf739c543c5b5ad56eab6fa56a77a57f1320bd46b8626f9828387c7",
+      "g": 1,
+      "history": [
+        0,
+        1
+      ],
+      "i": 1,
+      "loss": 106.45999999999741,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "chosen": "82c717ff8bf739c543c5b5ad56eab6fa56a77a57f1320bd46b8626f9828387c7",
+      "g": 1,
+      "history": [
+        1,
+        0
+      ],
+      "i": 1,
+      "loss": 62.18000000000034,
+      "status": "correct"
+    },
+    {
+      "actions": [
+        "side",
+        "pass"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 1,
+      "history": [
+        1,
+        1
+      ],
+      "i": 1,
+      "loss": 98.45999999999741,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "read0",
+        "side",
+        "wait"
+      ],
+      "chosen": "82c717ff8bf739c543c5b5ad56eab6fa56a77a57f1320bd46b8626f9828387c7",
+      "g": 0,
+      "history": [
+        0,
+        0
+      ],
+      "i": 2,
+      "loss": 46.58000000003461,
+      "status": "correct"
+    },
+    {
+      "actions": [
+        "side",
+        "wait"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 0,
+      "history": [
+        0,
+        1
+      ],
+      "i": 2,
+      "loss": 128.5800000000346,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "side",
+        "wait"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 0,
+      "history": [
+        1,
+        0
+      ],
+      "i": 2,
+      "loss": 38.58000000003461,
+      "status": "correct"
+    },
+    {
+      "actions": [
+        "read0",
+        "descend"
+      ],
+      "chosen": "82c717ff8bf739c543c5b5ad56eab6fa56a77a57f1320bd46b8626f9828387c7",
+      "g": 0,
+      "history": [
+        1,
+        1
+      ],
+      "i": 2,
+      "loss": 62.53999999999911,
+      "status": "correct"
+    },
+    {
+      "actions": [
+        "read1",
+        "read0",
+        "pass"
+      ],
+      "chosen": "6c94e19fe60200c3789f5e44a68a9c4484c21d8cd9242a1b5d6815ff4d0eb6dd",
+      "g": 1,
+      "history": [
+        0,
+        0
+      ],
+      "i": 2,
+      "loss": 109.29999999999816,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "side",
+        "pass"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 1,
+      "history": [
+        0,
+        1
+      ],
+      "i": 2,
+      "loss": 98.49999999999784,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "side",
+        "pass"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 1,
+      "history": [
+        1,
+        0
+      ],
+      "i": 2,
+      "loss": 98.49999999999784,
+      "status": "omitted"
+    },
+    {
+      "actions": [
+        "side",
+        "pass"
+      ],
+      "chosen": "91339ab956703fb72a23870b42c65c7f07337a3d6ff74d65e848293462567128",
+      "g": 1,
+      "history": [
+        1,
+        1
+      ],
+      "i": 2,
+      "loss": 98.49999999999784,
+      "status": "omitted"
+    }
+  ],
+  "terminal": {
+    "correct": 8,
+    "omitted": 16
+  },
+  "transmitted_pixel_hash_matches": 13
+}

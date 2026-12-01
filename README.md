@@ -1,4 +1,8 @@
-# Which world facts must a robot resolve before it moves?
+# What can a robot leave unknown until later?
+
+A two-floor robot can defer naming a delivery and still move. Whether it can defer reading its camera history depends on when the observation window closes. In 12 held-out layouts a time-aware controller obtained valid signatures on 55.0% of cases versus 42.5% under free-recourse planning. A cost-aware one-step baseline tied the full planner on this primary condition. The release provides the raw simulated trajectories, the closed-loop deployment of sealed policies, and code to audit real building revisits. [v7 reproduction guide](WHAT_CAN_WAIT.md) · [Version and native observations](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v7.0.0)
+
+## Which world facts must a robot resolve before it moves?
 
 A robot can keep the contents of a delivery unresolved while moving to obtain a valid receipt. A second kind of information can also stay unresolved: historical records about which views work for which deliveries. The controller reads enough to prove that every admissible completion permits the same next motion, then revisits its model after receiving an actual observation.
 

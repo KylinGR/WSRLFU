@@ -1,0 +1,10 @@
+# Input-format corrections and verification
+
+The four registered substantive protocols and their original hashes predate the first evaluation. The original extraction module is archived verbatim at registered/extract.py, with its preregistered SHA-256 3a7a9d151b56318f1cce65d53e3c9a4e775ee800563ab571af278972f6965cf0. The frozen version failed before producing any cohort or result on the complete publisher-validated archive. Its format assumptions required two corrections.
+
+1. Of 187 PCD members, 22 contain 3,844 zero bytes after the point payload declared in their header. The corrected reader takes exactly the declared point count and rejects truncation or any nonzero trailing byte. The first XYZ return begins immediately after the binary-header newline.
+2. Exactly one of 271 named point-index annotation lines has two numeric indices after its sole true/false floor flag. That line is flagged as a floor object. The reader identifies its sole boolean and preserves every numeric index. It applies the same registered floor exclusion as for all remaining true flags.
+
+The primary query logic, thresholds, evaluation cohort, rules for ambiguity, and native depth code were used at their original hashes. The source checker parses XYZ, object index groups, old coordinates, raw ROS transforms, intrinsics and depth images separately. It checks 187 independently decoded boxes, 217 qualifying labeled centers, and the statuses and observing camera positions of all 1,339 qualifying frame-by-point-by-offset evaluations from both bags. Deployment table geometry is supplied by the authors. Across the released visits each closest prior/current table center difference is zero; this reused metadata does not independently establish scene registration accuracy.
+
+Run the post-correction implementation check with sha256sum -c source_implementation.sha256 in this directory. The original project-path implementation.sha256 is retained as registered. The entry for extract.py in that historical file matches registered/extract.py.

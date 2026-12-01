@@ -1,0 +1,11 @@
+{
+  "completion_direction_checks": 1932,
+  "independent_plain_bellman_witnesses": 26,
+  "max_completed_mip_difference": 4.996003610813204e-16,
+  "max_normal_difference": 1.1102230246251565e-16,
+  "max_witness_difference": 1.7763568394002505e-15,
+  "normal_form_directed_solves": 10,
+  "proven_generic_mip_directions": 14,
+  "results_sha256": "9d3a971dc64bf1f52f7485d337ebc20b93986fabefa4852747bd7171e59616d7",
+  "timed_out_mip_directions_with_valid_bounds": 4
+}

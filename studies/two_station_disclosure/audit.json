@@ -1,0 +1,17 @@
+{
+  "metrics_checked": 630,
+  "max_error": 3.863576125695545e-14,
+  "joint_prior_fixture": {
+    "diagonal": 0.125,
+    "anti_diagonal": 0.0,
+    "product_mean": 0.0625,
+    "flat": 0.07
+  },
+  "reused_rate_fixture": {
+    "0.0": 0.0,
+    "0.25": 0.125,
+    "0.5": 0.0
+  },
+  "frozen_sha256": "c626167240743c4f7c0fad5e8f159b069bad3c30696f34f12461aae22c2043f9",
+  "results_sha256": "8a0805507b476f8e3064c2d1fe00d30d4efd2d88b1394720e09c256caf7075a9"
+}

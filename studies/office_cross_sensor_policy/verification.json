@@ -1,0 +1,26 @@
+{
+  "native_distinct_depth_frames_reclassified": 89,
+  "results_sha256": "0b98873d792498f57f2302ed86afeb82c348fb66fc37a7752eff07308d9089ef",
+  "totals": {
+    "both_criteria_rows_verified": 174,
+    "distinct_target_station_measurements_reproduced": 1149
+  },
+  "visits": {
+    "office1-4": {
+      "both_criteria_rows_verified": 5,
+      "distinct_target_station_measurements_reproduced": 40
+    },
+    "office1-5": {
+      "both_criteria_rows_verified": 83,
+      "distinct_target_station_measurements_reproduced": 446
+    },
+    "office1-6": {
+      "both_criteria_rows_verified": 79,
+      "distinct_target_station_measurements_reproduced": 608
+    },
+    "office1-7": {
+      "both_criteria_rows_verified": 7,
+      "distinct_target_station_measurements_reproduced": 55
+    }
+  }
+}

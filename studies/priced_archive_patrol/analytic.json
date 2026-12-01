@@ -1,0 +1,24 @@
+[
+  {
+    "late_latency": 0,
+    "optimal": "leave",
+    "value": 0.25,
+    "root": {
+      "leave": 0.25,
+      "backup": 3.0,
+      "read0": 0.375,
+      "read1": 0.375
+    }
+  },
+  {
+    "late_latency": 3,
+    "optimal": "read0",
+    "value": 0.5,
+    "root": {
+      "leave": 4.0,
+      "backup": 3.0,
+      "read0": 0.5,
+      "read1": 0.5
+    }
+  }
+]

@@ -1,0 +1,37 @@
+{
+  "delay_valid_frames": {
+    "0": 48,
+    "12": 0
+  },
+  "descriptive_95pc_stratified_12_layout_interval_for_difference_of_maxima": [
+    3.342591479941739,
+    3.426494163197954
+  ],
+  "deterministic_minus_mixed_excess_at_four_corners": [
+    1.5286816049451584,
+    0.5707649382740124,
+    3.40743160494164,
+    2.449514938270506
+  ],
+  "heldout_primary": {
+    "joint": {
+      "correct": 0.5499999999999999,
+      "mean_cost": 87.35541666667478,
+      "mean_historical_reads": 1.0,
+      "mean_seconds_after_dispatch": 38.85541666667476,
+      "omitted": 0.45000000000000023,
+      "wrong": 0.0
+    },
+    "legacy": {
+      "correct": 0.425,
+      "mean_cost": 100.1589583333406,
+      "mean_historical_reads": 1.75,
+      "mean_seconds_after_dispatch": 34.40895833334057,
+      "omitted": 0.5750000000000003,
+      "wrong": 0.0
+    }
+  },
+  "joint_equals_strong_controls_on_all_12_layouts": true,
+  "largest_corner_excess_difference": 3.3880566049417338,
+  "note": "Current shutters are shared designed interventions. These intervals condition on the fitting layouts, specified drift and protocol."
+}

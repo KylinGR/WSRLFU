@@ -1,0 +1,14 @@
+{
+  "scene2.bag": {
+    "crc32": "888c17b0",
+    "member": "GH30_kitchen/scene2.bag",
+    "sha256": "9deb25d8de1aa1a312fbb3ea52bcc3493f0fbad16a7a60da2229cf7ef53d7822",
+    "size": 2300114237
+  },
+  "scene3.bag": {
+    "crc32": "7fb479c9",
+    "member": "GH30_kitchen/scene3.bag",
+    "sha256": "0a6ca8af1f5bd3320d82768be1b50ee6f920cdd2ece9a80262c55f4cf23b09ba",
+    "size": 2313352390
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "distinct_full_latent_game_oracles": 40,
+    "hull_values_vs_full_latent_DP": 196,
+    "independent_primal_dual_sandwiches": 28
+  },
+  "largest_deployed_support": 3,
+  "largest_primal_dual_gap": 1.5631940186722204e-12,
+  "maximum_absolute_loss_difference": 1.4921397450962104e-12,
+  "training_policy_sha256": "67be510b069c9e3071ee59a4b9b80f4513f8cf2806d844bad3b7da408fb3661b"
+}

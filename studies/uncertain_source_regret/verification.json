@@ -1,0 +1,6 @@
+{
+  "exhaustive_small_states": 480,
+  "independent_continuous_historical_LPs": 6240,
+  "literal_sequential_read_transcripts": 26,
+  "maximum_endpoint_discrepancy": 8.881784197001252e-16
+}
