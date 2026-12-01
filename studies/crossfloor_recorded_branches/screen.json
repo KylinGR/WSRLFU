@@ -1,0 +1,820 @@
+{
+  "grandtour": [
+    {
+      "explicit_multifloor": false,
+      "id": "2024-10-01-11-29-55",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "ETH - Polyterasse"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-10-01-11-47-44",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "ETH - Mainbuilding Indoor"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-10-01-12-00-49",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "ETH - Mainbuilding Outdoor"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-02-17-10-25",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Jungfraujoch - Sphinx 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-02-17-18-32",
+      "local_topics": [
+        "anymal_command_twist"
+      ],
+      "name": "Jungfraujoch - Sphinx 2"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-02-17-43-10",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Jungfraujoch - Sphinx 3"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-02-21-12-51",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Jungfraujoch - Ice Palace"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-03-07-52-45",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Jungfraujoch - Snow 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-03-07-57-34",
+      "local_topics": [
+        "anymal_command_twist"
+      ],
+      "name": "Jungfraujoch - Snow 2"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-03-08-17-23",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Jungfraujoch - Snow 3"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-03-13-51-43",
+      "local_topics": [
+        "anymal_command_twist"
+      ],
+      "name": "Jungfraujoch - Eigergletscher Down"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-03-13-59-54",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Jungfraujoch - Eigergletscher Up"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-04-10-57-34",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Grindelwald - Village 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-04-12-55-59",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Grindelwald - Canyon 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-04-13-07-13",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Grindelwald - Canyon 2"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-04-16-05-00",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Grindelwald - Burglauenen 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-04-16-52-38",
+      "local_topics": [],
+      "name": "Grindelwald - River 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-11-12-07-40",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Pilatus - Hike 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-11-12-42-47",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Pilatus - Hike 2"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-11-14-29-44",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Pilatus - Fraekmuentegg Forest 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-11-16-14-23",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Verkehrshaus - Museum 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-14-11-17-02",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Hoenggerberg - Forest 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-14-12-01-26",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Hoenggerberg - Forest 2"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-14-13-45-37",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Heap Testsite 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-14-14-36-02",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "K\u00e4ferberg - Forest 1 "
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-14-15-22-43",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "K\u00e4ferberg - Forest 2 "
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-14-16-04-09",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "K\u00e4ferberg - Forest 3"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-15-10-16-35",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Triemli - Biketrail 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-15-11-18-14",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Albisg\u00fctli - Forest 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-15-11-37-15",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Albisg\u00fctli - Forest 2"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-15-12-06-03",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Albisg\u00fctli - Forest 3"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-15-14-14-12",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Leinbach - Forest 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-15-14-43-52",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Leinbach - Forest 2"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-15-16-41-14",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "ETH - LEE 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-18-12-05-01",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "ARCHE - Industrial"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-18-13-22-14",
+      "local_topics": [
+        "anymal_command_twist"
+      ],
+      "name": "ARCHE - Demolished"
+    },
+    {
+      "blocks": 10,
+      "duration_s": 648.2790849208832,
+      "eligible_initial_plateaus": 10,
+      "explicit_multifloor": true,
+      "finite_rows": 3654,
+      "gaps_gt_half_second": 9,
+      "height_span_m": 12.968984842300415,
+      "id": "2024-11-18-13-48-19",
+      "legs": [],
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "longest_block_s": 31.36285400390625,
+      "max_gap_s": 166.27425837516785,
+      "name": "ARCHE - Multi-Floor",
+      "pairs": [],
+      "publisher_topics": {
+        "adis_imu": 13209600,
+        "alphasense_front_center": 2201600,
+        "alphasense_front_left": 2201600,
+        "alphasense_front_right": 2201600,
+        "alphasense_imu": 13342720,
+        "alphasense_left": 2201600,
+        "alphasense_right": 2201600,
+        "anymal_command_twist": 3921920,
+        "anymal_imu": 19834880,
+        "anymal_state_actuator": 394885120,
+        "anymal_state_battery": 17418240,
+        "anymal_state_odometry": 15319040,
+        "anymal_state_state_estimator": 161853440,
+        "ap20_imu": 10547200,
+        "cpt7_ie_rt_odometry": 25651200,
+        "cpt7_ie_rt_tf": 10670080,
+        "cpt7_ie_tc_odometry": 25753600,
+        "cpt7_ie_tc_tf": 10680320,
+        "cpt7_imu": 8744960,
+        "depth_camera_front_lower": 2211840,
+        "depth_camera_front_upper": 2211840,
+        "depth_camera_left": 2201600,
+        "depth_camera_rear_lower": 2211840,
+        "depth_camera_rear_upper": 2211840,
+        "depth_camera_right": 2201600,
+        "dlio_hesai_points_undistorted": 2819665920,
+        "dlio_map_odometry": 7352320,
+        "dlio_tf": 6184960,
+        "gnss_raw_cpt7_ie_rt": 12615680,
+        "gnss_raw_cpt7_ie_tc": 12513280,
+        "hdr_front": 2201600,
+        "hdr_left": 2201600,
+        "hdr_right": 2201600,
+        "hesai_points": 3293911040,
+        "hesai_points_undistorted": 3295498240,
+        "livox_imu": 11786240,
+        "livox_points": 981821440,
+        "livox_points_undistorted": 982026240,
+        "navsatfix_cpt7_ie_tc": 16445440,
+        "prism_position": 3051520,
+        "stim320_imu": 22743040,
+        "tf": 30720,
+        "velodyne_points": 1442846720,
+        "velodyne_points_undistorted": 1433057280,
+        "zed2i_depth_confidence_image": 2211840,
+        "zed2i_depth_image": 2211840,
+        "zed2i_left_images": 2211840,
+        "zed2i_right_images": 2211840,
+        "zed2i_vio_map": 4956160
+      },
+      "raw_rows": 3654,
+      "source_description": "Broken building S10 multi-floor. The run starts around the building robot nearly falls down stairs when entering. Walk up two floors. total station got track on each floor and at start and end of trajectory.",
+      "source_sha256": "73be6ea28d6ac41072de0ca80efc8e906dc1faee5124f591fd649819e8a397dc",
+      "unique_times": 3654,
+      "widest_block_height_m": 8.646795630455017
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-18-15-46-05",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "ARCHE - Train"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-18-16-59-23",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "ARCHE - Panic Loop"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-18-17-13-09",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "ARCHE - Panic Smoke 1"
+    },
+    {
+      "explicit_multifloor": true,
+      "id": "2024-11-18-17-31-36",
+      "local_topics": [
+        "anymal_command_twist"
+      ],
+      "name": "ARCHE - Panic Smoke 2",
+      "publisher_topics": {
+        "adis_imu": 9687040,
+        "alphasense_front_center": 2191360,
+        "alphasense_front_left": 2191360,
+        "alphasense_front_right": 2191360,
+        "alphasense_imu": 9789440,
+        "alphasense_left": 2191360,
+        "alphasense_right": 2191360,
+        "anymal_command_twist": 3860480,
+        "anymal_imu": 12820480,
+        "anymal_state_actuator": 326410240,
+        "anymal_state_battery": 17274880,
+        "anymal_state_odometry": 10854400,
+        "anymal_state_state_estimator": 94914560,
+        "ap20_imu": 8478720,
+        "depth_camera_front_lower": 2201600,
+        "depth_camera_front_upper": 2201600,
+        "depth_camera_left": 2191360,
+        "depth_camera_rear_lower": 2191360,
+        "depth_camera_rear_upper": 2201600,
+        "depth_camera_right": 2191360,
+        "dlio_hesai_points_undistorted": 1493022720,
+        "dlio_map_odometry": 7137280,
+        "dlio_tf": 5079040,
+        "hdr_front": 2191360,
+        "hdr_left": 2191360,
+        "hdr_right": 2191360,
+        "hesai_points": 1694003200,
+        "hesai_points_undistorted": 1694873600,
+        "livox_imu": 9216000,
+        "livox_points": 480481280,
+        "livox_points_undistorted": 480552960,
+        "stim320_imu": 13987840,
+        "tf": 30720,
+        "velodyne_points": 795473920,
+        "velodyne_points_undistorted": 794183680,
+        "zed2i_depth_confidence_image": 2201600,
+        "zed2i_depth_image": 2201600,
+        "zed2i_left_images": 2201600,
+        "zed2i_right_images": 2201600,
+        "zed2i_vio_map": 4771840
+      },
+      "source_description": "Top floor of S7 - Totalstation complained about leveling. Started recording inside bottom floor. Walked up using outside stairs. While walking a few times the same loop the smoke level increased."
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-25-14-57-08",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Leica - Reception"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-11-25-16-36-19",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Leica - Warehouse"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-12-03-13-15-38",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "SBB - Train Tracks"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-12-03-13-26-40",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "SBB - Train Depot"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-12-09-09-34-43",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Construction Halter - Corridor 1"
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-12-09-09-41-46",
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "name": "Construction Halter - Corridor 2"
+    },
+    {
+      "blocks": 11,
+      "duration_s": 491.6718592643738,
+      "eligible_initial_plateaus": 10,
+      "explicit_multifloor": true,
+      "finite_rows": 2732,
+      "gaps_gt_half_second": 10,
+      "height_span_m": 1.4120021760463715,
+      "id": "2024-12-09-11-28-28",
+      "legs": [],
+      "local_topics": [
+        "anymal_command_twist",
+        "prism_position"
+      ],
+      "longest_block_s": 40.365822553634644,
+      "max_gap_s": 148.95633912086487,
+      "name": "Construction Halter - Apartment",
+      "pairs": [],
+      "publisher_topics": {
+        "adis_imu": 13957120,
+        "alphasense_front_center": 2201600,
+        "alphasense_front_left": 2201600,
+        "alphasense_front_right": 2201600,
+        "alphasense_imu": 14008320,
+        "alphasense_left": 2201600,
+        "alphasense_right": 2201600,
+        "anymal_command_twist": 3891200,
+        "anymal_imu": 21176320,
+        "anymal_state_actuator": 393134080,
+        "anymal_state_battery": 17428480,
+        "anymal_state_odometry": 16199680,
+        "anymal_state_state_estimator": 168202240,
+        "ap20_imu": 10833920,
+        "cpt7_imu": 8888320,
+        "depth_camera_front_lower": 2211840,
+        "depth_camera_front_upper": 2211840,
+        "depth_camera_left": 2211840,
+        "depth_camera_rear_lower": 2211840,
+        "depth_camera_rear_upper": 2211840,
+        "depth_camera_right": 2211840,
+        "dlio_hesai_points_undistorted": 3298191360,
+        "dlio_map_odometry": 7383040,
+        "dlio_tf": 6225920,
+        "hdr_front": 2201600,
+        "hdr_left": 2201600,
+        "hdr_right": 2201600,
+        "hesai_points": 3939112960,
+        "hesai_points_undistorted": 3940546560,
+        "livox_imu": 12554240,
+        "livox_points": 1209815040,
+        "livox_points_undistorted": 1209845760,
+        "prism_position": 3041280,
+        "stim320_imu": 24657920,
+        "tf": 30720,
+        "velodyne_points": 1888307200,
+        "velodyne_points_undistorted": 1876756480,
+        "zed2i_depth_confidence_image": 2211840,
+        "zed2i_depth_image": 2211840,
+        "zed2i_left_images": 2211840,
+        "zed2i_right_images": 2211840,
+        "zed2i_vio_map": 5212160
+      },
+      "raw_rows": 2732,
+      "source_description": "Construction Sight - Walking into familiy apartment under construction. When walking in feet got trapped in stairs. Exploring all rooms on first and second floor. Walking outside again at end. Prism was not verified.",
+      "source_sha256": "98fc0f1d9cb1dff5492352d7644b1435690090f7a325cc5a69d277387843b0de",
+      "unique_times": 2732,
+      "widest_block_height_m": 0.44523775577545166
+    },
+    {
+      "explicit_multifloor": false,
+      "id": "2024-12-09-11-53-11",
+      "local_topics": [
+        "anymal_command_twist"
+      ],
+      "name": "Construction Halter - Outdoor"
+    }
+  ],
+  "m3ed": [
+    {
+      "duration_s": 100.194199,
+      "leg_signed_height_m": [
+        3.6594380585527317,
+        -3.686073311047909,
+        4.038532484804281,
+        -4.032250503984281
+      ],
+      "leg_times": [
+        [
+          3.099732,
+          22.502171
+        ],
+        [
+          22.502171,
+          54.000616
+        ],
+        [
+          54.000616,
+          71.600926
+        ],
+        [
+          71.600926,
+          88.29956899999999
+        ]
+      ],
+      "legs": [
+        [
+          31,
+          225
+        ],
+        [
+          225,
+          540
+        ],
+        [
+          540,
+          716
+        ],
+        [
+          716,
+          883
+        ]
+      ],
+      "max_gap_s": 0.1010830000000027,
+      "name": "spot_indoor_stairs",
+      "pairs": [
+        {
+          "endpoint_xy_m": [
+            8.077601859380804,
+            7.169731364134707
+          ],
+          "endpoint_z_m": [
+            3.6594380585527317,
+            3.6860733110479096
+          ],
+          "intervals": [
+            [
+              31,
+              225
+            ],
+            [
+              225,
+              540
+            ]
+          ],
+          "same_direction": false
+        },
+        {
+          "endpoint_xy_m": [
+            0.9237797063206648,
+            1.3449309557715097
+          ],
+          "endpoint_z_m": [
+            0.02663525249517757,
+            0.3524591737563716
+          ],
+          "intervals": [
+            [
+              31,
+              225
+            ],
+            [
+              540,
+              716
+            ]
+          ],
+          "same_direction": true
+        },
+        {
+          "endpoint_xy_m": [
+            9.417486099595706,
+            7.136235494423587
+          ],
+          "endpoint_z_m": [
+            4.011897232309104,
+            3.6797913302279093
+          ],
+          "intervals": [
+            [
+              31,
+              225
+            ],
+            [
+              716,
+              883
+            ]
+          ],
+          "same_direction": false
+        },
+        {
+          "endpoint_xy_m": [
+            7.169731364134707,
+            8.50704568090313
+          ],
+          "endpoint_z_m": [
+            3.6860733110479096,
+            4.038532484804281
+          ],
+          "intervals": [
+            [
+              225,
+              540
+            ],
+            [
+              540,
+              716
+            ]
+          ],
+          "same_direction": false
+        },
+        {
+          "endpoint_xy_m": [
+            1.3449309557715097,
+            0.03432257258630071
+          ],
+          "endpoint_z_m": [
+            0.3524591737563716,
+            0.0062819808199999685
+          ],
+          "intervals": [
+            [
+              225,
+              540
+            ],
+            [
+              716,
+              883
+            ]
+          ],
+          "same_direction": true
+        },
+        {
+          "endpoint_xy_m": [
+            8.50704568090313,
+            8.47369207695998
+          ],
+          "endpoint_z_m": [
+            4.038532484804281,
+            4.032250503984281
+          ],
+          "intervals": [
+            [
+              540,
+              716
+            ],
+            [
+              716,
+              883
+            ]
+          ],
+          "same_direction": false
+        }
+      ],
+      "poses": 1003,
+      "sha256": "1f152bdc629c5b93571a452df38fee7e05755b3e39c82ea7e2a5f698de82e0fa",
+      "z_span_m": 4.123453362306597
+    },
+    {
+      "duration_s": 98.599356,
+      "leg_signed_height_m": [
+        3.9550311470942066
+      ],
+      "leg_times": [
+        [
+          3.0000669999999996,
+          30.103525
+        ]
+      ],
+      "legs": [
+        [
+          30,
+          301
+        ]
+      ],
+      "max_gap_s": 0.10142000000000095,
+      "name": "spot_indoor_stairwell",
+      "pairs": [],
+      "poses": 987,
+      "sha256": "69f0c2188b0cb943e1b74b01d1f5ba6844976ad22586246991354559c9715807",
+      "z_span_m": 9.660116020894243
+    },
+    {
+      "duration_s": 101.900235,
+      "leg_signed_height_m": [],
+      "leg_times": [],
+      "legs": [],
+      "max_gap_s": 0.10119100000000003,
+      "name": "spot_indoor_building_loop",
+      "pairs": [],
+      "poses": 1020,
+      "sha256": "4b4a7fc798e97ac4c6156bfab5fc1ed9abc64a4cec1dd16d5f92f65df5776866",
+      "z_span_m": 0.3479554486477294
+    }
+  ]
+}

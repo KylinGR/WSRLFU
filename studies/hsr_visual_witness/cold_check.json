@@ -1,0 +1,14 @@
+{
+  "expected_file_sha256": {
+    "independent_checks.json": "81792a896fa87d851be94c7b9350fffb42f4cd380eec0faf6c7f23ac3eec403e",
+    "results.json": "a598a1875f220f6a6b9e3ffd9af92521386f4cc7ec59f808960addf9d84cf419"
+  },
+  "scripts_in_new_directory": [
+    "access.py",
+    "geometry.py",
+    "rank.py",
+    "decide.py",
+    "evaluate.py",
+    "independent_audit.py"
+  ]
+}

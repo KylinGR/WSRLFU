@@ -2,6 +2,8 @@
 
 A two-floor robot can defer naming a delivery and still move. Whether it can defer reading its camera history depends on when the observation window closes. In 12 held-out layouts a time-aware controller obtained valid signatures on 55.0% of cases versus 42.5% under free-recourse planning. A cost-aware one-step baseline tied the full planner on this primary condition. The release provides the raw simulated trajectories, the closed-loop deployment of sealed policies, and code to audit real building revisits. [v7 reproduction guide](WHAT_CAN_WAIT.md) · [Version and native observations](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v7.0.1)
 
+The v8 checks test the same patrol against independently authored robust planners and 108 costs/readout settings. Physical tests measure delayed laser evidence and blind HSR object localization. [Results, limitations and commands](ROBOT_EVIDENCE_AUDITS.md)
+
 Three follow-up studies test when a missed observation still supports a narrower statement, how a permanent “gone” entry propagates to later visits, and how two queries share the same uncertain receiver. [v7.1 supplementary evidence and commands](EVIDENCE_SCOPE_SUPPLEMENT.md)
 
 ## Which world facts must a robot resolve before it moves?

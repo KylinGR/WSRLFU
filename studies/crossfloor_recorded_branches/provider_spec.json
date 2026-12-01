@@ -1,0 +1,44 @@
+{
+  "missions_sha256": "bc45c66fd333fe6ae5b53f4476eba8999de9a13fa3d6f6435e90aefd458ed473",
+  "quadslam": {
+    "GT_IndoorStairwell00.txt": {
+      "drive_file_id": "1odXISd-m0GmEnthGF8RgjxhTH-baNdNp",
+      "sha256": "6afcf4be6e68645bb214049e41c3169427b4eecc61ffaa2313376911c2865ecc"
+    },
+    "GT_IndoorStairwell01.txt": {
+      "drive_file_id": "1ZIO57elI__J3g34vddyk2cEIFJFwlF49",
+      "sha256": "741b6b3983e63db79471e8d4f35fb02dcf2cea50f34eff346ed027492b0f7168"
+    }
+  },
+  "spot_prior_registry": {
+    "spot_indoor_building_loop": {
+      "early": 30,
+      "events": [],
+      "sha256": "4b4a7fc798e97ac4c6156bfab5fc1ed9abc64a4cec1dd16d5f92f65df5776866"
+    },
+    "spot_indoor_stairs": {
+      "early": 31,
+      "events": [
+        {
+          "high": 225,
+          "low": 540
+        },
+        {
+          "high": 716,
+          "low": 883
+        }
+      ],
+      "sha256": "1f152bdc629c5b93571a452df38fee7e05755b3e39c82ea7e2a5f698de82e0fa"
+    },
+    "spot_indoor_stairwell": {
+      "early": 30,
+      "events": [
+        {
+          "high": 301,
+          "low": null
+        }
+      ],
+      "sha256": "69f0c2188b0cb943e1b74b01d1f5ba6844976ad22586246991354559c9715807"
+    }
+  }
+}

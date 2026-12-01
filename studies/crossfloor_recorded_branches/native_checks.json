@@ -1,0 +1,151 @@
+{
+  "anymal": {
+    "2024-11-18-13-48-19": {
+      "largest_adjacent_height_step_m": 8.646795630455017,
+      "largest_continuous_z_step_speed_mps": 101.72553510171912,
+      "legs": [],
+      "step_duration_s": 0.08500123023986816,
+      "step_indices": [
+        3154,
+        3155
+      ],
+      "widest_block_height_m": 8.646795630455017
+    },
+    "2024-11-18-17-31-36": {
+      "no_published_prism": true
+    },
+    "2024-12-09-11-28-28": {
+      "largest_adjacent_height_step_m": 0.028634607791900635,
+      "largest_continuous_z_step_speed_mps": 0.22726623333617174,
+      "legs": [],
+      "step_duration_s": 0.12599587440490723,
+      "step_indices": [
+        2063,
+        2064
+      ],
+      "widest_block_height_m": 0.44523775577545166
+    }
+  },
+  "go2": {
+    "GT_IndoorStairwell00.txt": {
+      "max_gap_s": 176.30999994277954,
+      "n_gaps_gt_1s": 10,
+      "samples": 839,
+      "z_range_m": 3.032
+    },
+    "GT_IndoorStairwell01.txt": {
+      "max_gap_s": 27.619999885559082,
+      "n_gaps_gt_1s": 3,
+      "samples": 1356,
+      "z_range_m": 3.0309999999999997
+    }
+  },
+  "spot": {
+    "spot_indoor_building_loop": {
+      "legs": [],
+      "poses": 1020,
+      "same_direction_pairs": []
+    },
+    "spot_indoor_stairs": {
+      "legs": [
+        [
+          31,
+          225
+        ],
+        [
+          225,
+          540
+        ],
+        [
+          540,
+          716
+        ],
+        [
+          716,
+          883
+        ]
+      ],
+      "poses": 1003,
+      "same_direction_pairs": [
+        {
+          "intervals": [
+            [
+              31,
+              225
+            ],
+            [
+              540,
+              716
+            ]
+          ],
+          "midband_distance_m": [
+            0.02520355075383583,
+            0.05574546222594899,
+            0.017124560550574562,
+            0.012858945694250801,
+            0.09041466739374973,
+            0.007274927846104796
+          ],
+          "within_gates": false,
+          "xy": [
+            0.9237797063206652,
+            1.3449309557715097
+          ],
+          "z": [
+            0.026635252495177574,
+            0.35245917375637426
+          ]
+        },
+        {
+          "intervals": [
+            [
+              225,
+              540
+            ],
+            [
+              716,
+              883
+            ]
+          ],
+          "midband_distance_m": [
+            0.005698072653952897,
+            0.0445356545246435,
+            0.02137148647670199,
+            0.013162283819624504,
+            0.04802591984718736,
+            0.171278911534518
+          ],
+          "within_gates": false,
+          "xy": [
+            1.3449309557715097,
+            0.0343225725863
+          ],
+          "z": [
+            0.35245917375637426,
+            0.006281980819999974
+          ]
+        }
+      ]
+    },
+    "spot_indoor_stairwell": {
+      "legs": [
+        [
+          30,
+          301
+        ]
+      ],
+      "poses": 987,
+      "same_direction_pairs": []
+    }
+  },
+  "stata": {
+    "cols_time_x_y_heading": [
+      4
+    ],
+    "floor2_return_entries": 11,
+    "paired_eligible": 7,
+    "pose_rows": 46623,
+    "posed_floor2_files": 14,
+    "scan_files": 14
+  }
+}

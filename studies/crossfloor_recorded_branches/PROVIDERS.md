@@ -1,0 +1,14 @@
+# Rebuild using the public field-data providers
+
+The wrapper uses the four source providers directly and two companion manifests already distributed with the public WSRLFU repository from patrol-v7.1.0. From a checkout containing this study, install the indicated Python dependencies, then run
+
+```sh
+python3 -m pip install numpy==1.26.4 scipy==1.15.3 h5py zarr==2.18.3 'numcodecs<0.16'
+OPENBLAS_NUM_THREADS=1 python3 studies/crossfloor_recorded_branches/public_rebuild.py --cache /tmp/robot-floor-sources --prerequisite-root .
+```
+
+All local source paths are optional. A laboratory with existing provider files can point to them using --grandtour-cache (the field_receipt_opportunity verified_fetch cache), --dlio (three original TARs named with mission IDs), --spot-poses (the three named HDF5 pose files), --go2-raw (two source text files), --stata-raw (the 28 named paired pose/scan files) and --mission-catalog (publisher JSON file). The wrapper verifies source hashes before reuse and writes the three reconstructed exhibits to the cache's verified/ subdirectory. Its standalone raw-source checks on all four data groups and all 18,684 DLIO poses were compared with the original exhibits. The legacy native audit gained an optional source directory parameter for Stata. Its original default, registration and numerical rules remain identical.
+
+GrandTour's pinned Hugging Face archives and scene descriptions resolve without an account. The full prior two-topic cache is 90 complete archives, 314,357,760 bytes, and the three extra DLIO archives add 21,872,640 bytes. GrandTour data and derived measurements use CC BY-SA 4.0. M3ED's three public S3 pose files were verified without credentials. M3ED uses CC BY-SA 4.0. MIT Stata's 14 floor-2 scan/pose pairs are available from the authors' public Google Drive links and use CC BY 3.0. EN3D QuadSLAM's two text files were read from public Google Drive links without credentials; no general license was located in the pinned QuadSLAM repository. Its raw coordinates are not redistributed. By design the public file list contains code, registrations, original source identifiers, clock-row references, aggregate route statistics and checksums; the raw sensor inputs are independently acquired from each provider. No operational use of a human annotation service, account or API key occurs in this reconstruction.
+
+[GrandTour terms](https://grand-tour.leggedrobotics.com/#copyright-and-citation) · [GrandTour public archive](https://huggingface.co/datasets/leggedrobotics/grand_tour_dataset/tree/af6b6dd6f91696f8ec8c98134e195514834911b2) · [M3ED sequences](https://m3ed.io/sequences/#indoor) · [MIT Stata ground truth](https://projects.csail.mit.edu/stata/groundtruth.html) · [EN3D QuadSLAM pinned release](https://github.com/EN3D-Lab/Quadruped-SLAM-dataset/tree/0c58b27d4645ee91cc23615b34866e473b00d69f)

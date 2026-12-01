@@ -1,0 +1,22 @@
+{
+  "bovy": {
+    "revision": "b80ea2370f3fe6457f5323eda83753d618b47b3d",
+    "model": "RockSample_MEPOMDP_2corners_N2_G1.txt",
+    "discount": 0.95,
+    "epsilon": 1,
+    "observed": 16.534402,
+    "upstream_logged": 16.534402,
+    "policy_and_nature_probabilities_identical": true,
+    "solution": "Deterministic policy v22_a2 --> 0.379707\n  Deterministic policy v24_a0 --> 0.620293\nNature policy:\n  Environment 0 --> 0.493835\n  Environment 1 --> 0.506165",
+    "elapsed_s": 16.750445
+  },
+  "kaps": {
+    "revision": "4d35eef6c442521139d1786e31c6d6fbf322788f",
+    "model": "author maintenance-small, 6 states, 4 actions, 18 models",
+    "k": 1,
+    "observed": 555.3792063572068,
+    "certified_bound": 555.3792063572068,
+    "paper_appendix_E_rounded": 555.4,
+    "elapsed_s": 0.0463149230054114
+  }
+}

@@ -1,0 +1,6 @@
+PROTOCOL.md
+protocol.sha256
+REPORT.md
+audit.py
+results.json
+PUBLIC_FILES.txt

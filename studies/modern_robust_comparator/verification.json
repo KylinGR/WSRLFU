@@ -1,0 +1,8 @@
+{
+  "independent_plan_split_replays": 76,
+  "mixture_metrics_compared": 1848,
+  "paired_layout_losses_compared": 3696,
+  "maximum_absolute_discrepancy": 4.263256414560601e-14,
+  "fits": 576,
+  "heldout": 1152
+}

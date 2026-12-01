@@ -1,0 +1,40 @@
+{
+  "all_decisions": 522,
+  "all_raw_outcome_checks": 1152,
+  "complete_pairs": {
+    "4": {
+      "counts": {
+        "both_open": 24,
+        "gained": 24,
+        "lost": 60,
+        "opposed": 5,
+        "same_signed": 24
+      },
+      "matched_jobs": 137,
+      "mean_displacement": 0.8916616768674211,
+      "median_displacement": 1.0392696941500923,
+      "median_time_to_nearest_nonzero_regional_depth": 4.646080255508423,
+      "unique_physical_windows": 19,
+      "visits": 4
+    },
+    "12": {
+      "counts": {
+        "both_open": 16,
+        "gained": 3,
+        "lost": 49,
+        "opposed": 2,
+        "same_signed": 3
+      },
+      "matched_jobs": 73,
+      "mean_displacement": 2.7083230891523997,
+      "median_displacement": 2.6290757434923533,
+      "median_time_to_nearest_nonzero_regional_depth": 12.69633936882019,
+      "unique_physical_windows": 14,
+      "visits": 3
+    }
+  },
+  "distinct_native_scans": 166,
+  "schedule_sha256": "f98b3e95e4744d0920c1629c18c9567ca95b868bc2ba834ae0d3311d1c10be98",
+  "scored_native_triplets": 384,
+  "source_sha256": "ff71785edad5cb98d72d53242fb6798520bccbbd9d706f3eda97e29a536832f6"
+}
