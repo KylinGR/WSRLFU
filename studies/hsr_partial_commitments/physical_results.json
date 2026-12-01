@@ -1,0 +1,391 @@
+{
+  "cold_positive_support": {
+    "1": {
+      "allowed_center_radius_gt10cm": 6,
+      "allowed_diameter_gt10cm": 8,
+      "allowed_diameter_gt20cm": 6,
+      "calls": 20
+    },
+    "2": {
+      "allowed_center_radius_gt10cm": 4,
+      "allowed_diameter_gt10cm": 6,
+      "allowed_diameter_gt20cm": 4,
+      "calls": 20
+    },
+    "4": {
+      "allowed_center_radius_gt10cm": 0,
+      "allowed_diameter_gt10cm": 0,
+      "allowed_diameter_gt20cm": 0,
+      "calls": 16
+    },
+    "8": {
+      "allowed_center_radius_gt10cm": 0,
+      "allowed_diameter_gt10cm": 0,
+      "allowed_diameter_gt20cm": 0,
+      "calls": 1
+    },
+    "blocks": {
+      "allowed_center_radius_gt10cm": 7,
+      "allowed_diameter_gt10cm": 7,
+      "allowed_diameter_gt20cm": 7,
+      "calls": 19
+    }
+  },
+  "distinct_calls_with_extended_pair": {
+    "1": {
+      "route_only": 34,
+      "support": 9
+    },
+    "2": {
+      "route_only": 35,
+      "support": 10
+    },
+    "4": {
+      "route_only": 8,
+      "support": 3
+    },
+    "blocks": {
+      "route_only": 21,
+      "support": 3
+    }
+  },
+  "extended_families_by_query": {
+    "1/route_only/any": {
+      "both_match_requested": 2,
+      "one_only_matches_requested": 2,
+      "pairs": 34,
+      "separated_over_10cm": 3,
+      "separated_over_20cm": 3,
+      "sign_vs_open": 34,
+      "sign_vs_open_other_named": 14,
+      "sign_vs_open_target": 14,
+      "sign_vs_open_unmatched": 17,
+      "two_disjoint_named": 1,
+      "two_one_unmatched": 2,
+      "two_proposals": 4,
+      "two_shared_named": 2
+    },
+    "1/route_only/integer": {
+      "both_match_requested": 1,
+      "one_only_matches_requested": 0,
+      "pairs": 7,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "sign_vs_open": 7,
+      "sign_vs_open_target": 6,
+      "sign_vs_open_unmatched": 1,
+      "two_proposals": 1,
+      "two_shared_named": 1
+    },
+    "1/support/any": {
+      "both_match_requested": 6,
+      "one_only_matches_requested": 4,
+      "pairs": 9,
+      "separated_over_10cm": 4,
+      "separated_over_20cm": 4,
+      "two_disjoint_named": 3,
+      "two_one_unmatched": 3,
+      "two_proposals": 9,
+      "two_shared_named": 6
+    },
+    "1/support/integer": {
+      "both_match_requested": 3,
+      "one_only_matches_requested": 0,
+      "pairs": 3,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "two_proposals": 3,
+      "two_shared_named": 3
+    },
+    "2/route_only/any": {
+      "both_match_requested": 6,
+      "one_only_matches_requested": 0,
+      "pairs": 35,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "sign_vs_open": 32,
+      "sign_vs_open_other_named": 5,
+      "sign_vs_open_target": 16,
+      "sign_vs_open_unmatched": 12,
+      "two_proposals": 6,
+      "two_shared_named": 6
+    },
+    "2/route_only/integer": {
+      "pairs": 4,
+      "sign_vs_open": 4,
+      "sign_vs_open_target": 4
+    },
+    "2/support/any": {
+      "both_match_requested": 8,
+      "one_only_matches_requested": 3,
+      "pairs": 10,
+      "separated_over_10cm": 2,
+      "separated_over_20cm": 2,
+      "two_one_unmatched": 3,
+      "two_proposals": 10,
+      "two_shared_named": 8
+    },
+    "2/support/integer": {
+      "both_match_requested": 1,
+      "one_only_matches_requested": 0,
+      "pairs": 1,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "two_proposals": 1,
+      "two_shared_named": 1
+    },
+    "4/route_only/any": {
+      "both_match_requested": 1,
+      "one_only_matches_requested": 0,
+      "pairs": 8,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "sign_vs_open": 8,
+      "sign_vs_open_target": 7,
+      "sign_vs_open_unmatched": 1,
+      "two_proposals": 1,
+      "two_shared_named": 1
+    },
+    "4/route_only/integer": {
+      "pairs": 1,
+      "sign_vs_open": 1,
+      "sign_vs_open_target": 1
+    },
+    "4/support/any": {
+      "both_match_requested": 3,
+      "one_only_matches_requested": 0,
+      "pairs": 3,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "two_proposals": 3,
+      "two_shared_named": 3
+    },
+    "blocks/route_only/any": {
+      "both_match_requested": 3,
+      "one_only_matches_requested": 2,
+      "pairs": 21,
+      "separated_over_10cm": 2,
+      "separated_over_20cm": 2,
+      "sign_vs_open": 19,
+      "sign_vs_open_other_named": 4,
+      "sign_vs_open_target": 9,
+      "sign_vs_open_unmatched": 7,
+      "two_one_unmatched": 2,
+      "two_proposals": 5,
+      "two_shared_named": 3
+    },
+    "blocks/route_only/integer": {
+      "both_match_requested": 3,
+      "one_only_matches_requested": 0,
+      "pairs": 12,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "sign_vs_open": 10,
+      "sign_vs_open_other_named": 2,
+      "sign_vs_open_target": 7,
+      "sign_vs_open_unmatched": 1,
+      "two_proposals": 3,
+      "two_shared_named": 3
+    },
+    "blocks/support/any": {
+      "both_match_requested": 1,
+      "one_only_matches_requested": 2,
+      "pairs": 3,
+      "separated_over_10cm": 2,
+      "separated_over_20cm": 2,
+      "two_one_unmatched": 2,
+      "two_proposals": 3,
+      "two_shared_named": 1
+    },
+    "blocks/support/integer": {
+      "both_match_requested": 1,
+      "one_only_matches_requested": 0,
+      "pairs": 1,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "two_proposals": 1,
+      "two_shared_named": 1
+    }
+  },
+  "longitudinal_support_only": {
+    "center_within_10cm_gt": 9,
+    "distinct_room_date_names": 10,
+    "every_allowed_candidate_matches": 9,
+    "full_output_diameter_gt10cm": 3,
+    "full_output_diameter_gt20cm": 3,
+    "full_output_radius_le10cm": 9,
+    "max_diameter_m": 0.9579939201338198,
+    "max_target_mask_points": 4714,
+    "min_diameter_m": 0.006563095602343267,
+    "min_target_mask_points": 1330,
+    "some_allowed_candidate_matches": 12,
+    "support_only_rows": 12
+  },
+  "saved_pairs_by_kind": {
+    "1/route_only/all": {
+      "outer_ambiguous_calls": 55
+    },
+    "1/route_only/native": {
+      "pairs": 7,
+      "sign_vs_open": 7,
+      "sign_vs_open_target": 6,
+      "sign_vs_open_unmatched": 1
+    },
+    "1/route_only/wire": {
+      "pairs": 34,
+      "sign_vs_open": 34,
+      "sign_vs_open_other_named": 9,
+      "sign_vs_open_target": 13,
+      "sign_vs_open_unmatched": 12
+    },
+    "1/support/all": {
+      "outer_ambiguous_calls": 20
+    },
+    "1/support/native": {
+      "both_match_requested": 3,
+      "one_only_matches_requested": 0,
+      "pairs": 3,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "two_proposals": 3,
+      "two_shared_named": 3
+    },
+    "1/support/wire": {
+      "both_match_requested": 5,
+      "one_only_matches_requested": 4,
+      "pairs": 9,
+      "separated_over_10cm": 4,
+      "separated_over_20cm": 4,
+      "two_disjoint_named": 1,
+      "two_one_unmatched": 3,
+      "two_proposals": 9,
+      "two_shared_named": 5
+    },
+    "2/route_only/all": {
+      "outer_ambiguous_calls": 70
+    },
+    "2/route_only/native": {
+      "pairs": 4,
+      "sign_vs_open": 4,
+      "sign_vs_open_target": 4
+    },
+    "2/route_only/wire": {
+      "both_match_requested": 3,
+      "one_only_matches_requested": 0,
+      "pairs": 35,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "sign_vs_open": 32,
+      "sign_vs_open_other_named": 4,
+      "sign_vs_open_target": 16,
+      "sign_vs_open_unmatched": 12,
+      "two_proposals": 3,
+      "two_shared_named": 3
+    },
+    "2/support/all": {
+      "outer_ambiguous_calls": 20
+    },
+    "2/support/native": {
+      "both_match_requested": 1,
+      "one_only_matches_requested": 0,
+      "pairs": 1,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "two_proposals": 1,
+      "two_shared_named": 1
+    },
+    "2/support/wire": {
+      "both_match_requested": 8,
+      "one_only_matches_requested": 2,
+      "pairs": 10,
+      "separated_over_10cm": 2,
+      "separated_over_20cm": 2,
+      "two_one_unmatched": 2,
+      "two_proposals": 10,
+      "two_shared_named": 8
+    },
+    "4/route_only/all": {
+      "outer_ambiguous_calls": 23
+    },
+    "4/route_only/native": {
+      "pairs": 1,
+      "sign_vs_open": 1,
+      "sign_vs_open_target": 1
+    },
+    "4/route_only/wire": {
+      "pairs": 8,
+      "sign_vs_open": 8,
+      "sign_vs_open_target": 7,
+      "sign_vs_open_unmatched": 1
+    },
+    "4/support/all": {
+      "outer_ambiguous_calls": 16
+    },
+    "4/support/wire": {
+      "both_match_requested": 3,
+      "one_only_matches_requested": 0,
+      "pairs": 3,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "two_proposals": 3,
+      "two_shared_named": 3
+    },
+    "8/route_only/all": {
+      "outer_ambiguous_calls": 4
+    },
+    "8/support/all": {
+      "outer_ambiguous_calls": 1
+    },
+    "blocks/route_only/all": {
+      "outer_ambiguous_calls": 69
+    },
+    "blocks/route_only/native": {
+      "both_match_requested": 2,
+      "one_only_matches_requested": 0,
+      "pairs": 12,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "sign_vs_open": 10,
+      "sign_vs_open_other_named": 2,
+      "sign_vs_open_target": 7,
+      "sign_vs_open_unmatched": 1,
+      "two_proposals": 2,
+      "two_shared_named": 2
+    },
+    "blocks/route_only/wire": {
+      "both_match_requested": 2,
+      "one_only_matches_requested": 0,
+      "pairs": 21,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "sign_vs_open": 19,
+      "sign_vs_open_other_named": 4,
+      "sign_vs_open_target": 9,
+      "sign_vs_open_unmatched": 6,
+      "two_proposals": 2,
+      "two_shared_named": 2
+    },
+    "blocks/support/all": {
+      "outer_ambiguous_calls": 19
+    },
+    "blocks/support/native": {
+      "both_match_requested": 1,
+      "one_only_matches_requested": 0,
+      "pairs": 1,
+      "separated_over_10cm": 0,
+      "separated_over_20cm": 0,
+      "two_proposals": 1,
+      "two_shared_named": 1
+    },
+    "blocks/support/wire": {
+      "both_match_requested": 1,
+      "one_only_matches_requested": 2,
+      "pairs": 3,
+      "separated_over_10cm": 2,
+      "separated_over_20cm": 2,
+      "two_one_unmatched": 2,
+      "two_proposals": 3,
+      "two_shared_named": 1
+    }
+  }
+}

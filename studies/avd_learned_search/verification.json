@@ -1,0 +1,58 @@
+{
+  "distinct_native_inputs": 600,
+  "physical_feature_denial_runs": {
+    "f1/8/permanent/cold": {
+      "eligible_historical_features": 32,
+      "identical_episodes": 600,
+      "originals_withheld": 32,
+      "permitted_originals": 0,
+      "purchased_current_features_available": 1924
+    },
+    "f1/8/reopen/cold": {
+      "eligible_historical_features": 32,
+      "identical_episodes": 600,
+      "originals_withheld": 21,
+      "permitted_originals": 11,
+      "purchased_current_features_available": 1920
+    },
+    "f1/8/reopen/shared": {
+      "eligible_historical_features": 32,
+      "identical_episodes": 600,
+      "originals_withheld": 21,
+      "permitted_originals": 11,
+      "purchased_current_features_available": 1920
+    },
+    "p80/8/permanent/cold": {
+      "eligible_historical_features": 32,
+      "identical_episodes": 600,
+      "originals_withheld": 32,
+      "permitted_originals": 0,
+      "purchased_current_features_available": 1936
+    },
+    "p80/8/reopen/cold": {
+      "eligible_historical_features": 32,
+      "identical_episodes": 600,
+      "originals_withheld": 20,
+      "permitted_originals": 12,
+      "purchased_current_features_available": 1932
+    },
+    "p80/8/reopen/shared": {
+      "eligible_historical_features": 32,
+      "identical_episodes": 600,
+      "originals_withheld": 20,
+      "permitted_originals": 12,
+      "purchased_current_features_available": 1932
+    }
+  },
+  "raw_native_checks": {
+    "finished_episode_checks": 16800,
+    "raw_camera_action_checks": 185356
+  },
+  "results_sha256": "737834e120482bbd466661ecf7e4a6947f09eca4a38ac86ba176b957631b08f5",
+  "source_metadata_sha256": "f7c41d2a8538dc348a71b2507b31903edebc045e6d871af75b6b8a5013f5db6e",
+  "test_object_id_counts": {
+    "2": 150,
+    "25": 150,
+    "5": 300
+  }
+}

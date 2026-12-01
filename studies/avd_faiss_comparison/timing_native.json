@@ -1,0 +1,120 @@
+{
+  "acquisition_frames_loaded_into_ram": 4082,
+  "all_measured_routes_reproduced": true,
+  "cpu_affinity": [
+    30
+  ],
+  "cpu_model": "Intel(R) Xeon(R) Gold 5220 CPU @ 2.20GHz",
+  "faiss": "1.12.0",
+  "faiss_build": "OPTIMIZE AVX512 ",
+  "jobs_per_repeat": 200,
+  "numpy": "1.26.4",
+  "openblas_threads": 1,
+  "platform": "Linux x86_64",
+  "python": "3.10.12",
+  "repeats": 3,
+  "rows": {
+    "full0/full/cold": {
+      "feature_calls": [
+        2262,
+        2262,
+        2262
+      ],
+      "median_batch_ms": 47.307469,
+      "per_job_p50_ms": 0.2607045,
+      "per_job_p95_ms": 0.29803909999999995,
+      "repeat_total_ms": [
+        47.307469,
+        48.964095,
+        45.53379
+      ],
+      "views": [
+        2300,
+        2300,
+        2300
+      ]
+    },
+    "pq1024/direct/cold": {
+      "feature_calls": [
+        2264,
+        2264,
+        2264
+      ],
+      "median_batch_ms": 398.890026,
+      "per_job_p50_ms": 2.2596365,
+      "per_job_p95_ms": 2.3684870499999997,
+      "repeat_total_ms": [
+        396.324704,
+        398.890026,
+        400.616713
+      ],
+      "views": [
+        2302,
+        2302,
+        2302
+      ]
+    },
+    "pq2048/direct/cold": {
+      "feature_calls": [
+        2262,
+        2262,
+        2262
+      ],
+      "median_batch_ms": 678.002669,
+      "per_job_p50_ms": 3.8689359999999997,
+      "per_job_p95_ms": 4.2414802,
+      "repeat_total_ms": [
+        678.002669,
+        673.430628,
+        702.847454
+      ],
+      "views": [
+        2300,
+        2300,
+        2300
+      ]
+    },
+    "pq512/direct/cold": {
+      "feature_calls": [
+        2215,
+        2215,
+        2215
+      ],
+      "median_batch_ms": 323.134371,
+      "per_job_p50_ms": 1.844841,
+      "per_job_p95_ms": 2.009046249999999,
+      "repeat_total_ms": [
+        324.263922,
+        319.744261,
+        323.134371
+      ],
+      "views": [
+        2256,
+        2256,
+        2256
+      ]
+    },
+    "pq64/direct/cold": {
+      "feature_calls": [
+        2286,
+        2286,
+        2286
+      ],
+      "median_batch_ms": 738.300613,
+      "per_job_p50_ms": 4.1423225,
+      "per_job_p95_ms": 4.29104565,
+      "repeat_total_ms": [
+        738.833628,
+        738.300613,
+        734.714468
+      ],
+      "views": [
+        2329,
+        2329,
+        2329
+      ]
+    }
+  },
+  "variant_count": 5,
+  "warmup_jobs_per_case": 10
+}

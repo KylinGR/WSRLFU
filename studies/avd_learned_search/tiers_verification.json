@@ -1,0 +1,8 @@
+{
+  "checks": {
+    "independently_reconstructed_opposite_tier_cases": 20,
+    "reencoded_alternatives": 20
+  },
+  "paired_receipt_sha256": "a8c62083294e74b12e37dcb0e7ca4cae296a90aeb7132d2fbb43f7cfd87b659a",
+  "trajectory_sha256": "53a6040d1595d8003a00e254132163e5ad594f7ac6403eb7465930c15dc36163"
+}

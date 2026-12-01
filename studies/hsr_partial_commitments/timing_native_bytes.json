@@ -1,0 +1,12 @@
+{
+  "0.8/2/atomic": {
+    "grants": 157,
+    "input_uncompressed_pcd_bytes": 1367955996,
+    "source_zip_compressed_bytes": 1066312768
+  },
+  "0.8/2/partial": {
+    "grants": 154,
+    "input_uncompressed_pcd_bytes": 1352450397,
+    "source_zip_compressed_bytes": 1053951080
+  }
+}

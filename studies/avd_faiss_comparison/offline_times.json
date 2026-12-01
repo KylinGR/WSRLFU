@@ -1,0 +1,54 @@
+{
+  "concurrent_gallery_setups": true,
+  "disjoint_two_core_fit_affinities": true,
+  "offline_costs": {
+    "full0": {
+      "gallery_setup_ms": 473.122788
+    },
+    "pq1024": {
+      "affinity": [
+        4,
+        5
+      ],
+      "fit_wall_seconds": 16.823055218032096,
+      "gallery_setup_ms": 249.376057,
+      "train_threads": 2
+    },
+    "pq2048": {
+      "affinity": [
+        6,
+        7
+      ],
+      "fit_wall_seconds": 32.351428840949666,
+      "gallery_setup_ms": 429.023875,
+      "train_threads": 2
+    },
+    "pq512": {
+      "affinity": [
+        2,
+        3
+      ],
+      "fit_wall_seconds": 9.592927079997025,
+      "gallery_setup_ms": 480.069577,
+      "train_threads": 2
+    },
+    "pq64": {
+      "affinity": [
+        0,
+        1
+      ],
+      "fit_wall_seconds": 2.413274566992186,
+      "gallery_setup_ms": 479.728533,
+      "train_threads": 2
+    },
+    "scalar2": {
+      "gallery_setup_ms": 485.346166
+    },
+    "scalar4": {
+      "gallery_setup_ms": 230.081373
+    },
+    "scalar8": {
+      "gallery_setup_ms": 255.606865
+    }
+  }
+}

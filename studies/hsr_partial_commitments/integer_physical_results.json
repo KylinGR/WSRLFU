@@ -1,0 +1,12 @@
+{
+  "bit_identical_distinct_outcomes": 5244,
+  "calls": 20,
+  "evaluated": 264520,
+  "one_only_matches_requested": 5,
+  "pairs": 15,
+  "separated_over_10cm": 5,
+  "separated_over_20cm": 5,
+  "two_disjoint_named": 1,
+  "two_one_unmatched": 4,
+  "two_shared_named": 12
+}

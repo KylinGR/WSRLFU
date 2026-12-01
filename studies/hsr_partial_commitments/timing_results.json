@@ -1,0 +1,294 @@
+{
+  "all_major_faults": 0,
+  "one_complete_corpus_cost": {
+    "atomic": {
+      "all_pcd_bytes": 1066312768,
+      "all_table_bytes": 219093,
+      "grants": 157,
+      "native_reads": 157
+    },
+    "partial": {
+      "all_pcd_bytes": 1053951080,
+      "all_table_bytes": 219093,
+      "grants": 154,
+      "native_reads": 154
+    }
+  },
+  "records": 132,
+  "timing": {
+    "cpu_s": {
+      "by_room": {
+        "BigRoom": {
+          "atomic": 9.247637974,
+          "paired_difference": -0.4065790379999994,
+          "partial": 8.841058936
+        },
+        "Kitchen": {
+          "atomic": 3.3477215885000002,
+          "paired_difference": -0.07699914900000016,
+          "partial": 3.2707224395
+        },
+        "LivingArea": {
+          "atomic": 1.4253151145,
+          "paired_difference": -0.0788479889999999,
+          "partial": 1.3464671255000003
+        },
+        "Office": {
+          "atomic": 2.292370802,
+          "paired_difference": -0.023861397999999756,
+          "partial": 2.2685094040000005
+        },
+        "SmallRoom": {
+          "atomic": 3.2621809945000004,
+          "paired_difference": 0.002434476499999949,
+          "partial": 3.264615471
+        }
+      },
+      "by_window": {
+        "BigRoom/2": {
+          "atomic": 2.5591594155,
+          "paired_difference": -0.00780904949999961,
+          "partial": 2.5513503660000003
+        },
+        "BigRoom/3": {
+          "atomic": 3.0987016845,
+          "paired_difference": 0.007556655000000134,
+          "partial": 3.1062583395
+        },
+        "BigRoom/4": {
+          "atomic": 3.589776874,
+          "paired_difference": -0.4063266434999999,
+          "partial": 3.1834502305
+        },
+        "Kitchen/2": {
+          "atomic": 1.541213012,
+          "paired_difference": -0.026642147000000005,
+          "partial": 1.514570865
+        },
+        "Kitchen/3": {
+          "atomic": 1.8065085765000002,
+          "paired_difference": -0.05035700200000015,
+          "partial": 1.7561515745
+        },
+        "LivingArea/2": {
+          "atomic": 0.7825562405,
+          "paired_difference": -0.07565200249999993,
+          "partial": 0.7069042380000001
+        },
+        "LivingArea/3": {
+          "atomic": 0.6427588740000001,
+          "paired_difference": -0.00319598649999997,
+          "partial": 0.6395628875000001
+        },
+        "Office/2": {
+          "atomic": 1.2709940355000002,
+          "paired_difference": -0.008550804500000009,
+          "partial": 1.2624432310000002
+        },
+        "Office/3": {
+          "atomic": 1.0213767665,
+          "paired_difference": -0.015310593499999747,
+          "partial": 1.0060661730000002
+        },
+        "SmallRoom/2": {
+          "atomic": 1.645298463,
+          "paired_difference": -0.0007835725000000515,
+          "partial": 1.6445148905
+        },
+        "SmallRoom/3": {
+          "atomic": 1.6168825315000002,
+          "paired_difference": 0.0032180490000000006,
+          "partial": 1.6201005805000002
+        }
+      },
+      "paired_mean_by_order": {
+        "partial_first": 0.006675470484848461,
+        "partial_second": -0.0483799448181818
+      },
+      "sum_window_medians": {
+        "atomic": 19.575226473500003,
+        "paired_difference": -0.5838530974999993,
+        "partial": 18.991373376000002
+      },
+      "whole_corpus_repetitions": [
+        {
+          "atomic": 21.551469805000004,
+          "paired_difference": -0.08652766000000511,
+          "partial": 21.464942145,
+          "rep": 0
+        },
+        {
+          "atomic": 22.215132611999998,
+          "paired_difference": -0.5468186209999928,
+          "partial": 21.668313991000005,
+          "rep": 1
+        },
+        {
+          "atomic": 19.718663266,
+          "paired_difference": 0.6002396919999988,
+          "partial": 20.318902958,
+          "rep": 2
+        },
+        {
+          "atomic": 19.264069012,
+          "paired_difference": -0.7910339419999985,
+          "partial": 18.47303507,
+          "rep": 3
+        },
+        {
+          "atomic": 17.940485099,
+          "paired_difference": -0.22349363900000085,
+          "partial": 17.71699146,
+          "rep": 4
+        },
+        {
+          "atomic": 16.651671996000005,
+          "paired_difference": -0.3286134830000016,
+          "partial": 16.323058513000003,
+          "rep": 5
+        }
+      ],
+      "window_paired_interval": [
+        -1.4176095681374998,
+        -0.07840878924999911
+      ]
+    },
+    "wall_s": {
+      "by_room": {
+        "BigRoom": {
+          "atomic": 9.249519922000001,
+          "paired_difference": -0.40603842700000037,
+          "partial": 8.843481494999999
+        },
+        "Kitchen": {
+          "atomic": 3.348221865,
+          "paired_difference": -0.07689258700000012,
+          "partial": 3.271329278
+        },
+        "LivingArea": {
+          "atomic": 1.4255321665,
+          "paired_difference": -0.07886221000000004,
+          "partial": 1.3466699565
+        },
+        "Office": {
+          "atomic": 2.292694382,
+          "paired_difference": -0.023881420499999972,
+          "partial": 2.2688129615
+        },
+        "SmallRoom": {
+          "atomic": 3.2626583210000004,
+          "paired_difference": 0.004603912499999696,
+          "partial": 3.2672622335000003
+        }
+      },
+      "by_window": {
+        "BigRoom/2": {
+          "atomic": 2.55949237,
+          "paired_difference": -0.0077512419999998805,
+          "partial": 2.551741128
+        },
+        "BigRoom/3": {
+          "atomic": 3.0991822125,
+          "paired_difference": 0.008705970999999924,
+          "partial": 3.1078881835
+        },
+        "BigRoom/4": {
+          "atomic": 3.5908453395000004,
+          "paired_difference": -0.4069931560000004,
+          "partial": 3.1838521835
+        },
+        "Kitchen/2": {
+          "atomic": 1.541466416,
+          "paired_difference": -0.026523020499999994,
+          "partial": 1.5149433955
+        },
+        "Kitchen/3": {
+          "atomic": 1.8067554490000002,
+          "paired_difference": -0.05036956650000013,
+          "partial": 1.7563858825
+        },
+        "LivingArea/2": {
+          "atomic": 0.7826690940000001,
+          "paired_difference": -0.07565840350000008,
+          "partial": 0.7070106905
+        },
+        "LivingArea/3": {
+          "atomic": 0.6428630725,
+          "paired_difference": -0.0032038064999999616,
+          "partial": 0.639659266
+        },
+        "Office/2": {
+          "atomic": 1.2711925015,
+          "paired_difference": -0.008576485000000078,
+          "partial": 1.2626160165
+        },
+        "Office/3": {
+          "atomic": 1.0215018805,
+          "paired_difference": -0.015304935499999894,
+          "partial": 1.0061969450000001
+        },
+        "SmallRoom/2": {
+          "atomic": 1.6455709500000002,
+          "paired_difference": -0.0007968485000002801,
+          "partial": 1.6447741015
+        },
+        "SmallRoom/3": {
+          "atomic": 1.6170873710000002,
+          "paired_difference": 0.005400760999999976,
+          "partial": 1.6224881320000002
+        }
+      },
+      "paired_mean_by_order": {
+        "partial_first": 0.00663957527272729,
+        "partial_second": -0.048173091484848475
+      },
+      "sum_window_medians": {
+        "atomic": 19.578626656500003,
+        "paired_difference": -0.5810707320000008,
+        "partial": 18.997555924500002
+      },
+      "whole_corpus_repetitions": [
+        {
+          "atomic": 21.555915784000003,
+          "paired_difference": -0.08756963500000126,
+          "partial": 21.468346149000002,
+          "rep": 0
+        },
+        {
+          "atomic": 22.218677249000002,
+          "paired_difference": -0.5466857600000026,
+          "partial": 21.671991489,
+          "rep": 1
+        },
+        {
+          "atomic": 19.721551267000002,
+          "paired_difference": 0.6003431180000014,
+          "partial": 20.321894385000004,
+          "rep": 2
+        },
+        {
+          "atomic": 19.267020684000002,
+          "paired_difference": -0.7846440210000019,
+          "partial": 18.482376663,
+          "rep": 3
+        },
+        {
+          "atomic": 17.943092644000004,
+          "paired_difference": -0.22337029500000227,
+          "partial": 17.719722349,
+          "rep": 4
+        },
+        {
+          "atomic": 16.65489766,
+          "paired_difference": -0.32867944199999855,
+          "partial": 16.326218218,
+          "rep": 5
+        }
+      ],
+      "window_paired_interval": [
+        -1.4172017214500015,
+        -0.07348388094999982
+      ]
+    }
+  }
+}

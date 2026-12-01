@@ -1,0 +1,20 @@
+{
+  "alternate_proposal": 9,
+  "case_target_points": [
+    2295,
+    78
+  ],
+  "crop_points": 55378,
+  "native_dataset_doi": "10.48436/y3ggy-hxp10",
+  "native_points": 387985,
+  "old_card_points": 2508,
+  "original_proposal": 1,
+  "plotted_native_pixels": 37647,
+  "reference_sizes": [
+    2465,
+    80
+  ],
+  "registered_surface": 0,
+  "separation_m": 0.9153013838632035,
+  "strict_header_sha256": "d7f25baad22280e1493fbf24fbcd7fcb60631085ef64e8909e595b7ad2d86dc6"
+}

@@ -1,5 +1,7 @@
 # 移动机器人怎样在事实未定时继续行动
 
+机器人能确定下一步去哪儿找，哪怕还认不出眼前的物体。v11 在真实 Toyota HSR 跨日点云、移动机器人实拍视角搜索，以及跨楼层的 Go2 机器狗仿真上，分别检验什么时候可以报告支撑面、移动到下一视角，或返回楼下补看。实验同时保留误报、近似模型跑赢完整模型的情况，以及节省传输量却更慢的链路条件。[论文与版本](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v11.0.0) · [完整数值与原始数据复现命令](PARTIAL_COMMITMENTS.md)
+
 第十版用两层楼的仿真机器狗和真实 HSR 点云检验，哪些过去的观察已经可以遗忘，哪些视觉细节仍要保留重新读取的权限。学习器每次仅得到所选行动的回执。真实移动视角的 AVD 和模拟住宅中的 STARBench 则检验同一批视角与原始任务分别能支持哪些命名结论。[英文论文](https://github.com/KylinGR/WSRLFU/releases/download/patrol-v10.0.0/unresolved-details.pdf) · [中文研究说明](https://github.com/KylinGR/WSRLFU/releases/download/patrol-v10.0.0/README_ZH.md) · [实验结果与复现](EVIDENCE_AND_MEMORY.md)
 
 ## 第九版

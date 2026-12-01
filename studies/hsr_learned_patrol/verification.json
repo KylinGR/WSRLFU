@@ -1,0 +1,11 @@
+{
+  "counts": {
+    "fine_files_absent": 3088,
+    "fine_files_available": 990,
+    "restricted_replays": 22,
+    "separate_full_rank_checks": 1997,
+    "signed_index_checked": 350,
+    "trajectory_matches": 55
+  },
+  "trace_sha256": "09f133e0138292268602a749557ec1badbc794fe9beb91f2d65da150c4868adc"
+}

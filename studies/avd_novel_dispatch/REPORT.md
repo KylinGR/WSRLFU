@@ -1,0 +1,52 @@
+# Which old object features must a robot resolve to find an unfamiliar identity?
+
+A camera-carrying robot recorded multiple headings and positions in each Active Vision Dataset home. We replayed all 1,930 published search dispatches for five identities held out of the calibration workload in three familiar apartments. Every identity had 4–6 enrollment examples from other physical apartments. The original visual classifier already has a named proposal slot for each of the 33 source instances, including those five. This experiment tests unfamiliar search goals and new object arrangements with external enrollment. It does not establish recognition of words or categories unknown to the visual classifier. The researchers' model used Faster R-CNN proposals and an instance classifier trained on target images. The working archive supplies outputs from those real image crops. [Original robotics study](https://laurimi.github.io/repository/Schmid_IROS2019.pdf) · [Fixed source tasks and configuration](https://github.com/JanFabianSchmid/RL_for_AVOS/tree/86f684643cab23337d3aca5deb6e164fae52c63b)
+
+## When does a compact model preserve the issued action?
+
+The table uses the original F1-tuned cutoff fitted on known objects and a fresh history at each dispatch. On every acquired view the learned reader combines the current target-slot confidence with its closest externally supplied template. It can report the box, move in one of four legal directions, or leave the name unresolved at the horizon. A route match requires exactly the same ordered views and decisions, including the terminal named box. Transfer bytes count only enrolled historical embeddings, with actual raw/zlib framing. The current detector, current embeddings and sensor acquisitions are shared facilities. Jobs repeated in three homes supply a finite test population.
+
+| Historical source or current proposal permission | Correct / signed | Recorded views | Routes and boxes identical to full | Historical MB |
+|---|---:|---:|---:|---:|
+| Complete enrolled gallery | 412 / 437 | 21,117 | 1,930 | 77.25 |
+| 4-bit selective reopening | 412 / 437 | 21,117 | 1,930 | 33.40 |
+| 8-bit selective reopening | 412 / 437 | 21,117 | 1,930 | 22.90 |
+| 4-bit permanent, leave ambiguous report open | 358 / 361 | 21,871 | 1,114 | 11.20 |
+| 8-bit permanent | 413 / 437 | 21,133 | 1,841 | 21.49 |
+| 4-bit midpoint | 413 / 438 | 21,118 | 1,884 | 9.58 |
+| 8-bit midpoint | 412 / 437 | 21,117 | 1,929 | 19.96 |
+| Source named detector, no gallery | 436 / 798 | 18,234 | 947 | 0 |
+| Unnamed union of source boxes + full gallery | 276 / 1,719 | 8,486 | 182 | 77.25 |
+| No enrolled template or detector-only fallback | 0 / 0 | 25,090 | 452 | 0 |
+
+The 8-bit certificate paid for 191 fine records and used 70.35% fewer feature bytes than complete reads of 10,420 templates across the same jobs. The 4-bit certificate paid for 2,995. Without exact fallback, the 4-bit controller changed 812 view sequences and 219 terminal reports; the differences overlap. At eight bits, permanent omission slightly improved the aggregate ground-truth result while changing 89 routes. Uncertified 8-bit midpoint preserved all final reports on this population. Its lone different view sequence shows the distinction between matching a task total and preserving the sequence of actions. For the 1,300 exploration requests the full fused reader verified 172 of 180 signatures, and for 630 approach requests it verified 240 of 257. Three home-specific counts were 130/135, 174/194 and 108/108.
+
+## How much came from the named detector?
+
+The source's named detector alone obtained 24 more verified signatures than the full fused reader while making 362 unverified or wrong reports compared with 25 for the fused reader. At the original precision-calibrated operating point, named detector alone verified 71 of 71 and full fusion verified 390 of 395. Which is preferable depends on the costs of misses and wrong signatures.
+
+These outcomes also bound when a gallery is worth using. Assign W to a wrong or unverified report, M to an open request, v to each acquired camera view and c to each decimal megabyte of transmitted historical appearance. On the 1,930 novel-goal jobs at the frozen F1 operating point, 8-bit exact gallery fusion has lower aggregate loss than the detector-only rule precisely when 337W exceeds 361M + 2,883v + 22.905c, up to rounding of the byte term. Those counts come from 337 fewer failed signatures, 361 more open requests and 2,883 additional views. If a different physical route has no cost beyond the purchased view count, the 8-bit midpoint is cheaper on this finite population and has the same report outcomes. The guarantee of exact motion matters to applications that independently value the route or require robustness across compatible feature values.
+
+When each acquired view instead provided the union of all source boxes with target-slot assignments erased, the actor fused each generic proposal's maximum confidence with learned similarity to the enrolled target. Frozen thresholds were identical to named fusion. The first issued action changed on 1,200 jobs. Of 1,719 signatures, 276 verified, 968 overlapped a different identity, 145 lacked source overlap despite an annotated target and 330 fell on an image without annotated target. An enrolled gallery and a source of locally plausible boxes are insufficient for transferring the calibrated verifier unchanged. This control still draws proposals from the original trained 33-instance network. Its lower yield under the unchanged thresholds cannot establish a best possible class-agnostic detector or retrieval system.
+
+### Reporting at the same coverage
+
+After the primary results, we froze a matched-coverage experiment. Each previously fixed tracking policy produces an uninterrupted route if signing is withheld; a new reporting cutoff stops at its first crossing. The routes are actual linked recorded views. Both F1 and precision versions exactly recapitulate all 25,080 original sealed policy-dispatches for the full, detector and unnamed interfaces. Thresholds were chosen from attained scores alone before box adjudication, with an episode-level mixture of two cutoffs when ties prevent exact counts.
+
+At 437 matched novel-goal signatures, named full fusion verified 412 (94.28%), named detector-only verified 365 (83.52%) and unnamed fusion verified 277 (63.39%). The three paid respectively 21,117, 21,205.85 and 21,696.33 views in expectation. At 395 matched novel reports the verified counts were 390, 351, and 267. At 875 matched familiar reports the counts were 714, 695 and 465. Even permitting use of the test labels to select the highest-coverage threshold at the named fusion's original 94.28% precision, the detector signed 250 with 238 verified and unnamed fusion signed 44 with all 44 verified, versus 437/412 for named fusion. This latter operating point is selected on held-out labels and describes an attained frontier. [Matched-coverage protocol](MATCHED.md) · [All thresholds and exact expected counts](matched_results.json)
+
+## Check for underlying apartment reuse and familiar requests
+
+The old published thresholds were fitted on familiar identities from 14 arrangements. Earlier tours of the three evaluation apartments were represented there. In the main comparison we preserve the old numerical thresholds and remove *all* tours of those physical homes from the enrollment gallery. The stricter sensitivity also refits the threshold with only the 1,605 older eligible calibration view/target cases from other apartments and excludes the query's physical home during that fit. The new F1 and precision signing thresholds coincide at .837997, with tracking .329716. These thresholds were frozen before any current decisions were scored. All five novel identities are absent from both threshold calibration fits.
+
+Under the completely home-disjoint sensitivity, full fusion verified 391 of 396 reports on the 1,930 novel-goal jobs. Selective 8-bit reads preserved all routes at 23.42 MB. Permanent 4-bit reads verified 315/318, the unnamed full gallery 327/1,460, and the source-named detector 436/799. On the separate 2,250 familiar-goal control jobs, the original F1-cutoff full reader verified 714/875. Eight-bit refinement reproduced all 2,250 routes at 35.54 versus 120.22 MB; 4-bit permanent deletion obtained 690/743. Familiar and unfamiliar requests share apartments and have different target lists and starting views. A difference in their raw accuracy is descriptive.
+
+## Verification and reproduction
+
+Each actor receives only the named detector field or the coordinate-sorted anonymized box union for its acquired frame. It also receives only external-gallery templates and local links. A file-access denial is exercised for the score-only labels and the alternative vision interface before either actor can run. The independent native reader rechecked the 6.36 GB archive, three original room records, 175 eligible historical templates and 10,596 issued decisions across 1,260 complete routes. A separately implemented scorer checked the stopping outcomes and exact byte charges for all 167,200 policy-dispatches in 80 policy/cohort cells directly from original room labels and separately serialized gallery payloads. The lossless branches matched every full dispatch at both cutoffs, both calibrations and both precisions. The JSON contains all 40 combinations, all source-name/room/cohort slices, missing/incorrect/location outcomes and forty SHA-256 seals. Only original detector crop features from the three test surveys entered the current reader. Replayed robot turns and translations follow recorded links. No new hardware motion or cost of inference is estimated. [Registered protocol](PROTOCOL.md) · [All outcomes](results.json) · [Independent audit](verification.json)
+
+From a source tree containing the sibling avd_learned_search, hsr_learned_partial and mobile_interventional_sources directories, use Python 3.10+, NumPy, git and tar:
+
+    python3 studies/avd_novel_dispatch/reproduce.py --work ./novel-object-search
+
+The command fetches or accepts the fixed source archive and author task checkout, recreates the original fit, refits the strict control and seals every current route before running the scoring process. Pass --archive and --repo to use the original inputs offline. A completed v10 AVD extraction and prior learned-search workspace may be supplied with --native and --prior.

@@ -1,0 +1,82 @@
+{
+  "full0/cold": {
+    "applications_messages": 200,
+    "header_bytes": 0,
+    "jobs": 200,
+    "records": 2450,
+    "views": 2300,
+    "wire_payload_bytes": 18149850
+  },
+  "full0/shared": {
+    "applications_messages": 2,
+    "header_bytes": 0,
+    "jobs": 200,
+    "records": 23,
+    "views": 2300,
+    "wire_payload_bytes": 170513
+  },
+  "pq2048/cold": {
+    "applications_messages": 254,
+    "header_bytes": 5333650,
+    "jobs": 200,
+    "records": 2504,
+    "views": 2300,
+    "wire_payload_bytes": 5732552
+  },
+  "pq2048/shared": {
+    "applications_messages": 16,
+    "header_bytes": 50071,
+    "jobs": 200,
+    "records": 37,
+    "views": 2300,
+    "wire_payload_bytes": 153912
+  },
+  "pq64/cold": {
+    "applications_messages": 2050,
+    "header_bytes": 472850,
+    "jobs": 200,
+    "records": 4300,
+    "views": 2300,
+    "wire_payload_bytes": 14175540
+  },
+  "pq64/shared": {
+    "applications_messages": 25,
+    "header_bytes": 4439,
+    "jobs": 200,
+    "records": 46,
+    "views": 2300,
+    "wire_payload_bytes": 174952
+  },
+  "scalar4/cold": {
+    "applications_messages": 593,
+    "header_bytes": 2691600,
+    "jobs": 200,
+    "records": 2843,
+    "views": 2300,
+    "wire_payload_bytes": 5600763
+  },
+  "scalar4/shared": {
+    "applications_messages": 22,
+    "header_bytes": 25262,
+    "jobs": 200,
+    "records": 43,
+    "views": 2300,
+    "wire_payload_bytes": 173680
+  },
+  "scalar8/cold": {
+    "applications_messages": 206,
+    "header_bytes": 5136750,
+    "jobs": 200,
+    "records": 2456,
+    "views": 2300,
+    "wire_payload_bytes": 5180955
+  },
+  "scalar8/shared": {
+    "applications_messages": 5,
+    "header_bytes": 48199,
+    "jobs": 200,
+    "records": 26,
+    "views": 2300,
+    "wire_payload_bytes": 70357
+  }
+}

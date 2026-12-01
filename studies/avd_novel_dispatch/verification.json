@@ -1,0 +1,14 @@
+{
+  "archive_sha256": "326590f5da31a0bd35c86630cb86607ae2a56672ab1076612f605c7ec063404c",
+  "checks": {
+    "independent_native_routes": 1260,
+    "independently_opened_gallery_templates": 175,
+    "issued_native_actions": 10596
+  },
+  "guaranteed_disjoint_home_ids": [
+    "Home_001",
+    "Home_003",
+    "Home_005"
+  ],
+  "source_scenes": 3
+}

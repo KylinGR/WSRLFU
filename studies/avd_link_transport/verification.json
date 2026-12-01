@@ -1,0 +1,236 @@
+{
+  "jobs_per_stream": 40,
+  "measured_results_sha256": "ae0c7bc3c9c402500462e8814b672f948becd4950c9b37deca1da0fde03e82b7",
+  "separate_physical_cores": true,
+  "source_600job_full_action_sha256": "784d13a56f77fc74d5b7116f84267c0fe5c88d154d83db54ab9c20d04da7ee91",
+  "timed_complete_route_matches": 1920,
+  "timed_streams": 48,
+  "timings": {
+    "100M_50ms/cold": {
+      "full_median_seconds": 2.456590183,
+      "full_seconds": [
+        2.456752153,
+        2.456246438,
+        2.456590183
+      ],
+      "paired_difference_median_seconds": 0.420095844,
+      "paired_difference_range_seconds": [
+        0.41607750600000015,
+        0.42529578499999987
+      ],
+      "selective_median_seconds": 2.876342282,
+      "selective_minus_full_paired_seconds": [
+        0.42529578499999987,
+        0.420095844,
+        0.41607750600000015
+      ],
+      "selective_seconds": [
+        2.882047938,
+        2.876342282,
+        2.872667689
+      ]
+    },
+    "100M_50ms/shared": {
+      "full_median_seconds": 0.156416409,
+      "full_seconds": [
+        0.156416409,
+        0.15563267,
+        0.158427477
+      ],
+      "paired_difference_median_seconds": 0.28406625100000005,
+      "paired_difference_range_seconds": [
+        0.28275064699999997,
+        0.289412993
+      ],
+      "selective_median_seconds": 0.439698921,
+      "selective_minus_full_paired_seconds": [
+        0.28275064699999997,
+        0.28406625100000005,
+        0.289412993
+      ],
+      "selective_seconds": [
+        0.439167056,
+        0.439698921,
+        0.44784047
+      ]
+    },
+    "100M_8ms/cold": {
+      "full_median_seconds": 0.77182872,
+      "full_seconds": [
+        0.772960789,
+        0.77182872,
+        0.771429366
+      ],
+      "paired_difference_median_seconds": 0.20518598600000004,
+      "paired_difference_range_seconds": [
+        0.202367089,
+        0.20608079899999998
+      ],
+      "selective_median_seconds": 0.977510165,
+      "selective_minus_full_paired_seconds": [
+        0.20518598600000004,
+        0.202367089,
+        0.20608079899999998
+      ],
+      "selective_seconds": [
+        0.978146775,
+        0.974195809,
+        0.977510165
+      ]
+    },
+    "100M_8ms/shared": {
+      "full_median_seconds": 0.065142495,
+      "full_seconds": [
+        0.070990701,
+        0.065142495,
+        0.062510581
+      ],
+      "paired_difference_median_seconds": 0.13853769999999999,
+      "paired_difference_range_seconds": [
+        0.137016007,
+        0.151836954
+      ],
+      "selective_median_seconds": 0.208006708,
+      "selective_minus_full_paired_seconds": [
+        0.137016007,
+        0.151836954,
+        0.13853769999999999
+      ],
+      "selective_seconds": [
+        0.208006708,
+        0.216979449,
+        0.201048281
+      ]
+    },
+    "8M_8ms/cold": {
+      "full_median_seconds": 4.126442458,
+      "full_seconds": [
+        4.126964046,
+        4.125889954,
+        4.126442458
+      ],
+      "paired_difference_median_seconds": -2.1003402949999996,
+      "paired_difference_range_seconds": [
+        -2.1019935770000004,
+        -2.0994540269999997
+      ],
+      "selective_median_seconds": 2.026102163,
+      "selective_minus_full_paired_seconds": [
+        -2.1019935770000004,
+        -2.0994540269999997,
+        -2.1003402949999996
+      ],
+      "selective_seconds": [
+        2.024970469,
+        2.026435927,
+        2.026102163
+      ]
+    },
+    "8M_8ms/shared": {
+      "full_median_seconds": 0.22929794,
+      "full_seconds": [
+        0.22929794,
+        0.230911448,
+        0.228752983
+      ],
+      "paired_difference_median_seconds": 0.053597615000000015,
+      "paired_difference_range_seconds": [
+        0.050631129000000025,
+        0.05549070200000003
+      ],
+      "selective_median_seconds": 0.282895555,
+      "selective_minus_full_paired_seconds": [
+        0.053597615000000015,
+        0.05549070200000003,
+        0.050631129000000025
+      ],
+      "selective_seconds": [
+        0.282895555,
+        0.28640215,
+        0.279384112
+      ]
+    },
+    "loopback/cold": {
+      "full_median_seconds": 0.052955141,
+      "full_seconds": [
+        0.065409776,
+        0.052955141,
+        0.052127782
+      ],
+      "paired_difference_median_seconds": 0.15463852100000003,
+      "paired_difference_range_seconds": [
+        0.149398233,
+        0.15518750599999998
+      ],
+      "selective_median_seconds": 0.208142647,
+      "selective_minus_full_paired_seconds": [
+        0.149398233,
+        0.15518750599999998,
+        0.15463852100000003
+      ],
+      "selective_seconds": [
+        0.214808009,
+        0.208142647,
+        0.206766303
+      ]
+    },
+    "loopback/shared": {
+      "full_median_seconds": 0.020517827,
+      "full_seconds": [
+        0.020589466,
+        0.020517827,
+        0.020078456
+      ],
+      "paired_difference_median_seconds": 0.11155688300000001,
+      "paired_difference_range_seconds": [
+        0.110731674,
+        0.114222982
+      ],
+      "selective_median_seconds": 0.13207471,
+      "selective_minus_full_paired_seconds": [
+        0.110731674,
+        0.11155688300000001,
+        0.114222982
+      ],
+      "selective_seconds": [
+        0.13132114,
+        0.13207471,
+        0.134301438
+      ]
+    }
+  },
+  "verified_rpc_accounting": {
+    "cold/full": {
+      "application_framed_received": 3632090,
+      "application_framed_sent": 1180,
+      "jobs": 40,
+      "payload_bytes": 3629970,
+      "requests": 40,
+      "views": 428
+    },
+    "cold/reopen": {
+      "application_framed_received": 1051652,
+      "application_framed_sent": 1201,
+      "jobs": 40,
+      "payload_bytes": 1049508,
+      "requests": 43,
+      "views": 428
+    },
+    "shared/full": {
+      "application_framed_received": 170613,
+      "application_framed_sent": 56,
+      "jobs": 40,
+      "payload_bytes": 170513,
+      "requests": 2,
+      "views": 428
+    },
+    "shared/reopen": {
+      "application_framed_received": 70481,
+      "application_framed_sent": 77,
+      "jobs": 40,
+      "payload_bytes": 70357,
+      "requests": 5,
+      "views": 428
+    }
+  }
+}

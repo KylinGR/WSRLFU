@@ -1,0 +1,39 @@
+{
+  "registered_previous": {
+    "calibration_scene_target_views": 2012,
+    "detector": {
+      "f1": 0.8064643740654,
+      "maximum_calibration_f1": 0.2909698996655518,
+      "n_scored": 1898,
+      "p80": 0.99999237060547,
+      "track": 0.052844004705548,
+      "true_target_visible": 268
+    },
+    "fusion": {
+      "f1": 0.8237308561801935,
+      "maximum_calibration_f1": 0.38522427440633245,
+      "n_scored": 1836,
+      "p80": 0.839070349931717,
+      "track": 0.33000132720917463,
+      "true_target_visible": 268
+    }
+  },
+  "strict_home": {
+    "detector": {
+      "f1": 0.8064643740654,
+      "maximum_calibration_f1": 0.2464065708418891,
+      "n_scored": 1509,
+      "p80": 0.99999523162842,
+      "track": 0.053019784390926,
+      "true_target_visible": 204
+    },
+    "fusion": {
+      "f1": 0.8379970788955688,
+      "maximum_calibration_f1": 0.34615384615384615,
+      "n_scored": 1329,
+      "p80": 0.8379970788955688,
+      "track": 0.32971550617367007,
+      "true_target_visible": 204
+    }
+  }
+}

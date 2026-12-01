@@ -1,0 +1,221 @@
+{
+  "fully_reconstructed_original_traces": 25080,
+  "hindsight_precision": {
+    "familiar/detector": {
+      "correct": 690,
+      "maximum_signed": 844,
+      "required_precision": 0.816,
+      "threshold": 0.98430961370468,
+      "views": 21695
+    },
+    "familiar/full": {
+      "correct": 714,
+      "maximum_signed": 875,
+      "required_precision": 0.816,
+      "threshold": 0.8245007693767559,
+      "views": 21691
+    },
+    "familiar/unnamed": {
+      "correct": 443,
+      "maximum_signed": 541,
+      "required_precision": 0.816,
+      "threshold": 0.8889650106430037,
+      "views": 24556
+    },
+    "novel/detector": {
+      "correct": 238,
+      "maximum_signed": 250,
+      "required_precision": 0.9427917620137299,
+      "threshold": 0.99838674068451,
+      "views": 23094
+    },
+    "novel/full": {
+      "correct": 412,
+      "maximum_signed": 437,
+      "required_precision": 0.9427917620137299,
+      "threshold": 0.827302098274232,
+      "views": 21137
+    },
+    "novel/unnamed": {
+      "correct": 44,
+      "maximum_signed": 44,
+      "required_precision": 0.9427917620137299,
+      "threshold": 0.9446153640747066,
+      "views": 24776
+    }
+  },
+  "matched": {
+    "familiar/f1/detector": {
+      "correct": 695.0,
+      "precision": 0.7942857142857143,
+      "signed": 875.0,
+      "views": 21453.6,
+      "weights_and_thresholds": [
+        [
+          0.8,
+          0.98110580444336
+        ],
+        [
+          0.2,
+          0.9810688495636
+        ]
+      ]
+    },
+    "familiar/f1/full": {
+      "correct": 714.0,
+      "precision": 0.816,
+      "signed": 875.0,
+      "views": 21691.0,
+      "weights_and_thresholds": [
+        [
+          1.0,
+          0.8237308561801935
+        ]
+      ]
+    },
+    "familiar/f1/unnamed": {
+      "correct": 465.0,
+      "precision": 0.5314285714285715,
+      "signed": 875.0,
+      "views": 21786.5,
+      "weights_and_thresholds": [
+        [
+          0.5,
+          0.8693743944168091
+        ],
+        [
+          0.5,
+          0.8693366944789863
+        ]
+      ]
+    },
+    "familiar/p80/detector": {
+      "correct": 663.0000000000001,
+      "precision": 0.8521850899742931,
+      "signed": 778.0000000000001,
+      "views": 22365.399999999998,
+      "weights_and_thresholds": [
+        [
+          0.9,
+          0.99282085895538
+        ],
+        [
+          0.1,
+          0.99281799793243
+        ]
+      ]
+    },
+    "familiar/p80/full": {
+      "correct": 677.0,
+      "precision": 0.8701799485861182,
+      "signed": 778.0,
+      "views": 22458.0,
+      "weights_and_thresholds": [
+        [
+          1.0,
+          0.839070349931717
+        ]
+      ]
+    },
+    "familiar/p80/unnamed": {
+      "correct": 481.0,
+      "precision": 0.6182519280205655,
+      "signed": 778.0,
+      "views": 22631.0,
+      "weights_and_thresholds": [
+        [
+          0.5,
+          0.8747433722019182
+        ],
+        [
+          0.5,
+          0.8746857941150649
+        ]
+      ]
+    },
+    "novel/f1/detector": {
+      "correct": 365.0,
+      "precision": 0.8352402745995423,
+      "signed": 437.0,
+      "views": 21205.846153846156,
+      "weights_and_thresholds": [
+        [
+          0.46153846153846156,
+          0.97374653816223
+        ],
+        [
+          0.5384615384615384,
+          0.97364902496338
+        ]
+      ]
+    },
+    "novel/f1/full": {
+      "correct": 412.0,
+      "precision": 0.9427917620137299,
+      "signed": 437.0,
+      "views": 21117.0,
+      "weights_and_thresholds": [
+        [
+          1.0,
+          0.8237308561801935
+        ]
+      ]
+    },
+    "novel/f1/unnamed": {
+      "correct": 277.0,
+      "precision": 0.6338672768878718,
+      "signed": 437.0,
+      "views": 21696.333333333332,
+      "weights_and_thresholds": [
+        [
+          0.33333333333333337,
+          0.8876194357871998
+        ],
+        [
+          0.6666666666666666,
+          0.8874640166759502
+        ]
+      ]
+    },
+    "novel/p80/detector": {
+      "correct": 351.0,
+      "precision": 0.8886075949367088,
+      "signed": 395.0,
+      "views": 21566.2,
+      "weights_and_thresholds": [
+        [
+          0.6,
+          0.9820728302002
+        ],
+        [
+          0.4,
+          0.98178768157959
+        ]
+      ]
+    },
+    "novel/p80/full": {
+      "correct": 390.0,
+      "precision": 0.9873417721518988,
+      "signed": 395.0,
+      "views": 21560.0,
+      "weights_and_thresholds": [
+        [
+          1.0,
+          0.839070349931717
+        ]
+      ]
+    },
+    "novel/p80/unnamed": {
+      "correct": 267.0,
+      "precision": 0.6759493670886076,
+      "signed": 395.0,
+      "views": 22029.0,
+      "weights_and_thresholds": [
+        [
+          1.0,
+          0.8903203606605506
+        ]
+      ]
+    }
+  }
+}
