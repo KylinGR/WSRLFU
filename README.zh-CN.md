@@ -1,5 +1,7 @@
 # 移动机器人怎样在事实未定时继续行动
 
+第十版用两层楼的仿真机器狗和真实 HSR 点云检验，哪些过去的观察已经可以遗忘，哪些视觉细节仍要保留重新读取的权限。学习器每次仅得到所选行动的回执。真实移动视角的 AVD 和模拟住宅中的 STARBench 则检验同一批视角与原始任务分别能支持哪些命名结论。[英文论文](https://github.com/KylinGR/WSRLFU/releases/download/patrol-v10.0.0/unresolved-details.pdf) · [中文研究说明](https://github.com/KylinGR/WSRLFU/releases/download/patrol-v10.0.0/README_ZH.md) · [实验结果与复现](EVIDENCE_AND_MEMORY.md)
+
 ## 第九版
 
 在两层楼的仿真 Go2 巡检中，延后查档可以省去无任务时的查询，也可能错过交付窗口。在 16 个首次测试的时刻组合上，预先冻结的规则有 15 个选中了代价较低的查询时机。真实移动机器人 HSR 的路线回放则检验了一次语义写入会不会改变下一次取证。70 次单写入干预中，22 次改变了下一次首先读取的表面，13 次改变了下一次对目标的签报。仓库可从原始模拟记录和公开的 HSR 点云重跑这些比较。[实验与复现](SEMANTIC_COMMITMENT.md) · [版本和模拟分支记录](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v9.0.0)

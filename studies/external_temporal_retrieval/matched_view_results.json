@@ -1,0 +1,685 @@
+{
+  "distinct_masks": 690,
+  "regimes": {
+    "all_preexecution": {
+      "caption/date_only": {
+        "backtrack": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 2,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 2,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 2,
+          "work_orders": 45,
+          "wrong": 0
+        }
+      },
+      "caption/dated": {
+        "backtrack": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 5,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 5,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 42,
+          "paid_views": 135,
+          "target_observed": 5,
+          "work_orders": 45,
+          "wrong": 1
+        }
+      },
+      "caption/newest": {
+        "backtrack": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 3,
+          "open": 42,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 3,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 1
+        }
+      },
+      "caption/timeless": {
+        "backtrack": {
+          "correct": 5,
+          "open": 39,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "caption/uniform": {
+        "backtrack": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/backtrack": {
+        "backtrack": {
+          "correct": 9,
+          "open": 34,
+          "paid_views": 135,
+          "target_observed": 11,
+          "work_orders": 45,
+          "wrong": 2
+        },
+        "dated": {
+          "correct": 7,
+          "open": 38,
+          "paid_views": 135,
+          "target_observed": 11,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 6,
+          "open": 35,
+          "paid_views": 135,
+          "target_observed": 11,
+          "work_orders": 45,
+          "wrong": 4
+        }
+      },
+      "graph/dated": {
+        "backtrack": {
+          "correct": 8,
+          "open": 36,
+          "paid_views": 135,
+          "target_observed": 10,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 7,
+          "open": 38,
+          "paid_views": 135,
+          "target_observed": 10,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 5,
+          "open": 37,
+          "paid_views": 135,
+          "target_observed": 10,
+          "work_orders": 45,
+          "wrong": 3
+        }
+      },
+      "graph/first_tie": {
+        "backtrack": {
+          "correct": 8,
+          "open": 36,
+          "paid_views": 135,
+          "target_observed": 10,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 7,
+          "open": 38,
+          "paid_views": 135,
+          "target_observed": 10,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 5,
+          "open": 37,
+          "paid_views": 135,
+          "target_observed": 10,
+          "work_orders": 45,
+          "wrong": 3
+        }
+      },
+      "graph/landmark": {
+        "backtrack": {
+          "correct": 3,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 5,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 5,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 1,
+          "open": 42,
+          "paid_views": 135,
+          "target_observed": 5,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/last_positive": {
+        "backtrack": {
+          "correct": 8,
+          "open": 35,
+          "paid_views": 135,
+          "target_observed": 10,
+          "work_orders": 45,
+          "wrong": 2
+        },
+        "dated": {
+          "correct": 6,
+          "open": 39,
+          "paid_views": 135,
+          "target_observed": 10,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 6,
+          "open": 37,
+          "paid_views": 135,
+          "target_observed": 10,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/latest": {
+        "backtrack": {
+          "correct": 5,
+          "open": 39,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 3,
+          "open": 40,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/uniform": {
+        "backtrack": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/union": {
+        "backtrack": {
+          "correct": 5,
+          "open": 39,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 3,
+          "open": 40,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      }
+    },
+    "disjoint_current_tape": {
+      "caption/date_only": {
+        "backtrack": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 2,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 2,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 2,
+          "work_orders": 45,
+          "wrong": 0
+        }
+      },
+      "caption/dated": {
+        "backtrack": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 3,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 3,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 1,
+          "open": 44,
+          "paid_views": 135,
+          "target_observed": 3,
+          "work_orders": 45,
+          "wrong": 0
+        }
+      },
+      "caption/newest": {
+        "backtrack": {
+          "correct": 3,
+          "open": 42,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 3,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 1
+        }
+      },
+      "caption/timeless": {
+        "backtrack": {
+          "correct": 4,
+          "open": 40,
+          "paid_views": 135,
+          "target_observed": 8,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 3,
+          "open": 42,
+          "paid_views": 135,
+          "target_observed": 8,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 8,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "caption/uniform": {
+        "backtrack": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/backtrack": {
+        "backtrack": {
+          "correct": 6,
+          "open": 37,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 2
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 4,
+          "open": 37,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 4
+        }
+      },
+      "graph/dated": {
+        "backtrack": {
+          "correct": 5,
+          "open": 39,
+          "paid_views": 135,
+          "target_observed": 8,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 8,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 3,
+          "open": 39,
+          "paid_views": 135,
+          "target_observed": 8,
+          "work_orders": 45,
+          "wrong": 3
+        }
+      },
+      "graph/first_tie": {
+        "backtrack": {
+          "correct": 5,
+          "open": 39,
+          "paid_views": 135,
+          "target_observed": 8,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 8,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 3,
+          "open": 39,
+          "paid_views": 135,
+          "target_observed": 8,
+          "work_orders": 45,
+          "wrong": 3
+        }
+      },
+      "graph/landmark": {
+        "backtrack": {
+          "correct": 2,
+          "open": 42,
+          "paid_views": 135,
+          "target_observed": 5,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 1,
+          "open": 44,
+          "paid_views": 135,
+          "target_observed": 5,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 1,
+          "open": 42,
+          "paid_views": 135,
+          "target_observed": 5,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/last_positive": {
+        "backtrack": {
+          "correct": 5,
+          "open": 38,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 2
+        },
+        "dated": {
+          "correct": 3,
+          "open": 42,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 5,
+          "open": 38,
+          "paid_views": 135,
+          "target_observed": 9,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/latest": {
+        "backtrack": {
+          "correct": 3,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 2,
+          "open": 43,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 3,
+          "open": 40,
+          "paid_views": 135,
+          "target_observed": 7,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/uniform": {
+        "backtrack": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "dated": {
+          "correct": 4,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      },
+      "graph/union": {
+        "backtrack": {
+          "correct": 2,
+          "open": 42,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 1
+        },
+        "dated": {
+          "correct": 1,
+          "open": 44,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 0
+        },
+        "last_positive": {
+          "correct": 2,
+          "open": 41,
+          "paid_views": 135,
+          "target_observed": 6,
+          "work_orders": 45,
+          "wrong": 2
+        }
+      }
+    }
+  }
+}

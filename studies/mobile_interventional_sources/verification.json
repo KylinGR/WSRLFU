@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "authorized_reads": 18020,
+    "checked_aggregate_cells": 1728,
+    "checked_episode_decisions": 10800,
+    "independently_refitted_cutoffs": 2
+  },
+  "sealed_actions_sha256": "bd4a736812476706e5082ebabf08d284e1b2dffc4014affe2c53b5b0b16893f2",
+  "source_archive_sha256": "326590f5da31a0bd35c86630cb86607ae2a56672ab1076612f605c7ec063404c",
+  "source_members_independently_hashed": 19
+}

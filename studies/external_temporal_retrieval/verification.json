@@ -1,0 +1,9 @@
+{
+  "cold_acquisition_decisions": 2038,
+  "history_policy_checks": 720,
+  "independent_current_mask_reads": 324,
+  "result_sha256": "e460640a830fbb420e6b1dd5cc4931802c94b7461235f75d6c868a8aef3aaca9",
+  "source_tapes": 72,
+  "structural_pairs": 38,
+  "verified_task_uids": 45
+}

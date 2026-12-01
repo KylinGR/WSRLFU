@@ -1,0 +1,124 @@
+{
+  "cluster_replicates": 3125,
+  "events": {
+    "all": {
+      "first": 22,
+      "pooled": 8,
+      "report": 13,
+      "support_change_prediction_disagrees": 0,
+      "total": 70
+    },
+    "lag/1": {
+      "first": 10,
+      "pooled": 5,
+      "report": 7,
+      "support_change_prediction_disagrees": 0,
+      "total": 39
+    },
+    "lag/2": {
+      "first": 12,
+      "pooled": 3,
+      "report": 6,
+      "support_change_prediction_disagrees": 0,
+      "total": 31
+    },
+    "room/BigRoom": {
+      "first": 14,
+      "pooled": 4,
+      "report": 8,
+      "support_change_prediction_disagrees": 0,
+      "total": 38
+    },
+    "room/Kitchen": {
+      "first": 1,
+      "pooled": 0,
+      "report": 0,
+      "support_change_prediction_disagrees": 0,
+      "total": 7
+    },
+    "room/LivingArea": {
+      "first": 4,
+      "pooled": 4,
+      "report": 2,
+      "support_change_prediction_disagrees": 0,
+      "total": 8
+    },
+    "room/Office": {
+      "first": 0,
+      "pooled": 0,
+      "report": 1,
+      "support_change_prediction_disagrees": 0,
+      "total": 7
+    },
+    "room/SmallRoom": {
+      "first": 3,
+      "pooled": 0,
+      "report": 2,
+      "support_change_prediction_disagrees": 0,
+      "total": 10
+    },
+    "same_support/False": {
+      "first": 22,
+      "pooled": 8,
+      "report": 4,
+      "support_change_prediction_disagrees": 0,
+      "total": 22
+    },
+    "same_support/True": {
+      "first": 0,
+      "pooled": 0,
+      "report": 9,
+      "support_change_prediction_disagrees": 0,
+      "total": 48
+    },
+    "source/own": {
+      "first": 0,
+      "pooled": 0,
+      "report": 9,
+      "support_change_prediction_disagrees": 0,
+      "total": 48
+    },
+    "source/peer": {
+      "first": 22,
+      "pooled": 8,
+      "report": 4,
+      "support_change_prediction_disagrees": 0,
+      "total": 22
+    }
+  },
+  "uncertainty": {
+    "first": {
+      "leave_one_room_out": [
+        0.25,
+        0.3492063492063492
+      ],
+      "observed": 0.3142857142857143,
+      "room_bootstrap_percentiles": [
+        0.13157894736842105,
+        0.391304347826087
+      ]
+    },
+    "pooled": {
+      "leave_one_room_out": [
+        0.06451612903225806,
+        0.13333333333333333
+      ],
+      "observed": 0.11428571428571428,
+      "room_bootstrap_percentiles": [
+        0.0,
+        0.2926829268292683
+      ]
+    },
+    "report": {
+      "leave_one_room_out": [
+        0.15625,
+        0.20634920634920634
+      ],
+      "observed": 0.18571428571428572,
+      "room_bootstrap_percentiles": [
+        0.0975609756097561,
+        0.21739130434782608
+      ]
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "real_replays": 286,
+  "same_history": {
+    "bits/1/approx": {
+      "calls": 393,
+      "exact_decisions": 0,
+      "open_instead_of_full_name": 28,
+      "queries": 393,
+      "signed": 70,
+      "signed_inconsistent_with_full": 16
+    },
+    "bits/1/permanent": {
+      "ambiguous_open": 333,
+      "calls": 419,
+      "certified_without_refinement": 86,
+      "exact_decisions": 0,
+      "open_instead_of_full_name": 113,
+      "queries": 419,
+      "signed": 14,
+      "signed_inconsistent_with_full": 0
+    },
+    "bits/1/reopen": {
+      "archive_whole_vectors_absent": 41,
+      "calls": 389,
+      "certified_without_refinement": 54,
+      "exact_decisions": 335,
+      "open_instead_of_full_name": 0,
+      "queries": 389,
+      "signed": 92,
+      "signed_inconsistent_with_full": 0
+    },
+    "bits/2/approx": {
+      "calls": 390,
+      "exact_decisions": 0,
+      "open_instead_of_full_name": 31,
+      "queries": 390,
+      "signed": 91,
+      "signed_inconsistent_with_full": 27
+    },
+    "bits/2/permanent": {
+      "ambiguous_open": 217,
+      "calls": 423,
+      "certified_without_refinement": 206,
+      "exact_decisions": 0,
+      "open_instead_of_full_name": 94,
+      "queries": 423,
+      "signed": 26,
+      "signed_inconsistent_with_full": 0
+    },
+    "bits/2/reopen": {
+      "archive_whole_vectors_absent": 64,
+      "calls": 389,
+      "certified_without_refinement": 139,
+      "exact_decisions": 250,
+      "open_instead_of_full_name": 0,
+      "queries": 389,
+      "signed": 92,
+      "signed_inconsistent_with_full": 0
+    },
+    "bits/4/approx": {
+      "calls": 391,
+      "exact_decisions": 0,
+      "open_instead_of_full_name": 8,
+      "queries": 391,
+      "signed": 88,
+      "signed_inconsistent_with_full": 5
+    },
+    "bits/4/permanent": {
+      "ambiguous_open": 87,
+      "calls": 409,
+      "certified_without_refinement": 322,
+      "exact_decisions": 0,
+      "open_instead_of_full_name": 52,
+      "queries": 409,
+      "signed": 54,
+      "signed_inconsistent_with_full": 0
+    },
+    "bits/4/reopen": {
+      "archive_whole_vectors_absent": 129,
+      "calls": 389,
+      "certified_without_refinement": 303,
+      "exact_decisions": 86,
+      "open_instead_of_full_name": 0,
+      "queries": 389,
+      "signed": 92,
+      "signed_inconsistent_with_full": 0
+    },
+    "bits/8/approx": {
+      "calls": 389,
+      "exact_decisions": 0,
+      "open_instead_of_full_name": 1,
+      "queries": 389,
+      "signed": 91,
+      "signed_inconsistent_with_full": 0
+    },
+    "bits/8/permanent": {
+      "ambiguous_open": 7,
+      "calls": 389,
+      "certified_without_refinement": 382,
+      "exact_decisions": 0,
+      "open_instead_of_full_name": 3,
+      "queries": 389,
+      "signed": 89,
+      "signed_inconsistent_with_full": 0
+    },
+    "bits/8/reopen": {
+      "archive_whole_vectors_absent": 175,
+      "calls": 389,
+      "certified_without_refinement": 376,
+      "exact_decisions": 13,
+      "open_instead_of_full_name": 0,
+      "queries": 389,
+      "signed": 92,
+      "signed_inconsistent_with_full": 0
+    },
+    "groups/0/conservative": {
+      "open_instead_of_full_name": 114,
+      "physically_absent_group_files": 412,
+      "queries": 419,
+      "signed": 15,
+      "signed_inconsistent_with_full": 0
+    },
+    "groups/0/midpoint": {
+      "open_instead_of_full_name": 17,
+      "physically_absent_group_files": 736,
+      "queries": 381,
+      "signed": 97,
+      "signed_inconsistent_with_full": 28
+    },
+    "groups/24/conservative": {
+      "open_instead_of_full_name": 60,
+      "physically_absent_group_files": 411,
+      "queries": 410,
+      "signed": 49,
+      "signed_inconsistent_with_full": 0
+    },
+    "groups/24/midpoint": {
+      "open_instead_of_full_name": 15,
+      "physically_absent_group_files": 510,
+      "queries": 392,
+      "signed": 82,
+      "signed_inconsistent_with_full": 1
+    },
+    "groups/29/conservative": {
+      "open_instead_of_full_name": 49,
+      "physically_absent_group_files": 324,
+      "queries": 406,
+      "signed": 60,
+      "signed_inconsistent_with_full": 0
+    },
+    "groups/29/midpoint": {
+      "open_instead_of_full_name": 11,
+      "physically_absent_group_files": 371,
+      "queries": 393,
+      "signed": 83,
+      "signed_inconsistent_with_full": 2
+    },
+    "groups/48/conservative": {
+      "open_instead_of_full_name": 30,
+      "physically_absent_group_files": 319,
+      "queries": 399,
+      "signed": 70,
+      "signed_inconsistent_with_full": 0
+    },
+    "groups/48/midpoint": {
+      "open_instead_of_full_name": 8,
+      "physically_absent_group_files": 347,
+      "queries": 393,
+      "signed": 84,
+      "signed_inconsistent_with_full": 1
+    },
+    "groups/5/conservative": {
+      "open_instead_of_full_name": 109,
+      "physically_absent_group_files": 339,
+      "queries": 416,
+      "signed": 19,
+      "signed_inconsistent_with_full": 0
+    },
+    "groups/5/midpoint": {
+      "open_instead_of_full_name": 15,
+      "physically_absent_group_files": 591,
+      "queries": 380,
+      "signed": 99,
+      "signed_inconsistent_with_full": 27
+    },
+    "groups/53/conservative": {
+      "open_instead_of_full_name": 7,
+      "physically_absent_group_files": 212,
+      "queries": 391,
+      "signed": 87,
+      "signed_inconsistent_with_full": 0
+    },
+    "groups/53/midpoint": {
+      "open_instead_of_full_name": 2,
+      "physically_absent_group_files": 217,
+      "queries": 389,
+      "signed": 92,
+      "signed_inconsistent_with_full": 0
+    },
+    "groups/77/conservative": {
+      "open_instead_of_full_name": 0,
+      "physically_absent_group_files": 113,
+      "queries": 389,
+      "signed": 92,
+      "signed_inconsistent_with_full": 0
+    },
+    "groups/77/midpoint": {
+      "open_instead_of_full_name": 0,
+      "physically_absent_group_files": 113,
+      "queries": 389,
+      "signed": 92,
+      "signed_inconsistent_with_full": 0
+    }
+  },
+  "source_checks": {
+    "block": "257c6ea1294ad647a31c6326e8aa3e85f9a73e4f107d2fe1ece3ba3f09a85b44",
+    "quantized": "e53cf23101b6d2afa37585542ab864236c47dc9e4677e59e4954db7c30edf3f0"
+  }
+}

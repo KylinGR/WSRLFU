@@ -1,0 +1,2751 @@
+{
+  "arms": {
+    "0.8/1/both": {
+      "bytes": 38721,
+      "certified": 54,
+      "compressed_bytes": 38694,
+      "compressed_header": 2817,
+      "decisions_checked": 389,
+      "fine_bytes": 35877,
+      "header": 2844,
+      "refetches": 139
+    },
+    "0.8/1/box": {
+      "bytes": 41924,
+      "compressed_bytes": 42082,
+      "compressed_header": 1738,
+      "decisions_checked": 389,
+      "fine_bytes": 40344,
+      "header": 1580,
+      "refetches": 158
+    },
+    "0.8/1/shell": {
+      "bytes": 38721,
+      "certified": 54,
+      "compressed_bytes": 38694,
+      "compressed_header": 2817,
+      "decisions_checked": 389,
+      "fine_bytes": 35877,
+      "header": 2844,
+      "refetches": 139
+    },
+    "0.8/2/both": {
+      "bytes": 34419,
+      "certified": 139,
+      "compressed_bytes": 34212,
+      "compressed_header": 4217,
+      "decisions_checked": 389,
+      "fine_bytes": 29995,
+      "header": 4424,
+      "refetches": 116
+    },
+    "0.8/2/box": {
+      "bytes": 43504,
+      "compressed_bytes": 43186,
+      "compressed_header": 2842,
+      "decisions_checked": 389,
+      "fine_bytes": 40344,
+      "header": 3160,
+      "refetches": 158
+    },
+    "0.8/2/shell": {
+      "bytes": 34419,
+      "certified": 139,
+      "compressed_bytes": 34212,
+      "compressed_header": 4217,
+      "decisions_checked": 389,
+      "fine_bytes": 29995,
+      "header": 4424,
+      "refetches": 116
+    },
+    "0.8/4/both": {
+      "bytes": 20257,
+      "certified": 303,
+      "compressed_bytes": 18979,
+      "compressed_header": 6148,
+      "decisions_checked": 389,
+      "fine_bytes": 12831,
+      "header": 7426,
+      "refetches": 51
+    },
+    "0.8/4/box": {
+      "bytes": 35708,
+      "certified": 156,
+      "compressed_bytes": 34343,
+      "compressed_header": 4797,
+      "decisions_checked": 389,
+      "fine_bytes": 29546,
+      "header": 6162,
+      "refetches": 116
+    },
+    "0.8/4/shell": {
+      "bytes": 20257,
+      "certified": 303,
+      "compressed_bytes": 18979,
+      "compressed_header": 6148,
+      "decisions_checked": 389,
+      "fine_bytes": 12831,
+      "header": 7426,
+      "refetches": 51
+    },
+    "0.8/8/both": {
+      "bytes": 14418,
+      "certified": 376,
+      "compressed_bytes": 10819,
+      "compressed_header": 9831,
+      "decisions_checked": 389,
+      "fine_bytes": 988,
+      "header": 13430,
+      "refetches": 5
+    },
+    "0.8/8/box": {
+      "bytes": 14099,
+      "certified": 372,
+      "compressed_bytes": 10442,
+      "compressed_header": 8509,
+      "decisions_checked": 389,
+      "fine_bytes": 1933,
+      "header": 12166,
+      "refetches": 9
+    },
+    "0.8/8/shell": {
+      "bytes": 14418,
+      "certified": 376,
+      "compressed_bytes": 10819,
+      "compressed_header": 9831,
+      "decisions_checked": 389,
+      "fine_bytes": 988,
+      "header": 13430,
+      "refetches": 5
+    },
+    "0.9/1/both": {
+      "bytes": 32129,
+      "certified": 71,
+      "compressed_bytes": 32125,
+      "compressed_header": 2372,
+      "decisions_checked": 407,
+      "fine_bytes": 29753,
+      "header": 2376,
+      "refetches": 116
+    },
+    "0.9/1/box": {
+      "bytes": 35609,
+      "compressed_bytes": 35741,
+      "compressed_header": 1452,
+      "decisions_checked": 407,
+      "fine_bytes": 34289,
+      "header": 1320,
+      "refetches": 132
+    },
+    "0.9/1/shell": {
+      "bytes": 32129,
+      "certified": 71,
+      "compressed_bytes": 32125,
+      "compressed_header": 2372,
+      "decisions_checked": 407,
+      "fine_bytes": 29753,
+      "header": 2376,
+      "refetches": 116
+    },
+    "0.9/2/both": {
+      "bytes": 25208,
+      "certified": 210,
+      "compressed_bytes": 25028,
+      "compressed_header": 3516,
+      "decisions_checked": 407,
+      "fine_bytes": 21512,
+      "header": 3696,
+      "refetches": 81
+    },
+    "0.9/2/box": {
+      "bytes": 36929,
+      "certified": 7,
+      "compressed_bytes": 36654,
+      "compressed_header": 2365,
+      "decisions_checked": 407,
+      "fine_bytes": 34289,
+      "header": 2640,
+      "refetches": 132
+    },
+    "0.9/2/shell": {
+      "bytes": 25208,
+      "certified": 210,
+      "compressed_bytes": 25028,
+      "compressed_header": 3516,
+      "decisions_checked": 407,
+      "fine_bytes": 21512,
+      "header": 3696,
+      "refetches": 81
+    },
+    "0.9/4/both": {
+      "bytes": 17758,
+      "certified": 326,
+      "compressed_bytes": 16701,
+      "compressed_header": 5147,
+      "decisions_checked": 407,
+      "fine_bytes": 11554,
+      "header": 6204,
+      "refetches": 44
+    },
+    "0.9/4/box": {
+      "bytes": 30884,
+      "certified": 159,
+      "compressed_bytes": 29755,
+      "compressed_header": 4019,
+      "decisions_checked": 407,
+      "fine_bytes": 25736,
+      "header": 5148,
+      "refetches": 99
+    },
+    "0.9/4/shell": {
+      "bytes": 17758,
+      "certified": 326,
+      "compressed_bytes": 16701,
+      "compressed_header": 5147,
+      "decisions_checked": 407,
+      "fine_bytes": 11554,
+      "header": 6204,
+      "refetches": 44
+    },
+    "0.9/8/both": {
+      "bytes": 11809,
+      "certified": 403,
+      "compressed_bytes": 8873,
+      "compressed_header": 8284,
+      "decisions_checked": 407,
+      "fine_bytes": 589,
+      "header": 11220,
+      "refetches": 2
+    },
+    "0.9/8/box": {
+      "bytes": 11996,
+      "certified": 397,
+      "compressed_bytes": 9014,
+      "compressed_header": 7182,
+      "decisions_checked": 407,
+      "fine_bytes": 1832,
+      "header": 10164,
+      "refetches": 7
+    },
+    "0.9/8/shell": {
+      "bytes": 11809,
+      "certified": 403,
+      "compressed_bytes": 8873,
+      "compressed_header": 8284,
+      "decisions_checked": 407,
+      "fine_bytes": 589,
+      "header": 11220,
+      "refetches": 2
+    }
+  },
+  "windows": {
+    "0.8/1/both/BigRoom/2": {
+      "bytes": 2814,
+      "certified": 3,
+      "compressed_bytes": 2811,
+      "compressed_header": 195,
+      "decisions_checked": 36,
+      "fine_bytes": 2616,
+      "header": 198,
+      "refetches": 9
+    },
+    "0.8/1/both/BigRoom/3": {
+      "bytes": 10406,
+      "certified": 4,
+      "compressed_bytes": 10389,
+      "compressed_header": 685,
+      "decisions_checked": 63,
+      "fine_bytes": 9704,
+      "header": 702,
+      "refetches": 36
+    },
+    "0.8/1/both/BigRoom/4": {
+      "bytes": 6503,
+      "certified": 4,
+      "compressed_bytes": 6505,
+      "compressed_header": 470,
+      "decisions_checked": 66,
+      "fine_bytes": 6035,
+      "header": 468,
+      "refetches": 24
+    },
+    "0.8/1/both/Kitchen/2": {
+      "bytes": 2227,
+      "certified": 6,
+      "compressed_bytes": 2230,
+      "compressed_header": 147,
+      "decisions_checked": 22,
+      "fine_bytes": 2083,
+      "header": 144,
+      "refetches": 7
+    },
+    "0.8/1/both/Kitchen/3": {
+      "bytes": 2658,
+      "certified": 3,
+      "compressed_bytes": 2658,
+      "compressed_header": 180,
+      "decisions_checked": 28,
+      "fine_bytes": 2478,
+      "header": 180,
+      "refetches": 9
+    },
+    "0.8/1/both/LivingArea/2": {
+      "bytes": 1904,
+      "certified": 7,
+      "compressed_bytes": 1909,
+      "compressed_header": 185,
+      "decisions_checked": 19,
+      "fine_bytes": 1724,
+      "header": 180,
+      "refetches": 7
+    },
+    "0.8/1/both/LivingArea/3": {
+      "bytes": 860,
+      "certified": 20,
+      "compressed_bytes": 864,
+      "compressed_header": 166,
+      "decisions_checked": 28,
+      "fine_bytes": 698,
+      "header": 162,
+      "refetches": 4
+    },
+    "0.8/1/both/Office/2": {
+      "bytes": 1575,
+      "certified": 5,
+      "compressed_bytes": 1577,
+      "compressed_header": 128,
+      "decisions_checked": 18,
+      "fine_bytes": 1449,
+      "header": 126,
+      "refetches": 6
+    },
+    "0.8/1/both/Office/3": {
+      "bytes": 2449,
+      "compressed_bytes": 2450,
+      "compressed_header": 181,
+      "decisions_checked": 27,
+      "fine_bytes": 2269,
+      "header": 180,
+      "refetches": 10
+    },
+    "0.8/1/both/SmallRoom/2": {
+      "bytes": 2793,
+      "certified": 1,
+      "compressed_bytes": 2783,
+      "compressed_header": 170,
+      "decisions_checked": 31,
+      "fine_bytes": 2613,
+      "header": 180,
+      "refetches": 10
+    },
+    "0.8/1/both/SmallRoom/3": {
+      "bytes": 4532,
+      "certified": 1,
+      "compressed_bytes": 4518,
+      "compressed_header": 310,
+      "decisions_checked": 51,
+      "fine_bytes": 4208,
+      "header": 324,
+      "refetches": 17
+    },
+    "0.8/1/box/BigRoom/2": {
+      "bytes": 3308,
+      "compressed_bytes": 3319,
+      "compressed_header": 121,
+      "decisions_checked": 36,
+      "fine_bytes": 3198,
+      "header": 110,
+      "refetches": 11
+    },
+    "0.8/1/box/BigRoom/3": {
+      "bytes": 10917,
+      "compressed_bytes": 10956,
+      "compressed_header": 429,
+      "decisions_checked": 63,
+      "fine_bytes": 10527,
+      "header": 390,
+      "refetches": 39
+    },
+    "0.8/1/box/BigRoom/4": {
+      "bytes": 6995,
+      "compressed_bytes": 7021,
+      "compressed_header": 286,
+      "decisions_checked": 66,
+      "fine_bytes": 6735,
+      "header": 260,
+      "refetches": 26
+    },
+    "0.8/1/box/Kitchen/2": {
+      "bytes": 2477,
+      "compressed_bytes": 2485,
+      "compressed_header": 88,
+      "decisions_checked": 22,
+      "fine_bytes": 2397,
+      "header": 80,
+      "refetches": 8
+    },
+    "0.8/1/box/Kitchen/3": {
+      "bytes": 2803,
+      "compressed_bytes": 2813,
+      "compressed_header": 110,
+      "decisions_checked": 28,
+      "fine_bytes": 2703,
+      "header": 100,
+      "refetches": 10
+    },
+    "0.8/1/box/LivingArea/2": {
+      "bytes": 2290,
+      "compressed_bytes": 2300,
+      "compressed_header": 110,
+      "decisions_checked": 19,
+      "fine_bytes": 2190,
+      "header": 100,
+      "refetches": 10
+    },
+    "0.8/1/box/LivingArea/3": {
+      "bytes": 1723,
+      "compressed_bytes": 1732,
+      "compressed_header": 99,
+      "decisions_checked": 28,
+      "fine_bytes": 1633,
+      "header": 90,
+      "refetches": 9
+    },
+    "0.8/1/box/Office/2": {
+      "bytes": 1715,
+      "compressed_bytes": 1722,
+      "compressed_header": 77,
+      "decisions_checked": 18,
+      "fine_bytes": 1645,
+      "header": 70,
+      "refetches": 7
+    },
+    "0.8/1/box/Office/3": {
+      "bytes": 2369,
+      "compressed_bytes": 2379,
+      "compressed_header": 110,
+      "decisions_checked": 27,
+      "fine_bytes": 2269,
+      "header": 100,
+      "refetches": 10
+    },
+    "0.8/1/box/SmallRoom/2": {
+      "bytes": 2713,
+      "compressed_bytes": 2723,
+      "compressed_header": 110,
+      "decisions_checked": 31,
+      "fine_bytes": 2613,
+      "header": 100,
+      "refetches": 10
+    },
+    "0.8/1/box/SmallRoom/3": {
+      "bytes": 4614,
+      "compressed_bytes": 4632,
+      "compressed_header": 198,
+      "decisions_checked": 51,
+      "fine_bytes": 4434,
+      "header": 180,
+      "refetches": 18
+    },
+    "0.8/1/shell/BigRoom/2": {
+      "bytes": 2814,
+      "certified": 3,
+      "compressed_bytes": 2811,
+      "compressed_header": 195,
+      "decisions_checked": 36,
+      "fine_bytes": 2616,
+      "header": 198,
+      "refetches": 9
+    },
+    "0.8/1/shell/BigRoom/3": {
+      "bytes": 10406,
+      "certified": 4,
+      "compressed_bytes": 10389,
+      "compressed_header": 685,
+      "decisions_checked": 63,
+      "fine_bytes": 9704,
+      "header": 702,
+      "refetches": 36
+    },
+    "0.8/1/shell/BigRoom/4": {
+      "bytes": 6503,
+      "certified": 4,
+      "compressed_bytes": 6505,
+      "compressed_header": 470,
+      "decisions_checked": 66,
+      "fine_bytes": 6035,
+      "header": 468,
+      "refetches": 24
+    },
+    "0.8/1/shell/Kitchen/2": {
+      "bytes": 2227,
+      "certified": 6,
+      "compressed_bytes": 2230,
+      "compressed_header": 147,
+      "decisions_checked": 22,
+      "fine_bytes": 2083,
+      "header": 144,
+      "refetches": 7
+    },
+    "0.8/1/shell/Kitchen/3": {
+      "bytes": 2658,
+      "certified": 3,
+      "compressed_bytes": 2658,
+      "compressed_header": 180,
+      "decisions_checked": 28,
+      "fine_bytes": 2478,
+      "header": 180,
+      "refetches": 9
+    },
+    "0.8/1/shell/LivingArea/2": {
+      "bytes": 1904,
+      "certified": 7,
+      "compressed_bytes": 1909,
+      "compressed_header": 185,
+      "decisions_checked": 19,
+      "fine_bytes": 1724,
+      "header": 180,
+      "refetches": 7
+    },
+    "0.8/1/shell/LivingArea/3": {
+      "bytes": 860,
+      "certified": 20,
+      "compressed_bytes": 864,
+      "compressed_header": 166,
+      "decisions_checked": 28,
+      "fine_bytes": 698,
+      "header": 162,
+      "refetches": 4
+    },
+    "0.8/1/shell/Office/2": {
+      "bytes": 1575,
+      "certified": 5,
+      "compressed_bytes": 1577,
+      "compressed_header": 128,
+      "decisions_checked": 18,
+      "fine_bytes": 1449,
+      "header": 126,
+      "refetches": 6
+    },
+    "0.8/1/shell/Office/3": {
+      "bytes": 2449,
+      "compressed_bytes": 2450,
+      "compressed_header": 181,
+      "decisions_checked": 27,
+      "fine_bytes": 2269,
+      "header": 180,
+      "refetches": 10
+    },
+    "0.8/1/shell/SmallRoom/2": {
+      "bytes": 2793,
+      "certified": 1,
+      "compressed_bytes": 2783,
+      "compressed_header": 170,
+      "decisions_checked": 31,
+      "fine_bytes": 2613,
+      "header": 180,
+      "refetches": 10
+    },
+    "0.8/1/shell/SmallRoom/3": {
+      "bytes": 4532,
+      "certified": 1,
+      "compressed_bytes": 4518,
+      "compressed_header": 310,
+      "decisions_checked": 51,
+      "fine_bytes": 4208,
+      "header": 324,
+      "refetches": 17
+    },
+    "0.8/2/both/BigRoom/2": {
+      "bytes": 2298,
+      "certified": 17,
+      "compressed_bytes": 2287,
+      "compressed_header": 297,
+      "decisions_checked": 36,
+      "fine_bytes": 1990,
+      "header": 308,
+      "refetches": 7
+    },
+    "0.8/2/both/BigRoom/3": {
+      "bytes": 9502,
+      "certified": 16,
+      "compressed_bytes": 9453,
+      "compressed_header": 1043,
+      "decisions_checked": 63,
+      "fine_bytes": 8410,
+      "header": 1092,
+      "refetches": 31
+    },
+    "0.8/2/both/BigRoom/4": {
+      "bytes": 5783,
+      "certified": 22,
+      "compressed_bytes": 5746,
+      "compressed_header": 691,
+      "decisions_checked": 66,
+      "fine_bytes": 5055,
+      "header": 728,
+      "refetches": 19
+    },
+    "0.8/2/both/Kitchen/2": {
+      "bytes": 1994,
+      "certified": 11,
+      "compressed_bytes": 1983,
+      "compressed_header": 213,
+      "decisions_checked": 22,
+      "fine_bytes": 1770,
+      "header": 224,
+      "refetches": 6
+    },
+    "0.8/2/both/Kitchen/3": {
+      "bytes": 1982,
+      "certified": 13,
+      "compressed_bytes": 1972,
+      "compressed_header": 270,
+      "decisions_checked": 28,
+      "fine_bytes": 1702,
+      "header": 280,
+      "refetches": 6
+    },
+    "0.8/2/both/LivingArea/2": {
+      "bytes": 1666,
+      "certified": 10,
+      "compressed_bytes": 1647,
+      "compressed_header": 261,
+      "decisions_checked": 19,
+      "fine_bytes": 1386,
+      "header": 280,
+      "refetches": 6
+    },
+    "0.8/2/both/LivingArea/3": {
+      "bytes": 951,
+      "certified": 19,
+      "compressed_bytes": 935,
+      "compressed_header": 236,
+      "decisions_checked": 28,
+      "fine_bytes": 699,
+      "header": 252,
+      "refetches": 4
+    },
+    "0.8/2/both/Office/2": {
+      "bytes": 1396,
+      "certified": 6,
+      "compressed_bytes": 1385,
+      "compressed_header": 185,
+      "decisions_checked": 18,
+      "fine_bytes": 1200,
+      "header": 196,
+      "refetches": 5
+    },
+    "0.8/2/both/Office/3": {
+      "bytes": 2549,
+      "certified": 4,
+      "compressed_bytes": 2538,
+      "compressed_header": 269,
+      "decisions_checked": 27,
+      "fine_bytes": 2269,
+      "header": 280,
+      "refetches": 10
+    },
+    "0.8/2/both/SmallRoom/2": {
+      "bytes": 1754,
+      "certified": 17,
+      "compressed_bytes": 1742,
+      "compressed_header": 268,
+      "decisions_checked": 31,
+      "fine_bytes": 1474,
+      "header": 280,
+      "refetches": 6
+    },
+    "0.8/2/both/SmallRoom/3": {
+      "bytes": 4544,
+      "certified": 4,
+      "compressed_bytes": 4524,
+      "compressed_header": 484,
+      "decisions_checked": 51,
+      "fine_bytes": 4040,
+      "header": 504,
+      "refetches": 16
+    },
+    "0.8/2/box/BigRoom/2": {
+      "bytes": 3418,
+      "compressed_bytes": 3399,
+      "compressed_header": 201,
+      "decisions_checked": 36,
+      "fine_bytes": 3198,
+      "header": 220,
+      "refetches": 11
+    },
+    "0.8/2/box/BigRoom/3": {
+      "bytes": 11307,
+      "compressed_bytes": 11230,
+      "compressed_header": 703,
+      "decisions_checked": 63,
+      "fine_bytes": 10527,
+      "header": 780,
+      "refetches": 39
+    },
+    "0.8/2/box/BigRoom/4": {
+      "bytes": 7255,
+      "compressed_bytes": 7200,
+      "compressed_header": 465,
+      "decisions_checked": 66,
+      "fine_bytes": 6735,
+      "header": 520,
+      "refetches": 26
+    },
+    "0.8/2/box/Kitchen/2": {
+      "bytes": 2557,
+      "compressed_bytes": 2541,
+      "compressed_header": 144,
+      "decisions_checked": 22,
+      "fine_bytes": 2397,
+      "header": 160,
+      "refetches": 8
+    },
+    "0.8/2/box/Kitchen/3": {
+      "bytes": 2903,
+      "compressed_bytes": 2887,
+      "compressed_header": 184,
+      "decisions_checked": 28,
+      "fine_bytes": 2703,
+      "header": 200,
+      "refetches": 10
+    },
+    "0.8/2/box/LivingArea/2": {
+      "bytes": 2390,
+      "compressed_bytes": 2361,
+      "compressed_header": 171,
+      "decisions_checked": 19,
+      "fine_bytes": 2190,
+      "header": 200,
+      "refetches": 10
+    },
+    "0.8/2/box/LivingArea/3": {
+      "bytes": 1813,
+      "compressed_bytes": 1791,
+      "compressed_header": 158,
+      "decisions_checked": 28,
+      "fine_bytes": 1633,
+      "header": 180,
+      "refetches": 9
+    },
+    "0.8/2/box/Office/2": {
+      "bytes": 1785,
+      "compressed_bytes": 1769,
+      "compressed_header": 124,
+      "decisions_checked": 18,
+      "fine_bytes": 1645,
+      "header": 140,
+      "refetches": 7
+    },
+    "0.8/2/box/Office/3": {
+      "bytes": 2469,
+      "compressed_bytes": 2452,
+      "compressed_header": 183,
+      "decisions_checked": 27,
+      "fine_bytes": 2269,
+      "header": 200,
+      "refetches": 10
+    },
+    "0.8/2/box/SmallRoom/2": {
+      "bytes": 2813,
+      "compressed_bytes": 2794,
+      "compressed_header": 181,
+      "decisions_checked": 31,
+      "fine_bytes": 2613,
+      "header": 200,
+      "refetches": 10
+    },
+    "0.8/2/box/SmallRoom/3": {
+      "bytes": 4794,
+      "compressed_bytes": 4762,
+      "compressed_header": 328,
+      "decisions_checked": 51,
+      "fine_bytes": 4434,
+      "header": 360,
+      "refetches": 18
+    },
+    "0.8/2/shell/BigRoom/2": {
+      "bytes": 2298,
+      "certified": 17,
+      "compressed_bytes": 2287,
+      "compressed_header": 297,
+      "decisions_checked": 36,
+      "fine_bytes": 1990,
+      "header": 308,
+      "refetches": 7
+    },
+    "0.8/2/shell/BigRoom/3": {
+      "bytes": 9502,
+      "certified": 16,
+      "compressed_bytes": 9453,
+      "compressed_header": 1043,
+      "decisions_checked": 63,
+      "fine_bytes": 8410,
+      "header": 1092,
+      "refetches": 31
+    },
+    "0.8/2/shell/BigRoom/4": {
+      "bytes": 5783,
+      "certified": 22,
+      "compressed_bytes": 5746,
+      "compressed_header": 691,
+      "decisions_checked": 66,
+      "fine_bytes": 5055,
+      "header": 728,
+      "refetches": 19
+    },
+    "0.8/2/shell/Kitchen/2": {
+      "bytes": 1994,
+      "certified": 11,
+      "compressed_bytes": 1983,
+      "compressed_header": 213,
+      "decisions_checked": 22,
+      "fine_bytes": 1770,
+      "header": 224,
+      "refetches": 6
+    },
+    "0.8/2/shell/Kitchen/3": {
+      "bytes": 1982,
+      "certified": 13,
+      "compressed_bytes": 1972,
+      "compressed_header": 270,
+      "decisions_checked": 28,
+      "fine_bytes": 1702,
+      "header": 280,
+      "refetches": 6
+    },
+    "0.8/2/shell/LivingArea/2": {
+      "bytes": 1666,
+      "certified": 10,
+      "compressed_bytes": 1647,
+      "compressed_header": 261,
+      "decisions_checked": 19,
+      "fine_bytes": 1386,
+      "header": 280,
+      "refetches": 6
+    },
+    "0.8/2/shell/LivingArea/3": {
+      "bytes": 951,
+      "certified": 19,
+      "compressed_bytes": 935,
+      "compressed_header": 236,
+      "decisions_checked": 28,
+      "fine_bytes": 699,
+      "header": 252,
+      "refetches": 4
+    },
+    "0.8/2/shell/Office/2": {
+      "bytes": 1396,
+      "certified": 6,
+      "compressed_bytes": 1385,
+      "compressed_header": 185,
+      "decisions_checked": 18,
+      "fine_bytes": 1200,
+      "header": 196,
+      "refetches": 5
+    },
+    "0.8/2/shell/Office/3": {
+      "bytes": 2549,
+      "certified": 4,
+      "compressed_bytes": 2538,
+      "compressed_header": 269,
+      "decisions_checked": 27,
+      "fine_bytes": 2269,
+      "header": 280,
+      "refetches": 10
+    },
+    "0.8/2/shell/SmallRoom/2": {
+      "bytes": 1754,
+      "certified": 17,
+      "compressed_bytes": 1742,
+      "compressed_header": 268,
+      "decisions_checked": 31,
+      "fine_bytes": 1474,
+      "header": 280,
+      "refetches": 6
+    },
+    "0.8/2/shell/SmallRoom/3": {
+      "bytes": 4544,
+      "certified": 4,
+      "compressed_bytes": 4524,
+      "compressed_header": 484,
+      "decisions_checked": 51,
+      "fine_bytes": 4040,
+      "header": 504,
+      "refetches": 16
+    },
+    "0.8/4/both/BigRoom/2": {
+      "bytes": 986,
+      "certified": 33,
+      "compressed_bytes": 900,
+      "compressed_header": 431,
+      "decisions_checked": 36,
+      "fine_bytes": 469,
+      "header": 517,
+      "refetches": 2
+    },
+    "0.8/4/both/BigRoom/3": {
+      "bytes": 6122,
+      "certified": 44,
+      "compressed_bytes": 5885,
+      "compressed_header": 1596,
+      "decisions_checked": 63,
+      "fine_bytes": 4289,
+      "header": 1833,
+      "refetches": 16
+    },
+    "0.8/4/both/BigRoom/4": {
+      "bytes": 4281,
+      "certified": 43,
+      "compressed_bytes": 4087,
+      "compressed_header": 1028,
+      "decisions_checked": 66,
+      "fine_bytes": 3059,
+      "header": 1222,
+      "refetches": 11
+    },
+    "0.8/4/both/Kitchen/2": {
+      "bytes": 1199,
+      "certified": 18,
+      "compressed_bytes": 1153,
+      "compressed_header": 330,
+      "decisions_checked": 22,
+      "fine_bytes": 823,
+      "header": 376,
+      "refetches": 3
+    },
+    "0.8/4/both/Kitchen/3": {
+      "bytes": 1285,
+      "certified": 23,
+      "compressed_bytes": 1203,
+      "compressed_header": 388,
+      "decisions_checked": 28,
+      "fine_bytes": 815,
+      "header": 470,
+      "refetches": 3
+    },
+    "0.8/4/both/LivingArea/2": {
+      "bytes": 633,
+      "certified": 18,
+      "compressed_bytes": 533,
+      "compressed_header": 370,
+      "decisions_checked": 19,
+      "fine_bytes": 163,
+      "header": 470,
+      "refetches": 1
+    },
+    "0.8/4/both/LivingArea/3": {
+      "bytes": 714,
+      "certified": 22,
+      "compressed_bytes": 606,
+      "compressed_header": 315,
+      "decisions_checked": 28,
+      "fine_bytes": 291,
+      "header": 423,
+      "refetches": 2
+    },
+    "0.8/4/both/Office/2": {
+      "bytes": 556,
+      "certified": 17,
+      "compressed_bytes": 482,
+      "compressed_header": 255,
+      "decisions_checked": 18,
+      "fine_bytes": 227,
+      "header": 329,
+      "refetches": 1
+    },
+    "0.8/4/both/Office/3": {
+      "bytes": 976,
+      "certified": 24,
+      "compressed_bytes": 894,
+      "compressed_header": 388,
+      "decisions_checked": 27,
+      "fine_bytes": 506,
+      "header": 470,
+      "refetches": 3
+    },
+    "0.8/4/both/SmallRoom/2": {
+      "bytes": 1044,
+      "certified": 29,
+      "compressed_bytes": 936,
+      "compressed_header": 362,
+      "decisions_checked": 31,
+      "fine_bytes": 574,
+      "header": 470,
+      "refetches": 2
+    },
+    "0.8/4/both/SmallRoom/3": {
+      "bytes": 2461,
+      "certified": 32,
+      "compressed_bytes": 2300,
+      "compressed_header": 685,
+      "decisions_checked": 51,
+      "fine_bytes": 1615,
+      "header": 846,
+      "refetches": 7
+    },
+    "0.8/4/box/BigRoom/2": {
+      "bytes": 2223,
+      "certified": 26,
+      "compressed_bytes": 2132,
+      "compressed_header": 338,
+      "decisions_checked": 36,
+      "fine_bytes": 1794,
+      "header": 429,
+      "refetches": 6
+    },
+    "0.8/4/box/BigRoom/3": {
+      "bytes": 9821,
+      "certified": 22,
+      "compressed_bytes": 9563,
+      "compressed_header": 1263,
+      "decisions_checked": 63,
+      "fine_bytes": 8300,
+      "header": 1521,
+      "refetches": 30
+    },
+    "0.8/4/box/BigRoom/4": {
+      "bytes": 6373,
+      "certified": 19,
+      "compressed_bytes": 6166,
+      "compressed_header": 807,
+      "decisions_checked": 66,
+      "fine_bytes": 5359,
+      "header": 1014,
+      "refetches": 20
+    },
+    "0.8/4/box/Kitchen/2": {
+      "bytes": 1710,
+      "certified": 13,
+      "compressed_bytes": 1659,
+      "compressed_header": 261,
+      "decisions_checked": 22,
+      "fine_bytes": 1398,
+      "header": 312,
+      "refetches": 5
+    },
+    "0.8/4/box/Kitchen/3": {
+      "bytes": 2099,
+      "certified": 14,
+      "compressed_bytes": 2014,
+      "compressed_header": 305,
+      "decisions_checked": 28,
+      "fine_bytes": 1709,
+      "header": 390,
+      "refetches": 7
+    },
+    "0.8/4/box/LivingArea/2": {
+      "bytes": 1776,
+      "certified": 10,
+      "compressed_bytes": 1669,
+      "compressed_header": 283,
+      "decisions_checked": 19,
+      "fine_bytes": 1386,
+      "header": 390,
+      "refetches": 6
+    },
+    "0.8/4/box/LivingArea/3": {
+      "bytes": 1050,
+      "certified": 19,
+      "compressed_bytes": 933,
+      "compressed_header": 234,
+      "decisions_checked": 28,
+      "fine_bytes": 699,
+      "header": 351,
+      "refetches": 4
+    },
+    "0.8/4/box/Office/2": {
+      "bytes": 1473,
+      "certified": 6,
+      "compressed_bytes": 1397,
+      "compressed_header": 197,
+      "decisions_checked": 18,
+      "fine_bytes": 1200,
+      "header": 273,
+      "refetches": 5
+    },
+    "0.8/4/box/Office/3": {
+      "bytes": 2057,
+      "certified": 13,
+      "compressed_bytes": 1969,
+      "compressed_header": 302,
+      "decisions_checked": 27,
+      "fine_bytes": 1667,
+      "header": 390,
+      "refetches": 8
+    },
+    "0.8/4/box/SmallRoom/2": {
+      "bytes": 2216,
+      "certified": 11,
+      "compressed_bytes": 2103,
+      "compressed_header": 277,
+      "decisions_checked": 31,
+      "fine_bytes": 1826,
+      "header": 390,
+      "refetches": 8
+    },
+    "0.8/4/box/SmallRoom/3": {
+      "bytes": 4910,
+      "certified": 3,
+      "compressed_bytes": 4738,
+      "compressed_header": 530,
+      "decisions_checked": 51,
+      "fine_bytes": 4208,
+      "header": 702,
+      "refetches": 17
+    },
+    "0.8/4/shell/BigRoom/2": {
+      "bytes": 986,
+      "certified": 33,
+      "compressed_bytes": 900,
+      "compressed_header": 431,
+      "decisions_checked": 36,
+      "fine_bytes": 469,
+      "header": 517,
+      "refetches": 2
+    },
+    "0.8/4/shell/BigRoom/3": {
+      "bytes": 6122,
+      "certified": 44,
+      "compressed_bytes": 5885,
+      "compressed_header": 1596,
+      "decisions_checked": 63,
+      "fine_bytes": 4289,
+      "header": 1833,
+      "refetches": 16
+    },
+    "0.8/4/shell/BigRoom/4": {
+      "bytes": 4281,
+      "certified": 43,
+      "compressed_bytes": 4087,
+      "compressed_header": 1028,
+      "decisions_checked": 66,
+      "fine_bytes": 3059,
+      "header": 1222,
+      "refetches": 11
+    },
+    "0.8/4/shell/Kitchen/2": {
+      "bytes": 1199,
+      "certified": 18,
+      "compressed_bytes": 1153,
+      "compressed_header": 330,
+      "decisions_checked": 22,
+      "fine_bytes": 823,
+      "header": 376,
+      "refetches": 3
+    },
+    "0.8/4/shell/Kitchen/3": {
+      "bytes": 1285,
+      "certified": 23,
+      "compressed_bytes": 1203,
+      "compressed_header": 388,
+      "decisions_checked": 28,
+      "fine_bytes": 815,
+      "header": 470,
+      "refetches": 3
+    },
+    "0.8/4/shell/LivingArea/2": {
+      "bytes": 633,
+      "certified": 18,
+      "compressed_bytes": 533,
+      "compressed_header": 370,
+      "decisions_checked": 19,
+      "fine_bytes": 163,
+      "header": 470,
+      "refetches": 1
+    },
+    "0.8/4/shell/LivingArea/3": {
+      "bytes": 714,
+      "certified": 22,
+      "compressed_bytes": 606,
+      "compressed_header": 315,
+      "decisions_checked": 28,
+      "fine_bytes": 291,
+      "header": 423,
+      "refetches": 2
+    },
+    "0.8/4/shell/Office/2": {
+      "bytes": 556,
+      "certified": 17,
+      "compressed_bytes": 482,
+      "compressed_header": 255,
+      "decisions_checked": 18,
+      "fine_bytes": 227,
+      "header": 329,
+      "refetches": 1
+    },
+    "0.8/4/shell/Office/3": {
+      "bytes": 976,
+      "certified": 24,
+      "compressed_bytes": 894,
+      "compressed_header": 388,
+      "decisions_checked": 27,
+      "fine_bytes": 506,
+      "header": 470,
+      "refetches": 3
+    },
+    "0.8/4/shell/SmallRoom/2": {
+      "bytes": 1044,
+      "certified": 29,
+      "compressed_bytes": 936,
+      "compressed_header": 362,
+      "decisions_checked": 31,
+      "fine_bytes": 574,
+      "header": 470,
+      "refetches": 2
+    },
+    "0.8/4/shell/SmallRoom/3": {
+      "bytes": 2461,
+      "certified": 32,
+      "compressed_bytes": 2300,
+      "compressed_header": 685,
+      "decisions_checked": 51,
+      "fine_bytes": 1615,
+      "header": 846,
+      "refetches": 7
+    },
+    "0.8/8/both/BigRoom/2": {
+      "bytes": 935,
+      "certified": 36,
+      "compressed_bytes": 720,
+      "compressed_header": 720,
+      "decisions_checked": 36,
+      "header": 935
+    },
+    "0.8/8/both/BigRoom/3": {
+      "bytes": 3492,
+      "certified": 62,
+      "compressed_bytes": 2693,
+      "compressed_header": 2516,
+      "decisions_checked": 63,
+      "fine_bytes": 177,
+      "header": 3315,
+      "refetches": 1
+    },
+    "0.8/8/both/BigRoom/4": {
+      "bytes": 2210,
+      "certified": 66,
+      "compressed_bytes": 1633,
+      "compressed_header": 1633,
+      "decisions_checked": 66,
+      "header": 2210
+    },
+    "0.8/8/both/Kitchen/2": {
+      "bytes": 680,
+      "certified": 22,
+      "compressed_bytes": 556,
+      "compressed_header": 556,
+      "decisions_checked": 22,
+      "header": 680
+    },
+    "0.8/8/both/Kitchen/3": {
+      "bytes": 850,
+      "certified": 28,
+      "compressed_bytes": 678,
+      "compressed_header": 678,
+      "decisions_checked": 28,
+      "header": 850
+    },
+    "0.8/8/both/LivingArea/2": {
+      "bytes": 850,
+      "certified": 19,
+      "compressed_bytes": 565,
+      "compressed_header": 565,
+      "decisions_checked": 19,
+      "header": 850
+    },
+    "0.8/8/both/LivingArea/3": {
+      "bytes": 968,
+      "certified": 23,
+      "compressed_bytes": 661,
+      "compressed_header": 458,
+      "decisions_checked": 28,
+      "fine_bytes": 203,
+      "header": 765,
+      "refetches": 1
+    },
+    "0.8/8/both/Office/2": {
+      "bytes": 595,
+      "certified": 18,
+      "compressed_bytes": 400,
+      "compressed_header": 400,
+      "decisions_checked": 18,
+      "header": 595
+    },
+    "0.8/8/both/Office/3": {
+      "bytes": 933,
+      "certified": 26,
+      "compressed_bytes": 664,
+      "compressed_header": 581,
+      "decisions_checked": 27,
+      "fine_bytes": 83,
+      "header": 850,
+      "refetches": 1
+    },
+    "0.8/8/both/SmallRoom/2": {
+      "bytes": 850,
+      "certified": 31,
+      "compressed_bytes": 589,
+      "compressed_header": 589,
+      "decisions_checked": 31,
+      "header": 850
+    },
+    "0.8/8/both/SmallRoom/3": {
+      "bytes": 2055,
+      "certified": 45,
+      "compressed_bytes": 1660,
+      "compressed_header": 1135,
+      "decisions_checked": 51,
+      "fine_bytes": 525,
+      "header": 1530,
+      "refetches": 2
+    },
+    "0.8/8/box/BigRoom/2": {
+      "bytes": 847,
+      "certified": 36,
+      "compressed_bytes": 628,
+      "compressed_header": 628,
+      "decisions_checked": 36,
+      "header": 847
+    },
+    "0.8/8/box/BigRoom/3": {
+      "bytes": 3180,
+      "certified": 62,
+      "compressed_bytes": 2371,
+      "compressed_header": 2194,
+      "decisions_checked": 63,
+      "fine_bytes": 177,
+      "header": 3003,
+      "refetches": 1
+    },
+    "0.8/8/box/BigRoom/4": {
+      "bytes": 2365,
+      "certified": 65,
+      "compressed_bytes": 1781,
+      "compressed_header": 1418,
+      "decisions_checked": 66,
+      "fine_bytes": 363,
+      "header": 2002,
+      "refetches": 1
+    },
+    "0.8/8/box/Kitchen/2": {
+      "bytes": 792,
+      "certified": 21,
+      "compressed_bytes": 662,
+      "compressed_header": 486,
+      "decisions_checked": 22,
+      "fine_bytes": 176,
+      "header": 616,
+      "refetches": 1
+    },
+    "0.8/8/box/Kitchen/3": {
+      "bytes": 946,
+      "certified": 27,
+      "compressed_bytes": 769,
+      "compressed_header": 593,
+      "decisions_checked": 28,
+      "fine_bytes": 176,
+      "header": 770,
+      "refetches": 1
+    },
+    "0.8/8/box/LivingArea/2": {
+      "bytes": 770,
+      "certified": 19,
+      "compressed_bytes": 480,
+      "compressed_header": 480,
+      "decisions_checked": 19,
+      "header": 770
+    },
+    "0.8/8/box/LivingArea/3": {
+      "bytes": 896,
+      "certified": 23,
+      "compressed_bytes": 584,
+      "compressed_header": 381,
+      "decisions_checked": 28,
+      "fine_bytes": 203,
+      "header": 693,
+      "refetches": 1
+    },
+    "0.8/8/box/Office/2": {
+      "bytes": 539,
+      "certified": 18,
+      "compressed_bytes": 343,
+      "compressed_header": 343,
+      "decisions_checked": 18,
+      "header": 539
+    },
+    "0.8/8/box/Office/3": {
+      "bytes": 853,
+      "certified": 26,
+      "compressed_bytes": 580,
+      "compressed_header": 497,
+      "decisions_checked": 27,
+      "fine_bytes": 83,
+      "header": 770,
+      "refetches": 1
+    },
+    "0.8/8/box/SmallRoom/2": {
+      "bytes": 770,
+      "certified": 31,
+      "compressed_bytes": 505,
+      "compressed_header": 505,
+      "decisions_checked": 31,
+      "header": 770
+    },
+    "0.8/8/box/SmallRoom/3": {
+      "bytes": 2141,
+      "certified": 44,
+      "compressed_bytes": 1739,
+      "compressed_header": 984,
+      "decisions_checked": 51,
+      "fine_bytes": 755,
+      "header": 1386,
+      "refetches": 3
+    },
+    "0.8/8/shell/BigRoom/2": {
+      "bytes": 935,
+      "certified": 36,
+      "compressed_bytes": 720,
+      "compressed_header": 720,
+      "decisions_checked": 36,
+      "header": 935
+    },
+    "0.8/8/shell/BigRoom/3": {
+      "bytes": 3492,
+      "certified": 62,
+      "compressed_bytes": 2693,
+      "compressed_header": 2516,
+      "decisions_checked": 63,
+      "fine_bytes": 177,
+      "header": 3315,
+      "refetches": 1
+    },
+    "0.8/8/shell/BigRoom/4": {
+      "bytes": 2210,
+      "certified": 66,
+      "compressed_bytes": 1633,
+      "compressed_header": 1633,
+      "decisions_checked": 66,
+      "header": 2210
+    },
+    "0.8/8/shell/Kitchen/2": {
+      "bytes": 680,
+      "certified": 22,
+      "compressed_bytes": 556,
+      "compressed_header": 556,
+      "decisions_checked": 22,
+      "header": 680
+    },
+    "0.8/8/shell/Kitchen/3": {
+      "bytes": 850,
+      "certified": 28,
+      "compressed_bytes": 678,
+      "compressed_header": 678,
+      "decisions_checked": 28,
+      "header": 850
+    },
+    "0.8/8/shell/LivingArea/2": {
+      "bytes": 850,
+      "certified": 19,
+      "compressed_bytes": 565,
+      "compressed_header": 565,
+      "decisions_checked": 19,
+      "header": 850
+    },
+    "0.8/8/shell/LivingArea/3": {
+      "bytes": 968,
+      "certified": 23,
+      "compressed_bytes": 661,
+      "compressed_header": 458,
+      "decisions_checked": 28,
+      "fine_bytes": 203,
+      "header": 765,
+      "refetches": 1
+    },
+    "0.8/8/shell/Office/2": {
+      "bytes": 595,
+      "certified": 18,
+      "compressed_bytes": 400,
+      "compressed_header": 400,
+      "decisions_checked": 18,
+      "header": 595
+    },
+    "0.8/8/shell/Office/3": {
+      "bytes": 933,
+      "certified": 26,
+      "compressed_bytes": 664,
+      "compressed_header": 581,
+      "decisions_checked": 27,
+      "fine_bytes": 83,
+      "header": 850,
+      "refetches": 1
+    },
+    "0.8/8/shell/SmallRoom/2": {
+      "bytes": 850,
+      "certified": 31,
+      "compressed_bytes": 589,
+      "compressed_header": 589,
+      "decisions_checked": 31,
+      "header": 850
+    },
+    "0.8/8/shell/SmallRoom/3": {
+      "bytes": 2055,
+      "certified": 45,
+      "compressed_bytes": 1660,
+      "compressed_header": 1135,
+      "decisions_checked": 51,
+      "fine_bytes": 525,
+      "header": 1530,
+      "refetches": 2
+    },
+    "0.9/1/both/BigRoom/2": {
+      "bytes": 3010,
+      "certified": 2,
+      "compressed_bytes": 3007,
+      "compressed_header": 195,
+      "decisions_checked": 36,
+      "fine_bytes": 2812,
+      "header": 198,
+      "refetches": 10
+    },
+    "0.9/1/both/BigRoom/3": {
+      "bytes": 9243,
+      "certified": 4,
+      "compressed_bytes": 9233,
+      "compressed_header": 602,
+      "decisions_checked": 66,
+      "fine_bytes": 8631,
+      "header": 612,
+      "refetches": 32
+    },
+    "0.9/1/both/BigRoom/4": {
+      "bytes": 6526,
+      "certified": 4,
+      "compressed_bytes": 6532,
+      "compressed_header": 456,
+      "decisions_checked": 65,
+      "fine_bytes": 6076,
+      "header": 450,
+      "refetches": 24
+    },
+    "0.9/1/both/Kitchen/2": {
+      "bytes": 1045,
+      "certified": 15,
+      "compressed_bytes": 1051,
+      "compressed_header": 114,
+      "decisions_checked": 24,
+      "fine_bytes": 937,
+      "header": 108,
+      "refetches": 3
+    },
+    "0.9/1/both/Kitchen/3": {
+      "bytes": 2352,
+      "certified": 8,
+      "compressed_bytes": 2351,
+      "compressed_header": 161,
+      "decisions_checked": 29,
+      "fine_bytes": 2190,
+      "header": 162,
+      "refetches": 8
+    },
+    "0.9/1/both/LivingArea/2": {
+      "bytes": 1232,
+      "certified": 6,
+      "compressed_bytes": 1233,
+      "compressed_header": 109,
+      "decisions_checked": 23,
+      "fine_bytes": 1124,
+      "header": 108,
+      "refetches": 5
+    },
+    "0.9/1/both/LivingArea/3": {
+      "bytes": 828,
+      "certified": 16,
+      "compressed_bytes": 829,
+      "compressed_header": 109,
+      "decisions_checked": 30,
+      "fine_bytes": 720,
+      "header": 108,
+      "refetches": 3
+    },
+    "0.9/1/both/Office/2": {
+      "bytes": 1374,
+      "certified": 5,
+      "compressed_bytes": 1375,
+      "compressed_header": 109,
+      "decisions_checked": 20,
+      "fine_bytes": 1266,
+      "header": 108,
+      "refetches": 5
+    },
+    "0.9/1/both/Office/3": {
+      "bytes": 1441,
+      "compressed_bytes": 1443,
+      "compressed_header": 110,
+      "decisions_checked": 29,
+      "fine_bytes": 1333,
+      "header": 108,
+      "refetches": 6
+    },
+    "0.9/1/both/SmallRoom/2": {
+      "bytes": 1399,
+      "certified": 10,
+      "compressed_bytes": 1397,
+      "compressed_header": 142,
+      "decisions_checked": 33,
+      "fine_bytes": 1255,
+      "header": 144,
+      "refetches": 6
+    },
+    "0.9/1/both/SmallRoom/3": {
+      "bytes": 3679,
+      "certified": 1,
+      "compressed_bytes": 3674,
+      "compressed_header": 265,
+      "decisions_checked": 52,
+      "fine_bytes": 3409,
+      "header": 270,
+      "refetches": 14
+    },
+    "0.9/1/box/BigRoom/2": {
+      "bytes": 3308,
+      "compressed_bytes": 3319,
+      "compressed_header": 121,
+      "decisions_checked": 36,
+      "fine_bytes": 3198,
+      "header": 110,
+      "refetches": 11
+    },
+    "0.9/1/box/BigRoom/3": {
+      "bytes": 9519,
+      "compressed_bytes": 9553,
+      "compressed_header": 374,
+      "decisions_checked": 66,
+      "fine_bytes": 9179,
+      "header": 340,
+      "refetches": 34
+    },
+    "0.9/1/box/BigRoom/4": {
+      "bytes": 6699,
+      "compressed_bytes": 6724,
+      "compressed_header": 275,
+      "decisions_checked": 65,
+      "fine_bytes": 6449,
+      "header": 250,
+      "refetches": 25
+    },
+    "0.9/1/box/Kitchen/2": {
+      "bytes": 1909,
+      "compressed_bytes": 1915,
+      "compressed_header": 66,
+      "decisions_checked": 24,
+      "fine_bytes": 1849,
+      "header": 60,
+      "refetches": 6
+    },
+    "0.9/1/box/Kitchen/3": {
+      "bytes": 2560,
+      "compressed_bytes": 2569,
+      "compressed_header": 99,
+      "decisions_checked": 29,
+      "fine_bytes": 2470,
+      "header": 90,
+      "refetches": 9
+    },
+    "0.9/1/box/LivingArea/2": {
+      "bytes": 1432,
+      "compressed_bytes": 1438,
+      "compressed_header": 66,
+      "decisions_checked": 23,
+      "fine_bytes": 1372,
+      "header": 60,
+      "refetches": 6
+    },
+    "0.9/1/box/LivingArea/3": {
+      "bytes": 1329,
+      "compressed_bytes": 1335,
+      "compressed_header": 66,
+      "decisions_checked": 30,
+      "fine_bytes": 1269,
+      "header": 60,
+      "refetches": 6
+    },
+    "0.9/1/box/Office/2": {
+      "bytes": 1522,
+      "compressed_bytes": 1528,
+      "compressed_header": 66,
+      "decisions_checked": 20,
+      "fine_bytes": 1462,
+      "header": 60,
+      "refetches": 6
+    },
+    "0.9/1/box/Office/3": {
+      "bytes": 1393,
+      "compressed_bytes": 1399,
+      "compressed_header": 66,
+      "decisions_checked": 29,
+      "fine_bytes": 1333,
+      "header": 60,
+      "refetches": 6
+    },
+    "0.9/1/box/SmallRoom/2": {
+      "bytes": 2153,
+      "compressed_bytes": 2161,
+      "compressed_header": 88,
+      "decisions_checked": 33,
+      "fine_bytes": 2073,
+      "header": 80,
+      "refetches": 8
+    },
+    "0.9/1/box/SmallRoom/3": {
+      "bytes": 3785,
+      "compressed_bytes": 3800,
+      "compressed_header": 165,
+      "decisions_checked": 52,
+      "fine_bytes": 3635,
+      "header": 150,
+      "refetches": 15
+    },
+    "0.9/1/shell/BigRoom/2": {
+      "bytes": 3010,
+      "certified": 2,
+      "compressed_bytes": 3007,
+      "compressed_header": 195,
+      "decisions_checked": 36,
+      "fine_bytes": 2812,
+      "header": 198,
+      "refetches": 10
+    },
+    "0.9/1/shell/BigRoom/3": {
+      "bytes": 9243,
+      "certified": 4,
+      "compressed_bytes": 9233,
+      "compressed_header": 602,
+      "decisions_checked": 66,
+      "fine_bytes": 8631,
+      "header": 612,
+      "refetches": 32
+    },
+    "0.9/1/shell/BigRoom/4": {
+      "bytes": 6526,
+      "certified": 4,
+      "compressed_bytes": 6532,
+      "compressed_header": 456,
+      "decisions_checked": 65,
+      "fine_bytes": 6076,
+      "header": 450,
+      "refetches": 24
+    },
+    "0.9/1/shell/Kitchen/2": {
+      "bytes": 1045,
+      "certified": 15,
+      "compressed_bytes": 1051,
+      "compressed_header": 114,
+      "decisions_checked": 24,
+      "fine_bytes": 937,
+      "header": 108,
+      "refetches": 3
+    },
+    "0.9/1/shell/Kitchen/3": {
+      "bytes": 2352,
+      "certified": 8,
+      "compressed_bytes": 2351,
+      "compressed_header": 161,
+      "decisions_checked": 29,
+      "fine_bytes": 2190,
+      "header": 162,
+      "refetches": 8
+    },
+    "0.9/1/shell/LivingArea/2": {
+      "bytes": 1232,
+      "certified": 6,
+      "compressed_bytes": 1233,
+      "compressed_header": 109,
+      "decisions_checked": 23,
+      "fine_bytes": 1124,
+      "header": 108,
+      "refetches": 5
+    },
+    "0.9/1/shell/LivingArea/3": {
+      "bytes": 828,
+      "certified": 16,
+      "compressed_bytes": 829,
+      "compressed_header": 109,
+      "decisions_checked": 30,
+      "fine_bytes": 720,
+      "header": 108,
+      "refetches": 3
+    },
+    "0.9/1/shell/Office/2": {
+      "bytes": 1374,
+      "certified": 5,
+      "compressed_bytes": 1375,
+      "compressed_header": 109,
+      "decisions_checked": 20,
+      "fine_bytes": 1266,
+      "header": 108,
+      "refetches": 5
+    },
+    "0.9/1/shell/Office/3": {
+      "bytes": 1441,
+      "compressed_bytes": 1443,
+      "compressed_header": 110,
+      "decisions_checked": 29,
+      "fine_bytes": 1333,
+      "header": 108,
+      "refetches": 6
+    },
+    "0.9/1/shell/SmallRoom/2": {
+      "bytes": 1399,
+      "certified": 10,
+      "compressed_bytes": 1397,
+      "compressed_header": 142,
+      "decisions_checked": 33,
+      "fine_bytes": 1255,
+      "header": 144,
+      "refetches": 6
+    },
+    "0.9/1/shell/SmallRoom/3": {
+      "bytes": 3679,
+      "certified": 1,
+      "compressed_bytes": 3674,
+      "compressed_header": 265,
+      "decisions_checked": 52,
+      "fine_bytes": 3409,
+      "header": 270,
+      "refetches": 14
+    },
+    "0.9/2/both/BigRoom/2": {
+      "bytes": 2109,
+      "certified": 19,
+      "compressed_bytes": 2098,
+      "compressed_header": 297,
+      "decisions_checked": 36,
+      "fine_bytes": 1801,
+      "header": 308,
+      "refetches": 6
+    },
+    "0.9/2/both/BigRoom/3": {
+      "bytes": 8160,
+      "certified": 19,
+      "compressed_bytes": 8110,
+      "compressed_header": 902,
+      "decisions_checked": 66,
+      "fine_bytes": 7208,
+      "header": 952,
+      "refetches": 26
+    },
+    "0.9/2/both/BigRoom/4": {
+      "bytes": 5241,
+      "certified": 29,
+      "compressed_bytes": 5204,
+      "compressed_header": 663,
+      "decisions_checked": 65,
+      "fine_bytes": 4541,
+      "header": 700,
+      "refetches": 17
+    },
+    "0.9/2/both/Kitchen/2": {
+      "bytes": 1390,
+      "certified": 14,
+      "compressed_bytes": 1381,
+      "compressed_header": 159,
+      "decisions_checked": 24,
+      "fine_bytes": 1222,
+      "header": 168,
+      "refetches": 4
+    },
+    "0.9/2/both/Kitchen/3": {
+      "bytes": 1876,
+      "certified": 18,
+      "compressed_bytes": 1867,
+      "compressed_header": 243,
+      "decisions_checked": 29,
+      "fine_bytes": 1624,
+      "header": 252,
+      "refetches": 6
+    },
+    "0.9/2/both/LivingArea/2": {
+      "bytes": 1136,
+      "certified": 11,
+      "compressed_bytes": 1125,
+      "compressed_header": 157,
+      "decisions_checked": 23,
+      "fine_bytes": 968,
+      "header": 168,
+      "refetches": 4
+    },
+    "0.9/2/both/LivingArea/3": {
+      "bytes": 630,
+      "certified": 21,
+      "compressed_bytes": 621,
+      "compressed_header": 159,
+      "decisions_checked": 30,
+      "fine_bytes": 462,
+      "header": 168,
+      "refetches": 2
+    },
+    "0.9/2/both/Office/2": {
+      "bytes": 849,
+      "certified": 14,
+      "compressed_bytes": 839,
+      "compressed_header": 158,
+      "decisions_checked": 20,
+      "fine_bytes": 681,
+      "header": 168,
+      "refetches": 3
+    },
+    "0.9/2/both/Office/3": {
+      "bytes": 740,
+      "certified": 15,
+      "compressed_bytes": 733,
+      "compressed_header": 161,
+      "decisions_checked": 29,
+      "fine_bytes": 572,
+      "header": 168,
+      "refetches": 3
+    },
+    "0.9/2/both/SmallRoom/2": {
+      "bytes": 878,
+      "certified": 22,
+      "compressed_bytes": 869,
+      "compressed_header": 215,
+      "decisions_checked": 33,
+      "fine_bytes": 654,
+      "header": 224,
+      "refetches": 3
+    },
+    "0.9/2/both/SmallRoom/3": {
+      "bytes": 2199,
+      "certified": 28,
+      "compressed_bytes": 2181,
+      "compressed_header": 402,
+      "decisions_checked": 52,
+      "fine_bytes": 1779,
+      "header": 420,
+      "refetches": 7
+    },
+    "0.9/2/box/BigRoom/2": {
+      "bytes": 3418,
+      "compressed_bytes": 3399,
+      "compressed_header": 201,
+      "decisions_checked": 36,
+      "fine_bytes": 3198,
+      "header": 220,
+      "refetches": 11
+    },
+    "0.9/2/box/BigRoom/3": {
+      "bytes": 9859,
+      "compressed_bytes": 9783,
+      "compressed_header": 604,
+      "decisions_checked": 66,
+      "fine_bytes": 9179,
+      "header": 680,
+      "refetches": 34
+    },
+    "0.9/2/box/BigRoom/4": {
+      "bytes": 6949,
+      "compressed_bytes": 6894,
+      "compressed_header": 445,
+      "decisions_checked": 65,
+      "fine_bytes": 6449,
+      "header": 500,
+      "refetches": 25
+    },
+    "0.9/2/box/Kitchen/2": {
+      "bytes": 1969,
+      "compressed_bytes": 1955,
+      "compressed_header": 106,
+      "decisions_checked": 24,
+      "fine_bytes": 1849,
+      "header": 120,
+      "refetches": 6
+    },
+    "0.9/2/box/Kitchen/3": {
+      "bytes": 2650,
+      "certified": 2,
+      "compressed_bytes": 2636,
+      "compressed_header": 166,
+      "decisions_checked": 29,
+      "fine_bytes": 2470,
+      "header": 180,
+      "refetches": 9
+    },
+    "0.9/2/box/LivingArea/2": {
+      "bytes": 1492,
+      "compressed_bytes": 1475,
+      "compressed_header": 103,
+      "decisions_checked": 23,
+      "fine_bytes": 1372,
+      "header": 120,
+      "refetches": 6
+    },
+    "0.9/2/box/LivingArea/3": {
+      "bytes": 1389,
+      "certified": 5,
+      "compressed_bytes": 1376,
+      "compressed_header": 107,
+      "decisions_checked": 30,
+      "fine_bytes": 1269,
+      "header": 120,
+      "refetches": 6
+    },
+    "0.9/2/box/Office/2": {
+      "bytes": 1582,
+      "compressed_bytes": 1568,
+      "compressed_header": 106,
+      "decisions_checked": 20,
+      "fine_bytes": 1462,
+      "header": 120,
+      "refetches": 6
+    },
+    "0.9/2/box/Office/3": {
+      "bytes": 1453,
+      "compressed_bytes": 1443,
+      "compressed_header": 110,
+      "decisions_checked": 29,
+      "fine_bytes": 1333,
+      "header": 120,
+      "refetches": 6
+    },
+    "0.9/2/box/SmallRoom/2": {
+      "bytes": 2233,
+      "compressed_bytes": 2219,
+      "compressed_header": 146,
+      "decisions_checked": 33,
+      "fine_bytes": 2073,
+      "header": 160,
+      "refetches": 8
+    },
+    "0.9/2/box/SmallRoom/3": {
+      "bytes": 3935,
+      "compressed_bytes": 3906,
+      "compressed_header": 271,
+      "decisions_checked": 52,
+      "fine_bytes": 3635,
+      "header": 300,
+      "refetches": 15
+    },
+    "0.9/2/shell/BigRoom/2": {
+      "bytes": 2109,
+      "certified": 19,
+      "compressed_bytes": 2098,
+      "compressed_header": 297,
+      "decisions_checked": 36,
+      "fine_bytes": 1801,
+      "header": 308,
+      "refetches": 6
+    },
+    "0.9/2/shell/BigRoom/3": {
+      "bytes": 8160,
+      "certified": 19,
+      "compressed_bytes": 8110,
+      "compressed_header": 902,
+      "decisions_checked": 66,
+      "fine_bytes": 7208,
+      "header": 952,
+      "refetches": 26
+    },
+    "0.9/2/shell/BigRoom/4": {
+      "bytes": 5241,
+      "certified": 29,
+      "compressed_bytes": 5204,
+      "compressed_header": 663,
+      "decisions_checked": 65,
+      "fine_bytes": 4541,
+      "header": 700,
+      "refetches": 17
+    },
+    "0.9/2/shell/Kitchen/2": {
+      "bytes": 1390,
+      "certified": 14,
+      "compressed_bytes": 1381,
+      "compressed_header": 159,
+      "decisions_checked": 24,
+      "fine_bytes": 1222,
+      "header": 168,
+      "refetches": 4
+    },
+    "0.9/2/shell/Kitchen/3": {
+      "bytes": 1876,
+      "certified": 18,
+      "compressed_bytes": 1867,
+      "compressed_header": 243,
+      "decisions_checked": 29,
+      "fine_bytes": 1624,
+      "header": 252,
+      "refetches": 6
+    },
+    "0.9/2/shell/LivingArea/2": {
+      "bytes": 1136,
+      "certified": 11,
+      "compressed_bytes": 1125,
+      "compressed_header": 157,
+      "decisions_checked": 23,
+      "fine_bytes": 968,
+      "header": 168,
+      "refetches": 4
+    },
+    "0.9/2/shell/LivingArea/3": {
+      "bytes": 630,
+      "certified": 21,
+      "compressed_bytes": 621,
+      "compressed_header": 159,
+      "decisions_checked": 30,
+      "fine_bytes": 462,
+      "header": 168,
+      "refetches": 2
+    },
+    "0.9/2/shell/Office/2": {
+      "bytes": 849,
+      "certified": 14,
+      "compressed_bytes": 839,
+      "compressed_header": 158,
+      "decisions_checked": 20,
+      "fine_bytes": 681,
+      "header": 168,
+      "refetches": 3
+    },
+    "0.9/2/shell/Office/3": {
+      "bytes": 740,
+      "certified": 15,
+      "compressed_bytes": 733,
+      "compressed_header": 161,
+      "decisions_checked": 29,
+      "fine_bytes": 572,
+      "header": 168,
+      "refetches": 3
+    },
+    "0.9/2/shell/SmallRoom/2": {
+      "bytes": 878,
+      "certified": 22,
+      "compressed_bytes": 869,
+      "compressed_header": 215,
+      "decisions_checked": 33,
+      "fine_bytes": 654,
+      "header": 224,
+      "refetches": 3
+    },
+    "0.9/2/shell/SmallRoom/3": {
+      "bytes": 2199,
+      "certified": 28,
+      "compressed_bytes": 2181,
+      "compressed_header": 402,
+      "decisions_checked": 52,
+      "fine_bytes": 1779,
+      "header": 420,
+      "refetches": 7
+    },
+    "0.9/4/both/BigRoom/2": {
+      "bytes": 986,
+      "certified": 33,
+      "compressed_bytes": 900,
+      "compressed_header": 431,
+      "decisions_checked": 36,
+      "fine_bytes": 469,
+      "header": 517,
+      "refetches": 2
+    },
+    "0.9/4/both/BigRoom/3": {
+      "bytes": 5661,
+      "certified": 43,
+      "compressed_bytes": 5445,
+      "compressed_header": 1382,
+      "decisions_checked": 66,
+      "fine_bytes": 4063,
+      "header": 1598,
+      "refetches": 15
+    },
+    "0.9/4/both/BigRoom/4": {
+      "bytes": 4319,
+      "certified": 50,
+      "compressed_bytes": 4124,
+      "compressed_header": 980,
+      "decisions_checked": 65,
+      "fine_bytes": 3144,
+      "header": 1175,
+      "refetches": 11
+    },
+    "0.9/4/both/Kitchen/2": {
+      "bytes": 572,
+      "certified": 23,
+      "compressed_bytes": 537,
+      "compressed_header": 247,
+      "decisions_checked": 24,
+      "fine_bytes": 290,
+      "header": 282,
+      "refetches": 1
+    },
+    "0.9/4/both/Kitchen/3": {
+      "bytes": 801,
+      "certified": 27,
+      "compressed_bytes": 729,
+      "compressed_header": 351,
+      "decisions_checked": 29,
+      "fine_bytes": 378,
+      "header": 423,
+      "refetches": 2
+    },
+    "0.9/4/both/LivingArea/2": {
+      "bytes": 827,
+      "certified": 17,
+      "compressed_bytes": 767,
+      "compressed_header": 222,
+      "decisions_checked": 23,
+      "fine_bytes": 545,
+      "header": 282,
+      "refetches": 2
+    },
+    "0.9/4/both/LivingArea/3": {
+      "bytes": 282,
+      "certified": 30,
+      "compressed_bytes": 220,
+      "compressed_header": 220,
+      "decisions_checked": 30,
+      "header": 282
+    },
+    "0.9/4/both/Office/2": {
+      "bytes": 963,
+      "certified": 16,
+      "compressed_bytes": 901,
+      "compressed_header": 220,
+      "decisions_checked": 20,
+      "fine_bytes": 681,
+      "header": 282,
+      "refetches": 3
+    },
+    "0.9/4/both/Office/3": {
+      "bytes": 771,
+      "certified": 21,
+      "compressed_bytes": 725,
+      "compressed_header": 236,
+      "decisions_checked": 29,
+      "fine_bytes": 489,
+      "header": 282,
+      "refetches": 2
+    },
+    "0.9/4/both/SmallRoom/2": {
+      "bytes": 674,
+      "certified": 28,
+      "compressed_bytes": 590,
+      "compressed_header": 292,
+      "decisions_checked": 33,
+      "fine_bytes": 298,
+      "header": 376,
+      "refetches": 1
+    },
+    "0.9/4/both/SmallRoom/3": {
+      "bytes": 1902,
+      "certified": 38,
+      "compressed_bytes": 1763,
+      "compressed_header": 566,
+      "decisions_checked": 52,
+      "fine_bytes": 1197,
+      "header": 705,
+      "refetches": 5
+    },
+    "0.9/4/box/BigRoom/2": {
+      "bytes": 2223,
+      "certified": 26,
+      "compressed_bytes": 2132,
+      "compressed_header": 338,
+      "decisions_checked": 36,
+      "fine_bytes": 1794,
+      "header": 429,
+      "refetches": 6
+    },
+    "0.9/4/box/BigRoom/3": {
+      "bytes": 9426,
+      "certified": 15,
+      "compressed_bytes": 9191,
+      "compressed_header": 1091,
+      "decisions_checked": 66,
+      "fine_bytes": 8100,
+      "header": 1326,
+      "refetches": 29
+    },
+    "0.9/4/box/BigRoom/4": {
+      "bytes": 6174,
+      "certified": 22,
+      "compressed_bytes": 5966,
+      "compressed_header": 767,
+      "decisions_checked": 65,
+      "fine_bytes": 5199,
+      "header": 975,
+      "refetches": 19
+    },
+    "0.9/4/box/Kitchen/2": {
+      "bytes": 1456,
+      "certified": 13,
+      "compressed_bytes": 1417,
+      "compressed_header": 195,
+      "decisions_checked": 24,
+      "fine_bytes": 1222,
+      "header": 234,
+      "refetches": 4
+    },
+    "0.9/4/box/Kitchen/3": {
+      "bytes": 2052,
+      "certified": 15,
+      "compressed_bytes": 1977,
+      "compressed_header": 276,
+      "decisions_checked": 29,
+      "fine_bytes": 1701,
+      "header": 351,
+      "refetches": 7
+    },
+    "0.9/4/box/LivingArea/2": {
+      "bytes": 1358,
+      "certified": 6,
+      "compressed_bytes": 1294,
+      "compressed_header": 170,
+      "decisions_checked": 23,
+      "fine_bytes": 1124,
+      "header": 234,
+      "refetches": 5
+    },
+    "0.9/4/box/LivingArea/3": {
+      "bytes": 696,
+      "certified": 21,
+      "compressed_bytes": 628,
+      "compressed_header": 166,
+      "decisions_checked": 30,
+      "fine_bytes": 462,
+      "header": 234,
+      "refetches": 2
+    },
+    "0.9/4/box/Office/2": {
+      "bytes": 1102,
+      "certified": 10,
+      "compressed_bytes": 1039,
+      "compressed_header": 171,
+      "decisions_checked": 20,
+      "fine_bytes": 868,
+      "header": 234,
+      "refetches": 4
+    },
+    "0.9/4/box/Office/3": {
+      "bytes": 1000,
+      "certified": 10,
+      "compressed_bytes": 950,
+      "compressed_header": 184,
+      "decisions_checked": 29,
+      "fine_bytes": 766,
+      "header": 234,
+      "refetches": 4
+    },
+    "0.9/4/box/SmallRoom/2": {
+      "bytes": 1403,
+      "certified": 18,
+      "compressed_bytes": 1316,
+      "compressed_header": 225,
+      "decisions_checked": 33,
+      "fine_bytes": 1091,
+      "header": 312,
+      "refetches": 5
+    },
+    "0.9/4/box/SmallRoom/3": {
+      "bytes": 3994,
+      "certified": 3,
+      "compressed_bytes": 3845,
+      "compressed_header": 436,
+      "decisions_checked": 52,
+      "fine_bytes": 3409,
+      "header": 585,
+      "refetches": 14
+    },
+    "0.9/4/shell/BigRoom/2": {
+      "bytes": 986,
+      "certified": 33,
+      "compressed_bytes": 900,
+      "compressed_header": 431,
+      "decisions_checked": 36,
+      "fine_bytes": 469,
+      "header": 517,
+      "refetches": 2
+    },
+    "0.9/4/shell/BigRoom/3": {
+      "bytes": 5661,
+      "certified": 43,
+      "compressed_bytes": 5445,
+      "compressed_header": 1382,
+      "decisions_checked": 66,
+      "fine_bytes": 4063,
+      "header": 1598,
+      "refetches": 15
+    },
+    "0.9/4/shell/BigRoom/4": {
+      "bytes": 4319,
+      "certified": 50,
+      "compressed_bytes": 4124,
+      "compressed_header": 980,
+      "decisions_checked": 65,
+      "fine_bytes": 3144,
+      "header": 1175,
+      "refetches": 11
+    },
+    "0.9/4/shell/Kitchen/2": {
+      "bytes": 572,
+      "certified": 23,
+      "compressed_bytes": 537,
+      "compressed_header": 247,
+      "decisions_checked": 24,
+      "fine_bytes": 290,
+      "header": 282,
+      "refetches": 1
+    },
+    "0.9/4/shell/Kitchen/3": {
+      "bytes": 801,
+      "certified": 27,
+      "compressed_bytes": 729,
+      "compressed_header": 351,
+      "decisions_checked": 29,
+      "fine_bytes": 378,
+      "header": 423,
+      "refetches": 2
+    },
+    "0.9/4/shell/LivingArea/2": {
+      "bytes": 827,
+      "certified": 17,
+      "compressed_bytes": 767,
+      "compressed_header": 222,
+      "decisions_checked": 23,
+      "fine_bytes": 545,
+      "header": 282,
+      "refetches": 2
+    },
+    "0.9/4/shell/LivingArea/3": {
+      "bytes": 282,
+      "certified": 30,
+      "compressed_bytes": 220,
+      "compressed_header": 220,
+      "decisions_checked": 30,
+      "header": 282
+    },
+    "0.9/4/shell/Office/2": {
+      "bytes": 963,
+      "certified": 16,
+      "compressed_bytes": 901,
+      "compressed_header": 220,
+      "decisions_checked": 20,
+      "fine_bytes": 681,
+      "header": 282,
+      "refetches": 3
+    },
+    "0.9/4/shell/Office/3": {
+      "bytes": 771,
+      "certified": 21,
+      "compressed_bytes": 725,
+      "compressed_header": 236,
+      "decisions_checked": 29,
+      "fine_bytes": 489,
+      "header": 282,
+      "refetches": 2
+    },
+    "0.9/4/shell/SmallRoom/2": {
+      "bytes": 674,
+      "certified": 28,
+      "compressed_bytes": 590,
+      "compressed_header": 292,
+      "decisions_checked": 33,
+      "fine_bytes": 298,
+      "header": 376,
+      "refetches": 1
+    },
+    "0.9/4/shell/SmallRoom/3": {
+      "bytes": 1902,
+      "certified": 38,
+      "compressed_bytes": 1763,
+      "compressed_header": 566,
+      "decisions_checked": 52,
+      "fine_bytes": 1197,
+      "header": 705,
+      "refetches": 5
+    },
+    "0.9/8/both/BigRoom/2": {
+      "bytes": 935,
+      "certified": 36,
+      "compressed_bytes": 720,
+      "compressed_header": 720,
+      "decisions_checked": 36,
+      "header": 935
+    },
+    "0.9/8/both/BigRoom/3": {
+      "bytes": 3230,
+      "certified": 63,
+      "compressed_bytes": 2529,
+      "compressed_header": 2189,
+      "decisions_checked": 66,
+      "fine_bytes": 340,
+      "header": 2890,
+      "refetches": 1
+    },
+    "0.9/8/both/BigRoom/4": {
+      "bytes": 2125,
+      "certified": 65,
+      "compressed_bytes": 1560,
+      "compressed_header": 1560,
+      "decisions_checked": 65,
+      "header": 2125
+    },
+    "0.9/8/both/Kitchen/2": {
+      "bytes": 510,
+      "certified": 24,
+      "compressed_bytes": 421,
+      "compressed_header": 421,
+      "decisions_checked": 24,
+      "header": 510
+    },
+    "0.9/8/both/Kitchen/3": {
+      "bytes": 765,
+      "certified": 29,
+      "compressed_bytes": 614,
+      "compressed_header": 614,
+      "decisions_checked": 29,
+      "header": 765
+    },
+    "0.9/8/both/LivingArea/2": {
+      "bytes": 510,
+      "certified": 23,
+      "compressed_bytes": 350,
+      "compressed_header": 350,
+      "decisions_checked": 23,
+      "header": 510
+    },
+    "0.9/8/both/LivingArea/3": {
+      "bytes": 510,
+      "certified": 30,
+      "compressed_bytes": 330,
+      "compressed_header": 330,
+      "decisions_checked": 30,
+      "header": 510
+    },
+    "0.9/8/both/Office/2": {
+      "bytes": 759,
+      "certified": 19,
+      "compressed_bytes": 599,
+      "compressed_header": 350,
+      "decisions_checked": 20,
+      "fine_bytes": 249,
+      "header": 510,
+      "refetches": 1
+    },
+    "0.9/8/both/Office/3": {
+      "bytes": 510,
+      "certified": 29,
+      "compressed_bytes": 347,
+      "compressed_header": 347,
+      "decisions_checked": 29,
+      "header": 510
+    },
+    "0.9/8/both/SmallRoom/2": {
+      "bytes": 680,
+      "certified": 33,
+      "compressed_bytes": 471,
+      "compressed_header": 471,
+      "decisions_checked": 33,
+      "header": 680
+    },
+    "0.9/8/both/SmallRoom/3": {
+      "bytes": 1275,
+      "certified": 52,
+      "compressed_bytes": 932,
+      "compressed_header": 932,
+      "decisions_checked": 52,
+      "header": 1275
+    },
+    "0.9/8/box/BigRoom/2": {
+      "bytes": 847,
+      "certified": 36,
+      "compressed_bytes": 628,
+      "compressed_header": 628,
+      "decisions_checked": 36,
+      "header": 847
+    },
+    "0.9/8/box/BigRoom/3": {
+      "bytes": 2958,
+      "certified": 63,
+      "compressed_bytes": 2249,
+      "compressed_header": 1909,
+      "decisions_checked": 66,
+      "fine_bytes": 340,
+      "header": 2618,
+      "refetches": 1
+    },
+    "0.9/8/box/BigRoom/4": {
+      "bytes": 2288,
+      "certified": 64,
+      "compressed_bytes": 1716,
+      "compressed_header": 1353,
+      "decisions_checked": 65,
+      "fine_bytes": 363,
+      "header": 1925,
+      "refetches": 1
+    },
+    "0.9/8/box/Kitchen/2": {
+      "bytes": 752,
+      "certified": 23,
+      "compressed_bytes": 658,
+      "compressed_header": 368,
+      "decisions_checked": 24,
+      "fine_bytes": 290,
+      "header": 462,
+      "refetches": 1
+    },
+    "0.9/8/box/Kitchen/3": {
+      "bytes": 869,
+      "certified": 28,
+      "compressed_bytes": 713,
+      "compressed_header": 537,
+      "decisions_checked": 29,
+      "fine_bytes": 176,
+      "header": 693,
+      "refetches": 1
+    },
+    "0.9/8/box/LivingArea/2": {
+      "bytes": 462,
+      "certified": 23,
+      "compressed_bytes": 300,
+      "compressed_header": 300,
+      "decisions_checked": 23,
+      "header": 462
+    },
+    "0.9/8/box/LivingArea/3": {
+      "bytes": 462,
+      "certified": 30,
+      "compressed_bytes": 278,
+      "compressed_header": 278,
+      "decisions_checked": 30,
+      "header": 462
+    },
+    "0.9/8/box/Office/2": {
+      "bytes": 916,
+      "certified": 17,
+      "compressed_bytes": 756,
+      "compressed_header": 302,
+      "decisions_checked": 20,
+      "fine_bytes": 454,
+      "header": 462,
+      "refetches": 2
+    },
+    "0.9/8/box/Office/3": {
+      "bytes": 671,
+      "certified": 28,
+      "compressed_bytes": 507,
+      "compressed_header": 298,
+      "decisions_checked": 29,
+      "fine_bytes": 209,
+      "header": 462,
+      "refetches": 1
+    },
+    "0.9/8/box/SmallRoom/2": {
+      "bytes": 616,
+      "certified": 33,
+      "compressed_bytes": 403,
+      "compressed_header": 403,
+      "decisions_checked": 33,
+      "header": 616
+    },
+    "0.9/8/box/SmallRoom/3": {
+      "bytes": 1155,
+      "certified": 52,
+      "compressed_bytes": 806,
+      "compressed_header": 806,
+      "decisions_checked": 52,
+      "header": 1155
+    },
+    "0.9/8/shell/BigRoom/2": {
+      "bytes": 935,
+      "certified": 36,
+      "compressed_bytes": 720,
+      "compressed_header": 720,
+      "decisions_checked": 36,
+      "header": 935
+    },
+    "0.9/8/shell/BigRoom/3": {
+      "bytes": 3230,
+      "certified": 63,
+      "compressed_bytes": 2529,
+      "compressed_header": 2189,
+      "decisions_checked": 66,
+      "fine_bytes": 340,
+      "header": 2890,
+      "refetches": 1
+    },
+    "0.9/8/shell/BigRoom/4": {
+      "bytes": 2125,
+      "certified": 65,
+      "compressed_bytes": 1560,
+      "compressed_header": 1560,
+      "decisions_checked": 65,
+      "header": 2125
+    },
+    "0.9/8/shell/Kitchen/2": {
+      "bytes": 510,
+      "certified": 24,
+      "compressed_bytes": 421,
+      "compressed_header": 421,
+      "decisions_checked": 24,
+      "header": 510
+    },
+    "0.9/8/shell/Kitchen/3": {
+      "bytes": 765,
+      "certified": 29,
+      "compressed_bytes": 614,
+      "compressed_header": 614,
+      "decisions_checked": 29,
+      "header": 765
+    },
+    "0.9/8/shell/LivingArea/2": {
+      "bytes": 510,
+      "certified": 23,
+      "compressed_bytes": 350,
+      "compressed_header": 350,
+      "decisions_checked": 23,
+      "header": 510
+    },
+    "0.9/8/shell/LivingArea/3": {
+      "bytes": 510,
+      "certified": 30,
+      "compressed_bytes": 330,
+      "compressed_header": 330,
+      "decisions_checked": 30,
+      "header": 510
+    },
+    "0.9/8/shell/Office/2": {
+      "bytes": 759,
+      "certified": 19,
+      "compressed_bytes": 599,
+      "compressed_header": 350,
+      "decisions_checked": 20,
+      "fine_bytes": 249,
+      "header": 510,
+      "refetches": 1
+    },
+    "0.9/8/shell/Office/3": {
+      "bytes": 510,
+      "certified": 29,
+      "compressed_bytes": 347,
+      "compressed_header": 347,
+      "decisions_checked": 29,
+      "header": 510
+    },
+    "0.9/8/shell/SmallRoom/2": {
+      "bytes": 680,
+      "certified": 33,
+      "compressed_bytes": 471,
+      "compressed_header": 471,
+      "decisions_checked": 33,
+      "header": 680
+    },
+    "0.9/8/shell/SmallRoom/3": {
+      "bytes": 1275,
+      "certified": 52,
+      "compressed_bytes": 932,
+      "compressed_header": 932,
+      "decisions_checked": 52,
+      "header": 1275
+    }
+  }
+}

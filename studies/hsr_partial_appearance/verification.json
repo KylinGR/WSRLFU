@@ -1,0 +1,11 @@
+{
+  "checks": {
+    "authorized_group_files": 250,
+    "full_or_permuted_recomputations": 3453,
+    "policy_replays": 22,
+    "unread_bins_permuted": 3064,
+    "unread_files_absent_and_blocked": 382,
+    "windows": 11
+  },
+  "source_trace_sha256": "14b56eee15da4778129b881b73072b4b95eb3aafc30602406e30f584b7654b50"
+}

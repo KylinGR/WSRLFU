@@ -1,0 +1,61 @@
+{
+  "active_vision": {
+    "fit.json": "1036ea67540d7b650dd8daa107657a610339d7834d0e5adea475f86900f9bd7d",
+    "geometry.json": "077d69ef62134145cd4fbb3d632b1758b63bc7f2f36aa54f47429d3f7d54d407",
+    "geometry_cohort.json": "7bfb72eacb16fa9d025f05b6f7208692a61fbdfd6fb9489a1730744ac5102316",
+    "results.json": "06b1b0c5febc76f832bd6f9e7fbf2a4a9d35ca1fb35e59d449bcc83644b44e5c",
+    "verification.json": "23a95053f4957a781bfdb5969343558aa031f5684876dc4d68e9ce699daf7391"
+  },
+  "appearance": {
+    "ambiguity_results.json": "32492738a050729df6fdcdb7a87c57bbdf987f37c1b2663aa5b3e79286e0e6b8",
+    "archive_sizes.json": "9c2c0bb5a191459a8d6f74b95687925adcf86006436a3adda4fb2c8acc4cd188",
+    "codec_ablation_results.json": "401406ec3232b2e7659ceb2c203b0176f054bc53bddc7c6f17bc6d99953d0cf1",
+    "permanent_results.json": "0d309c6132ac52a23b4cc870229c47f51ec24826ecea07215e4757f87baef599",
+    "progressive_results.json": "118e36ff2ebb64bb8f0b89c947fc9e0a689e72d423158383ec89c7bd8f97188e",
+    "quantized_results.json": "fdcb6de1d642564ebe3e23397ed4c805440ea757dcd60aded20d55949e26d33e",
+    "representation_verification.json": "884646718743ced72deaa349c9c6c40b7eb0c6f1cebda523089288f49c05cd1b",
+    "results.json": "a7bdf8ed12303f9b77b6e98e7581493c79a296abd484a46b96131a0e728d56b8",
+    "verification.json": "8d548ff1d5c7b3ee4cc696bdf1e6749d8424ff148071faf78560489f76b52f4b",
+    "wire_results.json": "e59b9c26642a245e793a26c997335e5f8eadc33a9310b913afd9b8aa23abed39",
+    "wire_verification.json": "6cde278411ae81510dd8347e865ae1043d6db50d21a5e9e7c064a181e53da290",
+    "write_uncertainty": "c1ffbc5a2a1cb92953280a423dda719192ca8094a2567d275debbc80782327cc"
+  },
+  "go2": {
+    "deterministic_fit.json": "c3f348a1919623dc02d2f960fe8b4f2f41860ec48edebbd53ca71da3ff60cd8c",
+    "deterministic_frozen.json": "00c0db33441520eeb08976afa32feabc5b727e25612774fd76f10750a2b33569",
+    "deterministic_test.json": "18acfaff7da31a2b37abea9e22aa500cb120a815e73b2c7a3224b490a23856e7",
+    "exact_results.json": "2b7ed13ffb157627b6e78e174ac11c432bbf07646553068fee0bc858afb0fc49",
+    "expiry_results.json": "11804ade4c241535949c85d52f44d3951c3c2612d20a269e6892bb52c46451aa",
+    "expiry_verification.json": "8f9958cf0557f1092d0a03c9538927d64f14322692669f9017c38a88200ea9cc",
+    "online_results.json": "585e860f6ace130fa4be4e6c18fb0a12364d5aa91f73dd4219b7a017ca6636c8",
+    "receipt_age_results.json": "14460f3f393724abfd3565ecb25e02278effd415845914431f8684f3d02f9503",
+    "tariff_results.json": "67811ea6114314b48a342161e6ff881e480ee7a883c5492f72d898a296ce1b83",
+    "training.json": "5b8bba8b4f9cce6c0322f0ce1f527b109387fa3b770d96b38d41d14dc1536e86",
+    "transfer_results.json": "fa2eb1913ebaab60b491cfbe0f94910f52858390c3abaf386999437935186bb8",
+    "verification.json": "3a5406e3904b2de81e7c79110458700a671d3e5525b23ec988da88c8f4181626"
+  },
+  "optical": {
+    "all_independent_per_room_and_overall_optical_results": "385e07986497733193530307dfc302bc83575fc6f64c518b547132f93b032fdd",
+    "frozen_weights_sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+    "independent_learnt_representation_audit": "1e3051646556d4b1eb27f78bdd1c814dacf80af0280067abf5b9cd08bc7106cc",
+    "learned_features": "02177807942583d3929a096cdd98517b91f9b79b4cd0c41ba10edfd5a6bdcedb",
+    "matched_float_decision_files": true
+  },
+  "source_until": {
+    "active_vision": "fresh extraction from entire upstream authors archive and separate pose sources",
+    "dinov2": "new GPU encoding at identified official revision on native ObChange points",
+    "go2": "public patrol-v9.0.0 outcomes containing all 936 scheduled branches",
+    "hsr": "verified fresh v9 RGB-D/point-cloud reconstruction, with original sensor inputs available",
+    "starbench": "source members only in a new workspace, no cached actor outputs"
+  },
+  "stage": "verified before publication",
+  "starbench": {
+    "caption_results.json": "0ea80b6e4621ec7efaaf7222208cb439a3db48337ad2d98fb26808df4f3d3654",
+    "caption_verification.json": "fccba7f54ffea83439d18ae3c64fd48c37a549679b02691b77635285cf83f408",
+    "matched_view_results.json": "50bbfbfcfc89cb88580ec8fb80305695f1190f7a972f51d0b963db35355fb0c9",
+    "matched_view_verification.json": "600d8b8da21cd45487d91ce7591be422c487facd35ae69ad51e2db4cc4f07d8d",
+    "results.json": "e460640a830fbb420e6b1dd5cc4931802c94b7461235f75d6c868a8aef3aaca9",
+    "source_audit.json": "6ede4b8898446249c2b9fbef5675c449c412bd41db0ab3082976c2e39984c139",
+    "verification.json": "ae45935ce0c0d99004cba6ed6e32ef023ee106e3386aa63f3f6ea80eb767126d"
+  }
+}

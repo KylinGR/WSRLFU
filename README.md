@@ -1,5 +1,7 @@
 # Selective semantic commitment in mobile robot patrols
 
+The v10 studies test when a past clock receipt can be forgotten and when the detail of a real visual memory can be withheld, compressed, or reopened. The same release includes a learned optical control on real HSR scans, 600 named requests at captured camera headings in the Active Vision Dataset, and 45 time-stamped searches in STARBench’s simulated apartments. [Paper](https://github.com/KylinGR/WSRLFU/releases/download/patrol-v10.0.0/unresolved-details.pdf) · [Results, task boundaries and reproduction](EVIDENCE_AND_MEMORY.md)
+
 A two-floor simulated Go2 can leave an archive closed until a work order becomes active if the current observation will still be available then. On records from a real mobile HSR, a single change to which visual match is stored can change which surface the next patrol queries. Release v9 contains the Go2 schedule and uncertainty experiments, the permissioned HSR reader, full comparisons and reproduction commands. [Research results and commands](SEMANTIC_COMMITMENT.md) · [Release and native simulation records](https://github.com/KylinGR/WSRLFU/releases/tag/patrol-v9.0.0)
 
 # What can a robot leave unknown until later?

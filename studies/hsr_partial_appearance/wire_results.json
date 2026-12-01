@@ -1,0 +1,174 @@
+{
+  "counts": {
+    "all": {
+      "1": {
+        "calls": 389,
+        "certified": 89,
+        "exact_pair": 222,
+        "integer_descriptor_pair": 45,
+        "original_hist_reconstructed": 389,
+        "tolerant_sort_switch": 244
+      },
+      "2": {
+        "calls": 389,
+        "certified": 204,
+        "exact_pair": 95,
+        "integer_descriptor_pair": 10,
+        "original_hist_reconstructed": 389,
+        "tolerant_sort_switch": 103
+      },
+      "4": {
+        "calls": 389,
+        "certified": 325,
+        "exact_pair": 18,
+        "integer_descriptor_pair": 1,
+        "original_hist_reconstructed": 389,
+        "tolerant_sort_switch": 20
+      },
+      "8": {
+        "calls": 389,
+        "certified": 384,
+        "exact_pair": 0,
+        "integer_descriptor_pair": 0,
+        "original_hist_reconstructed": 389,
+        "tolerant_sort_switch": 0
+      },
+      "blocks": {
+        "calls": 389,
+        "certified": 105,
+        "exact_pair": 84,
+        "integer_descriptor_pair": 47,
+        "original_hist_reconstructed": 389,
+        "tolerant_sort_switch": 189
+      }
+    },
+    "first_initial": {
+      "1": {
+        "calls": 88,
+        "certified": 16,
+        "exact_pair": 55,
+        "integer_descriptor_pair": 22,
+        "original_hist_reconstructed": 88,
+        "tolerant_sort_switch": 62
+      },
+      "2": {
+        "calls": 88,
+        "certified": 35,
+        "exact_pair": 29,
+        "integer_descriptor_pair": 4,
+        "original_hist_reconstructed": 88,
+        "tolerant_sort_switch": 32
+      },
+      "4": {
+        "calls": 88,
+        "certified": 64,
+        "exact_pair": 5,
+        "integer_descriptor_pair": 1,
+        "original_hist_reconstructed": 88,
+        "tolerant_sort_switch": 7
+      },
+      "8": {
+        "calls": 88,
+        "certified": 83,
+        "exact_pair": 0,
+        "integer_descriptor_pair": 0,
+        "original_hist_reconstructed": 88,
+        "tolerant_sort_switch": 0
+      },
+      "blocks": {
+        "calls": 88,
+        "certified": 18,
+        "exact_pair": 33,
+        "integer_descriptor_pair": 22,
+        "original_hist_reconstructed": 88,
+        "tolerant_sort_switch": 53
+      }
+    },
+    "first_use": {
+      "1": {
+        "calls": 158,
+        "certified": 27,
+        "exact_pair": 102,
+        "integer_descriptor_pair": 38,
+        "original_hist_reconstructed": 158,
+        "tolerant_sort_switch": 113
+      },
+      "2": {
+        "calls": 158,
+        "certified": 59,
+        "exact_pair": 60,
+        "integer_descriptor_pair": 8,
+        "original_hist_reconstructed": 158,
+        "tolerant_sort_switch": 64
+      },
+      "4": {
+        "calls": 158,
+        "certified": 114,
+        "exact_pair": 12,
+        "integer_descriptor_pair": 1,
+        "original_hist_reconstructed": 158,
+        "tolerant_sort_switch": 14
+      },
+      "8": {
+        "calls": 158,
+        "certified": 153,
+        "exact_pair": 0,
+        "integer_descriptor_pair": 0,
+        "original_hist_reconstructed": 158,
+        "tolerant_sort_switch": 0
+      },
+      "blocks": {
+        "calls": 158,
+        "certified": 32,
+        "exact_pair": 56,
+        "integer_descriptor_pair": 38,
+        "original_hist_reconstructed": 158,
+        "tolerant_sort_switch": 93
+      }
+    },
+    "first_written": {
+      "1": {
+        "calls": 70,
+        "certified": 11,
+        "exact_pair": 47,
+        "integer_descriptor_pair": 16,
+        "original_hist_reconstructed": 70,
+        "tolerant_sort_switch": 51
+      },
+      "2": {
+        "calls": 70,
+        "certified": 24,
+        "exact_pair": 31,
+        "integer_descriptor_pair": 4,
+        "original_hist_reconstructed": 70,
+        "tolerant_sort_switch": 32
+      },
+      "4": {
+        "calls": 70,
+        "certified": 50,
+        "exact_pair": 7,
+        "integer_descriptor_pair": 0,
+        "original_hist_reconstructed": 70,
+        "tolerant_sort_switch": 7
+      },
+      "8": {
+        "calls": 70,
+        "certified": 70,
+        "exact_pair": 0,
+        "integer_descriptor_pair": 0,
+        "original_hist_reconstructed": 70,
+        "tolerant_sort_switch": 0
+      },
+      "blocks": {
+        "calls": 70,
+        "certified": 14,
+        "exact_pair": 23,
+        "integer_descriptor_pair": 16,
+        "original_hist_reconstructed": 70,
+        "tolerant_sort_switch": 40
+      }
+    }
+  },
+  "original_support_reads": 152,
+  "witness_sha256": "7f98a77d17e1032d18c43b67dd4be63430bb6409efa430f78a49611a6c823035"
+}

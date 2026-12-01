@@ -1,0 +1,32 @@
+{
+  "annotated_endpoint_visibility": {
+    "both": 0,
+    "ccw_only": 1364,
+    "cw_only": 1364,
+    "neither": 30442
+  },
+  "class_prediction_and_label_on_endpoint": {
+    "both": 0,
+    "ccw_only": 400,
+    "cw_only": 478,
+    "neither": 32292
+  },
+  "directed_edges": 2256,
+  "previously_unwitnessed_opportunities": 33170,
+  "reciprocal_starts": 1128,
+  "source_rows": 1128,
+  "source_sha256": "42412341401dda3443cfd9358bbea10cbdd3983729aa114106b1e213809cbc49",
+  "turn_in_degrees": {
+    "max": 33.0,
+    "max_deviation_from_30": 3.0,
+    "median": 30.0,
+    "median_deviation_from_30": 0.0,
+    "min": 28.0
+  },
+  "xy_displacement_source_units": {
+    "at_most_0.05": 2204,
+    "at_most_0.10": 2204,
+    "max": 0.4796436176996419,
+    "median": 0.030805843601498753
+  }
+}

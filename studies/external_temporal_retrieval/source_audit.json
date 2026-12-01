@@ -1,0 +1,46 @@
+{
+  "all_unique_requested_frames": 690,
+  "authored_history_horizon_hours": {
+    "max": 123.0,
+    "median": 96.0,
+    "min": 58.0
+  },
+  "dated_tape_overlap_counts": {
+    "any_prior_date_reuses_current_source": 26,
+    "requested_date_equals_execution_date": 7,
+    "requested_prior_date_reuses_current_source": 4,
+    "requested_source_equals_execution_source_any_date": 11
+  },
+  "distinct_execution_tapes": 38,
+  "prior_visits_per_order": {
+    "max": 16,
+    "median": 12,
+    "min": 8
+  },
+  "raw_pose_projections_checked": {
+    "caption": 450,
+    "symbolic": 720
+  },
+  "request_lookback_hours": {
+    "max": 120.0,
+    "median": 38.0,
+    "min": 0.0
+  },
+  "requested_frames_in_both_instruments": 152,
+  "scenes": {
+    "scene10": 15,
+    "scene15": 15,
+    "scene4": 15
+  },
+  "source_poses_without_native_frame_nodes": {
+    "scene15_d4248decbacda9ea": 3
+  },
+  "source_tapes": 72,
+  "source_task_archive_sha256": "2ddfec263cbe7fce8c1fbe80bd708ac45e1fab3af5f09215615c80b07fd07fbf",
+  "task_list_count": 45,
+  "total_source_frame_positions": 31219,
+  "unique_requested_frames": {
+    "caption": 503,
+    "symbolic": 339
+  }
+}

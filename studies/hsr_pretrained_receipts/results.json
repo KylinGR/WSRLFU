@@ -1,0 +1,475 @@
+{
+  "by_room": {
+    "BigRoom": {
+      "fusion/0.8/budget": {
+        "correct": 20,
+        "defer": 41,
+        "different_name": 4,
+        "unverified": 6
+      },
+      "fusion/0.8/operating": {
+        "correct": 21,
+        "defer": 40,
+        "different_name": 4,
+        "unverified": 6
+      },
+      "fusion/0.9/budget": {
+        "correct": 18,
+        "defer": 44,
+        "different_name": 3,
+        "unverified": 6
+      },
+      "fusion/0.9/operating": {
+        "correct": 14,
+        "defer": 53,
+        "different_name": 3,
+        "unverified": 1
+      },
+      "gallery_dino/0.8/budget": {
+        "correct": 13,
+        "defer": 41,
+        "different_name": 11,
+        "unverified": 6
+      },
+      "gallery_dino/0.8/operating": {
+        "defer": 71
+      },
+      "gallery_dino/0.9/budget": {
+        "correct": 12,
+        "defer": 44,
+        "different_name": 10,
+        "unverified": 5
+      },
+      "gallery_dino/0.9/operating": {
+        "defer": 71
+      },
+      "handcrafted_control/0.8/budget": {
+        "correct": 22,
+        "defer": 41,
+        "different_name": 4,
+        "unverified": 4
+      },
+      "handcrafted_control/0.8/operating": {
+        "correct": 22,
+        "defer": 41,
+        "different_name": 4,
+        "unverified": 4
+      },
+      "handcrafted_control/0.9/budget": {
+        "correct": 19,
+        "defer": 44,
+        "different_name": 4,
+        "unverified": 4
+      },
+      "handcrafted_control/0.9/operating": {
+        "correct": 19,
+        "defer": 44,
+        "different_name": 4,
+        "unverified": 4
+      },
+      "prior_dino/0.8/budget": {
+        "correct": 11,
+        "defer": 41,
+        "different_name": 12,
+        "unverified": 7
+      },
+      "prior_dino/0.8/operating": {
+        "defer": 71
+      },
+      "prior_dino/0.9/budget": {
+        "correct": 11,
+        "defer": 44,
+        "different_name": 12,
+        "unverified": 4
+      },
+      "prior_dino/0.9/operating": {
+        "defer": 71
+      }
+    },
+    "Kitchen": {
+      "fusion/0.8/budget": {
+        "correct": 7,
+        "defer": 14
+      },
+      "fusion/0.8/operating": {
+        "correct": 5,
+        "defer": 16
+      },
+      "fusion/0.9/budget": {
+        "correct": 5,
+        "defer": 16
+      },
+      "fusion/0.9/operating": {
+        "correct": 2,
+        "defer": 19
+      },
+      "gallery_dino/0.8/budget": {
+        "correct": 4,
+        "defer": 14,
+        "different_name": 2,
+        "unverified": 1
+      },
+      "gallery_dino/0.8/operating": {
+        "defer": 21
+      },
+      "gallery_dino/0.9/budget": {
+        "correct": 3,
+        "defer": 16,
+        "different_name": 1,
+        "unverified": 1
+      },
+      "gallery_dino/0.9/operating": {
+        "defer": 21
+      },
+      "handcrafted_control/0.8/budget": {
+        "correct": 7,
+        "defer": 14
+      },
+      "handcrafted_control/0.8/operating": {
+        "correct": 7,
+        "defer": 14
+      },
+      "handcrafted_control/0.9/budget": {
+        "correct": 5,
+        "defer": 16
+      },
+      "handcrafted_control/0.9/operating": {
+        "correct": 5,
+        "defer": 16
+      },
+      "prior_dino/0.8/budget": {
+        "correct": 6,
+        "defer": 14,
+        "different_name": 1
+      },
+      "prior_dino/0.8/operating": {
+        "defer": 21
+      },
+      "prior_dino/0.9/budget": {
+        "correct": 5,
+        "defer": 16
+      },
+      "prior_dino/0.9/operating": {
+        "defer": 21
+      }
+    },
+    "LivingArea": {
+      "fusion/0.8/budget": {
+        "correct": 7,
+        "defer": 12,
+        "different_name": 1,
+        "unverified": 3
+      },
+      "fusion/0.8/operating": {
+        "correct": 7,
+        "defer": 14,
+        "different_name": 1,
+        "unverified": 1
+      },
+      "fusion/0.9/budget": {
+        "correct": 2,
+        "defer": 21
+      },
+      "fusion/0.9/operating": {
+        "correct": 2,
+        "defer": 21
+      },
+      "gallery_dino/0.8/budget": {
+        "correct": 3,
+        "defer": 12,
+        "different_name": 2,
+        "unverified": 6
+      },
+      "gallery_dino/0.8/operating": {
+        "defer": 23
+      },
+      "gallery_dino/0.9/budget": {
+        "correct": 1,
+        "defer": 21,
+        "different_name": 1
+      },
+      "gallery_dino/0.9/operating": {
+        "defer": 23
+      },
+      "handcrafted_control/0.8/budget": {
+        "correct": 8,
+        "defer": 12,
+        "different_name": 2,
+        "unverified": 1
+      },
+      "handcrafted_control/0.8/operating": {
+        "correct": 8,
+        "defer": 12,
+        "different_name": 2,
+        "unverified": 1
+      },
+      "handcrafted_control/0.9/budget": {
+        "correct": 2,
+        "defer": 21
+      },
+      "handcrafted_control/0.9/operating": {
+        "correct": 2,
+        "defer": 21
+      },
+      "prior_dino/0.8/budget": {
+        "correct": 4,
+        "defer": 12,
+        "different_name": 4,
+        "unverified": 3
+      },
+      "prior_dino/0.8/operating": {
+        "defer": 23
+      },
+      "prior_dino/0.9/budget": {
+        "correct": 1,
+        "defer": 21,
+        "different_name": 1
+      },
+      "prior_dino/0.9/operating": {
+        "defer": 23
+      }
+    },
+    "Office": {
+      "fusion/0.8/budget": {
+        "correct": 6,
+        "defer": 9,
+        "unverified": 1
+      },
+      "fusion/0.8/operating": {
+        "correct": 5,
+        "defer": 11
+      },
+      "fusion/0.9/budget": {
+        "correct": 3,
+        "defer": 13
+      },
+      "fusion/0.9/operating": {
+        "correct": 3,
+        "defer": 13
+      },
+      "gallery_dino/0.8/budget": {
+        "correct": 4,
+        "defer": 9,
+        "unverified": 3
+      },
+      "gallery_dino/0.8/operating": {
+        "defer": 16
+      },
+      "gallery_dino/0.9/budget": {
+        "correct": 1,
+        "defer": 13,
+        "unverified": 2
+      },
+      "gallery_dino/0.9/operating": {
+        "defer": 16
+      },
+      "handcrafted_control/0.8/budget": {
+        "correct": 6,
+        "defer": 9,
+        "unverified": 1
+      },
+      "handcrafted_control/0.8/operating": {
+        "correct": 6,
+        "defer": 9,
+        "unverified": 1
+      },
+      "handcrafted_control/0.9/budget": {
+        "correct": 3,
+        "defer": 13
+      },
+      "handcrafted_control/0.9/operating": {
+        "correct": 3,
+        "defer": 13
+      },
+      "prior_dino/0.8/budget": {
+        "correct": 3,
+        "defer": 9,
+        "different_name": 1,
+        "unverified": 3
+      },
+      "prior_dino/0.8/operating": {
+        "defer": 16
+      },
+      "prior_dino/0.9/budget": {
+        "correct": 1,
+        "defer": 13,
+        "different_name": 1,
+        "unverified": 1
+      },
+      "prior_dino/0.9/operating": {
+        "defer": 16
+      }
+    },
+    "SmallRoom": {
+      "fusion/0.8/budget": {
+        "correct": 9,
+        "defer": 28,
+        "different_name": 1
+      },
+      "fusion/0.8/operating": {
+        "correct": 11,
+        "defer": 26,
+        "different_name": 1
+      },
+      "fusion/0.9/budget": {
+        "correct": 5,
+        "defer": 32,
+        "different_name": 1
+      },
+      "fusion/0.9/operating": {
+        "correct": 3,
+        "defer": 34,
+        "different_name": 1
+      },
+      "gallery_dino/0.8/budget": {
+        "correct": 6,
+        "defer": 28,
+        "different_name": 2,
+        "unverified": 2
+      },
+      "gallery_dino/0.8/operating": {
+        "defer": 38
+      },
+      "gallery_dino/0.9/budget": {
+        "correct": 4,
+        "defer": 32,
+        "different_name": 1,
+        "unverified": 1
+      },
+      "gallery_dino/0.9/operating": {
+        "defer": 38
+      },
+      "handcrafted_control/0.8/budget": {
+        "correct": 9,
+        "defer": 28,
+        "different_name": 1
+      },
+      "handcrafted_control/0.8/operating": {
+        "correct": 9,
+        "defer": 28,
+        "different_name": 1
+      },
+      "handcrafted_control/0.9/budget": {
+        "correct": 5,
+        "defer": 32,
+        "different_name": 1
+      },
+      "handcrafted_control/0.9/operating": {
+        "correct": 5,
+        "defer": 32,
+        "different_name": 1
+      },
+      "prior_dino/0.8/budget": {
+        "correct": 6,
+        "defer": 28,
+        "different_name": 2,
+        "unverified": 2
+      },
+      "prior_dino/0.8/operating": {
+        "defer": 38
+      },
+      "prior_dino/0.9/budget": {
+        "correct": 4,
+        "defer": 32,
+        "different_name": 1,
+        "unverified": 1
+      },
+      "prior_dino/0.9/operating": {
+        "defer": 38
+      }
+    }
+  },
+  "native_results": {
+    "fusion/0.8/budget": {
+      "correct": 49,
+      "defer": 104,
+      "different_name": 6,
+      "unverified": 10
+    },
+    "fusion/0.8/operating": {
+      "correct": 49,
+      "defer": 107,
+      "different_name": 6,
+      "unverified": 7
+    },
+    "fusion/0.9/budget": {
+      "correct": 33,
+      "defer": 126,
+      "different_name": 4,
+      "unverified": 6
+    },
+    "fusion/0.9/operating": {
+      "correct": 24,
+      "defer": 140,
+      "different_name": 4,
+      "unverified": 1
+    },
+    "gallery_dino/0.8/budget": {
+      "correct": 30,
+      "defer": 104,
+      "different_name": 17,
+      "unverified": 18
+    },
+    "gallery_dino/0.8/operating": {
+      "defer": 169
+    },
+    "gallery_dino/0.9/budget": {
+      "correct": 21,
+      "defer": 126,
+      "different_name": 13,
+      "unverified": 9
+    },
+    "gallery_dino/0.9/operating": {
+      "defer": 169
+    },
+    "handcrafted_control/0.8/budget": {
+      "correct": 52,
+      "defer": 104,
+      "different_name": 7,
+      "unverified": 6
+    },
+    "handcrafted_control/0.8/operating": {
+      "correct": 52,
+      "defer": 104,
+      "different_name": 7,
+      "unverified": 6
+    },
+    "handcrafted_control/0.9/budget": {
+      "correct": 34,
+      "defer": 126,
+      "different_name": 5,
+      "unverified": 4
+    },
+    "handcrafted_control/0.9/operating": {
+      "correct": 34,
+      "defer": 126,
+      "different_name": 5,
+      "unverified": 4
+    },
+    "prior_dino/0.8/budget": {
+      "correct": 30,
+      "defer": 104,
+      "different_name": 20,
+      "unverified": 15
+    },
+    "prior_dino/0.8/operating": {
+      "defer": 169
+    },
+    "prior_dino/0.9/budget": {
+      "correct": 22,
+      "defer": 126,
+      "different_name": 15,
+      "unverified": 6
+    },
+    "prior_dino/0.9/operating": {
+      "defer": 169
+    }
+  },
+  "sealed_decision_sha256": {
+    "BigRoom": "f2622fbe5ad6d71e2f3bad83b9672eb36161506e8e67c2568b0e4d4d1c56f0e0",
+    "Kitchen": "ac6fb73d5bf374fafa9128fe1538d734ec6d5db3878238479744cae868e22a23",
+    "LivingArea": "51c600b03cd65b2de5a85914440be5b5825a4c3e379a286d7b4bb88156cc8016",
+    "Office": "d2bb1a93f383ecd4c50e20f7783f0976de4a8cbf76009fc08a140ee2274e28ba",
+    "SmallRoom": "1e880e17be2c7bb74d7ff890db5b79674ae5d98a441fd897494ff4db7fdbde9e"
+  }
+}

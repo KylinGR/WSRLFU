@@ -1,0 +1,63 @@
+{
+  "checked_distinct_source_pcds": 101,
+  "counts": {
+    "1": {
+      "calls": 389,
+      "certified": 89,
+      "native": 45,
+      "wire": 222
+    },
+    "2": {
+      "calls": 389,
+      "certified": 204,
+      "native": 10,
+      "wire": 95
+    },
+    "4": {
+      "calls": 389,
+      "certified": 325,
+      "native": 1,
+      "wire": 18
+    },
+    "8": {
+      "calls": 389,
+      "certified": 384
+    },
+    "blocks": {
+      "calls": 389,
+      "certified": 105,
+      "native": 47,
+      "wire": 84
+    }
+  },
+  "declared_rows": 1945,
+  "earlier_decisions_compatible_for_saved_examples": {
+    "1": {
+      "native": 42,
+      "native_original_card": 23,
+      "wire": 149,
+      "wire_original_card": 91
+    },
+    "2": {
+      "native": 10,
+      "native_original_card": 5,
+      "wire": 74,
+      "wire_original_card": 37
+    },
+    "4": {
+      "native": 1,
+      "native_original_card": 1,
+      "wire": 15,
+      "wire_original_card": 6
+    },
+    "blocks": {
+      "native": 43,
+      "native_original_card": 23,
+      "wire": 68,
+      "wire_original_card": 38
+    }
+  },
+  "independent_cold_calls": 389,
+  "source_archive_md5": "76b5f6e899fe30d2d7830507e6d05410",
+  "witness_sha256": "7f98a77d17e1032d18c43b67dd4be63430bb6409efa430f78a49611a6c823035"
+}

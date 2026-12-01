@@ -1,0 +1,18 @@
+{
+  "independently_measured_record_costs": 20203,
+  "observed_actor_events": {
+    "decisions": 3042,
+    "fine_grants": 1537
+  },
+  "outer_scopes_strategies": 90,
+  "raw_dtype": "float32",
+  "reference_tickets": 169,
+  "results_sha256": "02177807942583d3929a096cdd98517b91f9b79b4cd0c41ba10edfd5a6bdcedb",
+  "signed_alternative_distance_checks": {
+    "2": 13750,
+    "4": 13750,
+    "8": 13750
+  },
+  "source_proposals": 3621,
+  "source_templates": 217
+}

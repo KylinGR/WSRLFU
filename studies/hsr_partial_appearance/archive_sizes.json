@@ -1,0 +1,870 @@
+{
+  "arms": {
+    "0.8/1": {
+      "coarse_bulk_read": 34038,
+      "coarse_bulk_store": 42945,
+      "coarse_discrete_read": 38721,
+      "full_bulk_read": 36532,
+      "full_bulk_store": 41309,
+      "full_discrete_read": 40344,
+      "pcd_payload": 1040988408
+    },
+    "0.8/2": {
+      "coarse_bulk_read": 29938,
+      "coarse_bulk_store": 44205,
+      "coarse_discrete_read": 34419,
+      "full_bulk_read": 36532,
+      "full_bulk_store": 41309,
+      "full_discrete_read": 40344,
+      "pcd_payload": 1040988408
+    },
+    "0.8/4": {
+      "coarse_bulk_read": 16267,
+      "coarse_bulk_store": 46234,
+      "coarse_discrete_read": 20257,
+      "full_bulk_read": 36532,
+      "full_bulk_store": 41309,
+      "full_discrete_read": 40344,
+      "pcd_payload": 1040988408
+    },
+    "0.8/8": {
+      "coarse_bulk_read": 8755,
+      "coarse_bulk_store": 50051,
+      "coarse_discrete_read": 14418,
+      "full_bulk_read": 36532,
+      "full_bulk_store": 41309,
+      "full_discrete_read": 40344,
+      "pcd_payload": 1040988408
+    },
+    "0.9/1": {
+      "coarse_bulk_read": 28483,
+      "coarse_bulk_store": 36312,
+      "coarse_discrete_read": 32129,
+      "full_bulk_read": 31222,
+      "full_bulk_store": 34888,
+      "full_discrete_read": 34289,
+      "pcd_payload": 1055002121
+    },
+    "0.9/2": {
+      "coarse_bulk_read": 21962,
+      "coarse_bulk_store": 37324,
+      "coarse_discrete_read": 25208,
+      "full_bulk_read": 31222,
+      "full_bulk_store": 34888,
+      "full_discrete_read": 34289,
+      "pcd_payload": 1055002121
+    },
+    "0.9/4": {
+      "coarse_bulk_read": 14461,
+      "coarse_bulk_store": 38984,
+      "coarse_discrete_read": 17758,
+      "full_bulk_read": 31222,
+      "full_bulk_store": 34888,
+      "full_discrete_read": 34289,
+      "pcd_payload": 1055002121
+    },
+    "0.9/8": {
+      "coarse_bulk_read": 7187,
+      "coarse_bulk_store": 42231,
+      "coarse_discrete_read": 11809,
+      "full_bulk_read": 31222,
+      "full_bulk_store": 34888,
+      "full_discrete_read": 34289,
+      "pcd_payload": 1055002121
+    }
+  },
+  "windows": {
+    "0.8/1/BigRoom/2": {
+      "coarse_bulk_read": 2495,
+      "coarse_bulk_store": 3410,
+      "coarse_discrete_read": 2814,
+      "full_bulk_read": 2905,
+      "full_bulk_store": 3290,
+      "full_discrete_read": 3198,
+      "pcd_payload": 166444804
+    },
+    "0.8/1/BigRoom/3": {
+      "coarse_bulk_read": 8984,
+      "coarse_bulk_store": 10046,
+      "coarse_discrete_read": 10406,
+      "full_bulk_read": 9424,
+      "full_bulk_store": 9728,
+      "full_discrete_read": 10527,
+      "pcd_payload": 218563335
+    },
+    "0.8/1/BigRoom/4": {
+      "coarse_bulk_read": 5665,
+      "coarse_bulk_store": 7731,
+      "coarse_discrete_read": 6503,
+      "full_bulk_read": 6056,
+      "full_bulk_store": 7452,
+      "full_discrete_read": 6735,
+      "pcd_payload": 205706303
+    },
+    "0.8/1/Kitchen/2": {
+      "coarse_bulk_read": 2010,
+      "coarse_bulk_store": 2620,
+      "coarse_discrete_read": 2227,
+      "full_bulk_read": 2197,
+      "full_bulk_store": 2516,
+      "full_discrete_read": 2397,
+      "pcd_payload": 32421602
+    },
+    "0.8/1/Kitchen/3": {
+      "coarse_bulk_read": 2400,
+      "coarse_bulk_store": 2598,
+      "coarse_discrete_read": 2658,
+      "full_bulk_read": 2492,
+      "full_bulk_store": 2492,
+      "full_discrete_read": 2703,
+      "pcd_payload": 36380305
+    },
+    "0.8/1/LivingArea/2": {
+      "coarse_bulk_read": 1723,
+      "coarse_bulk_store": 2742,
+      "coarse_discrete_read": 1904,
+      "full_bulk_read": 2011,
+      "full_bulk_store": 2604,
+      "full_discrete_read": 2190,
+      "pcd_payload": 49387436
+    },
+    "0.8/1/LivingArea/3": {
+      "coarse_bulk_read": 755,
+      "coarse_bulk_store": 1842,
+      "coarse_discrete_read": 860,
+      "full_bulk_read": 1484,
+      "full_bulk_store": 1722,
+      "full_discrete_read": 1633,
+      "pcd_payload": 46370661
+    },
+    "0.8/1/Office/2": {
+      "coarse_bulk_read": 1434,
+      "coarse_bulk_store": 1833,
+      "coarse_discrete_read": 1575,
+      "full_bulk_read": 1525,
+      "full_bulk_store": 1739,
+      "full_discrete_read": 1645,
+      "pcd_payload": 58751873
+    },
+    "0.8/1/Office/3": {
+      "coarse_bulk_read": 2168,
+      "coarse_bulk_store": 2708,
+      "coarse_discrete_read": 2449,
+      "full_bulk_read": 2073,
+      "full_bulk_store": 2603,
+      "full_discrete_read": 2269,
+      "pcd_payload": 43636976
+    },
+    "0.8/1/SmallRoom/2": {
+      "coarse_bulk_read": 2467,
+      "coarse_bulk_store": 3010,
+      "coarse_discrete_read": 2793,
+      "full_bulk_read": 2380,
+      "full_bulk_store": 2913,
+      "full_discrete_read": 2613,
+      "pcd_payload": 91504913
+    },
+    "0.8/1/SmallRoom/3": {
+      "coarse_bulk_read": 3937,
+      "coarse_bulk_store": 4405,
+      "coarse_discrete_read": 4532,
+      "full_bulk_read": 3985,
+      "full_bulk_store": 4250,
+      "full_discrete_read": 4434,
+      "pcd_payload": 91820200
+    },
+    "0.8/2/BigRoom/2": {
+      "coarse_bulk_read": 2029,
+      "coarse_bulk_store": 3506,
+      "coarse_discrete_read": 2298,
+      "full_bulk_read": 2905,
+      "full_bulk_store": 3290,
+      "full_discrete_read": 3198,
+      "pcd_payload": 166444804
+    },
+    "0.8/2/BigRoom/3": {
+      "coarse_bulk_read": 8143,
+      "coarse_bulk_store": 10361,
+      "coarse_discrete_read": 9502,
+      "full_bulk_read": 9424,
+      "full_bulk_store": 9728,
+      "full_discrete_read": 10527,
+      "pcd_payload": 218563335
+    },
+    "0.8/2/BigRoom/4": {
+      "coarse_bulk_read": 4987,
+      "coarse_bulk_store": 7962,
+      "coarse_discrete_read": 5783,
+      "full_bulk_read": 6056,
+      "full_bulk_store": 7452,
+      "full_discrete_read": 6735,
+      "pcd_payload": 205706303
+    },
+    "0.8/2/Kitchen/2": {
+      "coarse_bulk_read": 1769,
+      "coarse_bulk_store": 2670,
+      "coarse_discrete_read": 1994,
+      "full_bulk_read": 2197,
+      "full_bulk_store": 2516,
+      "full_discrete_read": 2397,
+      "pcd_payload": 32421602
+    },
+    "0.8/2/Kitchen/3": {
+      "coarse_bulk_read": 1766,
+      "coarse_bulk_store": 2659,
+      "coarse_discrete_read": 1982,
+      "full_bulk_read": 2492,
+      "full_bulk_store": 2492,
+      "full_discrete_read": 2703,
+      "pcd_payload": 36380305
+    },
+    "0.8/2/LivingArea/2": {
+      "coarse_bulk_read": 1471,
+      "coarse_bulk_store": 2807,
+      "coarse_discrete_read": 1666,
+      "full_bulk_read": 2011,
+      "full_bulk_store": 2604,
+      "full_discrete_read": 2190,
+      "pcd_payload": 49387436
+    },
+    "0.8/2/LivingArea/3": {
+      "coarse_bulk_read": 808,
+      "coarse_bulk_store": 1899,
+      "coarse_discrete_read": 951,
+      "full_bulk_read": 1484,
+      "full_bulk_store": 1722,
+      "full_discrete_read": 1633,
+      "pcd_payload": 46370661
+    },
+    "0.8/2/Office/2": {
+      "coarse_bulk_read": 1248,
+      "coarse_bulk_store": 1872,
+      "coarse_discrete_read": 1396,
+      "full_bulk_read": 1525,
+      "full_bulk_store": 1739,
+      "full_discrete_read": 1645,
+      "pcd_payload": 58751873
+    },
+    "0.8/2/Office/3": {
+      "coarse_bulk_read": 2248,
+      "coarse_bulk_store": 2807,
+      "coarse_discrete_read": 2549,
+      "full_bulk_read": 2073,
+      "full_bulk_store": 2603,
+      "full_discrete_read": 2269,
+      "pcd_payload": 43636976
+    },
+    "0.8/2/SmallRoom/2": {
+      "coarse_bulk_read": 1543,
+      "coarse_bulk_store": 3112,
+      "coarse_discrete_read": 1754,
+      "full_bulk_read": 2380,
+      "full_bulk_store": 2913,
+      "full_discrete_read": 2613,
+      "pcd_payload": 91504913
+    },
+    "0.8/2/SmallRoom/3": {
+      "coarse_bulk_read": 3926,
+      "coarse_bulk_store": 4550,
+      "coarse_discrete_read": 4544,
+      "full_bulk_read": 3985,
+      "full_bulk_store": 4250,
+      "full_discrete_read": 4434,
+      "pcd_payload": 91820200
+    },
+    "0.8/4/BigRoom/2": {
+      "coarse_bulk_read": 780,
+      "coarse_bulk_store": 3669,
+      "coarse_discrete_read": 986,
+      "full_bulk_read": 2905,
+      "full_bulk_store": 3290,
+      "full_discrete_read": 3198,
+      "pcd_payload": 166444804
+    },
+    "0.8/4/BigRoom/3": {
+      "coarse_bulk_read": 4914,
+      "coarse_bulk_store": 10809,
+      "coarse_discrete_read": 6122,
+      "full_bulk_read": 9424,
+      "full_bulk_store": 9728,
+      "full_discrete_read": 10527,
+      "pcd_payload": 218563335
+    },
+    "0.8/4/BigRoom/4": {
+      "coarse_bulk_read": 3496,
+      "coarse_bulk_store": 8301,
+      "coarse_discrete_read": 4281,
+      "full_bulk_read": 6056,
+      "full_bulk_store": 7452,
+      "full_discrete_read": 6735,
+      "pcd_payload": 205706303
+    },
+    "0.8/4/Kitchen/2": {
+      "coarse_bulk_read": 1054,
+      "coarse_bulk_store": 2805,
+      "coarse_discrete_read": 1199,
+      "full_bulk_read": 2197,
+      "full_bulk_store": 2516,
+      "full_discrete_read": 2397,
+      "pcd_payload": 32421602
+    },
+    "0.8/4/Kitchen/3": {
+      "coarse_bulk_read": 1078,
+      "coarse_bulk_store": 2778,
+      "coarse_discrete_read": 1285,
+      "full_bulk_read": 2492,
+      "full_bulk_store": 2492,
+      "full_discrete_read": 2703,
+      "pcd_payload": 36380305
+    },
+    "0.8/4/LivingArea/2": {
+      "coarse_bulk_read": 441,
+      "coarse_bulk_store": 2958,
+      "coarse_discrete_read": 633,
+      "full_bulk_read": 2011,
+      "full_bulk_store": 2604,
+      "full_discrete_read": 2190,
+      "pcd_payload": 49387436
+    },
+    "0.8/4/LivingArea/3": {
+      "coarse_bulk_read": 506,
+      "coarse_bulk_store": 2010,
+      "coarse_discrete_read": 714,
+      "full_bulk_read": 1484,
+      "full_bulk_store": 1722,
+      "full_discrete_read": 1633,
+      "pcd_payload": 46370661
+    },
+    "0.8/4/Office/2": {
+      "coarse_bulk_read": 418,
+      "coarse_bulk_store": 1955,
+      "coarse_discrete_read": 556,
+      "full_bulk_read": 1525,
+      "full_bulk_store": 1739,
+      "full_discrete_read": 1645,
+      "pcd_payload": 58751873
+    },
+    "0.8/4/Office/3": {
+      "coarse_bulk_read": 765,
+      "coarse_bulk_store": 2954,
+      "coarse_discrete_read": 976,
+      "full_bulk_read": 2073,
+      "full_bulk_store": 2603,
+      "full_discrete_read": 2269,
+      "pcd_payload": 43636976
+    },
+    "0.8/4/SmallRoom/2": {
+      "coarse_bulk_read": 838,
+      "coarse_bulk_store": 3240,
+      "coarse_discrete_read": 1044,
+      "full_bulk_read": 2380,
+      "full_bulk_store": 2913,
+      "full_discrete_read": 2613,
+      "pcd_payload": 91504913
+    },
+    "0.8/4/SmallRoom/3": {
+      "coarse_bulk_read": 1977,
+      "coarse_bulk_store": 4755,
+      "coarse_discrete_read": 2461,
+      "full_bulk_read": 3985,
+      "full_bulk_store": 4250,
+      "full_discrete_read": 4434,
+      "pcd_payload": 91820200
+    },
+    "0.8/8/BigRoom/2": {
+      "coarse_bulk_read": 580,
+      "coarse_bulk_store": 3954,
+      "coarse_discrete_read": 935,
+      "full_bulk_read": 2905,
+      "full_bulk_store": 3290,
+      "full_discrete_read": 3198,
+      "pcd_payload": 166444804
+    },
+    "0.8/8/BigRoom/3": {
+      "coarse_bulk_read": 2081,
+      "coarse_bulk_store": 11715,
+      "coarse_discrete_read": 3492,
+      "full_bulk_read": 9424,
+      "full_bulk_store": 9728,
+      "full_discrete_read": 10527,
+      "pcd_payload": 218563335
+    },
+    "0.8/8/BigRoom/4": {
+      "coarse_bulk_read": 1274,
+      "coarse_bulk_store": 8983,
+      "coarse_discrete_read": 2210,
+      "full_bulk_read": 6056,
+      "full_bulk_store": 7452,
+      "full_discrete_read": 6735,
+      "pcd_payload": 205706303
+    },
+    "0.8/8/Kitchen/2": {
+      "coarse_bulk_read": 459,
+      "coarse_bulk_store": 3035,
+      "coarse_discrete_read": 680,
+      "full_bulk_read": 2197,
+      "full_bulk_store": 2516,
+      "full_discrete_read": 2397,
+      "pcd_payload": 32421602
+    },
+    "0.8/8/Kitchen/3": {
+      "coarse_bulk_read": 523,
+      "coarse_bulk_store": 3015,
+      "coarse_discrete_read": 850,
+      "full_bulk_read": 2492,
+      "full_bulk_store": 2492,
+      "full_discrete_read": 2703,
+      "pcd_payload": 36380305
+    },
+    "0.8/8/LivingArea/2": {
+      "coarse_bulk_read": 471,
+      "coarse_bulk_store": 3195,
+      "coarse_discrete_read": 850,
+      "full_bulk_read": 2011,
+      "full_bulk_store": 2604,
+      "full_discrete_read": 2190,
+      "pcd_payload": 49387436
+    },
+    "0.8/8/LivingArea/3": {
+      "coarse_bulk_read": 582,
+      "coarse_bulk_store": 2175,
+      "coarse_discrete_read": 968,
+      "full_bulk_read": 1484,
+      "full_bulk_store": 1722,
+      "full_discrete_read": 1633,
+      "pcd_payload": 46370661
+    },
+    "0.8/8/Office/2": {
+      "coarse_bulk_read": 342,
+      "coarse_bulk_store": 2121,
+      "coarse_discrete_read": 595,
+      "full_bulk_read": 1525,
+      "full_bulk_store": 1739,
+      "full_discrete_read": 1645,
+      "pcd_payload": 58751873
+    },
+    "0.8/8/Office/3": {
+      "coarse_bulk_read": 565,
+      "coarse_bulk_store": 3177,
+      "coarse_discrete_read": 933,
+      "full_bulk_read": 2073,
+      "full_bulk_store": 2603,
+      "full_discrete_read": 2269,
+      "pcd_payload": 43636976
+    },
+    "0.8/8/SmallRoom/2": {
+      "coarse_bulk_read": 500,
+      "coarse_bulk_store": 3514,
+      "coarse_discrete_read": 850,
+      "full_bulk_read": 2380,
+      "full_bulk_store": 2913,
+      "full_discrete_read": 2613,
+      "pcd_payload": 91504913
+    },
+    "0.8/8/SmallRoom/3": {
+      "coarse_bulk_read": 1378,
+      "coarse_bulk_store": 5167,
+      "coarse_discrete_read": 2055,
+      "full_bulk_read": 3985,
+      "full_bulk_store": 4250,
+      "full_discrete_read": 4434,
+      "pcd_payload": 91820200
+    },
+    "0.9/1/BigRoom/2": {
+      "coarse_bulk_read": 2663,
+      "coarse_bulk_store": 3410,
+      "coarse_discrete_read": 3010,
+      "full_bulk_read": 2905,
+      "full_bulk_store": 3290,
+      "full_discrete_read": 3198,
+      "pcd_payload": 166444804
+    },
+    "0.9/1/BigRoom/3": {
+      "coarse_bulk_read": 8009,
+      "coarse_bulk_store": 9165,
+      "coarse_discrete_read": 9243,
+      "full_bulk_read": 8226,
+      "full_bulk_store": 8869,
+      "full_discrete_read": 9179,
+      "pcd_payload": 219383173
+    },
+    "0.9/1/BigRoom/4": {
+      "coarse_bulk_read": 5701,
+      "coarse_bulk_store": 7470,
+      "coarse_discrete_read": 6526,
+      "full_bulk_read": 5802,
+      "full_bulk_store": 7192,
+      "full_discrete_read": 6449,
+      "pcd_payload": 205706303
+    },
+    "0.9/1/Kitchen/2": {
+      "coarse_bulk_read": 989,
+      "coarse_bulk_store": 2109,
+      "coarse_discrete_read": 1045,
+      "full_bulk_read": 1713,
+      "full_bulk_store": 2023,
+      "full_discrete_read": 1849,
+      "pcd_payload": 32421602
+    },
+    "0.9/1/Kitchen/3": {
+      "coarse_bulk_read": 2125,
+      "coarse_bulk_store": 2379,
+      "coarse_discrete_read": 2352,
+      "full_bulk_read": 2284,
+      "full_bulk_store": 2284,
+      "full_discrete_read": 2470,
+      "pcd_payload": 36380305
+    },
+    "0.9/1/LivingArea/2": {
+      "coarse_bulk_read": 1150,
+      "coarse_bulk_store": 1565,
+      "coarse_discrete_read": 1232,
+      "full_bulk_read": 1289,
+      "full_bulk_store": 1481,
+      "full_discrete_read": 1372,
+      "pcd_payload": 57633335
+    },
+    "0.9/1/LivingArea/3": {
+      "coarse_bulk_read": 766,
+      "coarse_bulk_store": 1264,
+      "coarse_discrete_read": 828,
+      "full_bulk_read": 1190,
+      "full_bulk_store": 1190,
+      "full_discrete_read": 1269,
+      "pcd_payload": 51318637
+    },
+    "0.9/1/Office/2": {
+      "coarse_bulk_read": 1271,
+      "coarse_bulk_store": 1443,
+      "coarse_discrete_read": 1374,
+      "full_bulk_read": 1368,
+      "full_bulk_store": 1368,
+      "full_discrete_read": 1462,
+      "pcd_payload": 58751873
+    },
+    "0.9/1/Office/3": {
+      "coarse_bulk_read": 1325,
+      "coarse_bulk_store": 1495,
+      "coarse_discrete_read": 1441,
+      "full_bulk_read": 1260,
+      "full_bulk_store": 1422,
+      "full_discrete_read": 1333,
+      "pcd_payload": 43636976
+    },
+    "0.9/1/SmallRoom/2": {
+      "coarse_bulk_read": 1259,
+      "coarse_bulk_store": 2316,
+      "coarse_discrete_read": 1399,
+      "full_bulk_read": 1908,
+      "full_bulk_store": 2220,
+      "full_discrete_read": 2073,
+      "pcd_payload": 91504913
+    },
+    "0.9/1/SmallRoom/3": {
+      "coarse_bulk_read": 3225,
+      "coarse_bulk_store": 3696,
+      "coarse_discrete_read": 3679,
+      "full_bulk_read": 3277,
+      "full_bulk_store": 3549,
+      "full_discrete_read": 3635,
+      "pcd_payload": 91820200
+    },
+    "0.9/2/BigRoom/2": {
+      "coarse_bulk_read": 1867,
+      "coarse_bulk_store": 3506,
+      "coarse_discrete_read": 2109,
+      "full_bulk_read": 2905,
+      "full_bulk_store": 3290,
+      "full_discrete_read": 3198,
+      "pcd_payload": 166444804
+    },
+    "0.9/2/BigRoom/3": {
+      "coarse_bulk_read": 6986,
+      "coarse_bulk_store": 9438,
+      "coarse_discrete_read": 8160,
+      "full_bulk_read": 8226,
+      "full_bulk_store": 8869,
+      "full_discrete_read": 9179,
+      "pcd_payload": 219383173
+    },
+    "0.9/2/BigRoom/4": {
+      "coarse_bulk_read": 4504,
+      "coarse_bulk_store": 7685,
+      "coarse_discrete_read": 5241,
+      "full_bulk_read": 5802,
+      "full_bulk_store": 7192,
+      "full_discrete_read": 6449,
+      "pcd_payload": 205706303
+    },
+    "0.9/2/Kitchen/2": {
+      "coarse_bulk_read": 1247,
+      "coarse_bulk_store": 2146,
+      "coarse_discrete_read": 1390,
+      "full_bulk_read": 1713,
+      "full_bulk_store": 2023,
+      "full_discrete_read": 1849,
+      "pcd_payload": 32421602
+    },
+    "0.9/2/Kitchen/3": {
+      "coarse_bulk_read": 1672,
+      "coarse_bulk_store": 2435,
+      "coarse_discrete_read": 1876,
+      "full_bulk_read": 2284,
+      "full_bulk_store": 2284,
+      "full_discrete_read": 2470,
+      "pcd_payload": 36380305
+    },
+    "0.9/2/LivingArea/2": {
+      "coarse_bulk_read": 1041,
+      "coarse_bulk_store": 1602,
+      "coarse_discrete_read": 1136,
+      "full_bulk_read": 1289,
+      "full_bulk_store": 1481,
+      "full_discrete_read": 1372,
+      "pcd_payload": 57633335
+    },
+    "0.9/2/LivingArea/3": {
+      "coarse_bulk_read": 560,
+      "coarse_bulk_store": 1299,
+      "coarse_discrete_read": 630,
+      "full_bulk_read": 1190,
+      "full_bulk_store": 1190,
+      "full_discrete_read": 1269,
+      "pcd_payload": 51318637
+    },
+    "0.9/2/Office/2": {
+      "coarse_bulk_read": 760,
+      "coarse_bulk_store": 1472,
+      "coarse_discrete_read": 849,
+      "full_bulk_read": 1368,
+      "full_bulk_store": 1368,
+      "full_discrete_read": 1462,
+      "pcd_payload": 58751873
+    },
+    "0.9/2/Office/3": {
+      "coarse_bulk_read": 656,
+      "coarse_bulk_store": 1552,
+      "coarse_discrete_read": 740,
+      "full_bulk_read": 1260,
+      "full_bulk_store": 1422,
+      "full_discrete_read": 1333,
+      "pcd_payload": 43636976
+    },
+    "0.9/2/SmallRoom/2": {
+      "coarse_bulk_read": 770,
+      "coarse_bulk_store": 2380,
+      "coarse_discrete_read": 878,
+      "full_bulk_read": 1908,
+      "full_bulk_store": 2220,
+      "full_discrete_read": 2073,
+      "pcd_payload": 91504913
+    },
+    "0.9/2/SmallRoom/3": {
+      "coarse_bulk_read": 1899,
+      "coarse_bulk_store": 3809,
+      "coarse_discrete_read": 2199,
+      "full_bulk_read": 3277,
+      "full_bulk_store": 3549,
+      "full_discrete_read": 3635,
+      "pcd_payload": 91820200
+    },
+    "0.9/4/BigRoom/2": {
+      "coarse_bulk_read": 780,
+      "coarse_bulk_store": 3669,
+      "coarse_discrete_read": 986,
+      "full_bulk_read": 2905,
+      "full_bulk_store": 3290,
+      "full_discrete_read": 3198,
+      "pcd_payload": 166444804
+    },
+    "0.9/4/BigRoom/3": {
+      "coarse_bulk_read": 4587,
+      "coarse_bulk_store": 9851,
+      "coarse_discrete_read": 5661,
+      "full_bulk_read": 8226,
+      "full_bulk_store": 8869,
+      "full_discrete_read": 9179,
+      "pcd_payload": 219383173
+    },
+    "0.9/4/BigRoom/4": {
+      "coarse_bulk_read": 3547,
+      "coarse_bulk_store": 8003,
+      "coarse_discrete_read": 4319,
+      "full_bulk_read": 5802,
+      "full_bulk_store": 7192,
+      "full_discrete_read": 6449,
+      "pcd_payload": 205706303
+    },
+    "0.9/4/Kitchen/2": {
+      "coarse_bulk_read": 485,
+      "coarse_bulk_store": 2253,
+      "coarse_discrete_read": 572,
+      "full_bulk_read": 1713,
+      "full_bulk_store": 2023,
+      "full_discrete_read": 1849,
+      "pcd_payload": 32421602
+    },
+    "0.9/4/Kitchen/3": {
+      "coarse_bulk_read": 626,
+      "coarse_bulk_store": 2543,
+      "coarse_discrete_read": 801,
+      "full_bulk_read": 2284,
+      "full_bulk_store": 2284,
+      "full_discrete_read": 2470,
+      "pcd_payload": 36380305
+    },
+    "0.9/4/LivingArea/2": {
+      "coarse_bulk_read": 707,
+      "coarse_bulk_store": 1678,
+      "coarse_discrete_read": 827,
+      "full_bulk_read": 1289,
+      "full_bulk_store": 1481,
+      "full_discrete_read": 1372,
+      "pcd_payload": 57633335
+    },
+    "0.9/4/LivingArea/3": {
+      "coarse_bulk_read": 169,
+      "coarse_bulk_store": 1359,
+      "coarse_discrete_read": 282,
+      "full_bulk_read": 1190,
+      "full_bulk_store": 1190,
+      "full_discrete_read": 1269,
+      "pcd_payload": 51318637
+    },
+    "0.9/4/Office/2": {
+      "coarse_bulk_read": 823,
+      "coarse_bulk_store": 1535,
+      "coarse_discrete_read": 963,
+      "full_bulk_read": 1368,
+      "full_bulk_store": 1368,
+      "full_discrete_read": 1462,
+      "pcd_payload": 58751873
+    },
+    "0.9/4/Office/3": {
+      "coarse_bulk_read": 665,
+      "coarse_bulk_store": 1637,
+      "coarse_discrete_read": 771,
+      "full_bulk_read": 1260,
+      "full_bulk_store": 1422,
+      "full_discrete_read": 1333,
+      "pcd_payload": 43636976
+    },
+    "0.9/4/SmallRoom/2": {
+      "coarse_bulk_read": 525,
+      "coarse_bulk_store": 2475,
+      "coarse_discrete_read": 674,
+      "full_bulk_read": 1908,
+      "full_bulk_store": 2220,
+      "full_discrete_read": 2073,
+      "pcd_payload": 91504913
+    },
+    "0.9/4/SmallRoom/3": {
+      "coarse_bulk_read": 1547,
+      "coarse_bulk_store": 3981,
+      "coarse_discrete_read": 1902,
+      "full_bulk_read": 3277,
+      "full_bulk_store": 3549,
+      "full_discrete_read": 3635,
+      "pcd_payload": 91820200
+    },
+    "0.9/8/BigRoom/2": {
+      "coarse_bulk_read": 580,
+      "coarse_bulk_store": 3954,
+      "coarse_discrete_read": 935,
+      "full_bulk_read": 2905,
+      "full_bulk_store": 3290,
+      "full_discrete_read": 3198,
+      "pcd_payload": 166444804
+    },
+    "0.9/8/BigRoom/3": {
+      "coarse_bulk_read": 2006,
+      "coarse_bulk_store": 10675,
+      "coarse_discrete_read": 3230,
+      "full_bulk_read": 8226,
+      "full_bulk_store": 8869,
+      "full_discrete_read": 9179,
+      "pcd_payload": 219383173
+    },
+    "0.9/8/BigRoom/4": {
+      "coarse_bulk_read": 1221,
+      "coarse_bulk_store": 8671,
+      "coarse_discrete_read": 2125,
+      "full_bulk_read": 5802,
+      "full_bulk_store": 7192,
+      "full_discrete_read": 6449,
+      "pcd_payload": 205706303
+    },
+    "0.9/8/Kitchen/2": {
+      "coarse_bulk_read": 354,
+      "coarse_bulk_store": 2442,
+      "coarse_discrete_read": 510,
+      "full_bulk_read": 1713,
+      "full_bulk_store": 2023,
+      "full_discrete_read": 1849,
+      "pcd_payload": 32421602
+    },
+    "0.9/8/Kitchen/3": {
+      "coarse_bulk_read": 481,
+      "coarse_bulk_store": 2765,
+      "coarse_discrete_read": 765,
+      "full_bulk_read": 2284,
+      "full_bulk_store": 2284,
+      "full_discrete_read": 2470,
+      "pcd_payload": 36380305
+    },
+    "0.9/8/LivingArea/2": {
+      "coarse_bulk_read": 296,
+      "coarse_bulk_store": 1819,
+      "coarse_discrete_read": 510,
+      "full_bulk_read": 1289,
+      "full_bulk_store": 1481,
+      "full_discrete_read": 1372,
+      "pcd_payload": 57633335
+    },
+    "0.9/8/LivingArea/3": {
+      "coarse_bulk_read": 280,
+      "coarse_bulk_store": 1470,
+      "coarse_discrete_read": 510,
+      "full_bulk_read": 1190,
+      "full_bulk_store": 1190,
+      "full_discrete_read": 1269,
+      "pcd_payload": 51318637
+    },
+    "0.9/8/Office/2": {
+      "coarse_bulk_read": 550,
+      "coarse_bulk_store": 1669,
+      "coarse_discrete_read": 759,
+      "full_bulk_read": 1368,
+      "full_bulk_store": 1368,
+      "full_discrete_read": 1462,
+      "pcd_payload": 58751873
+    },
+    "0.9/8/Office/3": {
+      "coarse_bulk_read": 292,
+      "coarse_bulk_store": 1754,
+      "coarse_discrete_read": 510,
+      "full_bulk_read": 1260,
+      "full_bulk_store": 1422,
+      "full_discrete_read": 1333,
+      "pcd_payload": 43636976
+    },
+    "0.9/8/SmallRoom/2": {
+      "coarse_bulk_read": 410,
+      "coarse_bulk_store": 2694,
+      "coarse_discrete_read": 680,
+      "full_bulk_read": 1908,
+      "full_bulk_store": 2220,
+      "full_discrete_read": 2073,
+      "pcd_payload": 91504913
+    },
+    "0.9/8/SmallRoom/3": {
+      "coarse_bulk_read": 717,
+      "coarse_bulk_store": 4318,
+      "coarse_discrete_read": 1275,
+      "full_bulk_read": 3277,
+      "full_bulk_store": 3549,
+      "full_discrete_read": 3635,
+      "pcd_payload": 91820200
+    }
+  }
+}
